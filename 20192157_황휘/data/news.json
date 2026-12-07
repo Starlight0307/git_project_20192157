@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:18:42+00:00",
+ "updated": "2026-12-07T09:53:06+00:00",
  "failed": [
   "report"
  ],
@@ -1800,6 +1800,48 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Who slept worst last night: Lawrence Stroll",
+     "desc": "2026 was the sixth season for the modern-day Aston Martin Formula 1 team – and, with just seven championship points, all scored by Fernando Alonso, its least successful yet. Had…",
+     "link": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
+     "date": "2026-12-07T09:45:08+00:00",
+     "author": "",
+     "id": "2605be6b23",
+     "lead": [
+      "2026 was the sixth season for the modern-day Aston Martin Formula 1 team – and, with just seven championship points, all scored by Fernando Alonso , its least successful yet. Had it not been for newcomers Cadillac, the team formerly known as Force India and Racing Point would have finished bottom of the constructors' championship, scoring less than half as many points as a Williams team that would itself rather forget 2026 ever happened.",
+      "Lawrence Stroll, the financial mastermind behind the project, has plenty of reasons to lose sleep at the end of this year. He has built a brand-new factory with a state-of-the-art wind tunnel, recruited design genius Adrian Newey, secured Honda as an exclusive engine partner and has one of the finest racing drivers of his generation under contract.",
+      "And there is Fernando Alonso, sitting in front of a group of journalists at the end of the season, being asked whether it was actually a fairly decent race, given that he had been battling the Williams drivers. \"For who? For me?\" Alonso replies, before reminding everyone that he has won two world championships, 32 grands prix and stood on the podium more than 100 times."
+     ],
+     "leadKo": [
+      "2026년은 현대 아스톤 마틴 포뮬러원 팀의 6번째 시즌이었으며, 페르난도 알론소가 획득한 7포인트로 지금까지 가장 부진한 성적을 거뒀습니다. 신생팀인 캐딜랙이 아니었다면, 과거 포스 인디아와 레이싱 포인트로 알려졌던 이 팀은 컨스트럭터 챔피언십에서 최하위를 차지했을 것입니다. 2026년이 있었던 사실조차 잊고 싶은 윌리엄스 팀보다도 절반도 안 되는 포인트를 획득했을 것입니다.",
+      "이 프로젝트의 재정적 설계자인 로렌스 스트롤은 올해 말에 잠을 이루지 못할 이유가 많습니다. 그는 최첨단 풍동 설비를 갖춘 최신 공장을 건설하고, 설계 천재인 에이드리언 뉴위를 영입했으며, 혼다를 독점 엔진 파트너로 확보했고, 동시대 최고의 레이싱 드라이버 중 한 명과 계약을 맺었습니다.",
+      "그리고 시즌이 끝날 무렵, 페르난도 알론소가 기자단 앞에 앉아 있습니다. 그는 윌리엄스 소속 드라이버들과 경쟁했음을 감안할 때, 이번 경기가 실제로 꽤 괜찮은 경기였는지 질문을 받았습니다. \"누구를 위한 거냐고요? 저를 위한 거냐고요?\" 알론소는 이렇게 답한 후, 자신이 두 차례 월드 챔피언십을 우승하고 32번의 그랑프리에서 우승했으며 100회 이상 포디움에 올랐다는 사실을 모두에게 상기시켰습니다."
+     ],
+     "titleKo": "어젯밤 잠을 가장 못 잔 사람: 로렌스 스트롤",
+     "descKo": "2026년은 현대 애스턴 마틴 포뮬러원 팀의 6번째 시즌이었으며, 페르난도 알론소가 획득한 7포인트로 지금까지 가장 부진한 성적을 거뒀습니다. 만약…"
+    },
+    {
+     "title": "Who slept best last night: Gianpiero Lambiase",
+     "desc": "\"What a beautiful fairytale mate,\" GP said moments after Max Verstappen crossed the finish line in Abu Dhabi. His voice broke a little as he continued. \"You have just summed up…",
+     "link": "https://www.motorsport.com/f1/news/who-slept-best-last-night-gianpiero-lambiase/10881144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6VRQ35l6/s6/gianpiero-lambiase-red-bull-ra.jpg",
+     "date": "2026-12-07T09:36:54+00:00",
+     "author": "",
+     "id": "9ef09e7883",
+     "lead": [
+      "\"What a beautiful fairytale mate,\" GP said moments after Max Verstappen crossed the finish line in Abu Dhabi. His voice broke a little as he continued.",
+      "\"You have just summed up the last 11 years. Thank you very much my friend.\"",
+      "Maybe it was another glitch in Red Bull's radio system. Maybe he just had a lump in his throat."
+     ],
+     "leadKo": [
+      "\"정말 아름다운 동화 같은 이야기야.\" 맥스 페르스타펜이 아부다비에서 결승선을 통과한 직후 GP가 말했습니다. 그가 말을 이어가자 목소리가 조금 떨렸습니다.",
+      "\"방금 지난 11년을 요약해주셨네요. 정말 고마워, 친구야.\"",
+      "아마도 레드불의 무선 시스템에 또 다른 문제가 있었던 것 같습니다. 아니면 그냥 목이 메였을 수도 있고요."
+     ],
+     "titleKo": "어젯밤 가장 편안하게 잠을 잔 사람: 지안피에로 람비아세(Gianpiero Lambiase)",
+     "descKo": "\"정말 아름다운 동화 같은 이야기야, 친구.\" 맥스 페르스타펜이 아부다비에서 결승선을 통과한 직후 GP가 말했습니다. 그가 말을 이어가자 목소리가 조금 떨렸습니다. \"당신은 방금..."
+    },
+    {
      "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
      "desc": "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules. Speaking on Sunday…",
      "link": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1807,6 +1849,8 @@
      "date": "2026-12-06T23:53:18+00:00",
      "author": "",
      "id": "912a75eb38",
+     "titleKo": "Zak Brown은 캐딜락 지분 뒤집기 소문을 비난하고 F1 진입 규칙 변경 사항을 제시합니다.",
+     "descKo": "포뮬러1 11팀이 무의미한 데뷔 시즌을 가까스로 마쳤는데, 패독에서는 이미 챔피언십 참가 규정을 어떻게 강화할지 논의 중이다. 일요일에 연설…",
      "lead": [
       "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules.",
       "Speaking on Sunday morning at the 2026 Abu Dhabi Grand Prix, McLaren Racing CEO Zak Brown joined Mercedes counterpart Toto Wolff in criticising persistent reports that TWG Global - estimated to hold a 67% stake in Cadillac F1 alongside General Motors (30%) and team CEO Dan Towriss (3%) - is exploring a sale after one season.",
@@ -1816,9 +1860,7 @@
       "포뮬러1 11팀이 무의미한 데뷔 시즌을 가까스로 마쳤는데, 패독에서는 이미 챔피언십 참가 규정을 어떻게 강화할지 논의 중이다.",
       "일요일 아침 2026년 아부다비 그랑프리에서 맥라렌 레이싱 CEO 잭 브라운(Zak Brown)은 메르세데스의 토토 울프(Toto Wolff)와 함께 GM(GM)(30%) 및 팀 CEO 댄 토리스(3%)와 함께 캐딜락 F1 지분 67%를 보유한 것으로 추정되는 TWG 글로벌이 한 시즌 이후 매각을 모색하고 있다는 지속적인 보도를 비판했다.",
       "이러한 추측은 TWG 공동회장인 마크 월터(Mark Walter) 보험사들의 금융 거래에 대한 미국 법무부 조사에 따른 것입니다. TWG 글로벌은 불법 행위를 부인했으며 월터가 최근 로스앤젤레스 레이커스(Los Angeles Lakers)와 첼시 FC(Chelsea FC) 지분을 매각한 것과도 관련이 있습니다."
-     ],
-     "titleKo": "Zak Brown은 캐딜락 지분 뒤집기 소문을 비난하고 F1 진입 규칙 변경 사항을 제시합니다.",
-     "descKo": "포뮬러1 11팀이 무의미한 데뷔 시즌을 가까스로 마쳤는데, 패독에서는 이미 챔피언십 참가 규정을 어떻게 강화할지 논의 중이다. 일요일에 연설…"
+     ]
     },
     {
      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
@@ -1828,6 +1870,8 @@
      "date": "2026-12-06T20:23:19+00:00",
      "author": "",
      "id": "9097424415",
+     "titleKo": "McLaren은 Lando Norris 페널티를 \"실망\"한 후 검토 요청 권리를 고려하고 있습니다.",
+     "descKo": "아부다비에서 Max Verstappen의 인상적인 승리에도 불구하고 McLaren은 Formula 1 컨스트럭터 챔피언십에서 3위를 차지할 만큼 충분히 해낸 것처럼 보였습니다. 랜도…",
      "lead": [
       "Despite Max Verstappen ’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship.",
       "Lando Norris ’ fourth place, together with Oscar Piastri ’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris received a five-second time penalty for leaving the track and gaining a lasting advantage in his battle with George Russell .",
@@ -1837,9 +1881,7 @@
       "아부다비에서 Max Verstappen의 인상적인 승리에도 불구하고 McLaren은 Formula 1 컨스트럭터 챔피언십에서 3위를 차지할 만큼 충분히 해낸 것처럼 보였습니다.",
       "랜도 노리스의 4위와 오스카 피아스트리의 3연속 포디엄과 함께 맥라렌은 레드불에 1점 앞서 있기에 충분했지만, 퇴임하는 세계 챔피언은 레이스가 끝난 뒤 한 단계 강등됐다. Norris는 트랙을 벗어나 George Russell과의 전투에서 지속적인 이점을 얻은 것에 대해 5초의 시간 페널티를 받았습니다.",
       "Norris는 6회전과 7회전에서 치케인을 잘라냈고, McLaren은 Mercedes 운전자가 '레이싱 룸'을 떠나지 않았다고 믿었습니다. Norris는 또한 청지기들 앞에서 자신이 시간적 이점을 돌려주었다고 주장했지만, 청지기들은 그가 직위 자체를 돌려주지 않았기 때문에 그것이 충분하다고 생각하지 않았습니다."
-     ],
-     "titleKo": "McLaren은 Lando Norris 페널티를 \"실망\"한 후 검토 요청 권리를 고려하고 있습니다.",
-     "descKo": "아부다비에서 Max Verstappen의 인상적인 승리에도 불구하고 McLaren은 Formula 1 컨스트럭터 챔피언십에서 3위를 차지할 만큼 충분히 해낸 것처럼 보였습니다. 랜도…"
+     ]
     },
     {
      "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
@@ -1849,6 +1891,8 @@
      "date": "2026-12-06T20:15:32+00:00",
      "author": "",
      "id": "5dfd82f8a1",
+     "titleKo": "찰스 르클레르, 루이스 해밀턴과 함께 2026년 깔끔하게 마무리하며 안도: \"아팠을 것\"",
+     "descKo": "화끈한 성격과 탄소 섬유 충돌로 정의된 가을 이후, 페라리는 훨씬 차분한 조건으로 2026년을 마감했습니다. 루이스 해밀턴(Lewis Hamilton)과 찰스 르클레르(Charles Leclerc)가 6위 라인을 넘었고…",
      "lead": [
       "After an autumn defined by frayed tempers and carbon fibre clashes, Ferrari closed out 2026 on far calmer terms.",
       "Lewis Hamilton and Charles Leclerc crossed the line sixth and seventh at Sunday’s Abu Dhabi Grand Prix - separated by 1.248 seconds and 15.802s adrift of race winner Max Verstappen - swapping positions cleanly without a hint of the fireworks that overshadowed their recent rounds.",
@@ -1858,9 +1902,7 @@
       "화끈한 성격과 탄소 섬유 충돌로 정의된 가을 이후, 페라리는 훨씬 차분한 조건으로 2026년을 마감했습니다.",
       "루이스 해밀턴(Lewis Hamilton)과 찰스 르클레르(Charles Leclerc)는 일요일 아부다비 그랑프리(Abu Dhabi Grand Prix)에서 6위와 7위 라인을 넘었습니다. 이는 레이스 우승자 Max Verstappen보다 1.248초, 15.802초의 표류 시간을 기록했으며, 최근 라운드를 가리게 만들었던 불꽃놀이의 힌트 없이 깔끔하게 위치를 바꿨습니다.",
       "나중에 Leclerc는 드라마 없는 마무리가 Maranello의 오프 시즌 재설정에 얼마나 중요한지 분명히 밝혔습니다. 스포츠맨다운 저녁을 보낸 후 마침내 해밀턴과 모든 것이 해결되었는지 묻는 질문에 29세의 이 선수는 주저하지 않았습니다."
-     ],
-     "titleKo": "찰스 르클레르, 루이스 해밀턴과 함께 2026년 깔끔하게 마무리하며 안도: \"아팠을 것\"",
-     "descKo": "화끈한 성격과 탄소 섬유 충돌로 정의된 가을 이후, 페라리는 훨씬 차분한 조건으로 2026년을 마감했습니다. 루이스 해밀턴(Lewis Hamilton)과 찰스 르클레르(Charles Leclerc)가 6위 라인을 넘었고…"
+     ]
     },
     {
      "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
@@ -1870,6 +1912,8 @@
      "date": "2026-12-06T19:04:46+00:00",
      "author": "",
      "id": "7606085a88",
+     "titleKo": "F1의 흥미진진한 아부다비 GP 시즌 피날레의 승자와 패자",
+     "descKo": "Formula 1 2026의 가장 큰 상품이 이미 수여된 반면, 아부다비 그랑프리 피날레에서는 야스 마리나의 가장 훌륭한 상품이 전달되어 아직까지 힘든 상황을 보냈습니다…",
      "lead": [
       "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race campaign with one last bang.",
       "The Yas Marina circuit is not known for its scintillating action or deep strategic opportunities, but the recipe was just right for the final race of 2026 thanks to the validity of both a one-stop and two-stop strategy. It delivered a fairytale ending for one of the most formidable driver-engineer combinations in F1 history.",
@@ -1879,9 +1923,7 @@
       "Formula 1 2026의 가장 큰 상금이 이미 수여된 반면, 아부다비 그랑프리 피날레는 아마도 야스 마리나의 가장 훌륭한 에디션을 전달하여 마지막 한 번의 강타로 힘든 23개 경주 캠페인을 마무리했습니다.",
       "야스 마리나 서킷은 화려한 액션이나 심오한 전략적 기회로 잘 알려져 있지 않지만, 원스톱 및 투스톱 전략의 타당성 덕분에 2026년 마지막 레이스에 딱 맞는 레시피였습니다. 이는 F1 역사상 가장 강력한 드라이버-엔지니어 조합 중 하나의 동화 같은 결말을 선사했습니다.",
       "아부다비는 언제나 긴 작별의 주말입니다. 그리고 루이스 해밀턴과 피터 보닝턴이 각자의 길을 떠난 지 2년 후, Gianpiero Lambiase가 Red Bull 임기를 마치고 내년 어느 시점에 McLaren의 최고 레이싱 책임자가 되면서 드라이버와 레이스 엔지니어 사이의 또 다른 공생 관계가 끝나고 있습니다."
-     ],
-     "titleKo": "F1의 흥미진진한 아부다비 GP 시즌 피날레의 승자와 패자",
-     "descKo": "Formula 1 2026의 가장 큰 상품이 이미 수여된 반면, 아부다비 그랑프리 피날레에서는 야스 마리나의 가장 훌륭한 상품이 전달되어 아직까지 힘든 상황을 보냈습니다…"
+     ]
     },
     {
      "title": "McLaren loses third place in F1 constructors' championship after Lando Norris penalty",
@@ -1945,48 +1987,6 @@
       "해밀턴을 지원하기 위해 네 자녀 중 세 명을 데리고 온 카다시안은 경주가 시작되기 전에 파트너와 함께 SF-26의 조종석에 올라가 차 안팎에서 도움의 손길을 내미는 모습이 목격되었습니다. 그녀의 자녀인 세인트(Saint), 시카고(Chicago), 시편(Psalm)도 자리를 잡았습니다.",
       "그 순간은 소셜 미디어에서 매우 빠르게 관심을 끌었습니다. 한 팬은 Reddit에 이렇게 댓글을 남겼습니다. \"내 말은 그것이 달콤하다는 뜻입니다. 주로 그녀의 아이들도 함께 갔고 그날이 그들의 생일 중 하나였기 때문입니다.\"라고 Reddit에 댓글을 달았고 다른 팬은 \"그녀와 함께 있었던 모든 남자 중에서 루이스는 단연 최고이자 유일한 진정한 신사입니다.\"라고 덧붙였습니다."
      ]
-    },
-    {
-     "title": "Sergio Perez praised by F1 fans for checking on struggling George Russell after Abu Dhabi GP",
-     "desc": "Sergio Perez has been praised by Formula 1 fans after onboard footage appeared to show him checking on a dizzy George Russell in parc ferme following the Abu Dhabi Grand Prix.…",
-     "link": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881067-b705-2.jpg",
-     "date": "2026-12-06T16:21:37+00:00",
-     "author": "",
-     "id": "26ce525520",
-     "titleKo": "세르히오 페레스(Sergio Perez)는 아부다비 GP 이후 어려움을 겪고 있는 조지 러셀(George Russell)을 확인한 F1 팬들로부터 칭찬을 받았습니다.",
-     "descKo": "세르히오 페레즈(Sergio Perez)는 아부다비 그랑프리 이후 공원에서 어지러운 조지 러셀(George Russell)을 확인하는 모습이 담긴 온보드 영상이 나온 후 포뮬러 1 팬들로부터 칭찬을 받았습니다.…",
-     "lead": [
-      "Sergio Perez has been praised by Formula 1 fans after onboard footage appeared to show him checking on a dizzy George Russell in parc ferme following the Abu Dhabi Grand Prix.",
-      "When the pair were briefly shown together at the post-race weigh-in, Perez had a serious look on his face, and many viewers assumed the two had fallen out during the race.",
-      "A clip shared on Reddit's r/formula1 forum, filmed from the onboard camera on Russell's Mercedes , has given fans a different explanation. It looked as though the Briton experienced dizziness after climbing out of his car, and that Perez quickly launched himself to steady him."
-     ],
-     "leadKo": [
-      "세르히오 페레스(Sergio Perez)는 아부다비 그랑프리(Abu Dhabi Grand Prix) 이후 공원에서 어지러운 조지 러셀(George Russell)을 확인하는 모습이 담긴 영상이 나온 후 Formula 1 팬들로부터 칭찬을 받았습니다.",
-      "경주 후 계체량 측정에서 두 사람이 잠시 함께 등장했을 때 페레즈는 진지한 표정을 지었고 많은 시청자들은 두 사람이 경주 중에 탈락했다고 추측했습니다.",
-      "Russell의 Mercedes에 탑재된 카메라로 촬영한 Reddit의 r/formula1 포럼에 공유된 클립은 팬들에게 다른 설명을 제공했습니다. 영국인은 차에서 내린 후 어지러움을 느낀 것처럼 보였고 페레즈는 그를 안정시키기 위해 빠르게 몸을 일으켰습니다."
-     ]
-    },
-    {
-     "title": "George Russell defends Lando Norris pass as Abu Dhabi stewards investigation continues",
-     "desc": "Lando Norris found an unexpected ally ahead of his trip to the Abu Dhabi stewards’ room: the driver he fought tooth and nail to the chequered flag. Crossing the line fourth behind…",
-     "link": "https://www.motorsport.com/f1/news/russell-defends-norris-pass-and-says-abu-dhabi-track-limits-line-should-not-decide-title-fight/10881040/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881040-b705-2.jpg",
-     "date": "2026-12-06T16:12:39+00:00",
-     "author": "",
-     "id": "41cb5f3b5b",
-     "titleKo": "아부다비 관리인의 조사가 계속되는 동안 조지 러셀은 Lando Norris의 패스를 옹호합니다.",
-     "descKo": "Lando Norris는 아부다비 청지기실로 여행을 떠나기 전에 예상치 못한 동료를 찾았습니다. 그는 체크무늬 깃발을 향해 필사적으로 싸웠던 운전자였습니다. 네 번째 뒤에서 선을 넘어…",
-     "lead": [
-      "Lando Norris found an unexpected ally ahead of his trip to the Abu Dhabi stewards’ room: the driver he fought tooth and nail to the chequered flag.",
-      "Crossing the line fourth behind race winner Max Verstappen , Oscar Piastri , and Kimi Antonelli, Norris provisionally sealed third place in the 2026 constructors’ championship for McLaren by a single point over Red Bull (486 to 485) - a swing worth roughly $10million to $11million in prize money.",
-      "Yet the FIA summoned Norris under Document 57 for an alleged breach of Article B1.8.6 (\"Leaving the track and gaining a lasting advantage\") after he ran off track at the Turns 6–7 chicane on Lap 57 while battling George Russell , before repassing the Mercedes on the final lap."
-     ],
-     "leadKo": [
-      "Lando Norris는 아부다비 청지기실로 여행을 떠나기 전에 예상치 못한 동료를 찾았습니다. 그는 체크무늬 깃발을 향해 필사적으로 싸웠던 운전자였습니다.",
-      "경주 우승자 Max Verstappen, Oscar Piastri, Kimi Antonelli에 이어 4위를 차지한 Norris는 2026년 McLaren 컨스트럭터 챔피언십에서 Red Bull(486~485)을 1포인트 차이로 잠정적으로 3위를 차지했습니다. 상금은 약 천만 달러에서 1,100만 달러에 이릅니다.",
-      "그러나 FIA는 Norris가 George Russell과 싸우다가 마지막 랩에서 Mercedes를 추월하기 전 랩 57의 Turns 6-7 치케인에서 트랙을 이탈한 후 문서 B1.8.6(\"트랙을 떠나 지속적인 이점 획득\")을 위반한 혐의로 문서 57에 따라 Norris를 소환했습니다."
-     ]
     }
    ]
   },
@@ -1995,6 +1995,27 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
+     "title": "'Absolutely not' - Why Verstappen is snubbing Abu Dhabi F1 test",
+     "desc": "Carlos Sainz is surprised how many race drivers are skipping F1's post-season Abu Dhabi test, with Max Verstappen saying \"absolutely not\" to the chance",
+     "link": "https://www.the-race.com/formula-1/sainz-surprised-f1-drivers-are-skipping-abu-dhabi-test/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459092_HiRes.jpg",
+     "date": "2026-12-07T07:26:37+00:00",
+     "author": "Josh Suttill",
+     "id": "d10e686cc5",
+     "lead": [
+      "Carlos Sainz is surprised how many Formula 1 race drivers are skipping the post-season Abu Dhabi test on Tuesday, with Max Verstappen saying \"absolutely not\" to the chance to drive his Red Bull in the test.",
+      "F1 teams are sticking around in Abu Dhabi for the traditional one-day end-of-season test at Yas Marina where they will field a rookie driver in one car and run Pirelli's 2027 prototype tyres on the other.",
+      "It's an important test given the significant tweaks Pirelli is making to next year's compounds. But race drivers such as Verstappen, Ollie Bearman, Pierre Gasly and both Cadillac and Aston Martin pairings will miss the test."
+     ],
+     "leadKo": [
+      "카를로스 사인츠는 화요일에 열리는 시즌 종료 후 아부다비 테스트에 불참하는 포뮬러원 레이스 드라이버가 많다는 사실에 놀랐으며, 막스 페르스타펜은 테스트에서 레드불을 운전할 기회에 대해 \"절대 안 된다\"고 말했다.",
+      "F1 팀들은 야스 마리나에서 열리는 전통적인 시즌 종료 1일 테스트를 위해 아부다비에 머물고 있습니다. 이 테스트에서는 한 대의 차량에 신인 드라이버를 투입하고 다른 한 대에는 피렐리의 2027년형 프로토타입 타이어를 장착할 예정입니다.",
+      "피렐리가 내년 컴파운드에 상당한 변화를 주고 있는 만큼 중요한 테스트입니다. 하지만 베르스타펜, 올리 베어맨, 피에르 가슬리 등 레이스 드라이버와 캐딜락 및 애스턴 마틴의 드라이버 듀오는 이번 테스트에 불참합니다."
+     ],
+     "titleKo": "'절대 안 됩니다' - 페르스타펜이 아부다비 F1 테스트를 거부하는 이유",
+     "descKo": "카를로스 사인츠는 F1 시즌 후 아부다비 테스트를 건너뛰는 레이스 드라이버가 많다는 사실에 놀랐으며, 막스 페르스타펜은 이에 대해 \"절대 안 된다\"고 말했습니다."
+    },
+    {
      "title": "Our verdict on McLaren's $10million-losing penalty",
      "desc": "Lando Norris's post-race penalty in Abu Dhabi is likely to cost McLaren around $10million in prize money to Red Bull. Was the penalty fair?",
      "link": "https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty/",
@@ -2002,6 +2023,8 @@
      "date": "2026-12-06T20:43:22+00:00",
      "author": "Scott Mitchell-Malm",
      "id": "a5e36f1c48",
+     "titleKo": "McLaren의 천만 달러 손실 벌금에 대한 우리의 평결",
+     "descKo": "아부다비에서 Lando Norris의 경주 후 페널티로 인해 McLaren은 Red Bull의 상금으로 약 천만 달러를 잃을 가능성이 높습니다. 처벌은 정당했나요?",
      "lead": [
       "Lando Norris's post-race penalty in Formula 1's Abu Dhabi Grand Prix is likely to cost McLaren around $10million in prize money to Red Bull.",
       "But was Norris's penalty fair? Here's what our team thinks about that, and the way the F1 season finale played out.",
@@ -2011,9 +2034,7 @@
       "Formula 1의 아부다비 그랑프리에서 Lando Norris의 레이스 후 페널티로 인해 McLaren은 Red Bull의 상금으로 약 1,000만 달러를 잃을 가능성이 높습니다.",
       "하지만 노리스의 페널티킥은 공정했나요? 이에 대해 우리 팀이 생각하는 것과 F1 시즌 피날레가 진행된 방식은 다음과 같습니다.",
       "Norris가 절단을 통해 큰 이점을 얻었지만 다시 돌려주었다는 점을 감안할 때 처음부터 시작하는 것은 불필요한 페널티처럼 보였습니다. 이는 관리인이 인정한 것입니다. 그리고 조지 러셀(George Russell)이 그 뒤를 따랐습니다."
-     ],
-     "titleKo": "McLaren의 천만 달러 손실 벌금에 대한 우리의 평결",
-     "descKo": "아부다비에서 Lando Norris의 경주 후 페널티로 인해 McLaren은 Red Bull의 상금으로 약 천만 달러를 잃을 가능성이 높습니다. 처벌은 정당했나요?"
+     ]
     },
     {
      "title": "McLaren weighing up challenging costly Norris penalty",
@@ -2023,6 +2044,8 @@
      "date": "2026-12-06T20:10:00+00:00",
      "author": "Josh Suttill",
      "id": "d1431b7ed2",
+     "titleKo": "McLaren은 값비싼 노리스 페널티킥에 도전하고 있습니다.",
+     "descKo": "McLaren은 F1 컨스트럭터 챔피언십에서 3위를 차지한 결정에 대한 재검토권을 요청할 가능성을 모색할 것입니다.",
      "lead": [
       "McLaren will explore the possibility of requesting a right of review of the penalty decision that cost it third place in Formula 1's constructors' championship and around $10million in prize money.",
       "McLaren lost third place to Red Bull after Lando Norris was penalised five seconds for leaving the track and gaining a lasting advantage while defending his position against George Russell on the penultimate lap.",
@@ -2032,9 +2055,7 @@
       "McLaren은 Formula 1 컨스트럭터 챔피언십에서 3위를 차지하고 상금 약 천만 달러를 희생시킨 벌금 결정에 대한 재검토 권한을 요청할 가능성을 모색할 것입니다.",
       "McLaren은 Lando Norris가 두 번째 랩에서 George Russell을 상대로 자신의 위치를 ​​방어하면서 트랙을 이탈하고 지속적인 이점을 얻은 것에 대해 5초의 페널티를 받은 후 Red Bull에게 3위를 잃었습니다.",
       "스튜어드는 Norris가 이륙하여 얻은 시간의 일부를 반환했지만 결정적으로 의도적으로 Russell에게 위치를 넘겨주지 않았으며 스튜어드의 눈에 페널티를 보장했다는 사실을 발견했습니다."
-     ],
-     "titleKo": "McLaren은 값비싼 노리스 페널티킥에 도전하고 있습니다.",
-     "descKo": "McLaren은 F1 컨스트럭터 챔피언십에서 3위를 차지한 결정에 대한 재검토권을 요청할 가능성을 모색할 것입니다."
+     ]
     },
     {
      "title": "Winners and losers from F1's 2026 Abu Dhabi Grand Prix",
@@ -2044,6 +2065,8 @@
      "date": "2026-12-06T19:06:29+00:00",
      "author": "Samarth Kanal",
      "id": "5434152fea",
+     "titleKo": "F1 2026 아부다비 그랑프리 승자와 패자",
+     "descKo": "영웅 대 제로 드라이브부터 TV 방향까지, F1 시즌 종료 아부다비 GP의 가장 큰 승자와 패자를 소개합니다.",
      "lead": [
       "The 2026 Formula 1 season finale didn't disappoint - but there was one particular bugbear that cropped up again as we watched the Abu Dhabi Grand Prix.",
       "For some teams, the race at Yas Marina was a missed opportunity - while Max Verstappen capitalised to take a brilliant victory.",
@@ -2053,9 +2076,7 @@
       "2026년 포뮬러 1 시즌 피날레는 실망스럽지 않았습니다. 하지만 아부다비 그랑프리를 시청하면서 다시 불쑥불쑥 튀어나온 특별한 버그베어가 하나 있었습니다.",
       "일부 팀에게는 Yas Marina에서의 경주가 기회를 놓쳤지만 Max Verstappen은 이를 활용하여 눈부신 승리를 거두었습니다.",
       "한편, 컨스트럭터 챔피언십 3위를 위한 McLaren-Red Bull의 싸움은 관리실에서 결정되어야 했습니다."
-     ],
-     "titleKo": "F1 2026 아부다비 그랑프리 승자와 패자",
-     "descKo": "영웅 대 제로 드라이브부터 TV 방향까지, F1 시즌 종료 아부다비 GP의 가장 큰 승자와 패자를 소개합니다."
+     ]
     },
     {
      "title": "McLaren loses third in F1 constructors' battle after Norris penalty",
@@ -2160,27 +2181,6 @@
       "Red Bull Formula 1 드라이버 Max Verstappen은 롤러코스터 Abu Dhabi Grand Prix 시즌 피날레에서 마지막 두 번째 랩 패스로 우승을 차지했습니다. McLaren이 처음으로 컨스트럭터 부문 3위 경쟁에서 Red Bull을 물리쳤기 때문입니다.",
       "그러나 Lando Norris에 대한 경주 후 조사는 궁극적으로 그 전투의 결과를 뒤집었습니다.",
       "더 읽어보기: Norris 페널티로 인해 McLaren은 F1 컨스트럭터 전투에서 3위를 차지했습니다."
-     ]
-    },
-    {
-     "title": "F1 2026 Abu Dhabi Grand Prix race result",
-     "desc": "Full race result from the Abu Dhabi Grand Prix, the 23rd and final round of the 2026 F1 season",
-     "link": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460357_HiRes.jpg",
-     "date": "2026-12-06T14:37:42+00:00",
-     "author": "The Race Team",
-     "id": "9b5a356112",
-     "titleKo": "F1 2026 아부다비 그랑프리 레이스 결과",
-     "descKo": "2026년 F1 시즌 23차이자 마지막 라운드인 아부다비 그랑프리의 전체 레이스 결과",
-     "lead": [
-      "Max Verstappen took his fifth with in the final eight races of the 2026 Formula 1 campaign with a penultimate-lap pass in the Abu Dhabi Grand Prix season finale.",
-      "Below you'll find the full result from the 58-lap race:",
-      "1 Max Verstappen (Red Bull) 58 laps 2 Oscar Piastri (McLaren) +1.672s 3 Kimi Antonelli (Mercedes) +2.315s 4 Lando Norris (McLaren) +8.790s 5 George Russell (Mercedes) +9.533s 6 Lewis Hamilton (Ferrari) +15.802s 7 Charles Leclerc (Ferrari) +17.050s 8 Isack Hadjar (Red Bull) +23.772s 9 Pierre Gasly (Alpine) +74.443s 10 Ollie Bearman (Haas) +83.174s 11 Franco Colapinto (Alpine) +85.366s 12 Nico Hulkenberg (Audi) +86.310s 13 Liam Lawson (Racing…"
-     ],
-     "leadKo": [
-      "Max Verstappen은 아부다비 그랑프리 시즌 피날레에서 두 번째 랩 패스를 기록하며 2026년 포뮬러 1 캠페인의 마지막 8개 레이스에서 5번째 기록을 달성했습니다.",
-      "아래에서 58랩 경주의 전체 결과를 확인할 수 있습니다.",
-      "1 Max Verstappen(Red Bull) 58랩 2 Oscar Piastri(McLaren) +1.672s 3 Kimi Antonelli(Mercedes) +2.315s 4 Lando Norris(McLaren) +8.790s 5 George Russell(Mercedes) +9.533s 6 Lewis Hamilton(Ferrari) +15.802s 7 Charles Leclerc (Ferrari) +17.050s 8 Isack Hadjar (Red Bull) +23.772s 9 Pierre Gasly (Alpine) +74.443s 10 Ollie Bearman (Haas) +83.174s 11 Franco Colapinto (Alpine) +85.366s 12 Nico Hulkenberg (Audi) +86.310s 13 Liam Lawson (레이싱…"
      ]
     }
    ]
