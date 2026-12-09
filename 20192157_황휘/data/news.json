@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-08T22:27:59+00:00",
+ "updated": "2026-12-09T07:42:32+00:00",
  "failed": [
-  "report"
+  "report",
+  "video"
  ],
  "tabs": {
   "report": {
@@ -1800,6 +1801,48 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence",
+     "desc": "Twelve months ago, Maranello belonged unmistakably to Charles Leclerc. By the chequered flag of the 2026 Abu Dhabi Grand Prix, the balance of power inside Ferrari looked very…",
+     "link": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881539-b704-2.jpg",
+     "date": "2026-12-09T00:47:29+00:00",
+     "author": "",
+     "id": "358e567880",
+     "lead": [
+      "Twelve months ago, Maranello belonged unmistakably to Charles Leclerc . By the chequered flag of the 2026 Abu Dhabi Grand Prix, the balance of power inside Ferrari looked very different.",
+      "Debating which driver enters the off-season most frustrated on Formula 1’s F1 Nation podcast, former F1 racer Jolyon Palmer bypassed Mercedes runner-up George Russell and pointed straight to Ferrari’s No. 16 garage.",
+      "\"I'll throw a different name out there for this one: Charles Leclerc,\" Palmer said. \"His 12 months, I would say, has even been possibly more transformative than George's, when you think of where Lewis was. So Lewis has obviously come right back into it, and Charles was the king of Ferrari, wasn't he? He could do no wrong.\""
+     ],
+     "leadKo": [
+      "12개월 전, 마라넬로는 명백히 샤를 르클레르의 것이었습니다. 2026년 아부다비 그랑프리의 체크기 플래그가 내려졌을 때, 페라리 내부의 세력 균형은 매우 달라져 있었습니다.",
+      "포뮬러원(F1)의 F1 네이션 팟캐스트에서 어느 드라이버가 가장 답답한 마음으로 비시즌을 맞이할지에 대해 논의하던 중, 전 F1 드라이버인 졸리언 팔머는 메르세데스의 2위 드라이버인 조지 러셀을 건너뛰고 곧바로 페라리의 16번 차고를 가리켰습니다.",
+      "\"이번에는 다른 이름을 언급해보겠습니다. 바로 샤를 르클레르입니다.\"라고 파머는 말했습니다. \"루이스가 어디에 있었는지 생각해보면, 르클레르의 지난 12개월은 조지보다 더 큰 변화를 가져왔다고 할 수 있습니다. 그래서 루이스는 분명히 바로 복귀했고, 찰스는 페라리의 왕이었죠, 그렇죠? 그는 실수를 할 수 없었습니다.\""
+     ],
+     "titleKo": "졸리언 파머: 샤를 르클레르, 루이스 해밀턴의 부활 이후 페라리의 기세를 되찾아야 한다",
+     "descKo": "12개월 전, 마라넬로는 명백히 샤를 르클레르의 것이었습니다. 2026년 아부다비 그랑프리의 체크 플래그가 내려졌을 때, 페라리 내부의 권력 균형은 매우..."
+    },
+    {
+     "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win",
+     "desc": "Fresh tyres only explain half of what unfolded under the Yas Marina floodlights on Sunday. When Max Verstappen pitted on Lap 35 of the 2026 Abu Dhabi Grand Prix for a saved set of…",
+     "link": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YvKBrV16/s6/max-verstappen-red-bull-racing-a10881537-b707-2.jpg",
+     "date": "2026-12-09T00:38:20+00:00",
+     "author": "",
+     "id": "460846b717",
+     "lead": [
+      "Fresh tyres only explain half of what unfolded under the Yas Marina floodlights on Sunday.",
+      "When Max Verstappen pitted on Lap 35 of the 2026 Abu Dhabi Grand Prix for a saved set of new C5 softs, he rejoined sixth on the road - 9.8 seconds behind one-stopping leader Oscar Piastri , according to AWS Track Pulse data cited on Formula 1’s F1 Nation podcast.",
+      "Twenty-two laps later, Verstappen swept past Piastri on Lap 57 to seal his record sixth Yas Marina victory by 1.672s. Speaking on F1 Nation , former IndyCar Series winner James Hinchcliffe argued that turning a tyre offset into a win through heavy frontrunning traffic put the drive in a league of its own."
+     ],
+     "leadKo": [
+      "새 타이어는 일요일 야스 마리나 서킷의 조명 아래에서 펼쳐진 상황의 절반만을 설명해 줍니다.",
+      "2026년 아부다비 그랑프리 35랩에서 막스 페르스타펜이 새 C5 소프트 타이어 세트를 장착하기 위해 피트 스톱을 했을 때, 포뮬러원 F1 네이션 팟캐스트에 인용된 AWS 트랙 펄스(Track Pulse) 데이터에 따르면, 그는 1회 피트 스톱을 한 선두 주자 오스카 피아스트리보다 9.8초 뒤진 6위로 복귀했습니다.",
+      "22바퀴 후, 페르스타펜은 57바퀴째에 피아스트리를 제치고 1.672초 차이로 자신의 통산 6번째 야스 마리나 서킷 우승을 확정지었습니다. F1 네이션(F1 Nation) 에서 전 인디카 시리즈 우승자인 제임스 힌클리프(James Hinchcliffe)는 타이어 오프셋을 선두권의 치열한 경쟁 속에서 승리로 이끈 것은 이 드라이버를 독보적인 위치에 올려놓았다고 주장했습니다."
+     ],
+     "titleKo": "F1 전문가, 다른 드라이버가 막스 페르스타펜의 아부다비 우승을 이뤄낼 수 있었을지 의문",
+     "descKo": "새 타이어는 일요일 야스 마리나 서킷의 조명 아래에서 펼쳐진 일의 절반만 설명해 줍니다. 맥스 페르스타펜이 2026년 아부다비 그랑프리 35랩에서 아껴둔 타이어 세트를 장착하기 위해 피트 스톱을 했을 때..."
+    },
+    {
      "title": "McLaren launches bid to overturn Abu Dhabi GP result and reclaim third in F1 standings",
      "desc": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third…",
      "link": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1807,6 +1850,8 @@
      "date": "2026-12-08T20:15:35+00:00",
      "author": "",
      "id": "3624c53c1d",
+     "titleKo": "맥라렌, 아부다비 GP 결과 번복 및 F1 순위 3위 탈환을 위한 시도 시작",
+     "descKo": "맥라렌은 아부다비 그랑프리에서 랜도 노리스에게 5초의 시간 페널티를 부과한 심사위원들의 결정에 대해 공식적으로 재심의를 요청했습니다. 이 결정으로 인해 팀은 3위를 차지하지 못했습니다...",
      "lead": [
       "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors' championship.",
       "The team had indicated on Sunday evening that it was considering challenging the decision and has now confirmed its request.",
@@ -1816,9 +1861,7 @@
       "맥라렌은 스튜어드들이 아부다비 그랑프리에서 랜도 노리스에게 5초의 시간 페널티를 부과한 결정에 대해 공식적으로 재심을 요청했습니다. 이 결정으로 인해 팀은 포뮬러원(F1) 컨스트럭터스 챔피언십에서 3위를 차지하지 못했습니다.",
       "이 팀은 일요일 저녁에 이 결정에 이의를 제기하는 것을 고려하고 있다고 밝혔으며, 이제 그 요청을 확정했습니다.",
       "성명은 다음과 같이 밝혔습니다. \"맥라렌 마스터카드 F1 팀으로 출전하는 맥라렌 레이싱 리미티드는 2026년 FIA 국제 스포츠 규정 제14조에 따라 2026년 아부다비 그랑프리 심사위원들에게 심사위원 문서 62를 재검토해 달라는 청원을 제출했습니다. 해당 문서는 FIA 포뮬러 원 규정 제B1.8.6조(트랙 이탈 및 지속적인 이점 획득) 위반 혐의로 1번 차량(랜도 노리스)에 5초의 시간 페널티를 부과한 내용입니다.\""
-     ],
-     "titleKo": "맥라렌, 아부다비 GP 결과 번복 및 F1 순위 3위 탈환을 위한 시도 시작",
-     "descKo": "맥라렌은 아부다비 그랑프리에서 랜도 노리스에게 5초의 시간 페널티를 부과한 심사위원들의 결정에 대해 공식적으로 재심의를 요청했습니다. 이 결정으로 인해 팀은 3위를 차지하지 못했습니다..."
+     ]
     },
     {
      "title": "Liam Lawson to drive in 2027 Race of Champions",
@@ -1828,6 +1871,8 @@
      "date": "2026-12-08T18:06:16+00:00",
      "author": "",
      "id": "2eca82e449",
+     "titleKo": "리암 로슨, 2027년 챔피언스 레이스 출전 예정",
+     "descKo": "리암 로슨이 2027년 1월 뉴질랜드 웰링턴의 Hnry 스타디움에서 열리는 2027년 챔피언스 레이스에 출전하기로 계약을 체결했습니다. 뉴질랜드 출신의 로슨은…",
      "lead": [
       "Liam Lawson has signed up to drive in the 2027 Race of Champions, which will take place in his home country of New Zealand at Wellington's Hnry Stadium in January.",
       "The Kiwi will join fellow current Formula 1 driver Valtteri Bottas , four-time F1 champion Sebastian Vettel , and 13-time grand prix winner David Coulthard at the event, linking up with fellow New Zealanders Brendon Hartley , Ryan Wood, and Hayden Paddon.",
@@ -1837,9 +1882,7 @@
       "리암 로슨이 2027년 1월 자신의 모국인 뉴질랜드 웰링턴의 Hnry 스타디움에서 열리는 챔피언스 레이스에 출전하기로 계약을 체결했습니다.",
       "이 행사에는 현재 포뮬러원 드라이버인 발테리 보타스, 4회 포뮬러원 챔피언인 세바스티안 페텔, 13회 그랑프리 우승자인 데이비드 컬스하드가 함께할 예정이며, 뉴질랜드 출신의 브렌던 하틀리, 라이언 우드, 헤이든 패던도 함께할 예정입니다.",
       "현재 호주 출신 트리오인 채즈 모스터트, 윌 브라운, 브로디 코스테키가 이벤트 참가자 명단에 올라 있으며, F1 아카데미 챔피언인 알리샤 팔모프스키, 랠리크로스 전설 트래비스 파스트라나, NASCAR 컵의 카슨 호세바르도 명단에 이름을 올렸습니다."
-     ],
-     "titleKo": "리암 로슨, 2027년 챔피언스 레이스 출전 예정",
-     "descKo": "리암 로슨이 2027년 1월 뉴질랜드 웰링턴의 Hnry 스타디움에서 열리는 2027년 챔피언스 레이스에 출전하기로 계약을 체결했습니다. 뉴질랜드 출신의 로슨은…"
+     ]
     },
     {
      "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
@@ -1849,6 +1892,8 @@
      "date": "2026-12-08T16:54:32+00:00",
      "author": "",
      "id": "ca2effbccd",
+     "titleKo": "루이스 해밀턴, 일론 머스크의 \"위선자\" 비난에 대해 \"계속 목소리를 내겠다\"고 다짐",
+     "descKo": "루이스 해밀턴이 포뮬러원 시즌 피날레에서 한 발언으로 일론 머스크가 그를 \"위선자\"라고 비난한 지 며칠 후, 그는 아동 기아 문제에 대해 \"계속 목소리를 낼 것\"이라고 말했습니다.",
      "lead": [
       "Lewis Hamilton says he is \"going to keep speaking up\" about child hunger, days after Elon Musk branded him a \"hypocrite\" over comments he made at the Formula 1 season finale at Abu Dhabi.",
       "The seven-time F1 champion took to his Instagram Stories on Tuesday to fire back at the tech billionaire. He didn't include Musk's name in his message, but argued that his comments had spawned something more than what he wanted.",
@@ -1858,9 +1903,7 @@
       "루이스 해밀턴은 아부다비에서 열린 포뮬러원 시즌 최종전에서 한 발언으로 일론 머스크가 그를 \"위선자\"라고 비난한 지 며칠 후, \"아동 기아 문제에 대해 계속 목소리를 높일 것\"이라고 말했습니다.",
       "F1 7회 챔피언은 화요일 자신의 인스타그램 스토리를 통해 테크 억만장자에게 반격했습니다. 그는 자신의 메시지에 머스크의 이름을 언급하지는 않았지만, 자신의 발언이 의도한 것 이상의 결과를 낳았다고 주장했습니다.",
       "\"지난 며칠 동안, 제 발언에 대한 논의가 제가 실제로 제기한 문제보다는 한 개인에 대한 이야기로 변하는 것을 지켜봤습니다.\"라고 해밀턴은 썼습니다. \"제 요점은 엄청난 부가 존재하는 세상에서 아이들이 굶주리고 있다는 것이었습니다. 그것은 사실입니다.\""
-     ],
-     "titleKo": "루이스 해밀턴, 일론 머스크의 \"위선자\" 비난에 대해 \"계속 목소리를 내겠다\"고 다짐",
-     "descKo": "루이스 해밀턴이 포뮬러원 시즌 피날레에서 한 발언으로 일론 머스크가 그를 \"위선자\"라고 비난한 지 며칠 후, 그는 아동 기아 문제에 대해 \"계속 목소리를 낼 것\"이라고 말했습니다."
+     ]
     },
     {
      "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
@@ -1870,6 +1913,8 @@
      "date": "2026-12-08T16:45:57+00:00",
      "author": "",
      "id": "185e4fa11b",
+     "titleKo": "\"늙은이를 치웠다\" – 헬무트 마르코, 루이스 해밀턴의 비판에 대한 답변",
+     "descKo": "루이스 해밀턴과 헬무트 마르코는 이번 생에 친구가 될 가능성이 낮습니다. 언론을 통해 반복적으로 보도되는 두 사람의 지속적인 갈등의 최근 에피소드는 지난...",
      "lead": [
       "Lewis Hamilton and Helmut Marko are unlikely to become friends in this lifetime.",
       "The latest episode in their ongoing feud, repeatedly played out through the media, came last weekend following Isack Hadjar's pole position at the Formula 1 season finale in Abu Dhabi.",
@@ -1879,9 +1924,7 @@
       "루이스 해밀턴과 헬무트 마르코가 이번 생에 친구가 될 가능성은 낮습니다.",
       "언론을 통해 반복적으로 보도된 두 사람의 지속적인 갈등의 최근 에피소드는 지난 주말 아부다비에서 열린 포뮬러원 시즌 최종전에서 이삭 하지아르가 폴 포지션을 차지한 후 발생했습니다.",
       "해밀턴은 인터뷰에서 하자르의 성과를 부분적으로 레드불의 \"긍정적인 변화\"에 기인한다고 밝혔는데, 이는 \"그들이 늙은이를 내보냈기\" 때문이라고 덧붙였습니다."
-     ],
-     "titleKo": "\"늙은이를 치웠다\" – 헬무트 마르코, 루이스 해밀턴의 비판에 대한 답변",
-     "descKo": "루이스 해밀턴과 헬무트 마르코는 이번 생에 친구가 될 가능성이 낮습니다. 언론을 통해 반복적으로 보도되는 두 사람의 지속적인 갈등의 최근 에피소드는 지난..."
+     ]
     },
     {
      "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase",
@@ -1891,6 +1934,8 @@
      "date": "2026-12-08T15:53:12+00:00",
      "author": "",
      "id": "7138c68293",
+     "titleKo": "막스 페르스타펜, 지안피에로 람비아제에게 감동적인 작별 인사 게시물 공유",
+     "descKo": "맥스 페르스타펜과 지안피에로 람비아제는 11시즌 동안 포뮬러원(F1)에서 가장 유명한 피트월 파트너십을 이루어 왔으며, 월요일에 4회 월드 챔피언인 페르스타펜은 간단한...",
      "lead": [
       "Max Verstappen and Gianpiero Lambiase spent 11 seasons becoming Formula 1’s most recognisable pitwall partnership, and on Monday the four-time world champion delivered a simple, heartfelt farewell online.",
       "In a joint Instagram post with Red Bull Racing that quickly surpassed 789,000 likes, Verstappen stood smiling beside his outgoing race engineer with Sunday’s Abu Dhabi Grand Prix winner’s trophy displayed behind them. The caption needed just nine words: \"A friend for life. Thank you for everything GP...\"",
@@ -1900,9 +1945,7 @@
       "맥스 페르스타펜과 지안피에로 람비아제는 11시즌 동안 포뮬러원(F1)에서 가장 유명한 피트월 파트너십을 이루었으며, 월요일에 4회 월드 챔피언인 페르스타펜이 온라인으로 간단하고 진심 어린 작별 인사를 전했습니다.",
       "레드불 레이싱과 함께 올린 인스타그램 게시물에서 페르스타펜은 일요일 아부다비 그랑프리 우승 트로피를 배경으로 떠나는 레이스 엔지니어 옆에서 미소를 지으며 서 있었고, 이 게시물은 빠르게 789,000개 이상의 '좋아요'를 받았습니다. 캡션은 단 9단어로 충분했습니다. \"평생의 친구. GP, 모든 것에 감사드립니다...\"",
       "람비아제의 품에는 페르스타펜이 서명한 레이싱 헬멧이 안겨 있었고, 바이저에는 \"추억을 만들었고, 꿈을 이뤘다. 평생의 친구.\" 팬들이 현대 F1을 대표하는 듀오 중 하나를 축하하는 가운데, 이 감동적인 장면은 소셜 미디어 전반에 걸쳐 화제가 되었습니다. 특히 @gianpierolambiasef1 팬 페이지에서 \"마지막으로 영원히 감사드립니다\"라는 문구와 함께 공유된 과거의 포옹 사진은 155,000회 이상의 '좋아요'를 받으며 화제가 되었습니다."
-     ],
-     "titleKo": "막스 페르스타펜, 지안피에로 람비아제에게 감동적인 작별 인사 게시물 공유",
-     "descKo": "맥스 페르스타펜과 지안피에로 람비아제는 11시즌 동안 포뮬러원(F1)에서 가장 유명한 피트월 파트너십을 이루어 왔으며, 월요일에 4회 월드 챔피언인 페르스타펜은 간단한..."
+     ]
     },
     {
      "title": "Red Bull fastest in Abu Dhabi F1 tyre test, Ferrari hit by power unit problems",
@@ -1912,6 +1955,8 @@
      "date": "2026-12-08T14:31:00+00:00",
      "author": "",
      "id": "fc9c57639f",
+     "titleKo": "레드불, 아부다비 F1 타이어 테스트에서 가장 빠른 기록 달성, 페라리 파워 유닛 문제 발생",
+     "descKo": "2026년 포뮬러원 시즌이 공식적으로 일요일 밤에 종료되었지만, 팀들은 야스 마리나 서킷에서 하루 더 트랙 활동을 진행했습니다. 이작 하자르가 가장 빠른 기록을 세웠습니다...",
      "lead": [
       "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando Norris and Frederik Vesti.",
       "Ferrari ’s regular drivers encountered technical problems, although Dino Beganovic was the most productive driver of the day in the other SF-26, completing 152 laps.",
@@ -1921,9 +1966,7 @@
       "2026년 포뮬러원 시즌이 일요일 밤 공식적으로 종료되었지만, 팀들은 야스 마리나 서킷에서 하루 더 트랙 활동을 펼쳤습니다. 이삭 하자르가 화요일에 1분 24초 870의 기록으로 랜도 노리스와 프레데릭 베스티를 제치고 가장 빠른 기록을 세웠습니다.",
       "페라리의 정규 드라이버들은 기술적인 문제를 겪었지만, 디노 베가노비치는 다른 SF-26에서 152랩을 주행하며 이날 가장 많은 주행을 소화한 드라이버가 되었습니다.",
       "시즌 최종전 이틀 후, 야스 마리나 서킷에서는 전통적으로 피렐리의 시즌 후 타이어 테스트와 영 드라이버 테스트가 열립니다."
-     ],
-     "titleKo": "레드불, 아부다비 F1 타이어 테스트에서 가장 빠른 기록 달성, 페라리 파워 유닛 문제 발생",
-     "descKo": "2026년 포뮬러원 시즌이 공식적으로 일요일 밤에 종료되었지만, 팀들은 야스 마리나 서킷에서 하루 더 트랙 활동을 진행했습니다. 이작 하자르가 가장 빠른 기록을 세웠습니다..."
+     ]
     },
     {
      "title": "Lando Norris' F1 Abu Dhabi GP penalty was \"straightforward\" - Red Bull",
@@ -1933,6 +1976,8 @@
      "date": "2026-12-08T13:42:18+00:00",
      "author": "",
      "id": "390437269a",
+     "titleKo": "랜도 노리스의 F1 아부다비 GP 페널티는 \"명백했다\" - 레드불",
+     "descKo": "레드불의 로랑 메키스(Laurent Mekies) 팀 대표는 포뮬러원 아부다비 그랑프리에서 란도 노리스에게 논란이 된 5초 페널티를 부과한 것이 \"명백한\" 결정이었다고 밝혔습니다. 맥라렌…",
      "lead": [
       "Red Bull boss Laurent Mekies reckons it was a “straightforward” decision to give Lando Norris a contentious five-second penalty at the Formula 1 Abu Dhabi Grand Prix.",
       "The McLaren driver cut the Turn 6-7 chicane at Yas Marina on Sunday during the penultimate lap, as he attempted to avoid the Mercedes of George Russell on the inside.",
@@ -1942,51 +1987,7 @@
       "레드불의 로랑 메키스(Laurent Mekies) 팀 대표는 포뮬러원 아부다비 그랑프리에서 란도 노리스에게 논란이 된 5초 페널티를 부과한 것이 \"명백한\" 결정이었다고 생각합니다.",
       "맥라렌 소속 드라이버인 노리스는 일요일 야스 마리나 서킷에서 마지막에서 두 번째 랩을 주행하는 동안 6~7번 코너 시케인을 가로질렀습니다. 이는 안쪽에서 메르세데스의 조지 러셀을 피하려는 시도였습니다.",
       "러셀이 마지막 바퀴의 6번 코너에서 추월하기 전까지 노리스가 선두를 유지했지만, 2025년 월드 챔피언은 9번 코너를 향한 다음 직선 구간에서 이를 만회하며 체커 플래그에서 4위를 차지했습니다."
-     ],
-     "titleKo": "랜도 노리스의 F1 아부다비 GP 페널티는 \"명백했다\" - 레드불",
-     "descKo": "레드불의 로랑 메키스(Laurent Mekies) 팀 대표는 포뮬러원 아부다비 그랑프리에서 란도 노리스에게 논란이 된 5초 페널티를 부과한 것이 \"명백한\" 결정이었다고 밝혔습니다. 맥라렌…"
-    },
-    {
-     "title": "F1 to hold 2027 season launch event in Milan",
-     "desc": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This…",
-     "link": "https://www.motorsport.com/f1/news/f1-to-hold-2027-season-launch-event-in-milan/10881527/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2eAoQrK2/s6/cars-and-drivers-line-up.jpg",
-     "date": "2026-12-08T12:57:32+00:00",
-     "author": "",
-     "id": "289afd8f1b",
-     "lead": [
-      "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city.",
-      "This will be the second such launch event organised by F1 owner Liberty Media, following a glittering ceremony at London’s O2 Arena in 2025.",
-      "After the success of the inaugural event, F1 had already been keen to revisit the concept in the future, but the advent of the new regulation cycle meant that it was not possible this year."
-     ],
-     "leadKo": [
-      "포뮬러원(F1)은 이탈리아 밀라노에서 계획된 팬 중심 활동의 광범위한 프로그램의 일환으로 2월 18일 밀라노에서 열리는 기념 행사를 통해 2027시즌을 시작할 예정입니다.",
-      "이번 행사는 2025년 런던 O2 아레나에서 열린 화려한 행사에 이어 F1 소유주인 리버티 미디어가 주최하는 두 번째 론칭 행사입니다.",
-      "첫 번째 이벤트의 성공 이후, F1은 이미 향후 이 콘셉트를 다시 적용하는 데 관심을 보였지만, 새로운 규정 주기가 시작되면서 올해는 불가능했습니다."
-     ],
-     "titleKo": "F1, 2027년 시즌 개막 이벤트 밀라노에서 개최 예정",
-     "descKo": "포뮬러원(F1)은 2027년 시즌을 맞아 2월 18일 밀라노에서 팬 중심 활동의 일환으로 기념 행사를 개최합니다. 이는…"
-    },
-    {
-     "title": "McLaren overhauls F1 junior programme for 2027, pivots away from F2",
-     "desc": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely…",
-     "link": "https://www.motorsport.com/f1/news/mclaren-overhauls-f1-junior-programme-for-2027-pivots-away-from-f2/10881495/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0Lde5kP0/s6/dries-van-langendonck-rodin-mo.jpg",
-     "date": "2026-12-08T11:21:08+00:00",
-     "author": "",
-     "id": "091fdf0727",
-     "lead": [
-      "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder.",
-      "The Woking organisation has been largely successful in snapping up and guiding young drivers in recent years. But with Lando Norris and Oscar Piastri forming a stable, long-term driver line-up in Formula 1, the team found that it was often training youngsters for other outfits as it couldn't offer any clear path to an F1 seat.",
-      "McLaren had to release Gabriel Bortoleto so the Brazilian could join Sauber, now Audi . It also lost recently-crowned F2 champion Alex Dunne after it couldn't come to an agreement with the Irishman over future F1 opportunities."
-     ],
-     "leadKo": [
-      "맥라렌이 2027년 주니어 프로그램을 개편하고 FIA 싱글시터 사다리의 하위 단계에 있는 드라이버들에게 초점을 맞춘다고 발표했습니다.",
-      "워킹 팀은 최근 몇 년 동안 젊은 드라이버들을 영입하고 지도하는 데 있어 크게 성공을 거두었습니다. 하지만 란도 노리스와 오스카 피아스트리가 포뮬러원(F1)에서 안정적이고 장기적인 드라이버 라인업을 형성하면서, 팀은 F1 드라이버 자리에 오를 수 있는 명확한 경로를 제공할 수 없었기 때문에 종종 다른 팀을 위해 젊은 선수들을 훈련시키고 있다는 사실을 깨달았습니다.",
-      "맥라렌은 가브리엘 보르톨레토를 방출해야 했고, 이에 따라 브라질 출신의 보르톨레토는 자우버(현재 아우디)에 합류할 수 있었습니다. 또한, 최근 F2 챔피언에 오른 알렉스 던과 향후 F1 기회에 대해 합의에 이르지 못하면서 그를 잃었습니다."
-     ],
-     "titleKo": "맥라렌, 2027년 F1 주니어 프로그램 개편, F2에서 전환",
-     "descKo": "맥라렌이 2027년 주니어 프로그램을 개편하고 FIA 싱글시터 사다리 하단에 있는 드라이버들에게 초점을 맞춘다고 발표했습니다. 워킹에 본사를 둔 이 팀은 주로…"
+     ]
     }
    ]
   },
@@ -2002,6 +2003,8 @@
      "date": "2026-12-08T20:57:24+00:00",
      "author": "Matt Beer",
      "id": "8ed460095a",
+     "titleKo": "허타, 인디 500으로 복귀 - 하지만 TWG가 아닌 펜스키와 함께",
+     "descKo": "공식 드라이버 콜턴 허타에게는 여전히 캐딜락 F1 리저브 드라이버 제안이 유효합니다. 하지만 그는 이제 펜스케와 함께 2027년 인디 500에 출전합니다.",
      "lead": [
       "There’s still no official confirmation that Colton Herta’s relationship with the Cadillac Formula 1 team is over.",
       "But the fact he’s just been announced as returning to the Indianapolis 500 with Penske rather than the IndyCar arm of the TWG Motorsports operation behind Cadillac F1 is another big hint towards the obvious.",
@@ -2011,9 +2014,7 @@
       "콜튼 허타와 캐딜락 포뮬러원 팀의 관계가 끝났다는 공식적인 확인은 아직 없습니다.",
       "하지만 그가 캐딜락 F1을 이끄는 TWG 모터스포츠 운영팀의 인디카 부문이 아닌 펜스케와 함께 인디애나폴리스 500에 복귀한다고 발표한 것은 명백한 사실을 가리키는 또 다른 중요한 힌트입니다.",
       "헤르타는 올해 성공적인 인디카 경력을 뒤로하고 포뮬러 2 시즌을 통해 캐딜락과 함께 F1에 진출하기 위해 노력했습니다."
-     ],
-     "titleKo": "허타, 인디 500으로 복귀 - 하지만 TWG가 아닌 펜스키와 함께",
-     "descKo": "공식 드라이버 콜턴 허타에게는 여전히 캐딜락 F1 리저브 드라이버 제안이 유효합니다. 하지만 그는 이제 펜스케와 함께 2027년 인디 500에 출전합니다."
+     ]
     },
     {
      "title": "McLaren launches bid to overturn Norris's costly penalty",
@@ -2023,6 +2024,8 @@
      "date": "2026-12-08T20:37:10+00:00",
      "author": "Scott Mitchell-Malm",
      "id": "954b882be1",
+     "titleKo": "맥라렌, 노리스의 치명적인 페널티를 번복하기 위한 시도 시작",
+     "descKo": "맥라렌은 랜도 노리스의 페널티에 대한 재심을 공식적으로 요청하고 있습니다. 이 페널티로 인해 팀은 컨스트럭터 챔피언십에서 3위를 차지하지 못했습니다.",
      "lead": [
       "McLaren is formally seeking a review of the Lando Norris penalty that cost the team third place in Formula 1's constructors' championship.",
       "Norris received a five-second time penalty for leaving the track and gaining a lasting advantage in his fight against George Russell.",
@@ -2032,9 +2035,7 @@
       "맥라렌은 포뮬러원(F1) 컨스트럭터 챔피언십에서 팀에 3위를 빼앗긴 란도 노리스의 페널티에 대해 공식적으로 재심을 요청하고 있습니다.",
       "노리스는 조지 러셀과의 경쟁에서 트랙을 이탈하고 지속적인 이점을 얻은 것에 대해 5초의 시간 페널티를 받았습니다.",
       "그는 4위로 결승선을 통과했지만, 레이스 후 페널티를 받아 5위로 한 단계 하락했습니다. 레드불의 막스 페르스타펜이 우승을 차지한 가운데, 맥라렌은 잠시 앞서 나갈 수 있을 것이라고 생각했지만, 컨스트럭터 챔피언십에서 레드불에 뒤처지게 되었습니다."
-     ],
-     "titleKo": "맥라렌, 노리스의 치명적인 페널티를 번복하기 위한 시도 시작",
-     "descKo": "맥라렌은 랜도 노리스의 페널티에 대한 재심을 공식적으로 요청하고 있습니다. 이 페널티로 인해 팀은 컨스트럭터 챔피언십에서 3위를 차지하지 못했습니다."
+     ]
     },
     {
      "title": "What happened in end-of-season F1 2026 test",
@@ -2044,6 +2045,8 @@
      "date": "2026-12-08T15:14:17+00:00",
      "author": "Josh Suttill",
      "id": "9d749b1a08",
+     "titleKo": "2026년 F1 시즌 종료 테스트에서 있었던 일",
+     "descKo": "이삭 하자르가 2026년 포뮬러원 시즌 종료 후 아부다비 테스트에서 레드불을 선두로 이끌었고, 페라리는 어려운 하루를 보냈습니다.",
      "lead": [
       "Isack Hadjar put Red Bull on top in the final on-track Formula 1 action in 2026 in the post-season Abu Dhabi test, as Ferrari endured a troubled day.",
       "Hadjar topped the traditional one-day test, where the 11 teams fielded one car on 2027 Pirelli tyres and another on 2026 tyres for a rookie driver.",
@@ -2053,9 +2056,7 @@
       "이삭 하지아르가 2026년 포뮬러원 시즌 종료 후 아부다비 테스트에서 레드불을 선두로 이끌었고, 페라리는 어려운 하루를 보냈습니다.",
       "하자르는 11개 팀이 2027년 피렐리 타이어를 장착한 차량 1대와 루키 드라이버를 위한 2026년 타이어를 장착한 차량 1대를 출전시킨 전통적인 1일 테스트에서 1위를 차지했습니다.",
       "그는 1분 24초 870을 기록했는데, 이는 토요일 폴 포지션 랩보다 약 0.9초 느린 기록이었습니다."
-     ],
-     "titleKo": "2026년 F1 시즌 종료 테스트에서 있었던 일",
-     "descKo": "이삭 하자르가 2026년 포뮬러원 시즌 종료 후 아부다비 테스트에서 레드불을 선두로 이끌었고, 페라리는 어려운 하루를 보냈습니다."
+     ]
     },
     {
      "title": "Super Formula star makes F2 move after Haas F1 tests",
