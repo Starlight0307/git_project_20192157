@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-10T14:32:21+00:00",
+ "updated": "2026-12-11T07:39:52+00:00",
  "failed": [
-  "report"
+  "report",
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1800,6 +1801,69 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen",
+     "desc": "Eleven seasons, four consecutive drivers’ championships, and 75 grand prix victories together came to a close under the Yas Marina floodlights - and Gianpiero Lambiase knows…",
+     "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing-a10881491-b707-2.jpg",
+     "date": "2026-12-10T19:00:02+00:00",
+     "author": "",
+     "id": "18d948aaa4",
+     "lead": [
+      "Eleven seasons, four consecutive drivers’ championships, and 75 grand prix victories together came to a close under the Yas Marina floodlights - and Gianpiero Lambiase knows exactly what will leave the biggest void when he steps off Max Verstappen ’s radio.",
+      "Hours after Verstappen charged from fourth on the grid to claim his 76th career win at Sunday’s 2026 Abu Dhabi Grand Prix - mirroring their P4-to-P1 debut together at the 2016 Spanish Grand Prix - Lambiase joined Tom Clarkson, Jolyon Palmer , and James Hinchcliffe on Formula 1’s F1 Nation podcast. Asked how much he will miss working alongside the Dutchman, the 46-year-old pointed straight to Verstappen’s uncompromising streak.",
+      "\"I will miss him a lot professionally, purely because he's relentless and always wants to perform at 100% perfection,\" Lambiase said. \"And that's what suited us so well and why the relationship has been so successful, because we're of the same mindset.\""
+     ],
+     "leadKo": [
+      "11시즌, 4회 연속 드라이버 챔피언십, 75회의 그랑프리 우승이 야스 마리나 서킷의 조명 아래에서 막을 내렸습니다. 지안피에로 람비아제는 맥스 페르스타펜과의 무선 통신을 끊을 때 가장 큰 공허함을 느끼게 될 것이 무엇인지 정확히 알고 있습니다.",
+      "페르스타펜이 그리드 4위에서 출발해 일요일에 열린 2026년 아부다비 그랑프리에서 통산 76번째 우승을 차지한 지 몇 시간 후 - 2016년 스페인 그랑프리에서 함께 4위에서 1위로 데뷔한 것과 같은 모습 - 람비아세는 포뮬러원 F1 네이션 팟캐스트에서 톰 클락슨, 졸리언 팔머, 제임스 힌클리프와 함께했습니다. 네덜란드인 드라이버와 함께 일하는 것이 얼마나 그리울지 묻자, 46세의 람비아세는 베르스타펜의 타협 없는 성향을 곧바로 언급했습니다.",
+      "람비아세는 \"그는 끊임없이 노력하고 항상 100% 완벽하게 공연하기를 원하기 때문에, 순전히 직업적인 측면에서 그가 많이 그리울 것\"이라고 말했습니다. \"그리고 그것이 우리에게 너무 잘 맞았고, 우리가 같은 사고방식을 갖고 있기 때문에 관계가 그렇게 성공적이었던 이유입니다.\""
+     ],
+     "titleKo": "지안피에로 람비아제가 '끈질긴' 막스 페르스타펜에 대해 가장 그리워할 점에 대해 이야기합니다.",
+     "descKo": "11시즌, 4회 연속 드라이버 챔피언십, 75회의 그랑프리 우승이 야스 마리나 서킷의 조명 아래에서 함께 막을 내렸습니다. 그리고 지안피에로 람비아제는 알고 있습니다..."
+    },
+    {
+     "title": "Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him \"half a chance\"",
+     "desc": "Kimi Antonelli leaves 2026 with Formula 1’s drivers’ championship trophy and a 101-point winning margin, yet some are already looking at the runner-up as the man to beat next…",
+     "link": "https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/63QaRX82/s6/max-verstappen-red-bull-racing-a10881519-b707-2.jpg",
+     "date": "2026-12-10T16:35:50+00:00",
+     "author": "",
+     "id": "50ee0f454a",
+     "lead": [
+      "Kimi Antonelli leaves 2026 with Formula 1’s drivers’ championship trophy and a 101-point winning margin, yet some are already looking at the runner-up as the man to beat next year.",
+      "Speaking on Formula 1’s F1 Nation podcast after Max Verstappen stormed from fourth on the grid to win Sunday’s Abu Dhabi Grand Prix, former F1 driver Jolyon Palmer made a blunt prediction for 2027.",
+      "\"Max has got to be the favourite,\" Palmer said. \"As a driver, he's just a beast. He's a beast. If he has a sniff of a car that can compete for wins, he's a force to be reckoned with. Today, Hadjar finished eighth, guys. Verstappen wins with aplomb.\""
+     ],
+     "leadKo": [
+      "키미 안토넬리는 2026년 포뮬러원 드라이버 챔피언십 트로피를 차지하고 101점 차로 우승을 거두었지만, 일부에서는 이미 2위를 차지한 선수를 내년 우승 후보로 보고 있습니다.",
+      "맥스 페르스타펜이 그리드 4위에서 출발해 일요일 아부다비 그랑프리에서 우승한 후, F1의 F1 네이션 팟캐스트에서 전 F1 드라이버 졸리언 파머는 2027년에 대한 솔직한 예측을 내놓았습니다.",
+      "\"맥스가 우승 후보 1위가 되어야 합니다.\"라고 팔머는 말했습니다. \"드라이버로서 그는 그저 괴물입니다. 그는 괴물입니다. 그가 우승을 놓고 경쟁할 수 있는 머신을 맡는다면, 그는 무시할 수 없는 존재가 될 것입니다. 오늘 하자르 선수는 8위를 차지했습니다, 여러분. 페르스타펜이 여유롭게 우승했습니다.\""
+     ],
+     "titleKo": "맥스 페르스타펜, 레드불이 \"기회만 조금이라도 준다면\" 2027년 F1 타이틀 유력 후보로 거론",
+     "descKo": "키미 안토넬리는 2026년 포뮬러원 드라이버 챔피언십 트로피를 차지하고 101점 차로 우승했지만, 일부에서는 이미 다음 시즌에 이길 상대가 2위라고 보고 있습니다..."
+    },
+    {
+     "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
+     "desc": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Motorsport.com…",
+     "link": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
+     "date": "2026-12-10T16:29:09+00:00",
+     "author": "",
+     "id": "84af59275c",
+     "lead": [
+      "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal.",
+      "Motorsport.com revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next day.",
+      "Motorsport.com understands that Wheatley’s mandatory period of gardening leave will come to an end after this calendar year, allowing him to join Aston on 1 January in the build-up to the 2027 season."
+     ],
+     "leadKo": [
+      "오랫동안 포뮬러원 패독에서 예상되어 왔지만, 목요일에 공식적으로 확인되었습니다. 조나단 휘틀리가 애스턴 마틴의 새로운 팀 대표가 되었습니다.",
+      "Motorsport.com은 지난 3월, 에이드리언 뉴이가 기술적인 문제에 집중하기 위해 애스턴 팀 대표직에서 물러나고, 휠틀리가 그의 뒤를 이을 것이라고 보도한 바 있습니다. 휘틀리의 아우디 퇴사는 다음 날 발표되었습니다.",
+      "Motorsport.com은 휘틀리의 의무적인 휴직 기간이 올해 말에 끝나면, 2027시즌을 앞두고 1월 1일에 아스톤 마틴에 합류할 수 있을 것으로 파악하고 있습니다."
+     ],
+     "titleKo": "공식 발표: 애스턴 마틴, 조나단 휘틀리를 새로운 F1 팀 대표로 발표",
+     "descKo": "오랫동안 포뮬러원 패독에서 예상되어 왔지만, 목요일에 공식적으로 확인되었습니다. 조나단 휘틀리가 애스턴 마틴의 새로운 팀 대표가 되었습니다. Motorsport.com…"
+    },
+    {
      "title": "Max Verstappen team radio radio reveals retirement threat ahead of Abu Dhabi GP victory",
      "desc": "Max Verstappen’s penultimate-lap triumph at Yas Marina looked effortless from the outside, yet team radio from the Abu Dhabi Grand Prix reveals just how close his final race with…",
      "link": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1807,6 +1871,8 @@
      "date": "2026-12-10T14:30:02+00:00",
      "author": "",
      "id": "0b4b859a3c",
+     "titleKo": "Max Verstappen 팀 라디오 라디오는 Abu Dhabi GP 승리를 앞두고 은퇴 위협을 밝힙니다.",
+     "descKo": "Yas Marina에서 Max Verstappen의 두 번째 랩 우승은 겉보기에는 수월해 보였지만 Abu Dhabi Grand Prix의 팀 라디오에서는 그의 마지막 레이스가 얼마나 가까워졌는지 보여줍니다.",
      "lead": [
       "Max Verstappen ’s penultimate-lap triumph at Yas Marina looked effortless from the outside, yet team radio from the Abu Dhabi Grand Prix reveals just how close his final race with Gianpiero Lambiase came to ending in the garage.",
       "Trouble surfaced early. Starting fourth before climbing to second on the first lap, Verstappen reported severe front-right wear by Lap 10 - calling it \"awful balance, ridiculous\" before warning a lap later that the tyre was \"really getting f*ed.\"",
@@ -1816,9 +1882,7 @@
       "Yas Marina에서 Max Verstappen의 두 번째 랩 우승은 겉보기에는 수월해 보였지만 Abu Dhabi Grand Prix의 팀 라디오는 Gianpiero Lambiase와의 마지막 레이스가 차고에서 얼마나 가까워졌는지 보여줍니다.",
       "문제가 일찍 나타났습니다. Verstappen은 4위로 출발한 뒤 첫 번째 랩에서 2위로 올라갔고, 10랩에서 오른쪽 앞부분이 심하게 마모되었다고 보고했습니다. 이를 \"밸런스가 형편없네요, 터무니없다\"고 말한 뒤 한 바퀴 뒤 타이어가 \"정말 망가지고 있다\"고 경고했습니다.",
       "랩 14가 끝날 때 C4 미디엄으로 전환하면 나선이 깊어졌습니다. 22랩에서 Verstappen은 이 차에 \"너무 형편없다\"고 낙인을 찍었고, 27랩에서는 걱정스러운 기계적인 감각을 지적했습니다. \"핸들이 무겁습니다. 그리고 기둥 전체가 휘어져 있어서 정말 인상적입니다!\""
-     ],
-     "titleKo": "Max Verstappen 팀 라디오 라디오는 Abu Dhabi GP 승리를 앞두고 은퇴 위협을 밝힙니다.",
-     "descKo": "Yas Marina에서 Max Verstappen의 두 번째 랩 우승은 겉보기에는 수월해 보였지만 Abu Dhabi Grand Prix의 팀 라디오에서는 그의 마지막 레이스가 얼마나 가까워졌는지 보여줍니다."
+     ]
     },
     {
      "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
@@ -1828,6 +1892,8 @@
      "date": "2026-12-10T13:42:30+00:00",
      "author": "",
      "id": "ba84ab86b2",
+     "titleKo": "Restoration Hardware가 디자인한 Mercedes의 새로운 15,000평방피트 규모의 Abu Dhabi F1 클럽 내부",
+     "descKo": "메르세데스는 럭셔리 가구 브랜드 RH(Restoration Hardware)가 재설계한 후 야스 마리나 서킷(Yas Marina Circuit)에 손님을 위한 새 집으로 우승을 차지한 2026년 포뮬러 1 시즌을 마무리했습니다.",
      "lead": [
       "Mercedes ended its title-winning 2026 Formula 1 season with a new home for its guests at the Yas Marina Circuit, after luxury furniture brand Restoration Hardware (RH) redesigned the team's Abu Dhabi Club.",
       "The space covered 15,000 square feet and took up a whole level of the Paddock Club building, with a terrace that provided guests with views down the main straight into Turn 1 and into the pit garages.",
@@ -1837,9 +1903,7 @@
       "Mercedes는 럭셔리 가구 브랜드 Restoration Hardware(RH)가 팀의 Abu Dhabi Club을 재설계한 후 손님들을 위한 새로운 집으로 Yas Marina Circuit에서 우승을 차지한 2026 Formula 1 시즌을 마무리했습니다.",
       "이 공간은 15,000평방피트에 달하며 Paddock Club 건물의 전체 층을 차지했으며, 손님들에게 1번 턴과 피트 차고로 이어지는 주요 직선 전망을 제공하는 테라스가 있었습니다.",
       "RH 인테리어 디자인은 아랍에미리트의 환대와 현지 건축물을 중심으로 디자인했습니다. 옅은 회반죽, 천연 목재 및 층상 직물은 Brackley 의상의 타이틀 스폰서인 페트로나스 청록색과 어울리는 청록색 규암인 리셉션 데스크에 중립적인 테마를 제공했습니다."
-     ],
-     "titleKo": "Restoration Hardware가 디자인한 Mercedes의 새로운 15,000평방피트 규모의 Abu Dhabi F1 클럽 내부",
-     "descKo": "메르세데스는 럭셔리 가구 브랜드 RH(Restoration Hardware)가 재설계한 후 야스 마리나 서킷(Yas Marina Circuit)에 손님을 위한 새 집으로 우승을 차지한 2026년 포뮬러 1 시즌을 마무리했습니다."
+     ]
     },
     {
      "title": "Rival F1 teams to run the 2027 London Marathon for charity",
@@ -1849,6 +1913,8 @@
      "date": "2026-12-10T13:27:41+00:00",
      "author": "",
      "id": "3f0240ab70",
+     "titleKo": "라이벌 F1 팀, 자선을 위해 2027년 런던 마라톤에 출전",
+     "descKo": "Formula 1의 11개 팀은 자선 기금 마련을 위해 4월 24일 토요일에 열리는 2027 런던 마라톤에서 서로 경쟁할 예정입니다. Racing Rivals Running 배너 아래…",
      "lead": [
       "Formula 1's 11 teams will be racing against each other in the 2027 London Marathon on Saturday 24 April to raise money for charity.",
       "Under the banner Racing Rivals Running Together , people representing each team, the commercial rights holder and the governing body will tackle the 2027 Double TCS London Marathon.",
@@ -1858,9 +1924,7 @@
       "Formula 1의 11개 팀은 자선 기금 마련을 위해 4월 24일 토요일에 열리는 2027 런던 마라톤에서 서로 경쟁할 예정입니다.",
       "Racing Rivals Running Together라는 배너 아래 각 팀을 대표하는 사람들, 상업권 보유자 및 운영 기관이 2027 Double TCS London Marathon에 도전합니다.",
       "F1 그룹은 그랑프리 트러스트(Grand Prix Trust)와 뇌척추재단(Brain & Spine Foundation)을 위해 기금을 모금할 예정이며, 수익금은 반반씩 나눠질 예정이다."
-     ],
-     "titleKo": "라이벌 F1 팀, 자선을 위해 2027년 런던 마라톤에 출전",
-     "descKo": "Formula 1의 11개 팀은 자선 기금 마련을 위해 4월 24일 토요일에 열리는 2027 런던 마라톤에서 서로 경쟁할 예정입니다. Racing Rivals Running 배너 아래…"
+     ]
     },
     {
      "title": "Abu Dhabi Grand Prix sets new attendance record for second consecutive year",
@@ -1870,6 +1934,8 @@
      "date": "2026-12-10T13:12:29+00:00",
      "author": "",
      "id": "00388251b3",
+     "titleKo": "아부다비 그랑프리, 2년 연속 새로운 관중 기록 경신",
+     "descKo": "아부다비 그랑프리는 주최측인 에타라(Ethara)가 야스 마리나 서킷(Yas Marina Circuit)에서 4개 구간에 걸쳐 205,000명의 관중을 모으면서 지난 주말 2년 연속 자체 관람객 기록을 경신했습니다.",
      "lead": [
       "The Abu Dhabi Grand Prix broke its own attendance record for the second year last weekend, with organiser Ethara putting the crowd at the Yas Marina Circuit at 205,000 across four days.",
       "That beats the 203,000 who watched last year's three-way title decider between McLaren's Lando Norris and Oscar Piastri and Red Bull's Max Verstappen , which was a record of its own and up from 192,000 in 2024.",
@@ -1879,9 +1945,7 @@
       "아부다비 그랑프리는 주최측인 에타라(Ethara)가 야스 마리나 서킷(Yas Marina Circuit)에서 나흘 동안 205,000명의 관중을 모으면서 지난 주말 2년 연속 자체 관중 기록을 경신했습니다.",
       "이는 작년 McLaren의 Lando Norris와 Oscar Piatri, Red Bull의 Max Verstappen 간의 3자 타이틀 결정자를 시청한 203,000명을 능가하며, 이는 2024년 192,000명에서 자체 기록으로 증가한 수치입니다.",
       "올해의 상승률은 약 1%로 소폭 상승했지만, 훨씬 적은 부담으로 마무리되었습니다. 20세의 키미 안토넬리(Kimi Antonelli)는 이미 멕시코 그랑프리에서 첫 드라이버 타이틀을 획득했고, 메르세데스는 일주일 후 상파울루에서 컨스트럭터 타이틀을 획득했습니다. 아부다비에서 남은 싸움은 두 챔피언십 모두에서 3위였습니다."
-     ],
-     "titleKo": "아부다비 그랑프리, 2년 연속 새로운 관중 기록 경신",
-     "descKo": "아부다비 그랑프리는 주최측인 에타라(Ethara)가 야스 마리나 서킷(Yas Marina Circuit)에서 4개 구간에 걸쳐 205,000명의 관중을 모으면서 지난 주말 2년 연속 자체 관람객 기록을 경신했습니다."
+     ]
     },
     {
      "title": "\"This is my last contract\" – Why Sergio Perez will end his F1 career in 2029",
@@ -1891,6 +1955,8 @@
      "date": "2026-12-10T13:00:02+00:00",
      "author": "",
      "id": "a6d215ccbf",
+     "titleKo": "\"이것이 나의 마지막 계약이다\" – 세르히오 페레즈가 2029년에 F1 경력을 끝내는 이유",
+     "descKo": "캐딜락 드라이버 세르지오 페레즈(Sergio Perez)는 40년 경력을 유지하려는 드라이버들의 추세를 거스르며 현재 계약 이상으로 포뮬러 1에 남지 않을 것입니다. 앞으로…",
      "lead": [
       "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac driver Sergio Perez will not seek to remain in Formula 1 beyond his current contract.",
       "Ahead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 season.",
@@ -1900,9 +1966,7 @@
       "캐딜락 드라이버 세르지오 페레즈(Sergio Perez)는 40년 경력을 유지하려는 드라이버들의 추세를 거스르며 현재 계약 이상으로 포뮬러 1에 남지 않을 것입니다.",
       "올해 멕시코 그랑프리를 앞두고 페레즈는 2029년 시즌이 끝날 때까지 연장을 발표했습니다.",
       "그러나 Perez가 Motorsport.com을 포함한 일부 미디어와의 원탁 인터뷰에서 밝혔듯이 그것은 \"3회 완료\"가 될 것입니다."
-     ],
-     "titleKo": "\"이것이 나의 마지막 계약이다\" – 세르히오 페레즈가 2029년에 F1 경력을 끝내는 이유",
-     "descKo": "캐딜락 드라이버 세르지오 페레즈(Sergio Perez)는 40년 경력을 유지하려는 드라이버들의 추세를 거스르며 현재 계약 이상으로 포뮬러 1에 남지 않을 것입니다. 앞으로…"
+     ]
     },
     {
      "title": "Lewis Hamilton reveals the health fix that made him \"two and a half years younger\"",
@@ -1912,6 +1976,8 @@
      "date": "2026-12-10T12:54:14+00:00",
      "author": "",
      "id": "5c6272c3e2",
+     "titleKo": "루이스 해밀턴이 자신을 \"2년 반 더 젊게\" 만든 건강 비결을 공개합니다.",
+     "descKo": "7번의 포뮬러 1 챔피언 루이스 해밀턴은 자신의 일상 중 한 번도 잘했던 적이 없는 부분인 수면 작업을 수행한 후 이제 자신의 몸이 \"2년 반 더 젊어졌다\"고 말합니다.…",
      "lead": [
       "Seven-time Formula 1 champion Lewis Hamilton says his body now rates \"two and a half years younger\" after working on the one part of his routine he has never been good at: sleep.",
       "The Ferrari driver, who turns 42 next month, was asked in his media session after the Abu Dhabi Grand Prix how he copes with burnout at the end of a long season.",
@@ -1921,72 +1987,7 @@
       "7번의 포뮬러 1 챔피언 루이스 해밀턴은 자신의 일상 중 한 번도 잘하지 못했던 부분인 수면을 연습한 후 이제 자신의 몸이 \"2년 반 더 젊어졌다\"고 말했습니다.",
       "다음 달 42세가 되는 페라리 드라이버는 아부다비 그랑프리 이후 미디어 세션에서 긴 시즌이 끝난 후 어떻게 피로를 극복하는지 질문을 받았습니다.",
       "그는 \"아침마다 일어나 스트레칭을 한다. 가능하면 얼음목욕을 한다. 여기서는 얼음목욕은 안 했는데 찬물 샤워를 한다\"고 설명했다. \"명상은 정말 도움이 됩니다. 잠을 자세요. 저는 깊이 잠을 자본 적이 없고 아직 완벽하지도 않지만 나이가 들어갔습니다."
-     ],
-     "titleKo": "루이스 해밀턴이 자신을 \"2년 반 더 젊게\" 만든 건강 비결을 공개합니다.",
-     "descKo": "7번의 포뮬러 1 챔피언 루이스 해밀턴은 자신의 일상 중 한 번도 잘했던 적이 없는 부분인 수면 작업을 수행한 후 이제 자신의 몸이 \"2년 반 더 젊어졌다\"고 말합니다.…"
-    },
-    {
-     "title": "F1’s return to V8 engines in 2030 confirmed",
-     "desc": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between…",
-     "link": "https://www.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6Al7yvNY/s6/lewis-hamilton-mercedes-f1-2.jpg",
-     "date": "2026-12-10T12:07:43+00:00",
-     "author": "",
-     "id": "1094d6ad62",
-     "lead": [
-      "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between the stakeholders earlier this month.",
-      "While the formula introduced this year was originally due to remain until the expiry of the current Concorde Agreement at the end of 2030, widespread dissatisfaction with the artificial nature of the racing prompted moves to embrace a different format – and to introduce it one season earlier.",
-      "FIA president Mohammed Ben Sulayem championed a return to normally aspirated V8s with minimal electrical input and the eventual solution reflects that ambition. To accommodate F1’s engine manufacturers, some compromise had to be found in the form of accepting a smaller internal combustion engine (ICE) with a turbocharger."
-     ],
-     "leadKo": [
-      "FIA의 세계 모터 스포츠 협의회(World Motor Sport Council)가 이달 초 이해관계자들 사이에서 합의한 일련의 제안을 비준함으로써 V8 엔진을 포뮬러 1에 복귀시키는 데 대한 이론상의 마지막 장벽이 이제 제거되었습니다.",
-      "올해 도입된 공식은 원래 2030년 말 현 콩코드 협약이 만료될 때까지 유지될 예정이었지만, 경주의 인위적인 성격에 대한 광범위한 불만으로 인해 다른 형식을 수용하고 한 시즌 더 일찍 도입하려는 움직임이 촉발되었습니다.",
-      "FIA 회장 Mohammed Ben Sulayem은 최소한의 전기 입력으로 일반 흡기 V8로 복귀하는 것을 옹호했으며 최종 솔루션은 이러한 야망을 반영합니다. F1의 엔진 제조업체를 수용하기 위해 터보차저가 장착된 더 작은 내연기관(ICE)을 수용하는 형태로 어느 정도 타협점을 찾아야 했습니다."
-     ],
-     "titleKo": "F1, 2030년 V8 엔진 복귀 확정",
-     "descKo": "FIA의 세계 모터 스포츠 협의회(World Motor Sport Council)가 FIA와 FIA 사이에 합의된 일련의 제안을 비준함에 따라 V8 엔진을 Formula 1로 복귀하는 데 대한 마지막 이론적 장벽이 제거되었습니다."
-    },
-    {
-     "title": "Red Bull’s Laurent Mekies calls McLaren’s Abu Dhabi one-stop “very ballsy”",
-     "desc": "Red Bull and McLaren may be locked in an off-track dispute over third place in the 2026 constructors’ championship, but team principal Laurent Mekies had nothing but respect for…",
-     "link": "https://www.motorsport.com/f1/news/red-bulls-laurent-mekies-calls-mclarens-abu-dhabi-one-stop-very-ballsy/10881909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/25dL5g90/s6/oscar-piastri-mclaren-max-vers-a10881909-b707-2.jpg",
-     "date": "2026-12-10T10:51:40+00:00",
-     "author": "",
-     "id": "15e6c05da9",
-     "lead": [
-      "Red Bull and McLaren may be locked in an off-track dispute over third place in the 2026 constructors’ championship, but team principal Laurent Mekies had nothing but respect for how Woking played its hand at Yas Marina.",
-      "Arriving in Abu Dhabi deadlocked on 456 points, with Red Bull ahead on countback courtesy of Max Verstappen ’s four prior victories to Lando Norris ’s three, McLaren faced an uphill qualifying deficit after Oscar Piastri and Norris lined up fifth and seventh behind polesitter Isack Hadjar , both Mercedes cars, and fourth-placed Verstappen.",
-      "When Red Bull triggered the opening pit cycle by bringing Verstappen in from used C5 softs to C4 mediums on Lap 14, Mercedes and Ferrari followed suit into two-stop races. McLaren refused to blink, keeping both MCL40s out in clean air until Lap 31 for Norris and Lap 34 for Piastri to attempt a single-stop soft–medium run to the flag."
-     ],
-     "leadKo": [
-      "Red Bull과 McLaren은 2026년 컨스트럭터 챔피언십에서 3위를 놓고 트랙 밖에서 논쟁을 벌일 수 있지만 팀장 Laurent Mekies는 Woking이 Yas Marina에서 어떻게 활약했는지에 대해 존경심밖에 없었습니다.",
-      "Max Verstappen이 Lando Norris의 3승에 앞서 4승을 거둔 덕분에 Red Bull이 카운트백에서 앞서면서 456점으로 교착 상태에 빠진 아부다비에 도착한 McLaren은 Oscar Piastri와 Norris가 폴시터 Isack Hadjar, 두 Mercedes 자동차, 4위 Verstappen에 이어 5위와 7위를 차지하면서 오르막 예선 적자에 직면했습니다.",
-      "Red Bull이 랩 14에서 Verstappen을 중고 C5 소프트에서 C4 미디엄으로 가져와 오프닝 피트 사이클을 시작했을 때 Mercedes와 Ferrari도 그 뒤를 이어 2스톱 레이스에 돌입했습니다. McLaren은 깜박이는 것을 거부하고 Norris의 경우 랩 31, Piastri의 경우 랩 34까지 두 MCL40을 깨끗한 공기 중에 유지하여 깃발을 향해 싱글 스톱 소프트 미디엄 주행을 시도했습니다."
-     ],
-     "titleKo": "Red Bull의 Laurent Mekies는 McLaren의 Abu Dhabi 원스톱을 \"매우 대담하다\"고 말합니다.",
-     "descKo": "Red Bull과 McLaren은 2026 컨스트럭터 챔피언십에서 3위를 놓고 트랙 밖에서 논쟁을 벌일 수도 있지만, 팀장 Laurent Mekies는 다음을 존경할 수밖에 없었습니다."
-    },
-    {
-     "title": "Why Max Verstappen is skipping Daytona test before Rolex 24 debut",
-     "desc": "The No. 03 Verstappen Racing Mercedes-AMG GT3 was unveiled on Wednesday in blue and silver colours styled on Red Bull's drinks cans. While it is due to run at the official two-day…",
-     "link": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10881960-b708-2.jpg",
-     "date": "2026-12-10T10:42:42+00:00",
-     "author": "",
-     "id": "d012ec00b3",
-     "lead": [
-      "The No. 03 Verstappen Racing Mercedes-AMG GT3 was unveiled on Wednesday in blue and silver colours styled on Red Bull's drinks cans.",
-      "While it is due to run at the official two-day IMSA test in the hands of his team-mates, Jules Gounon and Dani Juncadella, Verstappen will be heading into his Rolex 24 debut without taking part in testing.",
-      "After finishing the 2026 Formula 1 season second in the drivers' championship, and Red Bull third in the constructors' championship, the Dutchman will instead be going to China for the FIA's end-of-season awards. Speaking in Abu Dhabi last week, he explained why he would sit the test out."
-     ],
-     "leadKo": [
-      "No. 03 Verstappen Racing Mercedes-AMG GT3는 Red Bull의 음료수 캔 스타일에 맞춰 파란색과 은색 색상으로 수요일 공개되었습니다.",
-      "팀 동료인 Jules Gounon과 Dani Juncadella가 주관하는 공식 IMSA 테스트는 이틀간 진행될 예정이지만 Verstappen은 테스트에 참여하지 않고 롤렉스 24 데뷔전을 앞두고 있습니다.",
-      "2026년 포뮬러 1 시즌 드라이버 챔피언십 2위, 레드불 컨스트럭터 챔피언십 3위를 마친 이 네덜란드인은 대신 FIA 시즌 종료 시상식을 위해 중국으로 갈 예정입니다. 지난주 아부다비에서 그는 시험에 응시하지 않는 이유를 설명했습니다."
-     ],
-     "titleKo": "Max Verstappen이 롤렉스 24 데뷔 전 데이토나 테스트를 건너뛴 이유",
-     "descKo": "No. 03 Verstappen Racing Mercedes-AMG GT3는 Red Bull의 음료수 캔 스타일에 맞춰 파란색과 은색 색상으로 수요일 공개되었습니다. 공식 이틀간 진행될 예정이지만…"
+     ]
     }
    ]
   },
@@ -1995,6 +1996,48 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
+     "title": "The evidence McLaren will use to try to overturn Norris's penalty",
+     "desc": "New 360-degree onboard footage downloaded from cars is at the centre of McLaren's bid to overturn the sanction for Lando Norris that cost it third place in the constructors'…",
+     "link": "https://www.the-race.com/formula-1/the-evidence-mclaren-will-use-to-try-to-overturn-norriss-penalty/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460658_HiRes-1.jpg",
+     "date": "2026-12-10T16:49:48+00:00",
+     "author": "Jon Noble",
+     "id": "adbb3e5418",
+     "lead": [
+      "New 360-degree onboard footage downloaded from cars is at the centre of McLaren's bid to overturn the post-race sanction for Lando Norris that cost it third place in Formula 1's constructors' championship, The Race has learned.",
+      "Norris was handed a five-second penalty for leaving the track and gaining an advantage during a battle for fourth place with Mercedes driver George Russell in the closing stages of the Yas Marina race.",
+      "Having taken avoiding action and cut across the Turn 6/7 run-off to prevent a collision with Russell, who was attempting an overtake down the inside, Norris did not do enough to give back any lasting advantage as far as the stewards were concerned."
+     ],
+     "leadKo": [
+      "더레이스(The Race)가 입수한 바에 따르면, 차량에서 다운로드한 새로운 360도 온보드 영상이 맥라렌이 란도 노리스에게 부과된 포스트 레이스 제재를 번복하기 위한 핵심 자료로 떠오르고 있습니다. 이 제재로 인해 맥라렌은 포뮬러원(F1) 컨스트럭터 챔피언십에서 3위를 차지하지 못했습니다.",
+      "노리스는 야스 마리나 서킷에서 열린 레이스의 막바지 단계에서 메르세데스 소속 드라이버인 조지 러셀과 4위를 놓고 경쟁하는 도중 트랙을 이탈하고 이로 인해 이점을 얻은 것에 대해 5초의 페널티를 받았습니다.",
+      "노리스는 안쪽으로 추월을 시도하던 러셀과의 충돌을 피하기 위해 회피 조치를 취하고 6/7번 코너의 런오프를 가로질렀지만, 심사위원들이 보기에는 지속적인 이점을 반환하기에 충분하지 않았습니다."
+     ],
+     "titleKo": "맥라렌이 노리스의 페널티를 뒤집기 위해 사용할 증거",
+     "descKo": "맥라렌이 랜도 노리스에게 부과된 페널티를 취소하기 위해 제출한 자료의 핵심은 차량에서 다운로드한 새로운 360도 온보드 영상입니다. 이 페널티로 인해 맥라렌은 컨스트럭터스 순위에서 3위를 차지하지 못했습니다..."
+    },
+    {
+     "title": "Wheatley joins Aston Martin as team boss in latest reshuffle",
+     "desc": "Jonathan Wheatley will join Aston Martin as its new Formula 1 team principal from January next year",
+     "link": "https://www.the-race.com/formula-1/wheatley-joins-aston-martin-as-team-boss-in-latest-reshuffle/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/1a139652-e186-100a-1c36-333fcd2f7e66.jpg",
+     "date": "2026-12-10T16:38:51+00:00",
+     "author": "Josh Suttill",
+     "id": "d054b95959",
+     "lead": [
+      "Jonathan Wheatley will join Aston Martin as its new Formula 1 team principal from January next year.",
+      "It marks a return to the F1 paddock for Wheatley, who suddenly split from being Audi’s first F1 team boss in March earlier this year, after just less than a year at the squad.",
+      "Wheatley joined the then-Sauber team in April 2025, having spent almost 20 years at Red Bull, as part of a title-winning machine that included Wheatley’s new boss at Aston Martin Adrian Newey."
+     ],
+     "leadKo": [
+      "조나단 휘틀리가 내년 1월부터 애스턴 마틴의 새로운 포뮬러원 팀 대표로 합류합니다.",
+      "이는 올해 3월, 아우디의 첫 F1 팀 대표로 부임한 지 1년도 채 되지 않아 갑작스럽게 팀을 떠난 휘틀리가 F1 패독으로 복귀하는 것을 의미합니다.",
+      "휘틀리는 레드불에서 거의 20년을 보낸 후 2025년 4월 당시 자우버 팀에 합류했습니다. 이는 휘틀리의 새로운 보스인 애스턴 마틴의 에이드리언 뉴이가 포함된 우승 팀의 일원이었습니다."
+     ],
+     "titleKo": "휘틀리, 최근 인사 개편을 통해 애스턴 마틴 팀 대표로 합류",
+     "descKo": "조나단 휘틀리가 내년 1월부터 애스턴 마틴의 새로운 포뮬러원 팀 대표로 합류합니다."
+    },
+    {
      "title": "F1's 2030 V8 approved, overtake mode to remain",
      "desc": "The framework for Formula 1’s return to V8 engines has been formally approved by the FIA’s World Motorsport Council, including a 100kW overtake mode",
      "link": "https://www.the-race.com/formula-1/f1s-2030-v8-approved-overtake-mode-to-remain/",
@@ -2002,6 +2045,8 @@
      "date": "2026-12-10T11:49:13+00:00",
      "author": "Josh Suttill",
      "id": "c09f195d78",
+     "titleKo": "F1의 2030 V8 승인, 추월 모드 유지",
+     "descKo": "Formula 1의 V8 엔진 복귀를 위한 프레임워크는 100kW 추월 모드를 포함하여 FIA의 세계 모터스포츠 협의회에서 공식 승인되었습니다.",
      "lead": [
       "The framework for Formula 1’s return to V8 engines has been formally approved by the FIA’s World Motorsport Council, including a 100kW overtake mode.",
       "F1’s switching to V8 engines in 2030 had already received unanimous agreement from key stakeholders in an F1 commission meeting in mid-November as well as a separate meeting between power unit manufacturers.",
@@ -2011,9 +2056,7 @@
       "Formula 1의 V8 엔진 복귀를 위한 프레임워크는 100kW 추월 모드를 포함하여 FIA의 세계 모터스포츠 협의회에서 공식 승인되었습니다.",
       "F1의 2030년 V8 엔진 전환은 이미 11월 중순 F1 위원회 회의와 동력 장치 제조업체 간의 별도 회의에서 주요 이해관계자들로부터 만장일치로 동의를 얻은 바 있습니다.",
       "그러나 FIA의 상금 수여 하루 전인 금요일 상하이에서 열린 FIA 세계 모터스포츠 협의회의 공식 승인이 필요했습니다."
-     ],
-     "titleKo": "F1의 2030 V8 승인, 추월 모드 유지",
-     "descKo": "Formula 1의 V8 엔진 복귀를 위한 프레임워크는 100kW 추월 모드를 포함하여 FIA의 세계 모터스포츠 협의회에서 공식 승인되었습니다."
+     ]
     },
     {
      "title": "The game Wolff and Brown are playing with Cadillac F1 owner",
@@ -2023,6 +2066,8 @@
      "date": "2026-12-10T10:34:52+00:00",
      "author": "Darren Cox",
      "id": "b8e315293f",
+     "titleKo": "울프와 브라운이 캐딜락 F1 오너와 함께 플레이하는 게임",
+     "descKo": "F1에서는 목적 없이 말하는 것이 거의 없습니다. 그러면 Toto Wolff와 Zak Brown이 Cadillac 팀 상황에 대한 불만을 공개적으로 제기한 이유는 무엇입니까?",
      "lead": [
       "“I think TWG, with all that you read, isn’t great for the sport. I feel a bit sympathetic for GM.” - Zak Brown",
       "We’ve all become pretty adept at spotting when a Formula 1 driver is talking on the team radio for the benefit of someone other than their race engineer.",
@@ -2032,9 +2077,7 @@
       "\"당신이 읽은 모든 내용을 고려하면 TWG는 스포츠에 좋지 않다고 생각합니다. GM에 대해 약간 동정심을 느낍니다.\" - 잭 브라운",
       "Formula 1 드라이버가 레이스 엔지니어가 아닌 다른 사람의 이익을 위해 팀 라디오에서 이야기하는 것을 우리 모두는 꽤 능숙하게 알아차렸습니다.",
       "그들의 상사는 비슷한 게임을 하지만 일반적으로 좀 더 정교하게 수행합니다."
-     ],
-     "titleKo": "울프와 브라운이 캐딜락 F1 오너와 함께 플레이하는 게임",
-     "descKo": "F1에서는 목적 없이 말하는 것이 거의 없습니다. 그러면 Toto Wolff와 Zak Brown이 Cadillac 팀 상황에 대한 불만을 공개적으로 제기한 이유는 무엇입니까?"
+     ]
     },
     {
      "title": "The latest on F1 2030's engine silly season",
@@ -2044,6 +2087,8 @@
      "date": "2026-12-10T08:09:41+00:00",
      "author": "Jon Noble",
      "id": "e963144702",
+     "titleKo": "F1 2030의 엔진 바보 시즌에 대한 최신 정보",
+     "descKo": "McLaren은 2030년 F1 엔진 거래에 대해 Mercedes와 대화를 시작했으며 The Race는 알게 되었으며 초기 징후는 파트너십이 계속됨을 나타냅니다.",
      "lead": [
       "McLaren has opened talks with Mercedes bosses about a 2030 engine deal, The Race has learned, with early indications pointing to its Formula 1 partnership continuing into the next rules era.",
       "As reported recently, F1's switch to V8 engines will coincide with a change of manufacturer-customer relationships , as engine builders will be restricted in the number of teams they can supply.",
@@ -2053,9 +2098,7 @@
       "The Race에 따르면 McLaren은 2030년 엔진 거래에 대해 Mercedes 상사와 대화를 시작했으며 Formula 1 파트너십이 다음 규칙 시대까지 계속될 것임을 나타내는 초기 징후가 있음을 알게 되었습니다.",
       "최근 보고된 바와 같이, F1의 V8 엔진으로의 전환은 제조업체-고객 관계의 변화와 일치할 것입니다. 엔진 제작자가 공급할 수 있는 팀 수가 제한되기 때문입니다.",
       "규정은 아직 확정되지 않았지만 제조업체는 최대 2명의 고객에게 제품을 공급할 수 있으며 두 번째 거래는 FIA의 재량에 따라 결정됩니다."
-     ],
-     "titleKo": "F1 2030의 엔진 바보 시즌에 대한 최신 정보",
-     "descKo": "McLaren은 2030년 F1 엔진 거래에 대해 Mercedes와 대화를 시작했으며 The Race는 알게 되었으며 초기 징후는 파트너십이 계속됨을 나타냅니다."
+     ]
     },
     {
      "title": "FIA pushing for General Motors to take Cadillac F1 majority share",
@@ -2139,48 +2182,6 @@
       "맥라렌은 포뮬러원(F1) 컨스트럭터 챔피언십에서 팀에 3위를 빼앗긴 란도 노리스의 페널티에 대해 공식적으로 재심을 요청하고 있습니다.",
       "노리스는 조지 러셀과의 경쟁에서 트랙을 이탈하고 지속적인 이점을 얻은 것에 대해 5초의 시간 페널티를 받았습니다.",
       "그는 4위로 결승선을 통과했지만, 레이스 후 페널티를 받아 5위로 한 단계 하락했습니다. 레드불의 막스 페르스타펜이 우승을 차지한 가운데, 맥라렌은 잠시 앞서 나갈 수 있을 것이라고 생각했지만, 컨스트럭터 챔피언십에서 레드불에 뒤처지게 되었습니다."
-     ]
-    },
-    {
-     "title": "What happened in end-of-season F1 2026 test",
-     "desc": "Isack Hadjar put Red Bull on top in the final on-track Formula 1 action in 2026 in the post-season Abu Dhabi test, as Ferrari endured a troubled day",
-     "link": "https://www.the-race.com/formula-1/what-happened-in-end-of-season-f1-2026-test/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460994_HiRes.jpg",
-     "date": "2026-12-08T15:14:17+00:00",
-     "author": "Josh Suttill",
-     "id": "9d749b1a08",
-     "titleKo": "2026년 F1 시즌 종료 테스트에서 있었던 일",
-     "descKo": "이삭 하자르가 2026년 포뮬러원 시즌 종료 후 아부다비 테스트에서 레드불을 선두로 이끌었고, 페라리는 어려운 하루를 보냈습니다.",
-     "lead": [
-      "Isack Hadjar put Red Bull on top in the final on-track Formula 1 action in 2026 in the post-season Abu Dhabi test, as Ferrari endured a troubled day.",
-      "Hadjar topped the traditional one-day test, where the 11 teams fielded one car on 2027 Pirelli tyres and another on 2026 tyres for a rookie driver.",
-      "He logged a 1m24.870s, around nine tenths slower than his pole position lap from Saturday."
-     ],
-     "leadKo": [
-      "이삭 하지아르가 2026년 포뮬러원 시즌 종료 후 아부다비 테스트에서 레드불을 선두로 이끌었고, 페라리는 어려운 하루를 보냈습니다.",
-      "하자르는 11개 팀이 2027년 피렐리 타이어를 장착한 차량 1대와 루키 드라이버를 위한 2026년 타이어를 장착한 차량 1대를 출전시킨 전통적인 1일 테스트에서 1위를 차지했습니다.",
-      "그는 1분 24초 870을 기록했는데, 이는 토요일 폴 포지션 랩보다 약 0.9초 느린 기록이었습니다."
-     ]
-    },
-    {
-     "title": "Super Formula star makes F2 move after Haas F1 tests",
-     "desc": "Super Formula champion Sho Tsuboi is the latest driver to make the bold switch to Formula 2, as he’ll race with Prema in 2027 with backing from Toyota and Haas's F1 team",
-     "link": "https://www.the-race.com/formula-1/super-formula-star-makes-f2-move-after-haas-f1-tests/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/DSC00027-983.jpg",
-     "date": "2026-12-08T10:12:28+00:00",
-     "author": "Josh Suttill",
-     "id": "0d4d238e3b",
-     "titleKo": "슈퍼 포뮬러 스타, 하스 F1 테스트 후 F2로 이적",
-     "descKo": "슈퍼 포뮬러 챔피언인 츠보이 쇼가 포뮬러 2로 대담하게 전환한 가장 최근의 드라이버입니다. 그는 2027년에 도요타와 하스의 F1 팀의 후원을 받아 프레마(Prema) 소속으로 레이싱에 참가할 예정입니다.",
-     "lead": [
-      "Super Formula champion Sho Tsuboi is the latest driver to make the bold switch to Formula 2, as he’ll race with Prema in 2027 with backing from Toyota and the Haas Formula 1 team.",
-      "The 31-year-old leaves behind a glittering record in Japan, where he’s won four of the last six Super GT titles and the Super Formula crown in 2024.",
-      "He makes the switch with the backing of Haas and its technical partner Toyota, who have now partnered with single-seater behemoth Prema, having previously worked with Hitech."
-     ],
-     "leadKo": [
-      "슈퍼 포뮬러 챔피언인 쇼 츠보이가 최근 포뮬러 2로 과감하게 전환한 드라이버로, 그는 2027년 토요타와 하스 포뮬러 1 팀의 후원을 받아 프레마 소속으로 레이싱에 나설 예정입니다.",
-      "31세의 나카지마는 일본에서 화려한 기록을 남기고 떠납니다. 그는 최근 6번의 슈퍼 GT 타이틀 중 4번을 차지했으며, 2024년에는 슈퍼 포뮬러 챔피언에 올랐습니다.",
-      "그는 하이텍과 함께 일한 적이 있는 하스와 기술 파트너인 토요타의 지원을 받아 이번에 단일 좌석의 거물인 프레마와 파트너십을 맺고 전환을 이뤘습니다."
      ]
     }
    ]
@@ -2385,6 +2386,18 @@
    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg",
    "items": [
     {
+     "title": "The F1 Drivers Predicted The Season... Who Got It Right?!",
+     "desc": "At the start of 2026, we asked the grid to give us their predictions for the season ahead. Fast forward to the Abu Dhabi Grand Prix, the drivers look back at their bingo cards to…",
+     "link": "https://www.youtube.com/watch?v=wE0eOWTJi3E",
+     "image": "https://i.ytimg.com/vi/wE0eOWTJi3E/hqdefault.jpg",
+     "date": "2026-12-10T18:00:39+00:00",
+     "author": "FORMULA 1",
+     "videoId": "wE0eOWTJi3E",
+     "id": "51eff9651c",
+     "titleKo": "F1 드라이버들이 시즌을 예측했습니다... 누가 맞혔을까요?!",
+     "descKo": ""
+    },
+    {
      "title": "\"I Was Nervous...\"",
      "desc": "Liam Lawson talks through his 2027 contract discussions on our latest episode of Beyond The Grid - watch now on our YouTube channel.",
      "link": "https://www.youtube.com/watch?v=_Rh-lAxyFEA",
@@ -2478,18 +2491,6 @@
      "videoId": "oZuhCQAJiVQ",
      "id": "065e877b41",
      "titleKo": "시즌 마지막 경주에서 2초 미만의 피트 스톱?! 🤯",
-     "descKo": ""
-    },
-    {
-     "title": "Radio Rewind | 2026 Abu Dhabi Grand Prix | Lenovo",
-     "desc": "For the final time in 2026, we're eavesdropping on driver and team chatter as a tactical thriller unfolded in Abu Dhabi.",
-     "link": "https://www.youtube.com/watch?v=AZ_fHCThJtE",
-     "image": "https://i.ytimg.com/vi/AZ_fHCThJtE/hqdefault.jpg",
-     "date": "2026-12-07T15:00:07+00:00",
-     "author": "FORMULA 1",
-     "videoId": "AZ_fHCThJtE",
-     "id": "1bdabed422",
-     "titleKo": "라디오 되돌아보기 | 2026 아부다비 그랑프리 | Lenovo",
      "descKo": ""
     }
    ]
