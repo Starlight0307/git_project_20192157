@@ -1,5 +1,6 @@
 // =============================================================
 // api/board.js : 게시판 API (Vercel 서버리스 함수 · 로컬 tools/board_server.js 가 같이 씀)
+// Vercel 사이트(20192157-homepage 저장소)에서는 저장소 맨 위의 api/ 폴더가 됨
 //   GET  /api/board          → 글 목록 (사진은 작은 썸네일만, 비밀번호 해시는 빼고)
 //   GET  /api/board?id=글id  → 글 하나 전체 (사진·댓글 포함)
 //   POST /api/board {action} → create · view · react · comment · delete
@@ -47,7 +48,7 @@ const redisStore = {
     async claimSeed() { return (await redis('SET', SEED_KEY, '1', 'NX')) === 'OK'; }
 };
 
-const BOARD_FILE = path.join(__dirname, '..', '20192157_황휘', 'data', 'board.json');
+const BOARD_FILE = path.join(__dirname, '..', 'data', 'board.json');
 const readFile = () => { try { return JSON.parse(fs.readFileSync(BOARD_FILE, 'utf8')); } catch { return { posts: {}, seeded: false }; } };
 function writeFile(data) {
     fs.mkdirSync(path.dirname(BOARD_FILE), { recursive: true });

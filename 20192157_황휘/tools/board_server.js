@@ -1,17 +1,18 @@
 // =============================================================
 // board_server.js : 게시판 글을 함께 보기 위한 작은 서버 (설치할 패키지 없음, Node만 있으면 됨)
-// 실행: 저장소 맨 위 폴더에서  node 20192157_황휘/tools/board_server.js
-//       → http://localhost:3000/20192157_황휘/board.html 로 접속
-// 하는 일: ① 저장소 폴더의 파일을 그대로 보여줌 (../mobile 앱도 같이 열리도록 저장소 맨 위 기준)
-//          ② /api/board → Vercel과 같은 api/board.js 를 그대로 실행 (저장은 20192157_황휘/data/board.json)
+// 실행: node tools/board_server.js (사이트 폴더에서) → 화면에 나오는 주소로 접속
+// 하는 일: ① 사이트 파일을 그대로 보여줌 (과제 저장소에서는 ../mobile 앱도 보이도록 한 칸 위 기준)
+//          ② /api/board → Vercel과 같은 api/board.js 를 그대로 실행 (저장은 data/board.json)
 // =============================================================
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
 const PORT = process.env.PORT || 3000;
-const ROOT = path.resolve(__dirname, '..', '..');                 // 저장소 맨 위 폴더
-const boardApi = require('../../api/board.js');
+const SITE = path.resolve(__dirname, '..');
+// 홈페이지 저장소(apps/ 폴더가 사이트 안에 있음)는 사이트 폴더, 과제 저장소는 ../mobile 이 보이도록 한 칸 위
+const ROOT = fs.existsSync(path.join(SITE, 'apps')) ? SITE : path.dirname(SITE);
+const boardApi = require('../api/board.js');
 const MAX_BODY = 4.5 * 1024 * 1024;                               // Vercel 함수와 같은 한도
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.ico': 'image/x-icon', '.mp3': 'audio/mpeg', '.mp4': 'video/mp4' };
 
@@ -50,5 +51,5 @@ http.createServer((req, res) => {
     if (new URL(req.url, 'http://x').pathname === '/api/board') return handleBoard(req, res);
     handleStatic(req, res);
 }).listen(PORT, () => {
-    console.log(`게시판 서버 실행 중 → http://localhost:${PORT}/20192157_%ED%99%A9%ED%9C%98/board.html`);
+    console.log(`게시판 서버 실행 중 → http://localhost:${PORT}/${encodeURI(path.relative(ROOT, path.join(SITE, 'board.html')).split(path.sep).join('/'))}`);
 });
