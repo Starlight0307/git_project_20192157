@@ -1,0 +1,575 @@
+/* =====================================================================
+   오늘의 날씨 - 디자인
+   색 테마는 body[data-weather="..."] 로 바뀜 (JS의 getWeatherTheme이 정함)
+   새 테마를 추가하려면 4번 구역에 블록 하나를 추가하면 됨
+   ===================================================================== */
+
+/* ===== 1. 테마 색을 '색'으로 등록 → 날씨가 바뀔 때 색이 부드럽게 변함 ===== */
+@property --theme-1 { syntax: '<color>'; inherits: true; initial-value: #ff9a3c; }   /* 테마 주색 1 */
+@property --theme-2 { syntax: '<color>'; inherits: true; initial-value: #ff5f8f; }   /* 테마 주색 2 */
+@property --theme-3 { syntax: '<color>'; inherits: true; initial-value: #ffd56b; }   /* 테마 보조색 */
+@property --page-background { syntax: '<color>'; inherits: true; initial-value: #fff7f0; }   /* 페이지 바탕색 */
+
+/* ===== 2. 공통 변수 ===== */
+:root {
+  --text: #1a1d2e;                       /* 기본 글자색 */
+  --muted: #6b6f85;                      /* 보조 글자색 */
+  --card: rgba(255, 255, 255, 0.68);     /* 반투명 카드 */
+  --card-border: rgba(255, 255, 255, 0.85);   /* 카드 테두리 (빛 반사 느낌) */
+  --line: rgba(26, 29, 46, 0.07);        /* 옅은 구분선 */
+  --input: rgba(255, 255, 255, 0.85);    /* 입력칸 배경 */
+  --danger: #e5484d;                     /* 오류·삭제 색 */
+  --radius: 24px;                        /* 카드 모서리 둥글기 */
+  --radius-small: 14px;                  /* 버튼·입력칸 모서리 둥글기 */
+  --gap: 16px;                           /* 기본 간격 */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);   /* 부드럽게 멈추는 움직임 곡선 */
+}
+
+/* ===== 3. 기본 설정 ===== */
+* { box-sizing: border-box; }            /* 너비 계산에 테두리·안쪽 여백 포함 */
+
+body {
+  margin: 0;                                         /* 브라우저 기본 여백 제거 */
+  min-height: 100vh;                                 /* 화면 높이만큼 배경 채우기 */
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;   /* 한글이 잘 보이는 글꼴 */
+  color: var(--text);                                /* 글자색 */
+  background: var(--page-background);                /* 바탕색 (테마별) */
+  line-height: 1.5;                                  /* 줄 간격 */
+  letter-spacing: -0.01em;                           /* 글자 간격을 살짝 좁혀 단정하게 */
+  overflow-x: hidden;                                /* 배경 장식이 가로 스크롤을 만들지 않게 */
+  transition: --theme-1 1.2s ease, --theme-2 1.2s ease, --theme-3 1.2s ease, --page-background 1.2s ease, color 0.6s ease;   /* 테마 색이 천천히 바뀜 */
+}
+
+/* 배경에 떠다니는 색 덩어리 (오로라 느낌의 모션 그래픽) */
+body::before {
+  content: '';                                       /* 빈 장식 요소 */
+  position: fixed;                                   /* 스크롤해도 화면에 고정 */
+  inset: -20%;                                       /* 화면보다 크게 (움직여도 빈틈 없게) */
+  z-index: -1;                                       /* 내용 뒤에 */
+  background:
+    radial-gradient(circle at 20% 25%, var(--theme-1), transparent 40%),   /* 왼쪽 위 색 덩어리 */
+    radial-gradient(circle at 80% 20%, var(--theme-3), transparent 38%),   /* 오른쪽 위 색 덩어리 */
+    radial-gradient(circle at 60% 85%, var(--theme-2), transparent 42%);   /* 아래쪽 색 덩어리 */
+  filter: blur(60px);                                /* 크게 흐려서 부드러운 빛처럼 */
+  opacity: 0.55;                                     /* 은은하게 */
+  animation: auroraDrift 22s ease-in-out infinite alternate;   /* 천천히 흘러다님 */
+}
+
+h1, h2 { margin: 0 0 12px; }             /* 제목 아래 여백만 */
+h2 {
+  font-size: 0.95rem;                    /* 카드 제목 크기 */
+  font-weight: 700;                      /* 굵게 */
+  display: flex; align-items: center; gap: 8px;   /* 아이콘과 글자를 나란히 */
+}
+ul { list-style: none; margin: 0; padding: 0; }   /* 목록의 점과 여백 제거 */
+p { margin: 0; }                         /* 문단 기본 여백 제거 */
+
+/* 화면에서는 숨기고 스크린리더에는 읽히게 하는 클래스 */
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px;     /* 1px 크기로 줄임 */
+  overflow: hidden; clip: rect(0 0 0 0);           /* 보이지 않게 자름 */
+}
+
+/* ===== 4. 날씨별 색 테마 ===== */
+body[data-weather="sunny"] {             /* 맑음: 주황·핑크·노랑 */
+  --theme-1: #ff9a3c; --theme-2: #ff5f8f; --theme-3: #ffd56b; --page-background: #fff7f0;
+}
+body[data-weather="cloudy"] {            /* 흐림: 블루그레이·라벤더 */
+  --theme-1: #6c8cbf; --theme-2: #8f86c9; --theme-3: #b8cbe6; --page-background: #f1f4fa;
+}
+body[data-weather="rain"] {              /* 비: 파랑·청록·보라 */
+  --theme-1: #3a6df0; --theme-2: #17b5c9; --theme-3: #7b6cf6; --page-background: #eef3fd;
+}
+body[data-weather="snow"] {              /* 눈: 하늘색·연보라 */
+  --theme-1: #6fb8ff; --theme-2: #a99bff; --theme-3: #d6ecff; --page-background: #f4f8ff;
+}
+body[data-weather="storm"] {             /* 뇌우: 진보라·남색 */
+  --theme-1: #5b47c9; --theme-2: #2b2f6b; --theme-3: #9a6cf7; --page-background: #efedf9;
+}
+body[data-weather="night"] {             /* 밤: 남색·보라 + 어두운 화면 */
+  --theme-1: #3245c8; --theme-2: #7b3fb0; --theme-3: #1b9bb5; --page-background: #0d1028;
+  --text: #eef0ff;                       /* 밝은 글자 */
+  --muted: #a3a8cc;                      /* 밝은 보조 글자 */
+  --card: rgba(24, 28, 66, 0.6);         /* 어두운 반투명 카드 */
+  --card-border: rgba(255, 255, 255, 0.08);   /* 옅은 테두리 */
+  --line: rgba(255, 255, 255, 0.08);     /* 옅은 구분선 */
+  --input: rgba(255, 255, 255, 0.08);    /* 어두운 입력칸 */
+}
+
+/* ===== 5. 상단 바: 앱 이름 + 검색 ===== */
+.top-bar {
+  max-width: 1200px;                     /* 너무 넓어지지 않게 */
+  margin: 0 auto;                        /* 가운데 정렬 */
+  padding: 24px 16px 8px;                /* 여백 (휴대폰 가장자리 16px) */
+  display: flex;                         /* 가로 배치 */
+  flex-wrap: wrap;                       /* 좁으면 줄바꿈 */
+  align-items: flex-start;               /* 위쪽 맞춤 */
+  justify-content: space-between;        /* 이름은 왼쪽, 검색은 오른쪽 */
+  gap: 12px 24px;                        /* 세로·가로 간격 */
+  animation: fadeSlideDown 0.7s var(--ease) both;   /* 위에서 내려오며 나타남 */
+}
+.brand {
+  margin: 6px 0 0;                       /* 검색창과 높이 맞춤 */
+  font-size: 1.5rem;                     /* 앱 이름 크기 */
+  font-weight: 800;                      /* 아주 굵게 */
+  letter-spacing: -0.04em;               /* 글자 간격 좁게 */
+  background: linear-gradient(90deg, var(--theme-1), var(--theme-2));   /* 테마색 그라데이션 */
+  -webkit-background-clip: text; background-clip: text;   /* 그라데이션을 글자 모양으로 자름 */
+  color: transparent;                    /* 글자 자체는 투명 (그라데이션이 보이게) */
+}
+.search-box { flex: 1 1 360px; max-width: 520px; }   /* 검색 영역 너비 */
+.search-form {
+  display: flex; gap: 6px;               /* 입력칸과 버튼을 한 줄에 */
+  padding: 6px;                          /* 안쪽 여백 */
+  background: var(--card);               /* 반투명 배경 */
+  border: 1px solid var(--card-border);  /* 테두리 */
+  border-radius: 999px;                  /* 알약 모양 */
+  backdrop-filter: blur(16px);           /* 유리 효과 */
+  -webkit-backdrop-filter: blur(16px);   /* 사파리용 */
+  box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.25);   /* 부드러운 그림자 */
+}
+.search-form input { border: none; background: transparent; border-radius: 999px; }   /* 입력칸은 테두리 없이 */
+.search-form input:focus { box-shadow: none; }   /* 바깥 알약이 대신 강조 */
+.search-form:focus-within { box-shadow: 0 0 0 4px color-mix(in srgb, var(--theme-1) 30%, transparent); }   /* 입력 중이면 테마색 빛 */
+.search-form button { border-radius: 999px; }    /* 버튼도 알약 모양 */
+.search-results {
+  margin-top: 8px;                       /* 검색창과 간격 */
+  padding: 8px 14px;                     /* 안쪽 여백 */
+  background: var(--card);               /* 반투명 배경 */
+  border: 1px solid var(--card-border);  /* 테두리 */
+  border-radius: 20px;                   /* 둥근 모서리 */
+  backdrop-filter: blur(16px);           /* 유리 효과 */
+  -webkit-backdrop-filter: blur(16px);   /* 사파리용 */
+  max-height: 320px;                     /* 결과가 많으면 */
+  overflow-y: auto;                      /* 이 안에서만 스크롤 */
+  animation: fadeSlideDown 0.4s var(--ease) both;   /* 펼쳐지듯 나타남 */
+}
+.search-results:not(:has(li)):has(.status-text:empty) { display: none; }   /* 결과도 메시지도 없으면 숨김 */
+
+/* ===== 6. 전체 배치 ===== */
+.dashboard {
+  max-width: 1200px;                     /* 너무 넓어지지 않게 */
+  margin: 0 auto;                        /* 가운데 정렬 */
+  padding: 8px 16px 40px;                /* 여백 */
+  display: flex; flex-direction: column; gap: 24px;   /* 날씨 영역 → 도구 영역 세로 배치 */
+}
+.weather-panel { min-width: 0; }         /* 내용이 화면 밖으로 넘치지 않게 */
+
+/* 날씨 카드 배치 (모바일: 한 줄로 쌓기) */
+.weather-grid {
+  display: grid;                         /* 격자 배치 */
+  gap: var(--gap);                       /* 카드 간격 */
+  grid-template-columns: minmax(0, 1fr); /* 1열 */
+  grid-template-areas: "hero" "hourly" "daily" "health";   /* 위에서부터 순서 */
+}
+.weather-grid[hidden] { display: none; } /* hidden 속성이 grid에 덮이지 않게 */
+.hero-card { grid-area: hero; }          /* 현재 날씨 자리 */
+.hourly-card { grid-area: hourly; }      /* 시간대별 예보 자리 */
+.daily-card { grid-area: daily; }        /* 날짜별 예보 자리 */
+.health-card { grid-area: health; }      /* 건강 정보 자리 */
+
+/* 도구 카드 배치 (모바일: 1열) */
+.tools-panel {
+  display: grid;                         /* 격자 배치 */
+  gap: var(--gap);                       /* 카드 간격 */
+  grid-template-columns: minmax(0, 1fr); /* 1열 */
+  align-items: start;                    /* 위쪽 맞춤 */
+}
+
+/* PC·태블릿 가로 (900px 이상) */
+@media (min-width: 900px) {
+  .weather-grid {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);   /* 왼쪽 넓게, 오른쪽 좁게 */
+    grid-template-areas:
+      "hero   daily"                     /* 첫 줄: 현재 날씨 | 7일 예보 */
+      "health daily"                     /* 둘째 줄: 건강 정보 | 7일 예보 이어서 */
+      "hourly hourly";                   /* 셋째 줄: 시간대별 예보 가로 전체 */
+  }
+  .tools-panel { grid-template-columns: repeat(3, minmax(0, 1fr)); }   /* 도구 카드 3열 */
+}
+
+/* ===== 7. 카드 공통 (반투명 유리) ===== */
+.card {
+  background: var(--card);                          /* 반투명 배경 */
+  border: 1px solid var(--card-border);             /* 얇은 테두리 */
+  border-radius: var(--radius);                     /* 둥근 모서리 */
+  padding: 20px;                                    /* 안쪽 여백 */
+  box-shadow: 0 14px 40px -20px rgba(0, 0, 0, 0.25);   /* 아래로 퍼지는 부드러운 그림자 */
+  backdrop-filter: blur(18px);                      /* 뒤 배경을 흐리게 (유리 효과) */
+  -webkit-backdrop-filter: blur(18px);              /* 사파리용 */
+  animation: fadeSlideUp 0.7s var(--ease) backwards;   /* 나타날 때 떠오름 (끝난 뒤엔 hover가 동작하게 backwards) */
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), background-color 0.6s ease;   /* 반응을 부드럽게 */
+}
+@media (hover: hover) {                             /* 마우스가 있는 기기에서만 */
+  .card:hover { transform: translateY(-3px); box-shadow: 0 20px 50px -22px rgba(0, 0, 0, 0.35); }   /* 살짝 떠오름 */
+}
+/* 카드가 차례대로 나타나도록 시작 시간을 조금씩 늦춤 */
+.daily-card { animation-delay: 0.08s; }             /* 7일 예보 */
+.health-card { animation-delay: 0.16s; }            /* 건강 정보 */
+.hourly-card { animation-delay: 0.24s; }            /* 시간대별 예보 */
+.tool-saved { animation-delay: 0.1s; }              /* 관심 장소 */
+.tool-alert { animation-delay: 0.2s; }              /* 알림 */
+
+.help-text { color: var(--muted); font-size: 0.875rem; margin-bottom: 12px; }   /* 보조 설명 */
+.status-text { font-size: 0.875rem; margin: 8px 0; animation: fadeIn 0.4s ease both; }   /* 상태 메시지 (바뀌면 부드럽게 나타남) */
+.status-text:empty { display: none; }               /* 메시지가 없으면 자리 차지 안 함 */
+
+/* 로딩·오류·빈 안내 카드 */
+.state-card {
+  text-align: center;                               /* 가운데 정렬 */
+  color: var(--muted);                              /* 흐린 글자 */
+  padding: 56px 20px;                               /* 넉넉한 여백 */
+  display: flex; flex-direction: column; align-items: center; gap: 14px;   /* 세로 가운데 배치 */
+}
+.state-card[hidden] { display: none; }              /* hidden 속성 유지 */
+.state-icon { font-size: 3rem; animation: floatIcon 4s ease-in-out infinite; }   /* 둥실 떠다니는 아이콘 */
+.error-card p { color: var(--danger); }             /* 오류 문구는 빨간색 */
+.spinner {
+  width: 40px; height: 40px;                        /* 크기 */
+  border-radius: 50%;                               /* 원 */
+  border: 4px solid var(--line);                    /* 옅은 원 테두리 */
+  border-top-color: var(--theme-1);                 /* 위쪽만 테마색 → 돌면 빙글빙글 */
+  animation: spin 0.9s linear infinite;             /* 계속 회전 */
+}
+
+/* ===== 8. 버튼·입력칸 ===== */
+button, input, select {
+  font: inherit;                         /* 글꼴을 본문과 같게 */
+  min-height: 44px;                      /* 손가락으로 누르기 쉬운 최소 높이 */
+  border-radius: var(--radius-small);    /* 둥근 모서리 */
+  color: inherit;                        /* 글자색 물려받기 (밤 테마 대응) */
+}
+input, select {
+  border: 1px solid var(--line);         /* 옅은 테두리 */
+  padding: 0 14px;                       /* 글자 좌우 여백 */
+  width: 100%;                           /* 가로 꽉 채우기 */
+  background: var(--input);              /* 입력칸 배경 */
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;   /* 포커스 변화를 부드럽게 */
+}
+select option { color: #1a1d2e; }        /* 펼친 목록은 항상 읽히는 색 */
+input:focus, select:focus {
+  outline: none;                                                         /* 기본 테두리 대신 */
+  border-color: var(--theme-1);                                          /* 테마색 테두리 */
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--theme-1) 25%, transparent);   /* 테마색 빛 번짐 */
+}
+button {
+  cursor: pointer;                       /* 손가락 커서 */
+  padding: 0 18px;                       /* 좌우 여백 */
+  border: none;                          /* 테두리 없음 */
+  white-space: nowrap;                   /* 버튼 글자 줄바꿈 안 함 */
+  font-weight: 700;                      /* 굵게 */
+  transition: transform 0.2s var(--ease), filter 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;   /* 반응을 부드럽게 */
+}
+button:active { transform: scale(0.95); }   /* 누르는 순간 살짝 작아짐 (눌림 느낌) */
+button:focus-visible, input[type="checkbox"]:focus-visible {
+  outline: 3px solid var(--theme-1);     /* 키보드로 이동할 때 위치가 잘 보이게 */
+  outline-offset: 2px;                   /* 테두리를 약간 띄움 */
+}
+.primary-button {
+  background: linear-gradient(135deg, var(--theme-1), var(--theme-2));   /* 테마색 그라데이션 */
+  color: #fff;                                                           /* 흰 글자 */
+  box-shadow: 0 8px 20px -8px color-mix(in srgb, var(--theme-2) 60%, transparent);   /* 테마색 그림자 */
+}
+.primary-button:hover { filter: brightness(1.08) saturate(1.1); }   /* 마우스 올리면 더 선명하게 */
+.secondary-button { background: color-mix(in srgb, var(--theme-1) 14%, transparent); color: inherit; }   /* 옅은 테마색 버튼 */
+.secondary-button:hover { background: color-mix(in srgb, var(--theme-1) 24%, transparent); }          /* 마우스 올리면 조금 진하게 */
+.danger-button { background: transparent; color: var(--danger); padding: 0 10px; }   /* 삭제 버튼 (배경 없음) */
+.danger-button:hover { background: rgba(229, 72, 77, 0.12); }                        /* 마우스 올리면 연한 빨강 */
+.full-width { width: 100%; }             /* 가로 꽉 찬 버튼 */
+.glass-button {
+  background: rgba(255, 255, 255, 0.22); /* 컬러 카드 위 반투명 흰 버튼 */
+  color: #fff;                           /* 흰 글자 */
+  border: 1px solid rgba(255, 255, 255, 0.35);   /* 옅은 흰 테두리 */
+  backdrop-filter: blur(8px);            /* 유리 효과 */
+}
+.glass-button:hover { background: rgba(255, 255, 255, 0.32); }   /* 마우스 올리면 더 밝게 */
+
+/* ===== 9. 현재 날씨 (컬러 히어로 카드) ===== */
+.hero-card {
+  position: relative;                                              /* 장식 위치 기준 */
+  overflow: hidden;                                                /* 장식이 카드 밖으로 안 나가게 */
+  color: #fff;                                                     /* 흰 글자 */
+  border: none;                                                    /* 테두리 없음 */
+  padding: 24px;                                                   /* 여백 */
+  background: linear-gradient(135deg, var(--theme-1), var(--theme-2));   /* 테마색 그라데이션 */
+  box-shadow: 0 24px 60px -24px color-mix(in srgb, var(--theme-2) 70%, transparent);   /* 테마색으로 빛나는 그림자 */
+  isolation: isolate;                                              /* 장식이 글자 뒤에 깔리게 */
+}
+/* 카드 안에서 천천히 움직이는 빛 덩어리 */
+.hero-card::before {
+  content: '';                                                     /* 빈 장식 */
+  position: absolute;                                              /* 카드 기준 위치 */
+  width: 280px; height: 280px;                                     /* 크기 */
+  top: -90px; right: -70px;                                        /* 오른쪽 위에 걸치게 */
+  border-radius: 50%;                                              /* 원 */
+  background: radial-gradient(circle, var(--theme-3), transparent 70%);   /* 가운데가 밝은 원 */
+  opacity: 0.85;                                                   /* 약간 투명 */
+  z-index: -1;                                                     /* 글자 뒤 */
+  animation: glowPulse 6s ease-in-out infinite;                    /* 숨쉬듯 커졌다 작아짐 */
+}
+/* 비·눈·뇌우일 때 내리는 효과 (평소엔 안 보임) */
+.hero-card::after {
+  content: '';                                                     /* 빈 장식 */
+  position: absolute; inset: 0;                                    /* 카드 전체 */
+  z-index: -1;                                                     /* 글자 뒤 */
+  opacity: 0;                                                      /* 기본은 숨김 */
+  pointer-events: none;                                            /* 클릭 방해 안 함 */
+}
+body[data-weather="rain"] .hero-card::after,
+body[data-weather="storm"] .hero-card::after {                     /* 비·뇌우: 빗줄기 */
+  opacity: 0.35;                                                   /* 은은하게 보임 */
+  background-image: repeating-linear-gradient(105deg, transparent 0 14px, rgba(255, 255, 255, 0.5) 14px 15px, transparent 15px 34px);   /* 비스듬한 가는 줄 */
+  background-size: 100% 200px;                                     /* 무늬 반복 크기 */
+  animation: rainFall 0.6s linear infinite;                        /* 아래로 계속 흐름 */
+}
+body[data-weather="snow"] .hero-card::after {                      /* 눈: 눈송이 */
+  opacity: 0.8;                                                    /* 잘 보이게 */
+  background-image:
+    radial-gradient(circle, #fff 1.5px, transparent 2.5px),        /* 작은 눈송이 */
+    radial-gradient(circle, rgba(255, 255, 255, 0.7) 2.5px, transparent 3.5px);   /* 큰 눈송이 */
+  background-size: 40px 40px, 70px 70px;                           /* 눈송이 간격 */
+  animation: snowFall 6s linear infinite;                          /* 천천히 내림 */
+}
+body[data-weather="night"] .hero-card::after {                     /* 밤: 반짝이는 별 */
+  opacity: 0.7;                                                    /* 잘 보이게 */
+  background-image:
+    radial-gradient(circle, #fff 1px, transparent 1.5px),          /* 작은 별 */
+    radial-gradient(circle, rgba(255, 255, 255, 0.8) 1.2px, transparent 2px);   /* 조금 큰 별 */
+  background-size: 50px 50px, 90px 90px;                           /* 별 간격 */
+  background-position: 0 0, 25px 35px;                             /* 겹치지 않게 어긋나게 */
+  animation: twinkle 3s ease-in-out infinite;                      /* 반짝반짝 */
+}
+.current-weather-header {
+  display: flex; justify-content: space-between;   /* 이름은 왼쪽, 버튼은 오른쪽 */
+  align-items: center; gap: 8px;                   /* 세로 가운데, 간격 */
+}
+.current-weather-header h2 { margin: 0; font-size: 1.1rem; overflow-wrap: anywhere; }   /* 장소명 (길어도 줄바꿈) */
+.hero-main {
+  display: flex;                         /* 아이콘과 기온을 나란히 */
+  align-items: center;                   /* 세로 가운데 */
+  gap: 12px 20px;                        /* 간격 */
+  margin: 16px 0 12px;                   /* 위아래 여백 */
+  flex-wrap: wrap;                       /* 좁으면 줄바꿈 */
+}
+.weather-icon {
+  font-size: clamp(4rem, 14vw, 6rem);    /* 화면에 맞춰 커지는 큰 아이콘 */
+  line-height: 1;                        /* 줄 높이 최소화 */
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));   /* 아이콘 그림자로 입체감 */
+  animation: popIn 0.8s var(--ease) both, floatIcon 4s ease-in-out 0.8s infinite;   /* 톡 튀어나온 뒤 둥실둥실 */
+}
+.current-temperature {
+  font-size: clamp(3.8rem, 13vw, 6rem); /* 화면에 맞춰 커지는 기온 */
+  font-weight: 200;                      /* 얇은 숫자로 세련되게 */
+  letter-spacing: -0.06em;               /* 숫자 간격 좁게 */
+  line-height: 1;                        /* 줄 높이 최소화 */
+  animation: fadeSlideUp 0.8s var(--ease) 0.1s both;   /* 아이콘 다음에 떠오름 */
+}
+.weather-description {
+  font-size: 1.15rem;                    /* 날씨 상태 글자 */
+  font-weight: 600;                      /* 굵게 */
+  opacity: 0.95;                         /* 아주 살짝 투명 */
+  animation: fadeSlideUp 0.8s var(--ease) 0.2s both;   /* 기온 다음에 떠오름 */
+}
+.feels-like {
+  display: inline-block;                 /* 내용 길이만큼만 배경 */
+  background: rgba(255, 255, 255, 0.18); /* 반투명 흰 배경 */
+  border-radius: 14px;                   /* 둥근 모서리 */
+  padding: 8px 12px;                     /* 여백 */
+  font-size: 0.92rem;                    /* 글자 크기 */
+  margin-bottom: 10px;                   /* 아래 여백 */
+  animation: fadeIn 0.8s ease 0.3s both; /* 마지막에 나타남 */
+}
+.hero-meta { font-size: 0.85rem; opacity: 0.85; }   /* 습도·바람·기준 시각 (작고 흐리게) */
+
+/* ===== 10. 건강 정보 (색 타일) ===== */
+.health-list { display: grid; gap: 8px; }           /* 타일 사이 간격 */
+.health-list li {
+  padding: 12px 14px;                               /* 여백 */
+  border-radius: 16px;                              /* 둥근 타일 */
+  font-size: 0.92rem;                               /* 글자 크기 */
+  animation: fadeSlideUp 0.5s var(--ease) both;     /* 떠오르며 나타남 */
+}
+.health-list li:nth-child(1) { background: rgba(255, 196, 0, 0.16); }   /* 자외선: 노랑 */
+.health-list li:nth-child(2) { background: rgba(52, 199, 129, 0.15); animation-delay: 0.08s; }   /* 미세먼지: 초록 */
+.health-list li:nth-child(3) { background: rgba(23, 181, 201, 0.15); animation-delay: 0.16s; }   /* 초미세먼지: 청록 */
+
+/* ===== 11. 시간대별 예보 (가로 스크롤) ===== */
+.hourly-list {
+  display: flex;                         /* 가로로 나열 */
+  gap: 10px;                             /* 칸 간격 */
+  overflow-x: auto;                      /* 넘치면 이 목록 안에서만 가로 스크롤 */
+  padding: 4px 2px 8px;                  /* 그림자·스크롤바 여백 */
+  scroll-snap-type: x mandatory;         /* 넘길 때 칸에 딱 맞춰 멈춤 */
+  scrollbar-width: thin;                 /* 얇은 스크롤바 */
+}
+.hourly-list li {
+  flex: 0 0 72px;                        /* 칸 너비 72px 고정 */
+  text-align: center;                    /* 가운데 정렬 */
+  background: color-mix(in srgb, var(--theme-1) 9%, transparent);   /* 옅은 테마색 */
+  border-radius: 18px;                   /* 둥근 모서리 */
+  padding: 12px 4px;                     /* 여백 */
+  font-size: 0.85rem;                    /* 글자 크기 */
+  scroll-snap-align: start;              /* 넘길 때 이 칸 시작에 맞춤 */
+  animation: fadeSlideUp 0.5s var(--ease) both;   /* 떠오르며 나타남 */
+  transition: transform 0.25s var(--ease);        /* 마우스 반응 */
+}
+.hourly-list li:hover { transform: translateY(-4px); }   /* 마우스 올리면 톡 올라옴 */
+.hourly-list li:first-child {                             /* '지금' 칸 */
+  background: linear-gradient(160deg, var(--theme-1), var(--theme-2));   /* 테마색 그라데이션 */
+  color: #fff;                                            /* 흰 글자 */
+  box-shadow: 0 10px 20px -10px var(--theme-2);           /* 테마색 그림자 */
+}
+.hourly-list li:nth-child(2) { animation-delay: 0.03s; }   /* 칸마다 조금씩 늦게 → 물결 효과 */
+.hourly-list li:nth-child(3) { animation-delay: 0.06s; }
+.hourly-list li:nth-child(4) { animation-delay: 0.09s; }
+.hourly-list li:nth-child(5) { animation-delay: 0.12s; }
+.hourly-list li:nth-child(6) { animation-delay: 0.15s; }
+.hourly-list li:nth-child(7) { animation-delay: 0.18s; }
+.hourly-list li:nth-child(8) { animation-delay: 0.21s; }
+.hourly-list li:nth-child(9) { animation-delay: 0.24s; }
+.hourly-list li:nth-child(n+10) { animation-delay: 0.27s; }   /* 10번째부터는 같은 시간 */
+.hourly-list li div:nth-child(1) { opacity: 0.8; }               /* 시각은 살짝 흐리게 */
+.hourly-list li div:nth-child(2) { font-size: 1.6rem; margin: 4px 0; }   /* 아이콘은 크게 */
+.hourly-list li div:nth-child(3) { font-weight: 700; font-size: 1rem; }  /* 기온은 굵게 */
+.hourly-list li div:nth-child(4) { font-size: 0.75rem; opacity: 0.8; }   /* 강수확률은 작게 */
+
+/* ===== 12. 날짜별 예보 ===== */
+.daily-list li {
+  display: grid;                                   /* 격자 배치 */
+  grid-template-columns: 4.8em 2em minmax(0, 1fr) auto;   /* 날짜 | 아이콘 | 상태 | 기온 */
+  align-items: center; gap: 8px;                   /* 세로 가운데, 간격 */
+  padding: 11px 8px;                               /* 여백 */
+  border-radius: 14px;                             /* 둥근 줄 (마우스 올릴 때 보임) */
+  font-size: 0.9rem;                               /* 글자 크기 */
+  animation: fadeSlideUp 0.5s var(--ease) both;    /* 떠오르며 나타남 */
+  transition: background-color 0.2s ease;          /* 마우스 반응 */
+}
+.daily-list li + li { border-top: 1px solid var(--line); }   /* 줄 사이 구분선 */
+.daily-list li:hover { background: color-mix(in srgb, var(--theme-1) 8%, transparent); }   /* 마우스 올리면 옅은 테마색 */
+.daily-list li:first-child { color: var(--theme-1); font-weight: 700; }   /* '오늘'은 테마색으로 강조 */
+.daily-list li:nth-child(2) { animation-delay: 0.05s; }   /* 줄마다 조금씩 늦게 */
+.daily-list li:nth-child(3) { animation-delay: 0.10s; }
+.daily-list li:nth-child(4) { animation-delay: 0.15s; }
+.daily-list li:nth-child(5) { animation-delay: 0.20s; }
+.daily-list li:nth-child(6) { animation-delay: 0.25s; }
+.daily-list li:nth-child(7) { animation-delay: 0.30s; }
+.daily-list li span:first-child { font-weight: 700; }     /* 날짜는 굵게 */
+.daily-list li span:nth-child(2) { font-size: 1.35rem; }  /* 아이콘은 크게 */
+.daily-list li span:nth-child(3) { color: var(--muted); overflow-wrap: anywhere; }   /* 상태는 흐리게 */
+.daily-list li span:last-child { font-weight: 700; font-variant-numeric: tabular-nums; }   /* 숫자 폭을 맞춰 세로 정렬 */
+
+/* ===== 13. 도구 카드 (위치·관심 장소·알림) ===== */
+.tool-icon {
+  display: inline-grid; place-items: center;   /* 아이콘을 가운데에 */
+  width: 34px; height: 34px;                   /* 동그라미 크기 */
+  border-radius: 12px;                         /* 둥근 사각형 */
+  font-size: 1.05rem;                          /* 아이콘 크기 */
+}
+.tool-location .tool-icon { background: rgba(58, 109, 240, 0.15); }   /* 위치: 파랑 */
+.tool-saved .tool-icon { background: rgba(255, 176, 32, 0.18); }      /* 관심 장소: 노랑 */
+.tool-alert .tool-icon { background: rgba(255, 95, 143, 0.16); }      /* 알림: 핑크 */
+
+/* 장소 목록 (검색 결과, 관심 장소) */
+.place-list li {
+  display: flex; align-items: center; gap: 4px;   /* 이름과 버튼을 한 줄에 */
+  padding: 4px 0;                                 /* 위아래 여백 */
+  animation: fadeSlideUp 0.4s var(--ease) both;   /* 목록이 생길 때 떠오름 */
+}
+.place-list li + li { border-top: 1px solid var(--line); }   /* 줄 사이 구분선 */
+.place-list li:nth-child(2) { animation-delay: 0.04s; }      /* 줄마다 조금씩 늦게 */
+.place-list li:nth-child(3) { animation-delay: 0.08s; }
+.place-list li:nth-child(4) { animation-delay: 0.12s; }
+.place-list li:nth-child(n+5) { animation-delay: 0.16s; }    /* 5번째부터는 같은 시간 */
+.place-select-button {
+  flex: 1;                               /* 남는 너비를 모두 차지 */
+  min-width: 0;                          /* 긴 주소가 버튼을 밀어내지 않게 */
+  text-align: left;                      /* 왼쪽 정렬 */
+  background: none;                      /* 배경 없음 */
+  white-space: normal;                   /* 긴 이름은 줄바꿈 */
+  padding: 8px 10px;                     /* 여백 */
+}
+.place-select-button:hover { background: color-mix(in srgb, var(--theme-1) 10%, transparent); }   /* 마우스 올리면 옅은 테마색 */
+.place-select-button small {
+  display: block;                        /* 주소는 아래 줄에 */
+  color: var(--muted);                   /* 흐리게 */
+  font-weight: 400;                      /* 보통 굵기 */
+  font-size: 0.78rem;                    /* 작게 */
+  overflow-wrap: anywhere;               /* 긴 주소도 잘리지 않게 */
+}
+
+/* 알림 폼·목록 */
+.alert-form { display: grid; gap: 6px; margin: 14px 0 6px; }   /* 세로로 쌓기 */
+.alert-form label { display: block; font-size: 0.78rem; color: var(--muted); margin: 4px 0 4px 4px; }   /* 작은 라벨 */
+.alert-form-row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 8px; }   /* 조건 | 기준값 한 줄 */
+.alert-form button { margin-top: 8px; }   /* 추가 버튼 위 여백 */
+.alert-list li {
+  display: flex; align-items: center; gap: 10px;   /* 한 줄 배치 */
+  padding: 8px 0;                                  /* 여백 */
+  font-size: 0.9rem;                               /* 글자 크기 */
+  animation: fadeSlideUp 0.4s var(--ease) both;    /* 추가될 때 떠오름 */
+}
+.alert-list li + li { border-top: 1px solid var(--line); }   /* 줄 사이 구분선 */
+.alert-list li span { flex: 1; overflow-wrap: anywhere; }    /* 설명이 남는 너비 차지 */
+.alert-list input[type="checkbox"] {
+  width: 20px; height: 20px; min-height: 20px;     /* 체크박스 크기 */
+  accent-color: var(--theme-1);                    /* 체크 색을 테마색으로 */
+  cursor: pointer;                                 /* 손가락 커서 */
+  flex: none;                                      /* 줄어들지 않게 */
+}
+
+/* ===== 14. 모션 정의 (애니메이션 모음) ===== */
+@keyframes fadeSlideUp {                 /* 아래에서 위로 떠오르며 나타남 */
+  from { opacity: 0; transform: translateY(16px); }   /* 시작: 투명, 아래 */
+  to { opacity: 1; transform: translateY(0); }        /* 끝: 선명, 제자리 */
+}
+@keyframes fadeSlideDown {               /* 위에서 아래로 내려오며 나타남 */
+  from { opacity: 0; transform: translateY(-12px); }  /* 시작: 투명, 위 */
+  to { opacity: 1; transform: translateY(0); }        /* 끝: 선명, 제자리 */
+}
+@keyframes fadeIn {                      /* 제자리에서 서서히 나타남 */
+  from { opacity: 0; }                   /* 시작: 투명 */
+  to { opacity: 1; }                     /* 끝: 선명 */
+}
+@keyframes popIn {                       /* 작게 시작해 톡 튀어나옴 */
+  0% { opacity: 0; transform: scale(0.5) rotate(-12deg); }   /* 시작: 작고 기울어짐 */
+  60% { opacity: 1; transform: scale(1.1) rotate(3deg); }    /* 중간: 살짝 커짐 */
+  100% { transform: scale(1) rotate(0); }                    /* 끝: 원래 크기 */
+}
+@keyframes floatIcon {                   /* 둥실둥실 위아래로 떠다님 */
+  0%, 100% { transform: translateY(0); } /* 제자리 */
+  50% { transform: translateY(-10px); }  /* 10px 위로 */
+}
+@keyframes glowPulse {                   /* 빛 덩어리가 숨쉬듯 움직임 */
+  0%, 100% { transform: scale(1) translate(0, 0); opacity: 0.85; }   /* 기본 */
+  50% { transform: scale(1.15) translate(-20px, 15px); opacity: 1; }  /* 커지며 이동 */
+}
+@keyframes auroraDrift {                 /* 배경 색 덩어리가 천천히 흘러다님 */
+  0% { transform: translate(0, 0) rotate(0deg) scale(1); }            /* 시작 */
+  50% { transform: translate(4%, -3%) rotate(8deg) scale(1.08); }     /* 중간 */
+  100% { transform: translate(-3%, 4%) rotate(-6deg) scale(1); }      /* 끝 */
+}
+@keyframes rainFall {                    /* 빗줄기가 아래로 흐름 */
+  from { background-position: 0 0; }    /* 시작 위치 */
+  to { background-position: -20px 200px; }   /* 아래(살짝 왼쪽)로 이동 */
+}
+@keyframes snowFall {                    /* 눈송이가 천천히 내림 */
+  from { background-position: 0 0, 0 0; }            /* 시작 위치 */
+  to { background-position: 20px 40px, -15px 70px; } /* 크기별로 다른 방향·속도로 내림 */
+}
+@keyframes twinkle {                     /* 별이 반짝임 */
+  0%, 100% { opacity: 0.7; }             /* 밝음 */
+  50% { opacity: 0.3; }                  /* 어두움 */
+}
+@keyframes spin {                        /* 한 바퀴 회전 */
+  to { transform: rotate(360deg); }      /* 360도 */
+}
+
+/* ===== 15. 움직임 줄이기 설정을 켠 사용자 배려 (어지러움 방지) ===== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;        /* 애니메이션을 사실상 즉시 끝냄 */
+    animation-iteration-count: 1 !important;      /* 반복 애니메이션도 한 번만 */
+    animation-delay: 0s !important;               /* 대기 없이 바로 표시 */
+    transition-duration: 0.01ms !important;       /* 전환 효과도 즉시 */
+  }
+}
