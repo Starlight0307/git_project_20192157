@@ -5,6 +5,7 @@ import android.view.Menu
 import android.view.MenuInflater
 import android.view.MenuItem
 import android.view.View
+import android.widget.Button
 import android.widget.ImageButton
 import android.widget.ImageView
 import android.widget.Toast
@@ -48,6 +49,8 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
             insets
         }
         Calulate("+")                 //초기 계산 시작 (기본 연산자 '+')
+        //리셋 버튼: 지금 연산 그대로 새 문제
+        findViewById<Button>(R.id.buttonReset).setOnClickListener { Calulate(operator) }
     }
 
     fun Calulate(operator: String) {
