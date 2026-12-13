@@ -8,3 +8,7 @@ mobile/3rd/posts.json
 # Android Studio가 android 폴더를 통째로 열 때 생기는 설정
 android/.gradle/
 android/.idea/
+
+# 게시판 글 (tools/board_server.js가 저장)
+20192157_황휘/data/board.json
+20192157_황휘/data/board.json.tmp

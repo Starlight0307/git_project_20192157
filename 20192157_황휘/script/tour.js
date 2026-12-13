@@ -1,0 +1,232 @@
+// =============================================================
+// tour.js : 관광정보 (tour.html) — 한국관광공사 국문 관광정보 서비스(KorService2)
+// 키: 버스 앱과 같은 공공데이터포털 키(../mobile/12th_1/js/config.js 의 BUS_API_KEY)를 씀
+//     → 공공데이터포털에서 "한국관광공사_국문 관광정보 서비스_GW" 활용신청이 되어 있어야 함
+// shortcut: 키가 브라우저에 그대로 노출됨, 공개 배포할 때는 서버(프록시)에서 키를 붙이도록 바꿀 것
+// =============================================================
+(() => {
+    const TOUR_API = 'https://apis.data.go.kr/B551011/KorService2';
+    const PAGE_SIZE = 12;
+    const TYPES = { 12: '관광지', 14: '문화시설', 15: '축제·행사', 25: '여행코스', 28: '레포츠', 32: '숙박', 38: '쇼핑', 39: '음식점' };
+    const TYPE_ICONS = { '': 'fa-border-all', 12: 'fa-camera', 14: 'fa-building-columns', 15: 'fa-champagne-glasses', 25: 'fa-route', 28: 'fa-person-hiking', 32: 'fa-bed', 38: 'fa-bag-shopping', 39: 'fa-utensils' };
+    const AREAS = { 1: '서울', 2: '인천', 3: '대전', 4: '대구', 5: '광주', 6: '부산', 7: '울산', 8: '세종', 31: '경기', 32: '강원', 33: '충북', 34: '충남', 35: '경북', 36: '경남', 37: '전북', 38: '전남', 39: '제주' };
+    const NO_IMAGE = 'https://images.unsplash.com/photo-1538485399081-7191377e8241?q=60&w=600&auto=format&fit=crop';
+
+    const $ = (id) => document.getElementById(id);
+    const els = {
+        form: $('tourForm'), areas: $('tourAreas'), types: $('tourTypes'), keyword: $('tourKeyword'),
+        nearby: $('tourNearby'), status: $('tourStatus'), grid: $('tourGrid'), more: $('tourMore'),
+        modal: $('tourModal'), modalTitle: $('tourModalTitle'), modalBody: $('tourModalBody'),
+        modalType: $('tourModalType'), cover: $('tourCover')
+    };
+    const filter = { area: '', type: '12' };   // 고른 지역·종류 ('' = 전국/전체)
+    // 지금 보고 있는 검색 조건 (더 보기에서 다음 쪽을 부를 때 그대로 씀)
+    let query = null;
+    let page = 1;
+    let items = [];
+    let modalMap = null;
+    let resultMap = null;
+    let pinLayer = null;
+    const pins = [];             // items 와 같은 순서의 지도 핀
+
+    // ---------- API ----------
+    const toArray = (v) => v == null || v === '' ? [] : Array.isArray(v) ? v : [v];
+
+    async function fetchTour(operation, params) {
+        if (typeof BUS_API_KEY === 'undefined' || !BUS_API_KEY) throw new Error('API 키가 없어요. mobile/12th_1/js/config.js 에 공공데이터포털 키를 넣어 주세요.');
+        // 키는 이미 인코딩된 값이라 그대로 붙이고, 나머지 조건만 인코딩
+        const url = `${TOUR_API}/${operation}?serviceKey=${BUS_API_KEY}&MobileOS=ETC&MobileApp=Telemetry&_type=json&${new URLSearchParams(params)}`;
+        const res = await fetch(url, { signal: AbortSignal.timeout(10000) });
+        const text = await res.text();
+        if (text.includes('SERVICE_KEY')) throw new Error('이 키는 관광정보 서비스 활용신청이 안 되어 있어요. 공공데이터포털에서 "한국관광공사_국문 관광정보 서비스_GW"를 신청해 주세요.');
+        if (!res.ok) throw new Error(`응답 오류 ${res.status}`);
+        let data;
+        try { data = JSON.parse(text); } catch { throw new Error('응답 형식을 읽을 수 없어요.'); }
+        const header = data.response?.header;
+        if (header?.resultCode !== '0000') throw new Error(header?.resultMsg || '알 수 없는 응답이에요.');
+        const body = data.response.body;
+        return { list: toArray(body.items?.item), total: Number(body.totalCount) || 0 };
+    }
+
+    // ---------- 목록 ----------
+    function cardHtml(item, index) {
+        const type = TYPES[item.contenttypeid] || '관광';
+        const distance = item.dist ? `<span class="tour-dist">${(Number(item.dist) / 1000).toFixed(1)}km</span>` : '';
+        return `
+            <button type="button" class="tour-card" data-index="${index}" style="animation-delay:${(index % PAGE_SIZE) * 40}ms">
+                <img src="${escapeHtml(item.firstimage || NO_IMAGE)}" alt="" loading="lazy">
+                <span class="tour-tag"><i class="fa-solid ${TYPE_ICONS[item.contenttypeid] || 'fa-location-dot'}"></i>${type}</span>
+                ${distance}
+                <span class="tour-text">
+                    <strong>${escapeHtml(item.title)}</strong>
+                    <small>${escapeHtml(item.addr1 || '주소 정보 없음')}</small>
+                </span>
+            </button>`;
+    }
+
+    // ---------- 결과 지도 ----------
+    function initResultMap() {
+        if (typeof L === 'undefined') return;
+        resultMap = L.map('tourResultMap', { zoomControl: true, scrollWheelZoom: true }).setView([36.4, 127.8], 7);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap' }).addTo(resultMap);
+        pinLayer = L.layerGroup().addTo(resultMap);
+    }
+
+    function addPins(list, start) {
+        if (!resultMap) return;
+        list.forEach((item, i) => {
+            const x = Number(item.mapx), y = Number(item.mapy);
+            if (!x || !y) { pins.push(null); return; }
+            const index = start + i;
+            const pin = L.marker([y, x], {
+                icon: L.divIcon({ className: '', html: `<div class="tour-pin"><span>${index + 1}</span></div>`, iconSize: [26, 26], iconAnchor: [13, 26] }),
+                title: item.title, riseOnHover: true
+            }).addTo(pinLayer);
+            pin.on('click', () => openDetail(items[index]));
+            pin.on('mouseover', () => highlight(index, true));
+            pin.on('mouseout', () => highlight(index, false));
+            pins.push(pin);
+        });
+        const points = pins.filter(Boolean).map(pin => pin.getLatLng());
+        if (points.length) resultMap.fitBounds(L.latLngBounds(points), { padding: [30, 30], maxZoom: 14 });
+    }
+
+    // 카드 ↔ 지도 핀 같이 강조
+    function highlight(index, on) {
+        els.grid.querySelector(`.tour-card[data-index="${index}"]`)?.classList.toggle('is-hot', on);
+        const pin = pins[index];
+        pin?.getElement()?.firstElementChild?.classList.toggle('is-hot', on);
+        if (on) pin?.setZIndexOffset(1000); else pin?.setZIndexOffset(0);
+    }
+
+    async function load(reset) {
+        if (reset) { page = 1; items = []; els.grid.innerHTML = ''; pins.length = 0; pinLayer?.clearLayers(); }
+        els.more.hidden = true;
+        els.status.innerHTML = '<span class="spinner-border spinner-border-sm text-danger me-2"></span>불러오는 중…';
+        try {
+            const { list, total } = await fetchTour(query.operation, { ...query.params, numOfRows: PAGE_SIZE, pageNo: page });
+            const start = items.length;
+            items.push(...list);
+            els.grid.insertAdjacentHTML('beforeend', list.map((item, i) => cardHtml(item, start + i)).join(''));
+            addPins(list, start);
+            els.status.innerHTML = total
+                ? `${escapeHtml(query.label)}에서 <strong>${total.toLocaleString()}곳</strong>을 찾았어요.`
+                : `${escapeHtml(query.label)}에서 찾은 곳이 없어요. 다른 지역이나 종류를 골라 보세요.`;
+            els.more.hidden = items.length >= total;
+        } catch (error) {
+            console.warn('관광정보 불러오기 실패:', error);
+            els.status.innerHTML = `<i class="fa-solid fa-triangle-exclamation text-warning me-1"></i>${escapeHtml(error.message)}`;
+        }
+    }
+
+    function search(event) {
+        event?.preventDefault();
+        const keyword = els.keyword.value.trim();
+        const params = { arrange: 'Q' };   // Q: 대표 이미지가 있는 것 먼저, 최근 수정순
+        if (filter.area) params.areaCode = filter.area;
+        if (filter.type) params.contentTypeId = filter.type;
+        const label = [AREAS[filter.area] || '전국', TYPES[filter.type] || '전체', keyword && `'${keyword}'`].filter(Boolean).join(' ');
+        query = keyword
+            ? { operation: 'searchKeyword2', params: { ...params, keyword }, label }
+            : { operation: 'areaBasedList2', params, label };
+        load(true);
+    }
+
+    function searchNearby() {
+        if (!navigator.geolocation) { els.status.textContent = '이 브라우저는 위치 기능을 지원하지 않아요.'; return; }
+        els.status.innerHTML = '<span class="spinner-border spinner-border-sm text-danger me-2"></span>현재 위치를 찾는 중…';
+        navigator.geolocation.getCurrentPosition(pos => {
+            const params = { mapX: pos.coords.longitude, mapY: pos.coords.latitude, radius: 5000, arrange: 'S' };   // S: 가까운 순(이미지 있는 것)
+            if (filter.type) params.contentTypeId = filter.type;
+            query = { operation: 'locationBasedList2', params, label: `내 주변 5km ${TYPES[filter.type] || '전체'}` };
+            load(true);
+        }, err => {
+            els.status.textContent = err.code === 1 ? '위치 권한이 꺼져 있어요. 주소창에서 위치 권한을 허용해 주세요.' : '현재 위치를 알 수 없어요.';
+        }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+    }
+
+    // ---------- 상세 보기 ----------
+    // 홈페이지 값은 <a href="..."> HTML로 오기 때문에 주소만 꺼내 씀 (그대로 넣으면 스크립트가 섞일 수 있음)
+    const homepageUrl = (html) => (String(html || '').match(/https?:\/\/[^"'\s<>]+/) || [])[0];
+
+    async function openDetail(item) {
+        els.modalTitle.textContent = item.title;
+        els.modalType.innerHTML = `<i class="fa-solid ${TYPE_ICONS[item.contenttypeid] || 'fa-location-dot'}"></i>${TYPES[item.contenttypeid] || '관광'}`;
+        els.cover.style.backgroundImage = `url("${encodeURI(item.firstimage || NO_IMAGE)}")`;
+        els.modalBody.innerHTML = '<div class="text-center py-5"><span class="spinner-border text-danger"></span></div>';
+        bootstrap.Modal.getOrCreateInstance(els.modal).show();
+        let detail = item;
+        try {
+            const { list } = await fetchTour('detailCommon2', { contentId: item.contentid });
+            detail = { ...item, ...(list[0] || {}) };
+        } catch (error) {
+            console.warn('상세정보 실패:', error);
+        }
+        const url = homepageUrl(detail.homepage);
+        // 설명은 <br> 이 섞여 오므로 줄바꿈으로 바꾼 뒤 태그를 모두 지우고 글자만 넣음
+        const overview = String(detail.overview || '소개 글이 없어요.').replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]*>/g, '');
+        els.modalBody.innerHTML = `
+            <div class="tour-body">
+                <p class="tour-overview">${escapeHtml(overview)}</p>
+                <aside>
+                    <ul class="tour-facts">
+                        <li><i class="fa-solid fa-location-dot"></i><span>${escapeHtml([detail.addr1, detail.addr2].filter(Boolean).join(' ') || '주소 정보 없음')}</span></li>
+                        ${detail.tel ? `<li><i class="fa-solid fa-phone"></i><span>${escapeHtml(detail.tel.replace(/<[^>]*>/g, ''))}</span></li>` : ''}
+                        ${url ? `<li><i class="fa-solid fa-globe"></i><a href="${escapeHtml(url)}" target="_blank" rel="noopener" class="link-light">${escapeHtml(url)}</a></li>` : ''}
+                    </ul>
+                    <div class="tour-map" id="tourMap"></div>
+                </aside>
+            </div>`;
+        const x = Number(detail.mapx), y = Number(detail.mapy);
+        if (!x || !y || typeof L === 'undefined') { $('tourMap').hidden = true; return; }
+        modalMap?.remove();
+        modalMap = L.map('tourMap', { scrollWheelZoom: false }).setView([y, x], 15);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(modalMap);
+        L.marker([y, x]).addTo(modalMap).bindPopup(escapeHtml(item.title)).openPopup();
+        // 모달이 다 열린 뒤 크기를 다시 계산해야 지도가 꽉 참
+        setTimeout(() => modalMap.invalidateSize(), 300);
+    }
+
+    // ---------- 시작 ----------
+    // 지역 탭 · 종류 칩: 누르면 바로 다시 찾음
+    els.areas.innerHTML = [['', '전국'], ...Object.entries(AREAS)].map(([code, name]) =>
+        `<button type="button" class="tour-area${code === filter.area ? ' active' : ''}" data-area="${code}" role="tab" aria-selected="${code === filter.area}">${name}</button>`).join('');
+    els.types.innerHTML = [['', '전체'], ...Object.entries(TYPES)].map(([code, name]) =>
+        `<button type="button" class="tour-type${code === filter.type ? ' active' : ''}" data-type="${code}" aria-pressed="${code === filter.type}"><i class="fa-solid ${TYPE_ICONS[code]}"></i>${name}</button>`).join('');
+    const choose = (box, attr, value) => box.querySelectorAll(`[data-${attr}]`).forEach(b => {
+        const on = b.dataset[attr] === value;
+        b.classList.toggle('active', on);
+        b.setAttribute(attr === 'area' ? 'aria-selected' : 'aria-pressed', String(on));
+    });
+    els.areas.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-area]');
+        if (!b) return;
+        filter.area = b.dataset.area;
+        choose(els.areas, 'area', filter.area);
+        search();
+    });
+    els.types.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-type]');
+        if (!b) return;
+        filter.type = b.dataset.type;
+        choose(els.types, 'type', filter.type);
+        query?.operation === 'locationBasedList2' ? searchNearby() : search();
+    });
+    els.form.addEventListener('submit', search);
+    els.nearby.addEventListener('click', searchNearby);
+    els.more.addEventListener('click', () => { page += 1; load(false); });
+    els.grid.addEventListener('click', (e) => {
+        const card = e.target.closest('.tour-card');
+        if (card) openDetail(items[Number(card.dataset.index)]);
+    });
+    els.grid.addEventListener('mouseover', (e) => {
+        const card = e.target.closest('.tour-card');
+        if (card && !card.contains(e.relatedTarget)) highlight(Number(card.dataset.index), true);
+    });
+    els.grid.addEventListener('mouseout', (e) => {
+        const card = e.target.closest('.tour-card');
+        if (card && !card.contains(e.relatedTarget)) highlight(Number(card.dataset.index), false);
+    });
+    initResultMap();
+    search();
+})();

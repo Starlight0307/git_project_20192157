@@ -597,3 +597,45 @@ button, input { font: inherit; color: inherit; }
   /* 새로고침 남은 시간 원은 정보이므로 유지 */
   .refresh-button.is-counting .refresh-ring circle { animation-duration: var(--refresh-seconds, 30s) !important; }
 }
+
+/* ===== 노선도 ===== */
+.route-map-button { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; padding: 3px 10px; border: 1px solid var(--route-color, var(--color-accent)); border-radius: 999px; background: transparent; color: var(--route-color, var(--color-accent)); font: inherit; font-size: 0.75rem; font-weight: 700; cursor: pointer; }
+.route-map-button .icon { width: 14px; height: 14px; }
+.route-map-button:hover { background: var(--route-color, var(--color-accent)); color: #fff; }
+.route-panel-head { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; position: sticky; top: 0; z-index: 1; padding: 6px 0; background: inherit; }
+.route-back { padding: 6px 12px; border: 0; border-radius: 999px; background: rgba(127, 127, 127, 0.15); color: inherit; font: inherit; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+.route-stop { grid-column: 1 / -1; position: relative; }
+.route-stop::before { content: ''; position: absolute; left: 17px; top: 0; bottom: 0; width: 4px; background: var(--route-color); opacity: 0.5; }
+.route-stop-button { position: relative; display: flex; align-items: center; gap: 12px; width: 100%; padding: 6px 4px; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.route-stop-seq { display: grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%; border: 3px solid var(--route-color); background: #fff; color: #13203b; font-size: 0.72rem; font-weight: 800; }
+.route-stop-name small { margin-left: 4px; padding: 1px 6px; border-radius: 6px; background: rgba(127, 127, 127, 0.18); font-size: 0.7rem; }
+.route-stop.is-here .route-stop-seq { background: var(--route-color); color: #fff; transform: scale(1.15); }
+.route-stop.is-here .route-stop-name { font-weight: 800; }
+.route-stop-button:hover .route-stop-name { text-decoration: underline; }
+
+/* ===== 실시간 버스 위치 ===== */
+/* 노선도 머리의 "운행 중 n대" 표시 */
+.route-live { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: rgba(127, 127, 127, 0.15); color: var(--color-muted); }
+.route-live.is-live { background: rgba(15, 157, 107, 0.15); color: var(--color-ok); }
+.route-live.is-error { background: rgba(229, 72, 77, 0.12); color: var(--color-error); white-space: normal; }
+
+/* 지도 위 버스: 노선 색 동그라미 + 퍼지는 고리 + 번호판 끝 4자리 */
+.live-bus-marker { position: relative; }
+.live-bus-marker span { position: relative; z-index: 1; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 3px solid #fff; background: var(--route-color, var(--color-accent)); box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45); }
+.live-bus-marker span .icon { width: 18px; height: 18px; color: #fff; }
+.live-bus-marker::before { content: ''; position: absolute; inset: 0; border-radius: 50%; background: var(--route-color, var(--color-accent)); animation: live-ring 1.8s ease-out infinite; }
+.live-bus-marker b { position: absolute; left: 50%; top: 38px; transform: translateX(-50%); padding: 1px 6px; border-radius: 6px; background: #111; color: #fff; font-size: 0.68rem; font-weight: 800; white-space: nowrap; }
+@keyframes live-ring { from { transform: scale(1); opacity: 0.6; } to { transform: scale(2.2); opacity: 0; } }
+
+/* 정류소 목록: 버스가 있는 정류소는 노선 색으로 강조 + 버스 표시 */
+.route-stop.has-bus .route-stop-seq { background: var(--route-color); color: #fff; box-shadow: 0 0 0 4px color-mix(in srgb, var(--route-color) 30%, transparent); }
+.route-stop.has-bus::before { opacity: 1; }
+.live-bus-chip { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 6px 46px; padding: 4px 10px 4px 6px; border: 0; border-radius: 999px; background: var(--route-color); color: #fff; font: inherit; font-size: 0.78rem; cursor: pointer; animation: pop 0.35s var(--ease-spring) both; }
+.live-bus-chip .icon { width: 16px; height: 16px; padding: 2px; border-radius: 50%; background: rgba(255, 255, 255, 0.25); }
+.live-bus-chip small { opacity: 0.9; font-size: 0.72rem; }
+.live-bus-chip:hover { filter: brightness(1.1); }
+@media (prefers-reduced-motion: reduce) { .live-bus-marker::before { animation: none; } }
+/* 노선도 머리: 좁을 때 줄바꿈, 버튼·번호는 한 줄 유지, 오류 안내는 아랫줄 전체 */
+.route-panel-head { flex-wrap: wrap; row-gap: 6px; }
+.route-panel-head .route-badge, .route-back { white-space: nowrap; }
+.route-live.is-error { flex-basis: 100%; margin-left: 0; border-radius: 10px; }

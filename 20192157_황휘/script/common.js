@@ -315,6 +315,10 @@ function highlightCurrentMenu() {
                     isMatch = true;
                 }
             }
+            // info.html?app=bus · board.html?cat=notice 처럼 ?뒤 값으로 나뉘는 메뉴는 그 값까지 같아야 함
+            else if (linkSearch !== '' && linkSearch !== currentSearch) {
+                isMatch = false;
+            }
             else {
                 if (linkHash === '') isMatch = true;
                 else if (linkHash === currentHash) isMatch = true;

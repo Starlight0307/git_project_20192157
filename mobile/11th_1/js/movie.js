@@ -168,13 +168,22 @@ function convertTmdbMovie(tmdbMovie) {
 function findTmdbMatch(title, openDate) {
   // 같은 제목은 한 번만 검색
   return fetchOnce(`match:${title}:${openDate}`, async () => {
-    // 개봉 연도가 있으면 같이 넘겨서 동명 영화를 걸러냄
-    const params = openDate ? { query: title, year: openDate.slice(0, 4) } : { query: title };
-    // 제목으로 검색
-    const data = await fetchTmdb('/search/movie', params);
-    // 첫 번째 결과를 사용 (없으면 null)
-    // shortcut: 검색 1순위를 같은 영화로 간주, 틀린 포스터가 자주 보이면 원제·감독까지 비교할 것
-    return data.results[0] ? convertTmdbMovie(data.results[0]) : null;
+    const year = openDate?.slice(0, 4);
+    // KOFIC 제목은 TMDB와 조금 달라서(구분 기호 'ㅣ', '특별판'·'재개봉' 같은 꼬리표) 정리한 제목으로도 찾아 봄
+    // 재개봉작은 KOFIC 개봉 연도가 원래 연도와 달라서 마지막엔 연도 없이 찾음
+    const cleanTitle = title.replace(/[ㅣ|]/g, ' ')
+      .replace(/\s*[\[(].*?[\])]\s*/g, ' ')
+      .replace(/\s*(특별판|재개봉|리마스터(링)?|확장판|감독판|디렉터스\s*컷|무삭제판)\s*/gi, ' ')
+      .replace(/\s+/g, ' ').trim();
+    // 같은 조건(제목·연도)은 한 번만 검색
+    const attempts = [...new Map([[title, year], [cleanTitle, year], [cleanTitle, undefined]]
+      .map(([query, y]) => [`${query}|${y ?? ''}`, y ? { query, year: y } : { query }])).values()];
+    for (const params of attempts) {
+      const data = await fetchTmdb('/search/movie', params);
+      // shortcut: 검색 1순위를 같은 영화로 간주, 틀린 포스터가 자주 보이면 원제·감독까지 비교할 것
+      if (data.results[0]) return convertTmdbMovie(data.results[0]);
+    }
+    return null;
   });
 }
 

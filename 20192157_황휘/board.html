@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TELEMETRY | 게시판</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;700;900&family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/motion.css">
+    <link rel="stylesheet" href="css/bgm.css">
+    <link rel="stylesheet" href="css/polish.css">
+    <style>
+        body { background: #111115 url('https://www.transparenttextures.com/patterns/carbon-fibre-v2.png') fixed; }
+        .board-hero { padding: 130px 0 40px; background: linear-gradient(to bottom, rgba(225, 6, 0, 0.18), transparent); border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+        .cm-board { background: rgba(20, 20, 25, 0.85); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.08); border-top: 3px solid #e10600; border-radius: 12px; padding: 24px; }
+
+        /* 도구줄: 탭 · 검색 · 정렬 · 글쓰기 */
+        .cm-toolbar { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+        .cm-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+        .cm-tab { padding: 7px 16px; border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 999px; background: transparent; color: rgba(255, 255, 255, 0.7); font-weight: 700; transition: all 0.2s; }
+        .cm-tab:hover { color: #fff; border-color: #e10600; }
+        .cm-tab.active { background: #e10600; border-color: #e10600; color: #fff; box-shadow: 0 0 12px rgba(225, 6, 0, 0.45); }
+        .cm-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+        .cm-search { width: 220px; }
+        .cm-status { margin: 14px 0 6px; font-size: 0.82rem; color: rgba(255, 255, 255, 0.5); }
+
+        /* 목록 */
+        .cm-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+        .cm-item { border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+        .cm-item.cm-pinned { background: rgba(225, 6, 0, 0.07); }
+        .cm-item-btn { display: flex; align-items: center; gap: 16px; width: 100%; padding: 14px 10px; border: 0; background: transparent; color: #fff; text-align: left; transition: background 0.2s, padding 0.2s; }
+        .cm-item-btn:hover { background: rgba(255, 255, 255, 0.04); padding-left: 16px; }
+        .cm-num { flex: none; width: 34px; text-align: center; color: rgba(255, 255, 255, 0.4); font-family: 'Urbanist', sans-serif; font-weight: 700; }
+        .cm-item-main { display: grid; gap: 4px; min-width: 0; }
+        .cm-item-title { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-weight: 700; }
+        .cm-title-text { overflow: hidden; text-overflow: ellipsis; }
+        .cm-item-meta { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.8rem; color: rgba(255, 255, 255, 0.45); }
+        .cm-comment-n { color: #ff4d4d; font-size: 0.85rem; }
+        .cm-new { padding: 0 6px; border-radius: 4px; background: #e10600; font-size: 0.7rem; }
+        .cm-price { color: #ffc107; font-size: 0.9rem; }
+        .cm-badge { padding: 2px 9px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; background: rgba(255, 255, 255, 0.12); }
+        .cm-cat-공지사항 { background: #e10600; }
+        .cm-cat-커뮤니티 { background: #0d6efd; }
+        .cm-cat-중고장터 { background: #198754; }
+        .cm-empty { padding: 40px 0; text-align: center; color: rgba(255, 255, 255, 0.5); }
+        .cm-pagination { display: flex; justify-content: center; gap: 6px; margin-top: 18px; }
+        .cm-page { width: 36px; height: 36px; border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 8px; background: transparent; color: #fff; }
+        .cm-page.active { background: #e10600; border-color: #e10600; }
+
+        /* 창 (글쓰기 · 글 보기) */
+        .cm-dialog { width: min(680px, calc(100% - 24px)); max-height: calc(100dvh - 40px); padding: 24px; border: 1px solid rgba(255, 255, 255, 0.1); border-top: 3px solid #e10600; border-radius: 12px; background: #17171c; color: #fff; }
+        .cm-dialog::backdrop { background: rgba(0, 0, 0, 0.7); backdrop-filter: blur(4px); }
+        .cm-dialog[open] { animation: cmPop 0.25s ease-out; }
+        @keyframes cmPop { from { opacity: 0; transform: translateY(12px) scale(0.98); } }
+        .cm-dialog-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+        .cm-close { border: 0; background: transparent; color: rgba(255, 255, 255, 0.6); font-size: 1.2rem; }
+        .cm-close:hover { color: #e10600; }
+        .cm-dialog label { font-size: 0.85rem; font-weight: 700; margin-bottom: 4px; }
+        .cm-dialog label small { font-weight: 400; color: rgba(255, 255, 255, 0.5); }
+        .cm-error { min-height: 1.2em; margin: 6px 0 0; color: #ff6b6b; font-size: 0.85rem; }
+        .cm-detail[hidden], .cm-list-view[hidden] { display: none; }
+        .cm-detail { animation: cmPop 0.25s ease-out; }
+        .cm-detail-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .cm-detail-title { font-weight: 900; margin: 4px 0; }
+        .cm-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 16px; }
+        .cm-gallery img { width: 100%; max-height: 420px; object-fit: contain; border-radius: 8px; background: #0f0f13; border: 1px solid rgba(255, 255, 255, 0.08); }
+        .cm-thumb { flex: none; width: 64px; height: 64px; margin-left: auto; object-fit: cover; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.1); }
+        .cm-photo-preview { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+        .cm-photo-preview img { width: 72px; height: 72px; object-fit: cover; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.15); }
+        .cm-detail-meta { font-size: 0.82rem; color: rgba(255, 255, 255, 0.5); }
+        .cm-detail-price { margin: 10px 0 0; color: #ffc107; font-weight: 700; font-size: 1.1rem; }
+        .cm-detail-content { margin: 16px 0; padding: 16px 0; border-block: 1px solid rgba(255, 255, 255, 0.08); white-space: pre-wrap; line-height: 1.8; }
+        .cm-detail-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+        .cm-reactions { display: flex; flex-wrap: wrap; gap: 6px; }
+        .cm-reaction { padding: 4px 11px; border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 999px; background: rgba(255, 255, 255, 0.04); color: #fff; font-size: 0.9rem; transition: transform 0.15s, background 0.2s; }
+        .cm-reaction:hover { transform: translateY(-2px); border-color: #e10600; }
+        .cm-reaction.active { background: rgba(225, 6, 0, 0.25); border-color: #e10600; }
+        .cm-delete-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+        .cm-delete-form input { max-width: 200px; }
+        .cm-comments { margin-top: 20px; }
+        .cm-comments h4 { font-size: 1rem; font-weight: 800; }
+        .cm-comment-list { list-style: none; margin: 0 0 12px; padding: 0; }
+        .cm-comment { padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+        .cm-comment p { margin: 4px 0 0; white-space: pre-wrap; }
+        .cm-comment-head { display: flex; gap: 10px; align-items: baseline; font-size: 0.85rem; }
+        .cm-comment-head span { color: rgba(255, 255, 255, 0.4); font-size: 0.75rem; }
+        .cm-comment-empty { padding: 10px 0; color: rgba(255, 255, 255, 0.4); font-size: 0.9rem; }
+        .cm-comment-form { display: flex; gap: 6px; }
+        .cm-comment-form input:first-child { max-width: 130px; }
+        .cm-dialog .form-control, .cm-dialog .form-select, .cm-detail .form-control, .cm-tools .form-control, .cm-tools .form-select { background-color: #0f0f13; color: #fff; border-color: rgba(255, 255, 255, 0.15); }
+        .cm-dialog .form-control:focus, .cm-detail .form-control:focus, .cm-tools .form-control:focus { border-color: #e10600; box-shadow: 0 0 0 3px rgba(225, 6, 0, 0.25); }
+        .form-control::placeholder { color: rgba(255, 255, 255, 0.35); }
+        @media (max-width: 576px) { .cm-search { min-width: 0; flex: 1; } .cm-board { padding: 16px; } }
+    </style>
+</head>
+<body class="font-noto text-white">
+
+    <div id="navbar-placeholder"></div>
+
+    <header class="board-hero">
+        <div class="container">
+            <span class="badge bg-danger px-2 py-1 mb-2 font-urbanist fw-bold text-uppercase"><i class="fa-solid fa-comments me-1"></i>Paddock Talk</span>
+            <h1 class="display-5 fw-black text-uppercase m-0">F1 <span class="text-danger">게시판</span></h1>
+            <p class="text-white-50 mt-2 mb-0">공지 확인부터 레이스 수다, 굿즈 중고거래까지. 글을 쓰고 댓글과 반응을 남겨 보세요.</p>
+        </div>
+    </header>
+
+    <main class="container my-4 mb-5">
+        <div class="cm-board" id="cmBoard">
+          <div class="cm-list-view" id="cmListView">
+            <div class="cm-toolbar">
+                <div class="cm-tabs" id="cmTabs" role="tablist">
+                    <button type="button" class="cm-tab active" data-category="전체" role="tab">전체</button>
+                    <button type="button" class="cm-tab" data-category="공지사항" role="tab"><i class="fa-solid fa-bullhorn me-1"></i>공지사항</button>
+                    <button type="button" class="cm-tab" data-category="커뮤니티" role="tab"><i class="fa-solid fa-comments me-1"></i>커뮤니티</button>
+                    <button type="button" class="cm-tab" data-category="중고장터" role="tab"><i class="fa-solid fa-tags me-1"></i>중고장터</button>
+                </div>
+                <div class="cm-tools">
+                    <input type="search" id="cmSearch" class="form-control form-control-sm cm-search" placeholder="제목·내용·작성자 검색" aria-label="게시글 검색">
+                    <select id="cmSort" class="form-select form-select-sm w-auto" aria-label="정렬">
+                        <option value="new">최신순</option>
+                        <option value="views">조회순</option>
+                        <option value="likes">반응순</option>
+                        <option value="comments">댓글순</option>
+                    </select>
+                    <button type="button" class="btn btn-danger btn-sm fw-bold px-3" id="cmWriteBtn"><i class="fa-solid fa-pen me-1"></i>글쓰기</button>
+                </div>
+            </div>
+
+            <p class="cm-status" id="cmStatus"></p>
+            <ul class="cm-list" id="cmList"></ul>
+            <p class="cm-empty" id="cmEmpty" hidden>조건에 맞는 글이 없어요. 첫 글을 남겨 보세요!</p>
+            <nav class="cm-pagination" id="cmPagination" aria-label="페이지"></nav>
+          </div>
+
+          <!-- 글 보기 (목록 자리에 바뀌어 보임) -->
+          <section class="cm-detail" id="cmDetail" hidden aria-live="polite">
+              <div class="cm-detail-head">
+                  <button type="button" class="btn btn-outline-light btn-sm" id="cmBackBtn"><i class="fa-solid fa-arrow-left me-1"></i>목록으로</button>
+                  <span class="cm-badge" id="cmDetailCategory"></span>
+              </div>
+              <h3 class="cm-detail-title h4" id="cmDetailTitle"></h3>
+              <div class="cm-detail-meta" id="cmDetailMeta"></div>
+              <p class="cm-detail-price" id="cmDetailPrice" hidden></p>
+              <div class="cm-gallery" id="cmDetailImages" hidden></div>
+              <div class="cm-detail-content" id="cmDetailContent"></div>
+              <div class="cm-detail-actions">
+                  <div class="cm-reactions" id="cmReactions" aria-label="반응 남기기"></div>
+                  <button type="button" class="btn btn-outline-secondary btn-sm" id="cmDeleteToggle"><i class="fa-solid fa-trash me-1"></i>삭제</button>
+              </div>
+              <form class="cm-delete-form" id="cmDeleteForm" hidden>
+                  <input type="password" id="cmDeletePassword" class="form-control form-control-sm" placeholder="글 비밀번호" aria-label="글 비밀번호" autocomplete="current-password">
+                  <button type="submit" class="btn btn-danger btn-sm">삭제 확인</button>
+                  <span class="cm-error" id="cmDeleteError" role="alert"></span>
+              </form>
+              <div class="cm-comments">
+                  <h4>댓글 <span id="cmCommentCount" class="text-danger">0</span></h4>
+                  <ul class="cm-comment-list" id="cmCommentList"></ul>
+                  <form class="cm-comment-form" id="cmCommentForm" novalidate>
+                      <input type="text" id="cmCommentAuthor" class="form-control form-control-sm" maxlength="12" placeholder="닉네임" aria-label="댓글 닉네임">
+                      <input type="text" id="cmCommentContent" class="form-control form-control-sm" maxlength="300" placeholder="댓글을 남겨 주세요" aria-label="댓글 내용">
+                      <button type="submit" class="btn btn-danger btn-sm text-nowrap">등록</button>
+                  </form>
+                  <p class="cm-error" id="cmCommentError" role="alert"></p>
+              </div>
+          </section>
+        </div>
+    </main>
+
+    <!-- 글쓰기 창 -->
+    <dialog class="cm-dialog" id="cmWriteDialog">
+        <form id="cmWriteForm" novalidate>
+            <div class="cm-dialog-head">
+                <h3 class="h5 fw-black m-0"><i class="fa-solid fa-pen text-danger me-2"></i>새 글 쓰기</h3>
+                <button type="button" class="cm-close" data-close aria-label="닫기">✕</button>
+            </div>
+            <div class="row g-2 mb-2">
+                <div class="col-sm-6">
+                    <label for="cmAuthor">닉네임 *</label>
+                    <input type="text" id="cmAuthor" class="form-control" maxlength="12" placeholder="최대 12자" autocomplete="nickname">
+                </div>
+                <div class="col-sm-6">
+                    <label for="cmPassword">비밀번호 * <small>(글 삭제할 때 필요)</small></label>
+                    <input type="password" id="cmPassword" class="form-control" maxlength="20" placeholder="4자 이상" autocomplete="new-password">
+                </div>
+            </div>
+            <div class="row g-2 mb-2">
+                <div class="col-sm-6">
+                    <label for="cmCategory">게시판</label>
+                    <select id="cmCategory" class="form-select">
+                        <option value="공지사항">공지사항 (로그인 필요)</option>
+                        <option value="커뮤니티">커뮤니티</option>
+                        <option value="중고장터">중고장터</option>
+                    </select>
+                </div>
+                <div class="col-sm-6" id="cmPriceRow" hidden>
+                    <label for="cmPrice">가격 *</label>
+                    <input type="text" id="cmPrice" class="form-control" maxlength="20" placeholder="예: 30,000원 / 나눔">
+                </div>
+            </div>
+            <div class="mb-2" id="cmPhotoRow" hidden>
+                <label for="cmPhotos">사진 <small>(최대 3장)</small></label>
+                <input type="file" id="cmPhotos" class="form-control" accept="image/*" multiple>
+                <div class="cm-photo-preview" id="cmPhotoPreview"></div>
+            </div>
+            <div class="mb-2">
+                <label for="cmTitle">제목 *</label>
+                <input type="text" id="cmTitle" class="form-control" maxlength="60" placeholder="제목을 입력하세요 (최대 60자)">
+            </div>
+            <div class="mb-2">
+                <label for="cmContent">내용 * <small id="cmContentCount">0 / 2000</small></label>
+                <textarea id="cmContent" class="form-control" rows="7" maxlength="2000" placeholder="내용을 입력하세요"></textarea>
+            </div>
+            <p class="cm-error" id="cmWriteError" role="alert"></p>
+            <div class="d-flex justify-content-end gap-2">
+                <button type="button" class="btn btn-outline-secondary" data-close>취소</button>
+                <button type="submit" class="btn btn-danger fw-bold">등록하기</button>
+            </div>
+        </form>
+    </dialog>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script/common.js"></script>
+    <script src="script/hover-en.js"></script>
+    <script src="script/motion.js"></script>
+    <script src="script/bgm.js"></script>
+    <script src="script/board.js"></script>
+</body>
+</html>

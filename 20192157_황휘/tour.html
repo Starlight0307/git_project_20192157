@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TELEMETRY | 관광정보</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;700;900&family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/motion.css">
+    <link rel="stylesheet" href="css/bgm.css">
+    <link rel="stylesheet" href="css/polish.css">
+    <style>
+        body { background: #111115 url('https://www.transparenttextures.com/patterns/carbon-fibre-v2.png') fixed; }
+        .info-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+        .info-tabs a { padding: 6px 14px; border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 999px; color: rgba(255, 255, 255, 0.7); text-decoration: none; font-weight: 700; font-size: 0.9rem; transition: all 0.2s; }
+        .info-tabs a:hover { color: #fff; border-color: #e10600; }
+        .info-tabs a.active { background: #e10600; border-color: #e10600; color: #fff; }
+
+        /* 머리: 제목 + 지역 고르기 */
+        .tour-hero { padding: 92px 0 0; background: radial-gradient(ellipse 70% 120% at 0% 0%, rgba(225, 6, 0, 0.28), transparent 60%); border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+        .tour-title, .tour-lead { display: block; }
+        .tour-title { font-size: clamp(2rem, 4.5vw, 3.4rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1.05; margin: 18px 0 6px; }
+        .tour-lead { color: rgba(255, 255, 255, 0.6); margin: 0 0 18px; max-width: 46ch; }
+        .tour-areas { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin: 0 -4px; padding: 0 4px; }
+        .tour-areas::-webkit-scrollbar { display: none; }
+        .tour-area { flex: none; padding: 10px 14px 12px; border: 0; border-bottom: 3px solid transparent; background: none; color: rgba(255, 255, 255, 0.55); font-weight: 700; font-size: 1.02rem; transition: color 0.2s, border-color 0.2s; }
+        .tour-area:hover { color: #fff; }
+        .tour-area.active { color: #fff; border-bottom-color: #e10600; }
+
+        /* 도구줄: 종류 · 검색 · 내 주변 */
+        .tour-tools { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+        .tour-types { display: flex; flex-wrap: wrap; gap: 6px; }
+        .tour-type { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 8px; background: rgba(255, 255, 255, 0.03); color: rgba(255, 255, 255, 0.75); font-size: 0.88rem; font-weight: 700; transition: all 0.2s; }
+        .tour-type i { color: #ff5a4f; font-size: 0.85em; }
+        .tour-type:hover { border-color: rgba(225, 6, 0, 0.7); color: #fff; }
+        .tour-type.active { background: #fff; border-color: #fff; color: #111; }
+        .tour-type.active i { color: #e10600; }
+        .tour-search { display: flex; gap: 6px; flex: 1 1 320px; max-width: 460px; }
+        .tour-search .form-control { background-color: #0f0f13; color: #fff; border-color: rgba(255, 255, 255, 0.15); }
+        .tour-search .form-control::placeholder { color: rgba(255, 255, 255, 0.35); }
+        .tour-search .form-control:focus { border-color: #e10600; box-shadow: 0 0 0 3px rgba(225, 6, 0, 0.25); }
+        .tour-status { color: rgba(255, 255, 255, 0.6); font-size: 0.9rem; min-height: 1.4em; margin-bottom: 12px; }
+        .tour-status strong { color: #fff; font-size: 1.05rem; }
+
+        /* 본문: 카드 목록 | 결과 지도 */
+        .tour-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(340px, 38%); gap: 20px; align-items: start; }
+        .tour-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); grid-auto-rows: 200px; gap: 12px; }
+        .tour-card { position: relative; display: block; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: #0c0c0f; color: #fff; text-align: left; outline: 2px solid transparent; outline-offset: 2px; transition: outline-color 0.2s; animation: tourIn 0.45s ease-out both; }
+        .tour-card:first-child { grid-column: span 2; grid-row: span 2; }
+        .tour-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+        .tour-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.35) 45%, transparent 70%); }
+        .tour-card:hover img, .tour-card.is-hot img { transform: scale(1.06); }
+        .tour-card:hover, .tour-card.is-hot, .tour-card:focus-visible { outline-color: #e10600; }
+        .tour-tag { position: absolute; z-index: 1; top: 10px; left: 10px; padding: 3px 8px; border-radius: 5px; background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(6px); font-size: 0.74rem; font-weight: 700; }
+        .tour-tag i { color: #ff5a4f; margin-right: 4px; }
+        .tour-dist { position: absolute; z-index: 1; top: 10px; right: 10px; padding: 3px 8px; border-radius: 5px; background: #e10600; font-size: 0.74rem; font-weight: 800; }
+        .tour-text { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; padding: 12px 14px; }
+        .tour-text strong { display: block; font-size: 1.02rem; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .tour-text small { display: block; margin-top: 2px; color: rgba(255, 255, 255, 0.65); font-size: 0.78rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .tour-card:first-child .tour-text { padding: 20px 22px; }
+        .tour-card:first-child .tour-text strong { font-size: 1.6rem; font-weight: 900; white-space: normal; }
+        .tour-card:first-child .tour-text small { font-size: 0.9rem; }
+        @keyframes tourIn { from { opacity: 0; } }
+
+        .tour-map-wrap { position: sticky; top: 84px; height: calc(100vh - 104px); min-height: 360px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); }
+        .tour-result-map { height: 100%; background: #0c0c0f; }
+        .tour-map-wrap .leaflet-tile-pane, .tour-map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) grayscale(0.7) brightness(0.8) contrast(0.95); }
+        .tour-pin { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #e10600; border: 2px solid #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6); transition: transform 0.2s; }
+        .tour-pin span { transform: rotate(45deg); font-size: 0.7rem; font-weight: 800; color: #fff; }
+        .tour-pin.is-hot { transform: rotate(-45deg) scale(1.35); background: #fff; }
+        .tour-pin.is-hot span { color: #e10600; }
+        .tour-map-wrap .leaflet-container a { color: #ccc; }
+
+        /* 상세 */
+        .tour-modal .modal-content { background: #17171c; color: #fff; border: 0; border-radius: 14px; overflow: hidden; }
+        .tour-cover { position: relative; height: 300px; background: #0c0c0f center / cover no-repeat; }
+        .tour-cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, #17171c 0%, rgba(23, 23, 28, 0.2) 55%, rgba(0, 0, 0, 0.3) 100%); }
+        .tour-cover .btn-close { position: absolute; z-index: 2; top: 14px; right: 14px; padding: 10px; border-radius: 50%; background-color: rgba(0, 0, 0, 0.5); }
+        .tour-cover-text { position: absolute; z-index: 1; left: 24px; right: 24px; bottom: 14px; }
+        .tour-cover-text h2 { font-size: clamp(1.5rem, 3.5vw, 2.2rem); font-weight: 900; letter-spacing: -0.02em; margin: 6px 0 0; }
+        .tour-body { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; padding: 8px 24px 24px; }
+        .tour-overview { white-space: pre-wrap; line-height: 1.85; color: rgba(255, 255, 255, 0.85); max-width: 70ch; margin: 0; }
+        .tour-facts { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 10px; font-size: 0.88rem; }
+        .tour-facts li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; color: rgba(255, 255, 255, 0.8); word-break: break-all; }
+        .tour-facts i { color: #e10600; margin-top: 3px; }
+        .tour-map { height: 220px; border-radius: 10px; }
+
+        @media (max-width: 991px) {
+            .tour-layout { grid-template-columns: 1fr; }
+            .tour-map-wrap { position: relative; top: 0; height: 280px; min-height: 0; order: -1; }
+            .tour-body { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 480px) { .tour-card:first-child { grid-column: auto; grid-row: span 1; } .tour-grid { grid-auto-rows: 180px; } }
+        @media (prefers-reduced-motion: reduce) { .tour-card, .tour-card img, .tour-pin { animation: none; transition: none; } }
+    </style>
+</head>
+<body class="font-noto text-white">
+
+    <div id="navbar-placeholder"></div>
+
+    <header class="tour-hero">
+        <div class="container-fluid px-3 px-md-4">
+            <nav class="info-tabs" aria-label="생활 정보 메뉴">
+                <a href="tour.html" class="active"><i class="fa-solid fa-map-location-dot me-1"></i>관광정보</a>
+                <a href="info.html?app=bus"><i class="fa-solid fa-bus me-1"></i>버스도착정보</a>
+                <a href="info.html?app=movie"><i class="fa-solid fa-film me-1"></i>영화정보</a>
+                <a href="info.html?app=weather"><i class="fa-solid fa-cloud-sun me-1"></i>날씨정보</a>
+            </nav>
+            <h1 class="tour-title">이번 주말, 어디로 달려볼까요?</h1>
+            <p class="tour-lead">지역을 고르면 한국관광공사에 등록된 관광지를 사진과 지도로 보여 드려요.</p>
+            <div class="tour-areas" id="tourAreas" role="tablist" aria-label="지역"></div>
+        </div>
+    </header>
+
+    <main class="container-fluid px-3 px-md-4 my-4">
+        <div class="tour-tools">
+            <div class="tour-types" id="tourTypes" role="group" aria-label="종류"></div>
+            <form class="tour-search" id="tourForm" role="search">
+                <input type="search" class="form-control" id="tourKeyword" placeholder="이름으로 찾기 (예: 경복궁, 해수욕장)" aria-label="검색어">
+                <button class="btn btn-danger px-3" type="submit" aria-label="검색"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="btn btn-outline-light text-nowrap" type="button" id="tourNearby"><i class="fa-solid fa-location-crosshairs me-1"></i>내 주변</button>
+            </form>
+        </div>
+
+        <p class="tour-status" id="tourStatus" role="status"></p>
+        <div class="tour-layout">
+            <div>
+                <div class="tour-grid" id="tourGrid"></div>
+                <div class="text-center my-4"><button class="btn btn-outline-danger px-4" id="tourMore" hidden>더 보기</button></div>
+            </div>
+            <div class="tour-map-wrap"><div class="tour-result-map" id="tourResultMap" aria-label="검색 결과 지도"></div></div>
+        </div>
+        <p class="text-white-50 small mt-3">자료 출처: 한국관광공사 국문 관광정보 서비스 (공공데이터포털), 지도 © OpenStreetMap</p>
+    </main>
+
+    <div class="modal fade tour-modal" id="tourModal" tabindex="-1" aria-labelledby="tourModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="tour-cover" id="tourCover">
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="닫기"></button>
+                    <div class="tour-cover-text">
+                        <span class="tour-tag position-static" id="tourModalType"></span>
+                        <h2 id="tourModalTitle"></h2>
+                    </div>
+                </div>
+                <div class="modal-body p-0" id="tourModalBody"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script/common.js"></script>
+    <script src="script/hover-en.js"></script>
+    <script src="script/motion.js"></script>
+    <script src="script/bgm.js"></script>
+    <!-- 공공데이터포털 키 (버스 앱과 같은 키, git에는 올라가지 않음) -->
+    <script src="../mobile/12th_1/js/config.js"></script>
+    <script src="script/tour.js"></script>
+</body>
+</html>

@@ -7,9 +7,9 @@
   <!-- 모바일에서 화면 너비에 맞게 보이도록 설정 (반응형의 기본) -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- 브라우저 탭에 보이는 제목 -->
-  <title>경기 버스 도착정보</title>
+  <title>서울·경기 버스 도착정보</title>
   <!-- 검색엔진·공유 미리보기에 쓰이는 사이트 설명 -->
-  <meta name="description" content="경기도 정류소를 검색하고 버스가 몇 분 후에 도착하는지 실시간으로 확인하세요.">
+  <meta name="description" content="서울·경기 정류소를 검색하고 버스가 몇 분 후에 도착하는지 실시간으로 확인하세요.">
   <!-- 휴대폰 주소창 색 -->
   <meta name="theme-color" content="#dbeafe">
   <!-- 한글 웹폰트(Pretendard) 불러오기 -->
@@ -64,7 +64,7 @@
     <!-- ===== 1. 왼쪽 사이드바: 로고 · 검색 · 즐겨찾기 · 결과 목록 ===== -->
     <aside class="sidebar" aria-label="정류소 찾기">
       <!-- 로고 -->
-      <p class="brand"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-bus"></use></svg></span><span>경기 버스 <b>도착정보</b></span></p>
+      <p class="brand"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-bus"></use></svg></span><span>서울·경기 버스 <b>도착정보</b></span></p>
 
       <!-- 검색 영역 -->
       <section class="side-section" aria-labelledby="searchTitle">
@@ -74,7 +74,7 @@
           <!-- 화면에는 숨기고 스크린리더에만 읽히는 라벨 -->
           <label for="stationSearchInput" class="visually-hidden">정류소 이름</label>
           <!-- 정류소 이름 입력칸 -->
-          <input type="search" id="stationSearchInput" placeholder="정류소 이름 (예: 수원역)" autocomplete="off" enterkeyhint="search">
+          <input type="search" id="stationSearchInput" placeholder="정류소 이름 (예: 수원역, 강남역)" autocomplete="off" enterkeyhint="search">
           <!-- 검색 버튼 -->
           <button type="submit" class="search-button" aria-label="검색"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></button>
         </form>
@@ -97,7 +97,7 @@
       </section>
 
       <!-- 자료 출처 (사이드바 맨 아래) -->
-      <p class="side-footer">자료 출처: 경기도 버스정보 (공공데이터포털)<br>도착 예정 시간은 교통 상황에 따라 달라질 수 있어요.</p>
+      <p class="side-footer">자료 출처: 경기도·서울시 버스정보 (공공데이터포털)<br>도착 예정 시간은 교통 상황에 따라 달라질 수 있어요.</p>
     </aside>
 
     <!-- ===== 2. 오른쪽 메인: 정류소 정보 · 요약 숫자 · 지도 · 도착 목록 ===== -->

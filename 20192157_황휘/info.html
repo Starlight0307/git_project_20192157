@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TELEMETRY | 생활 정보</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;700;900&family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bgm.css">
+    <link rel="stylesheet" href="css/polish.css">
+    <style>
+        body { background: #111115; }
+        .info-bar { padding: 92px 0 14px; background: linear-gradient(to bottom, rgba(225, 6, 0, 0.18), transparent); border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+        .info-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+        .info-tabs a { padding: 6px 14px; border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 999px; color: rgba(255, 255, 255, 0.7); text-decoration: none; font-weight: 700; font-size: 0.9rem; transition: all 0.2s; }
+        .info-tabs a:hover { color: #fff; border-color: #e10600; }
+        .info-tabs a.active { background: #e10600; border-color: #e10600; color: #fff; }
+        /* 앱은 화면 높이만큼: 앱 안에서 스크롤 */
+        .info-frame { display: block; width: 100%; height: calc(100vh - 150px); height: calc(100dvh - 150px); min-height: 560px; border: 0; background: #111115; }
+    </style>
+</head>
+<body class="font-noto text-white">
+
+    <div id="navbar-placeholder"></div>
+
+    <header class="info-bar">
+        <div class="container-fluid px-3 px-md-4 d-flex flex-wrap justify-content-between align-items-end gap-2">
+            <div>
+                <span class="badge bg-danger font-urbanist fw-bold text-uppercase mb-1"><i class="fa-solid fa-graduation-cap me-1"></i>Class Project</span>
+                <h1 class="h3 fw-black m-0" id="infoTitle">생활 정보</h1>
+            </div>
+            <nav class="info-tabs" aria-label="생활 정보 메뉴">
+                <a href="tour.html"><i class="fa-solid fa-map-location-dot me-1"></i>관광정보</a>
+                <a href="info.html?app=bus" data-app="bus"><i class="fa-solid fa-bus me-1"></i>버스도착정보</a>
+                <a href="info.html?app=movie" data-app="movie"><i class="fa-solid fa-film me-1"></i>영화정보</a>
+                <a href="info.html?app=weather" data-app="weather"><i class="fa-solid fa-cloud-sun me-1"></i>날씨정보</a>
+            </nav>
+        </div>
+    </header>
+
+    <iframe class="info-frame" id="infoFrame" title="생활 정보 앱" allow="geolocation"></iframe>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script/common.js"></script>
+    <script src="script/hover-en.js"></script>
+    <script src="script/bgm.js"></script>
+    <script>
+        // 수업 때 만든 앱(mobile 폴더)을 그대로 불러오고, 사이트 색(검정 + F1 레드) 테마만 덧씌움
+        // 같은 저장소의 같은 출처 페이지라 iframe 안에 CSS를 넣을 수 있음
+        (() => {
+            const APPS = {
+                bus: { title: '버스 도착정보', src: '../mobile/12th_1/index.html' },
+                movie: { title: '영화 정보', src: '../mobile/11th_1/index.html' },
+                weather: { title: '날씨 정보', src: '../mobile/11th/Index.html' }
+            };
+            const key = APPS[new URLSearchParams(location.search).get('app')] ? new URLSearchParams(location.search).get('app') : 'bus';
+            const app = APPS[key];
+            const frame = document.getElementById('infoFrame');
+            document.getElementById('infoTitle').textContent = app.title;
+            document.title = `TELEMETRY | ${app.title}`;
+            document.querySelector(`.info-tabs [data-app="${key}"]`).classList.add('active');
+            frame.style.opacity = 0;   // 테마가 입혀지기 전의 원래 색이 번쩍이지 않게
+            frame.addEventListener('load', () => {
+                frame.style.opacity = 1;
+                const doc = frame.contentDocument;
+                if (!doc) return;
+                doc.documentElement.classList.add('f1-embed', `f1-${key}`);
+                const link = doc.createElement('link');
+                link.rel = 'stylesheet';
+                link.href = new URL('css/embed-theme.css', location.href).href;
+                doc.head.append(link);
+            });
+            frame.src = app.src;
+        })();
+    </script>
+</body>
+</html>

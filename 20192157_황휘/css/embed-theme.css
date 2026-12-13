@@ -1,0 +1,82 @@
+/* =============================================================
+   embed-theme.css : info.html 이 iframe 안의 수업 앱(mobile 폴더)에 덧씌우는 사이트 테마
+   html.f1-embed (공통) + html.f1-bus / f1-movie / f1-weather (앱별)
+   색: 바탕 #111115 · 카드 #1a1a20 · 포인트 F1 레드 #e10600
+   ============================================================= */
+
+/* ===== 버스 (원래: 밝은 유리) ===== */
+html.f1-bus {
+  --color-text: #f1f1f4;
+  --color-muted: #9d9daa;
+  --color-accent: #e10600;
+  --color-accent-2: #ff6a3d;
+  --glass-bg: rgba(22, 22, 28, 0.82);
+  --glass-border: rgba(255, 255, 255, 0.08);
+}
+html.f1-bus body { background: #111115 url('https://www.transparenttextures.com/patterns/carbon-fibre-v2.png') fixed; }
+html.f1-bus .background-blobs i { opacity: 0.25; }
+html.f1-bus .background-blobs i:nth-child(1) { background: #e10600; }
+html.f1-bus .background-blobs i:nth-child(2) { background: #7a0300; }
+html.f1-bus .background-blobs i:nth-child(3) { background: #3a3a48; }
+html.f1-bus .background-blobs i:nth-child(4) { background: #ff6a3d; }
+html.f1-bus .glass { box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); }
+html.f1-bus .glass::before, html.f1-bus .glass::after { opacity: 0.08; }
+html.f1-bus .app-shell { border-top: 3px solid #e10600; }
+html.f1-bus .sidebar { background: rgba(255, 255, 255, 0.02); border-right-color: rgba(255, 255, 255, 0.06); }
+/* 밝은 반투명 흰 판 → 어두운 판 */
+html.f1-bus .clock, html.f1-bus .stat-card, html.f1-bus .panel, html.f1-bus .map-frame,
+html.f1-bus .search-form, html.f1-bus .favorite-chip, html.f1-bus .station-button,
+html.f1-bus .icon-button, html.f1-bus .bus-card, html.f1-bus .tag, html.f1-bus .chip,
+html.f1-bus .empty-illustration, html.f1-bus .nearby-button {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+  color: var(--color-text);
+}
+html.f1-bus .search-form:focus-within { background: rgba(255, 255, 255, 0.07); box-shadow: 0 0 0 3px rgba(225, 6, 0, 0.3); }
+html.f1-bus .search-form input { color: var(--color-text); }
+html.f1-bus .search-button { background: #e10600; box-shadow: 0 0 14px rgba(225, 6, 0, 0.45); }
+html.f1-bus .favorite-chip:hover, html.f1-bus .station-button:hover, html.f1-bus .icon-button:hover { background: rgba(255, 255, 255, 0.09); }
+html.f1-bus .station-button.is-selected { background: rgba(225, 6, 0, 0.15); border-color: rgba(225, 6, 0, 0.6); }
+html.f1-bus .bus-card:hover { box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5); border-color: rgba(225, 6, 0, 0.5); }
+html.f1-bus .skeleton { background: linear-gradient(90deg, rgba(255, 255, 255, 0.03) 25%, rgba(255, 255, 255, 0.09) 50%, rgba(255, 255, 255, 0.03) 75%); background-size: 200% 100%; }
+html.f1-bus .stat-icon { background: rgba(225, 6, 0, 0.15); color: #ff4d4d; }
+html.f1-bus .map-pin span { background: #e10600; box-shadow: 0 0 16px rgba(225, 6, 0, 0.6); }
+html.f1-bus .map-label { background: #1a1a20; color: #fff; }
+html.f1-bus .leaflet-tooltip { background: #1a1a20; color: #fff; border-color: #333; }
+html.f1-bus .locate-button { background: #1a1a20 !important; color: #fff; }
+html.f1-bus .station-map .leaflet-bar a { background: #1a1a20; color: #fff; }
+/* 지도 바탕을 어둡게 (색 반전 + 색조 복원) */
+html.f1-bus .station-map .leaflet-tile-pane { filter: invert(0.92) hue-rotate(180deg) brightness(0.95) contrast(0.9); }
+html.f1-bus .route-stop-seq { background: #1a1a20; color: #fff; }
+html.f1-bus .route-panel-head { background: #18181d; }
+
+/* ===== 영화 (원래: 어두운 보라) ===== */
+html.f1-movie {
+  --color-bg: #111115;
+  --color-surface: #1a1a20;
+  --color-surface-hover: #24242b;
+  --color-accent: #e10600;
+  --color-accent-2: #ff6a3d;
+}
+html.f1-movie body { background: #111115 url('https://www.transparenttextures.com/patterns/carbon-fibre-v2.png') fixed; }
+
+/* ===== 날씨 (원래: 날씨마다 밝은 색) → 원래 있던 '밤' 테마처럼 어둡게, 날씨 색 빛은 그대로 ===== */
+html.f1-weather body[data-weather], html.f1-weather body {
+  --page-background: #111115;
+  --text: #f1f1f4;
+  --muted: #9d9daa;
+  --card: rgba(26, 26, 32, 0.78);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --line: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.06);
+  --danger: #ff4d4d;
+}
+html.f1-weather .primary-button { background: #e10600; color: #fff; }
+html.f1-weather body::before { opacity: 0.35; }
+/* 영화: 보라색으로 박혀 있는 그라데이션·빛을 레드로 */
+html.f1-movie .primary-button, html.f1-movie .tab-indicator { background: linear-gradient(135deg, #e10600, #9b0400); box-shadow: 0 6px 20px rgba(225, 6, 0, 0.35); }
+html.f1-movie .boxoffice-stage { background: linear-gradient(180deg, #2a0d0d 0%, var(--color-bg) 100%); }
+html.f1-movie .quick-bar { background: linear-gradient(90deg, #2a0d0d, #1a1a20); }
+html.f1-movie .movie-card-button:hover { border-color: rgba(225, 6, 0, 0.5); }
+html.f1-movie .search-form:focus-within { box-shadow: 0 0 0 4px rgba(225, 6, 0, 0.15); }

@@ -2,7 +2,8 @@
 // bus.js : 경기도 버스 도착정보 화면을 움직이는 스크립트
 // 순서: ① 기본 설정 → ② API 불러오기 → ③ 자료 정리 → ④ 정류소 검색
 //       → ⑤ 도착정보 → ⑥ 자동 새로고침·카운트다운 → ⑦ 즐겨찾기 → ⑧ 공통 도우미 → ⑨ 시작
-// 자료 출처: 공공데이터포털 경기도_버스도착정보 조회 / 경기도_정류소 조회
+// 자료 출처: 공공데이터포털 경기도_버스도착정보 조회 / 경기도_정류소 조회 / 경기도_버스노선 조회
+//          + 서울특별시_정류소정보조회 / 서울특별시_버스도착정보조회 (서울 정류소는 서울 API가 서울·경기 버스를 모두 알려 줌)
 // =============================================================
 
 // ===== ① 기본 설정 =====
@@ -52,6 +53,13 @@ let myPosition = null;
 // 지도와 지도 위 표시 묶음 (처음 정류소를 열 때 만듦)
 let stationMap = null;
 let mapMarkers = null;
+// 노선도: 지금 보고 있는 노선 { routeId, routeName, color, stops } 과 지도 위 노선 선
+let currentRoute = null;
+let routeLayer = null;
+// 실시간 버스 위치: 지도 위 버스 표시 묶음과 자동 갱신 타이머
+let liveBusLayer = null;
+let liveBusTimer = null;
+const LIVE_BUS_SECONDS = 15;
 
 // 화면에서 자주 쓰는 요소들
 const stationList = document.getElementById('stationList');
@@ -91,20 +99,71 @@ async function fetchBusApi(path, params) {
   return data.response.msgBody;
 }
 
-// 정류소 이름으로 검색하는 함수
-async function searchStations(keyword) {
-  // 정류소 조회 API 호출
-  const body = await fetchBusApi('/busstationservice/v2/getBusStationListv2', { keyword });
-  // 화면용 모양으로 정리
-  return toArray(body?.busStationList).map(convertStation);
+// ----- 서울 API (서울시 버스정보시스템) -----
+// shortcut: 서울 API는 http 주소만 지원 → https로 배포하면 브라우저가 막음(혼합 콘텐츠), 그때는 서버(프록시)를 거치게 바꿀 것
+const SEOUL_API_BASE = 'http://ws.bus.go.kr/api/rest';
+
+// 서울 API를 호출하고 itemList(항상 배열)를 돌려주는 함수
+async function fetchSeoulApi(path, params) {
+  if (typeof BUS_API_KEY === 'undefined' || !BUS_API_KEY) throw new Error('API 키가 없어요. js/config.example.js를 복사해 js/config.js를 만들고 키를 넣어주세요.');
+  const url = `${SEOUL_API_BASE}${path}?serviceKey=${BUS_API_KEY}&resultType=json&${new URLSearchParams(params)}`;
+  const response = await fetch(url, { signal: AbortSignal.timeout(8000) });
+  const text = await response.text();
+  // 활용신청이 안 된 키는 401 + "등록되지 않은 서비스키"
+  if (response.status === 401 || text.includes('SERVICE_KEY') || text.includes('등록되지 않은')) throw new Error('서울 버스 API 활용신청이 안 된 키예요.');
+  if (!response.ok) throw new Error(`응답 오류 ${response.status}`);
+  let data;
+  try { data = JSON.parse(text); } catch { throw new Error('응답 형식을 읽을 수 없어요.'); }
+  // 0: 정상, 4: 결과 없음
+  const code = String(data.msgHeader?.headerCd);
+  if (code === '4') return [];
+  if (code !== '0') throw new Error(data.msgHeader?.headerMsg || '알 수 없는 응답이에요.');
+  return toArray(data.msgBody?.itemList);
 }
 
-// 좌표(경도 x, 위도 y) 주변의 정류소를 가까운 순으로 불러오는 함수
+// 서울 정류소 자료 → 화면용 (이름 검색은 stId/stNm/tmX/tmY, 주변 검색은 stationId/stationNm/gpsX/gpsY/dist 로 옴)
+function convertSeoulStation(station) {
+  return {
+    stationId: String(station.stId ?? station.stationId),
+    stationName: station.stNm ?? station.stationNm,
+    mobileNo: String(station.arsId ?? '').trim(),
+    regionName: '서울',
+    x: Number(station.tmX ?? station.gpsX) || null,
+    y: Number(station.tmY ?? station.gpsY) || null,
+    distance: station.dist == null ? null : Number(station.dist),
+    city: 'seoul'
+  };
+}
+
+// 경기·서울 결과를 합치는 함수: 한쪽이 실패해도 다른 쪽 결과는 보여주고, 둘 다 실패해야 오류
+// 경기 API가 주는 서울 정류소는 서울 API 쪽과 겹치므로 뺌 (서울 API가 그 정류소의 경기 버스까지 알려 줌)
+async function mergeStationResults(ggPromise, seoulPromise) {
+  const [gg, seoul] = await Promise.allSettled([ggPromise, seoulPromise]);
+  if (gg.status === 'rejected' && seoul.status === 'rejected') throw gg.reason;
+  if (seoul.status === 'rejected') console.warn('서울 정류소 조회 실패:', seoul.reason);
+  if (gg.status === 'rejected') console.warn('경기 정류소 조회 실패:', gg.reason);
+  const ggStations = gg.status === 'fulfilled' ? gg.value.filter(station => station.regionName !== '서울' || seoul.status === 'rejected') : [];
+  // 서울 API에는 수원역 같은 경기 정류소도 일부 들어 있지만 노선이 빠져 있음 → 경기 쪽에 같은 정류소(같은 이름, 약 80m 이내)가 있으면 서울 쪽은 뺌
+  const isSameStop = (a, b) => a.stationName === b.stationName && a.x && b.x && Math.hypot(a.x - b.x, a.y - b.y) < 0.0008;
+  const seoulStations = seoul.status === 'fulfilled' ? seoul.value.filter(station => !ggStations.some(other => isSameStop(other, station))) : [];
+  return [...ggStations, ...seoulStations];
+}
+
+// 정류소 이름으로 검색하는 함수 (경기 + 서울)
+async function searchStations(keyword) {
+  return mergeStationResults(
+    fetchBusApi('/busstationservice/v2/getBusStationListv2', { keyword }).then(body => toArray(body?.busStationList).map(convertStation)),
+    fetchSeoulApi('/stationinfo/getStationByName', { stSrch: keyword }).then(list => list.map(convertSeoulStation))
+  );
+}
+
+// 좌표(경도 x, 위도 y) 주변의 정류소를 가까운 순으로 불러오는 함수 (경기 + 서울 반경 500m)
 async function searchNearbyStations(longitude, latitude) {
-  // 주변 정류소 조회 API 호출
-  const body = await fetchBusApi('/busstationservice/v2/getBusStationAroundListv2', { x: longitude, y: latitude });
-  // 화면용 모양으로 정리 후 거리순 정렬
-  return toArray(body?.busStationAroundList).map(convertStation).sort((a, b) => a.distance - b.distance);
+  const stations = await mergeStationResults(
+    fetchBusApi('/busstationservice/v2/getBusStationAroundListv2', { x: longitude, y: latitude }).then(body => toArray(body?.busStationAroundList).map(convertStation)),
+    fetchSeoulApi('/stationinfo/getStationByPos', { tmX: longitude, tmY: latitude, radius: 500 }).then(list => list.map(convertSeoulStation))
+  );
+  return stations.sort((a, b) => a.distance - b.distance).slice(0, 30);
 }
 
 // 정류소 자료를 화면용 모양으로 바꾸는 함수 (정류소 번호 앞 공백 제거, 거리는 주변 조회에서만 옴)
@@ -117,16 +176,120 @@ function convertStation(station) {
     // 좌표 (x: 경도, y: 위도) — 지도 표시용
     x: Number(station.x) || null,
     y: Number(station.y) || null,
-    distance: station.distance == null ? null : Number(station.distance)
+    distance: station.distance == null ? null : Number(station.distance),
+    city: 'gg'
   };
 }
 
 // 정류소에 도착 예정인 버스 목록을 불러오는 함수 (곧 오는 순서로 정렬)
-async function fetchArrivals(stationId) {
-  // 도착정보 API 호출
-  const body = await fetchBusApi('/busarrivalservice/v2/getBusArrivalListv2', { stationId });
-  // 노선마다 정리 후, 첫 버스가 빨리 오는 순 (도착 정보 없는 노선은 맨 뒤)
-  return toArray(body?.busArrivalList).map(convertArrival).sort((a, b) => (a.buses[0]?.seconds ?? Infinity) - (b.buses[0]?.seconds ?? Infinity));
+// 서울 정류소는 서울 API(정류소 번호 arsId), 그 밖은 경기 API(stationId) — 예전에 저장된 정류소는 city가 없어서 경기로 처리
+async function fetchArrivals(station) {
+  const arrivals = station.city === 'seoul'
+    ? (await fetchSeoulApi('/stationinfo/getStationByUid', { arsId: station.mobileNo })).map(convertSeoulArrival)
+    : toArray((await fetchBusApi('/busarrivalservice/v2/getBusArrivalListv2', { stationId: station.stationId }))?.busArrivalList).map(convertArrival);
+  // 첫 버스가 빨리 오는 순 (도착 정보 없는 노선은 맨 뒤)
+  return arrivals.sort((a, b) => (a.buses[0]?.seconds ?? Infinity) - (b.buses[0]?.seconds ?? Infinity));
+}
+
+// 노선이 지나는 정류소를 순서대로 불러오는 함수
+// 경기: 경기도_버스노선 조회 / 서울: 서울특별시_노선정보조회 활용신청 필요
+async function fetchRouteStops(routeId, city) {
+  if (city === 'seoul') {
+    const list = await fetchSeoulApi('/busRouteInfo/getStaionByRoute', { busRouteId: routeId }).catch(error => {
+      throw error.message.includes('활용신청') ? new Error('서울 노선도는 공공데이터포털 "서울특별시_노선정보조회 서비스" 활용신청이 필요해요.') : error;
+    });
+    return list.map(stop => ({
+      stationId: String(stop.station), stationName: stop.stationNm, mobileNo: String(stop.arsId ?? '').trim(),
+      x: Number(stop.gpsX) || null, y: Number(stop.gpsY) || null, seq: Number(stop.seq), turn: stop.transYn === 'Y'
+    })).sort((a, b) => a.seq - b.seq);
+  }
+  const body = await fetchBusApi('/busrouteservice/v2/getBusRouteStationListv2', { routeId });
+  return toArray(body?.busRouteStationList)
+    .map(stop => ({ ...convertStation(stop), seq: Number(stop.stationSeq), turn: stop.turnYn === 'Y' }))
+    .sort((a, b) => a.seq - b.seq);
+}
+
+// 노선 위 버스들의 실시간 위치를 불러오는 함수
+// 경기: 경기도_버스위치정보 조회 (좌표 없이 '몇 번째 정류소'만 줌 → 그 정류소에 표시, 출발했으면 다음 정류소까지 도로의 중간)
+// 서울: 서울특별시_버스위치정보조회 (GPS 좌표를 줌)
+async function fetchBusPositions({ routeId, city, stops, path, stopPathIndex }) {
+  const stopAt = seq => stops.find(stop => stop.seq === seq);
+  if (city === 'seoul') {
+    const list = await fetchSeoulApi('/buspos/getBusPosByRtid', { busRouteId: routeId }).catch(error => {
+      throw error.message.includes('활용신청') ? new Error('서울 버스 위치는 "서울특별시_버스위치정보조회 서비스" 활용신청이 필요해요.') : error;
+    });
+    return list.map(bus => ({
+      plateNo: bus.plainNo || '', seq: Number(bus.sectOrd), lat: Number(bus.gpsY), lng: Number(bus.gpsX),
+      lowFloor: String(bus.busType) === '1', crowded: SEOUL_CROWD_NAMES[bus.congetion] || null, seats: null,
+      atStop: String(bus.stopFlag) === '1'
+    })).filter(bus => bus.lat && bus.lng);
+  }
+  const body = await fetchBusApi('/buslocationservice/v2/getBusLocationListv2', { routeId });
+  return toArray(body?.busLocationList).map(bus => {
+    const seq = Number(bus.stationSeq);
+    const here = stopAt(seq), next = stopAt(seq + 1);
+    // stateCd 1 = 정류소 도착, 0 = 교차로 통과·2 = 출발 → 다음 정류소로 가는 중이니 두 정류소 사이 도로 위에 표시
+    const between = Number(bus.stateCd) !== 1 && next?.x;
+    if (!here?.x) return null;
+    const onRoad = stopPathIndex?.has(seq) ? path[stopPathIndex.get(seq)] : [here.y, here.x];
+    const [lat, lng] = between
+      ? (pathMidpoint(path, stopPathIndex?.get(seq), stopPathIndex?.get(seq + 1)) ?? [(here.y + next.y) / 2, (here.x + next.x) / 2])
+      : onRoad;
+    const seats = Number(bus.remainSeatCnt);
+    return {
+      plateNo: bus.plateNo || '', seq, lat, lng,
+      lowFloor: Number(bus.lowPlate) === 1, crowded: CROWD_NAMES[bus.crowded] || null,
+      seats: seats >= 0 && SEAT_ROUTE_TYPES.includes(Number(bus.routeTypeCd)) ? seats : null,
+      atStop: Number(bus.stateCd) === 1
+    };
+  }).filter(Boolean);
+}
+
+// 정류소마다 도로 경로(path) 위 가장 가까운 점의 번호를 구함 (seq → path 번호)
+// 왕복 노선은 같은 곳을 두 번 지나므로 앞 정류소 이후 구간에서만 찾음
+// shortcut: 순서대로 찾는 근사라 경로와 정류소 순서가 크게 어긋나는 노선은 틀릴 수 있음, 그럴 땐 직선 중간점으로 돌아감
+function snapStopsToPath(stops, path) {
+  if (!path?.length) return null;
+  const index = new Map();
+  let from = 0;
+  for (const stop of stops) {
+    if (!stop.x) continue;
+    let best = -1, bestDist = Infinity;
+    for (let i = from; i < path.length; i++) {
+      const d = (path[i][0] - stop.y) ** 2 + (path[i][1] - stop.x) ** 2;
+      if (d < bestDist) { bestDist = d; best = i; }
+    }
+    if (best < 0 || bestDist > 0.003 ** 2) continue;   // 300m 넘게 떨어지면 엉뚱한 점이라 보고 건너뜀
+    index.set(stop.seq, best);
+    from = best;
+  }
+  return index;
+}
+
+// path[a]~path[b] 도로를 따라 거리의 절반이 되는 점 [위도, 경도]
+function pathMidpoint(path, a, b) {
+  if (!path || a == null || b == null || b <= a) return null;
+  const seg = [];
+  let total = 0;
+  for (let i = a; i < b; i++) { const d = Math.hypot(path[i + 1][0] - path[i][0], path[i + 1][1] - path[i][1]); seg.push(d); total += d; }
+  let left = total / 2;
+  for (let i = a; i < b; i++) {
+    const d = seg[i - a];
+    if (left <= d) { const t = d ? left / d : 0; return [path[i][0] + (path[i + 1][0] - path[i][0]) * t, path[i][1] + (path[i + 1][1] - path[i][1]) * t]; }
+    left -= d;
+  }
+  return path[b];
+}
+
+// 노선의 실제 도로 경로를 [위도, 경도] 목록으로 불러오는 함수
+// 경기: 노선형상정보목록조회 / 서울: getRoutePath (목록 이름은 getRoutePathList)
+async function fetchRoutePath(routeId, city) {
+  if (city === 'seoul') {
+    const list = await fetchSeoulApi('/busRouteInfo/getRoutePath', { busRouteId: routeId });
+    return list.sort((a, b) => Number(a.no) - Number(b.no)).map(point => [Number(point.gpsY), Number(point.gpsX)]).filter(([lat, lng]) => lat && lng);
+  }
+  const body = await fetchBusApi('/busrouteservice/v2/getBusRouteLineListv2', { routeId });
+  return toArray(body?.busRouteLineList).sort((a, b) => a.lineSeq - b.lineSeq).map(point => [Number(point.y), Number(point.x)]).filter(([lat, lng]) => lat && lng);
 }
 
 // ===== ③ 자료 정리 =====
@@ -167,7 +330,40 @@ function convertArrival(raw) {
     };
   }).filter(Boolean);
   // 노선 정보 반환 (노선 번호는 숫자로 올 때도 있어서 글자로 통일)
-  return { routeId: String(raw.routeId), routeName: String(raw.routeName), typeName, color, destination: raw.routeDestName || '', flag: raw.flag, buses };
+  return { routeId: String(raw.routeId), routeName: String(raw.routeName), typeName, color, destination: raw.routeDestName || '', flag: raw.flag, buses, city: 'gg' };
+}
+
+// 서울 노선 종류 (routeType) → [이름, 색]
+const SEOUL_ROUTE_TYPES = {
+  1: ['공항', 'sky'], 2: ['마을', 'green'], 3: ['간선', 'blue'], 4: ['지선', 'green'], 5: ['순환', 'yellow'], 6: ['광역', 'red'],
+  7: ['인천', 'sky'], 8: ['경기', 'gray'], 9: ['폐지', 'gray'], 0: ['공용', 'gray'], 14: ['한강', 'sky'], 15: ['심야', 'purple']
+};
+// 서울 혼잡도 코드 (3~6)
+const SEOUL_CROWD_NAMES = { 3: '여유', 4: '보통', 5: '혼잡', 6: '매우혼잡' };
+
+// 서울 도착정보 한 노선 → 화면용 (경기 것과 같은 모양)
+// arrmsg 예: "3분12초후[2번째 전]", "곧 도착", "운행종료", "출발대기"
+function convertSeoulArrival(raw) {
+  const [typeName, color] = SEOUL_ROUTE_TYPES[raw.routeType] || ['기타', 'gray'];
+  const buses = [1, 2].map(n => {
+    const message = String(raw[`arrmsg${n}`] || '');
+    const soon = message.includes('곧 도착');
+    if (!soon && !/[분초]/.test(message)) return null;   // 운행종료·출발대기 등은 버스 없음
+    const stops = message.match(/\[(\d+)번째 전\]/);
+    return {
+      seconds: soon ? Math.min(Number(raw[`traTime${n}`]) || 30, 60) : Number(raw[`traTime${n}`]) || 0,
+      stopsAway: stops ? Number(stops[1]) : 0,
+      currentStation: String(raw[`stationNm${n}`] || '').trim(),
+      plateNo: raw[`plainNo${n}`] || '',
+      lowFloor: String(raw[`busType${n}`]) === '1',
+      doubleDecker: false,
+      seats: null,
+      crowded: SEOUL_CROWD_NAMES[raw[`congestion${n}`]] || null
+    };
+  }).filter(Boolean);
+  return { routeId: String(raw.busRouteId), routeName: String(raw.rtNm), typeName, color, destination: raw.adirection || '', flag: null, flagText: raw.arrmsg1 || '', buses,
+    // 노선도 조회처: 경기 버스(routeType 8)는 노선 번호가 경기 것이라 경기 노선 API로
+    city: String(raw.routeType) === '8' ? 'gg' : 'seoul' };
 }
 
 // ===== ④ 정류소 검색 =====
@@ -274,6 +470,7 @@ function formatDistance(meters) {
 function selectStation(station, scrollToArrivals = false) {
   // 지금 보는 정류소로 기록하고 다음 접속 때도 열리도록 저장
   currentStation = station;
+  closeRoute();
   saveToStorage(LAST_STATION_KEY, station);
   // 이전 정류소 자료 지우기
   lastArrivals = null;
@@ -345,8 +542,6 @@ async function loadArrivals() {
   clearTimeout(refreshTimer);
   // 이번 요청 번호
   const requestNumber = ++latestArrivalRequest;
-  // 요청한 정류소 (기다리는 사이 바뀌었는지 확인용)
-  const stationId = currentStation.stationId;
   // 처음 불러오는 거면 뼈대, 갱신이면 기존 목록 유지 + "갱신 중" 표시
   if (!lastArrivals) busList.innerHTML = '<li class="skeleton bus-skeleton"></li><li class="skeleton bus-skeleton"></li><li class="skeleton bus-skeleton"></li>';
   renderMeta('loading');
@@ -354,7 +549,7 @@ async function loadArrivals() {
   refreshButton.classList.add('is-spinning');
   try {
     // 도착정보 요청
-    const arrivals = await fetchArrivals(stationId);
+    const arrivals = await fetchArrivals(currentStation);
     // 그 사이 다른 정류소를 골랐으면 무시
     if (requestNumber !== latestArrivalRequest) return;
     // 처음 그리는 것인지 기억 (처음만 등장 애니메이션)
@@ -388,6 +583,8 @@ async function loadArrivals() {
 
 // 도착정보 목록을 그리는 함수
 function renderArrivals({ arrivals, fetchedAt }, animate) {
+  // 노선도를 보고 있는 동안에는 자동 새로고침이 목록을 덮어쓰지 않게
+  if (currentRoute) return;
   // 이 정류소를 지나는 노선이 없으면 안내 (0건과 오류를 구분)
   if (arrivals.length === 0) {
     busList.innerHTML = '<li class="empty-state"><div class="empty-illustration">' + icon('moon') + '</div><p>이 정류소에 도착 예정인 버스가 없어요</p><p class="muted small">운행 시간이 아니거나 지나는 노선이 없어요.</p></li>';
@@ -403,8 +600,9 @@ function renderArrivals({ arrivals, fetchedAt }, animate) {
         <div class="route-info">
           <span class="route-badge"><small>${escapeHtml(route.typeName)}</small>${escapeHtml(route.routeName)}</span>
           <span class="route-dest">${route.destination ? `${escapeHtml(route.destination)} 방면` : ''}</span>
+          <button type="button" class="route-map-button" data-route-id="${escapeHtml(route.routeId)}" data-route-name="${escapeHtml(route.routeName)}" data-route-color="${route.color}" data-route-city="${route.city}">${icon('route')}노선도</button>
         </div>
-        ${first ? renderFirstBus(first, fetchedAt) : `<p class="eta-none">${escapeHtml(FLAG_NAMES[route.flag] || '도착 정보 없음')}</p>`}
+        ${first ? renderFirstBus(first, fetchedAt) : `<p class="eta-none">${escapeHtml(FLAG_NAMES[route.flag] || route.flagText || '도착 정보 없음')}</p>`}
         ${second ? `<p class="next-bus">다음 버스 <b data-arrive-at="${fetchedAt + second.seconds * 1000}"></b> · ${second.stopsAway}정류장 전${second.seats !== null ? ` · 좌석 ${second.seats}` : ''}</p>` : ''}
       </li>`;
   }).join('');
@@ -445,7 +643,7 @@ function renderMeta(state) {
   // 마지막으로 성공한 시각
   const checked = lastArrivals ? new Date(lastArrivals.fetchedAt).toLocaleTimeString('ko-KR') : '확인 불가';
   // 표시줄 그리기
-  arrivalMeta.innerHTML = `${statusChip}<span class="chip">출처 · 경기도 버스정보</span><span class="chip">마지막 확인 · ${checked}</span><span class="chip">${REFRESH_SECONDS}초마다 자동 새로고침</span>`;
+  arrivalMeta.innerHTML = `${statusChip}<span class="chip">출처 · ${currentStation?.city === 'seoul' ? '서울시 버스정보' : '경기도 버스정보'}</span><span class="chip">마지막 확인 · ${checked}</span><span class="chip">${REFRESH_SECONDS}초마다 자동 새로고침</span>`;
 }
 
 // ===== ⑥ 자동 새로고침·카운트다운 =====
@@ -717,6 +915,7 @@ function startBusApp() {
   document.getElementById('nearbyButton').addEventListener('click', handleNearbyClick);
   // 새로고침·즐겨찾기 버튼
   refreshButton.addEventListener('click', loadArrivals);
+  busList.addEventListener('click', handleBusListClick);
   favoriteButton.addEventListener('click', toggleFavorite);
   // 탭이 다시 보이면 바로 새로고침, 숨으면 자동 새로고침 멈춤
   document.addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(refreshTimer); else loadArrivals(); });
@@ -731,6 +930,150 @@ function startBusApp() {
   if (lastStation?.stationId) selectStation(lastStation);
   // 아니면 검색칸에 커서
   else document.getElementById('stationSearchInput').focus();
+}
+
+// ===== 노선도 =====
+
+// 노선도 버튼: 노선의 정류소를 불러와 지도에 선으로 잇고, 목록 칸에 정류소 순서를 보여줌
+async function showRoute(routeId, routeName, color, city) {
+  currentRoute = { routeId, routeName, color, city, stops: null };
+  busList.innerHTML = `<li class="empty-state"><p>${escapeHtml(routeName)}번 노선도를 불러오는 중…</p></li>`;
+  try {
+    // 경로(도로 모양)는 없어도 노선도는 보여주도록 실패를 무시
+    const [stops, path] = await Promise.all([fetchRouteStops(routeId, city), fetchRoutePath(routeId, city).catch(() => null)]);
+    if (currentRoute?.routeId !== routeId) return;   // 그사이 다른 노선·정류소를 골랐으면 버림
+    currentRoute.stops = stops;
+    currentRoute.path = path;
+    currentRoute.stopPathIndex = snapStopsToPath(stops, path);
+    renderRouteStops();
+    drawRouteOnMap();
+    startLiveBuses();
+  } catch (error) {
+    if (currentRoute?.routeId !== routeId) return;
+    console.warn('노선도 불러오기 실패:', error);
+    busList.innerHTML = `<li class="route-panel-head"><button type="button" class="route-back">← 도착정보로</button></li><li class="empty-state"><div class="empty-illustration">${icon('alert')}</div><p>노선도를 불러오지 못했어요</p><p class="muted small">${escapeHtml(error.message)}</p></li>`;
+  }
+}
+
+// 정류소 순서 목록 (지금 정류소는 강조, 회차지는 표시)
+function renderRouteStops() {
+  const { routeName, color, stops } = currentRoute;
+  busList.innerHTML = `
+    <li class="route-panel-head route-${color}">
+      <button type="button" class="route-back">← 도착정보로</button>
+      <span class="route-badge">${escapeHtml(routeName)}</span><span class="muted small">정류소 ${stops.length}곳</span>
+      <span class="route-live" id="routeLive"><i class="pulse-dot"></i>버스 위치 확인 중…</span>
+    </li>
+    ${stops.map(stop => `
+      <li class="route-stop route-${color}${stop.stationId === currentStation?.stationId ? ' is-here' : ''}${stop.turn ? ' is-turn' : ''}">
+        <button type="button" class="route-stop-button" data-stop-seq="${stop.seq}">
+          <span class="route-stop-seq">${stop.seq}</span>
+          <span class="route-stop-name">${escapeHtml(stop.stationName)}${stop.turn ? ' <small>회차</small>' : ''}${stop.stationId === currentStation?.stationId ? ' <small>현재 정류소</small>' : ''}</span>
+        </button>
+      </li>`).join('')}`;
+  // 지금 정류소가 목록 가운데 오게 (scrollIntoView는 바깥 페이지까지 움직여서 목록만 스크롤)
+  const here = busList.querySelector('.is-here');
+  if (here) busList.scrollTop += here.getBoundingClientRect().top - busList.getBoundingClientRect().top - busList.clientHeight / 2;
+}
+
+// 지도에 노선 선 + 정류소 점 그리기
+function drawRouteOnMap() {
+  if (!stationMap) return;
+  routeLayer?.remove();
+  const points = currentRoute.stops.filter(stop => stop.x && stop.y);
+  if (!points.length) return;
+  const lineColor = getComputedStyle(document.documentElement).getPropertyValue(`--route-${currentRoute.color}`).trim() || '#2f6bff';
+  routeLayer = L.layerGroup().addTo(stationMap);
+  // 실제 도로 경로가 있으면 그 모양으로, 없으면 정류소를 직선으로 이음
+  const line = currentRoute.path?.length ? currentRoute.path : points.map(stop => [stop.y, stop.x]);
+  L.polyline(line, { color: '#000', weight: 9, opacity: 0.35 }).addTo(routeLayer);   // 어두운 지도에서도 선이 또렷하게 테두리
+  L.polyline(line, { color: lineColor, weight: 5, opacity: 0.95, lineJoin: 'round' }).addTo(routeLayer);
+  points.forEach(stop => L.circleMarker([stop.y, stop.x], { radius: 4, color: lineColor, weight: 2, fillColor: '#fff', fillOpacity: 1 })
+    .bindTooltip(`${stop.seq}. ${escapeHtml(stop.stationName)}`, { direction: 'top' })
+    .addTo(routeLayer));
+  stationMap.flyToBounds(L.latLngBounds(points.map(stop => [stop.y, stop.x])).pad(0.1), { duration: 0.9 });
+}
+
+// ----- 실시간 버스 위치 -----
+
+// 노선도를 여는 동안 LIVE_BUS_SECONDS 마다 버스 위치를 새로 그림
+function startLiveBuses() {
+  stopLiveBuses();
+  loadLiveBuses();
+  liveBusTimer = setInterval(() => { if (!document.hidden) loadLiveBuses(); }, LIVE_BUS_SECONDS * 1000);
+}
+
+function stopLiveBuses() {
+  clearInterval(liveBusTimer);
+  liveBusTimer = null;
+  liveBusLayer?.remove();
+  liveBusLayer = null;
+}
+
+async function loadLiveBuses() {
+  const route = currentRoute;
+  if (!route?.stops) return;
+  try {
+    const buses = await fetchBusPositions(route);
+    if (currentRoute !== route) return;   // 그사이 노선도를 닫았거나 바꿨으면 버림
+    renderLiveBuses(buses);
+  } catch (error) {
+    if (currentRoute !== route) return;
+    console.warn('버스 위치 불러오기 실패:', error);
+    const chip = document.getElementById('routeLive');
+    if (chip) { chip.className = 'route-live is-error'; chip.textContent = error.message; }
+  }
+}
+
+// 버스 위치를 지도(버스 아이콘 + 번호판)와 정류소 목록(해당 정류소 옆 표시) 두 곳에 그림
+function renderLiveBuses(buses) {
+  const chip = document.getElementById('routeLive');
+  const time = new Date().toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+  if (chip) {
+    chip.className = 'route-live' + (buses.length ? ' is-live' : '');
+    chip.innerHTML = buses.length ? `<i class="pulse-dot"></i>운행 중 ${buses.length}대 · ${time}` : `운행 중인 버스 없음 · ${time}`;
+  }
+  // 목록: 이전 표시 지우고 다시
+  busList.querySelectorAll('.live-bus-chip').forEach(el => el.remove());
+  busList.querySelectorAll('.route-stop.has-bus').forEach(el => el.classList.remove('has-bus'));
+  buses.forEach(bus => {
+    const li = busList.querySelector(`.route-stop-button[data-stop-seq="${bus.seq}"]`)?.closest('.route-stop');
+    if (!li) return;
+    li.classList.add('has-bus');
+    const details = [bus.atStop ? '정차 중' : '이동 중', bus.lowFloor ? '저상' : '', bus.seats !== null ? `좌석 ${bus.seats}` : '', bus.crowded || ''].filter(Boolean).join(' · ');
+    li.insertAdjacentHTML('beforeend', `<button type="button" class="live-bus-chip" data-lat="${bus.lat}" data-lng="${bus.lng}">${icon('bus')}<b>${escapeHtml(bus.plateNo.slice(-4) || '버스')}</b><small>${escapeHtml(details)}</small></button>`);
+  });
+  // 지도
+  if (!stationMap) return;
+  liveBusLayer?.remove();
+  liveBusLayer = L.layerGroup().addTo(stationMap);
+  buses.forEach(bus => L.marker([bus.lat, bus.lng], {
+    icon: L.divIcon({ className: `live-bus-marker route-${currentRoute.color}`, html: `<span>${icon('bus')}</span><b>${escapeHtml(bus.plateNo.slice(-4))}</b>`, iconSize: [36, 36], iconAnchor: [18, 18] }),
+    zIndexOffset: 2000, title: bus.plateNo
+  }).bindTooltip(`${escapeHtml(bus.plateNo)}${bus.crowded ? ' · ' + escapeHtml(bus.crowded) : ''}`, { direction: 'top', offset: [0, -16] }).addTo(liveBusLayer));
+}
+
+// 노선도 닫기 (정류소를 바꾸거나 "도착정보로"를 누를 때)
+function closeRoute() {
+  if (!currentRoute) return;
+  currentRoute = null;
+  stopLiveBuses();
+  routeLayer?.remove();
+  routeLayer = null;
+  if (lastArrivals) renderArrivals(lastArrivals, false);
+  if (currentStation?.x && stationMap) stationMap.flyTo([currentStation.y, currentStation.x], 17, { duration: 0.6 });
+}
+
+// 목록 칸 클릭: 노선도 열기 / 닫기 / 정류소로 지도 이동
+function handleBusListClick(event) {
+  const routeButton = event.target.closest('.route-map-button');
+  if (routeButton) { showRoute(routeButton.dataset.routeId, routeButton.dataset.routeName, routeButton.dataset.routeColor, routeButton.dataset.routeCity); return; }
+  if (event.target.closest('.route-back')) { closeRoute(); return; }
+  const liveChip = event.target.closest('.live-bus-chip');
+  if (liveChip && stationMap) { stationMap.flyTo([Number(liveChip.dataset.lat), Number(liveChip.dataset.lng)], 16, { duration: 0.6 }); return; }
+  const stopButton = event.target.closest('.route-stop-button');
+  const stop = stopButton && currentRoute?.stops?.find(item => item.seq === Number(stopButton.dataset.stopSeq));
+  if (stop?.x && stationMap) stationMap.flyTo([stop.y, stop.x], 17, { duration: 0.6 });
 }
 
 // HTML이 모두 준비되면 시작
