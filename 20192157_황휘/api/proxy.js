@@ -5,7 +5,7 @@
 //  - 키가 GitHub·브라우저에 드러나지 않음
 //  - 서울 버스 API는 http만 지원 → https 사이트에서 브라우저가 막는 문제도 서버가 대신 받아서 해결
 // 아무 주소나 중계하지 않도록 아래 5곳만 허용한다.
-// 환경변수: DATA_GO_KR_KEY(공공데이터포털 '인코딩' 키), KOFIC_API_KEY, TMDB_API_KEY
+// 환경변수: DATA_GO_KR_KEY(공공데이터포털 키, 인코딩·디코딩 둘 다 됨), KOFIC_API_KEY, TMDB_API_KEY
 // =============================================================
 const TARGETS = {
     gg: { base: 'https://apis.data.go.kr/6410000', keyParam: 'serviceKey', env: 'DATA_GO_KR_KEY', encoded: true },
@@ -22,7 +22,9 @@ module.exports = async function handler(req, res) {
     if (!target || typeof path !== 'string' || !/^\/[A-Za-z0-9_\-./]+$/.test(path) || path.includes('..')) {
         return res.status(400).json({ error: '허용되지 않은 요청이에요.' });
     }
-    const key = process.env[target.env];
+    // 붙여 넣다 따라 들어간 따옴표·공백은 떼고, 공공데이터포털 '디코딩' 키(+ / = 그대로)를 넣었어도 되게 인코딩
+    const raw = String(process.env[target.env] || '').trim().replace(/^['"]|['"]$/g, '');
+    const key = target.encoded && !raw.includes('%') ? encodeURIComponent(raw) : raw;
     if (!key) return res.status(500).json({ error: `서버에 ${target.env} 키가 설정되지 않았어요.` });
 
     // 공공데이터포털 키는 이미 인코딩된 값이라 그대로 붙이고, 나머지 조건만 인코딩
