@@ -43,16 +43,6 @@ const searchResultGrid = document.getElementById('searchResultGrid');
 
 // ===== ② 데이터 불러오기 (API) =====
 
-// API 키가 비어 있을 때 쓰는 오류 (화면에 그대로 안내 문구로 보여줌)
-function createMissingKeyError(serviceName) {
-  // 안내 문구를 담은 오류 만들기
-  const error = new Error(`${serviceName} API 키가 없어요. js/config.example.js를 복사해 js/config.js를 만들고 발급받은 키를 넣어주세요.`);
-  // 다른 오류와 구분하기 위한 이름
-  error.name = 'MissingKeyError';
-  // 오류 반환
-  return error;
-}
-
 // 주소로 JSON 자료를 받아오는 공통 함수 (8초 안에 응답이 없으면 실패 처리)
 async function fetchJson(url) {
   // 요청 보내기 (8초 제한)
@@ -80,9 +70,9 @@ function fetchOnce(cacheKey, makeRequest) {
 
 // KOFIC API 호출 함수 (path: 기능 주소, params: 추가 조건)
 function fetchKofic(path, params) {
-  // 키가 없으면 바로 안내 오류
-  // config.js 파일이 없거나 키가 비어 있으면 안내 오류 (typeof: 파일이 없어 변수 자체가 없을 때도 멈추지 않게)
-  if (typeof KOFIC_API_KEY === 'undefined' || !KOFIC_API_KEY) return Promise.reject(createMissingKeyError('영화진흥위원회(KOFIC)'));
+  // config.js 키가 없으면(Vercel 배포) 서버가 키를 붙여 주는 /api/proxy 로 요청
+  // (typeof: 파일이 없어 변수 자체가 없을 때도 멈추지 않게)
+  if (typeof KOFIC_API_KEY === 'undefined' || !KOFIC_API_KEY) return fetchJson(`/api/proxy?${new URLSearchParams({ to: 'kofic', path, ...params })}`);
   // 키와 조건을 붙인 주소 만들기
   const query = new URLSearchParams({ key: KOFIC_API_KEY, ...params });
   // 자료 요청
@@ -91,9 +81,8 @@ function fetchKofic(path, params) {
 
 // TMDB API 호출 함수 (한국어·한국 지역 기준으로 요청)
 function fetchTmdb(path, params = {}) {
-  // 키가 없으면 바로 안내 오류
-  // config.js 파일이 없거나 키가 비어 있으면 안내 오류
-  if (typeof TMDB_API_KEY === 'undefined' || !TMDB_API_KEY) return Promise.reject(createMissingKeyError('TMDB'));
+  // config.js 키가 없으면(Vercel 배포) /api/proxy 로 요청
+  if (typeof TMDB_API_KEY === 'undefined' || !TMDB_API_KEY) return fetchJson(`/api/proxy?${new URLSearchParams({ to: 'tmdb', path, language: 'ko-KR', ...params })}`);
   // 키·언어·조건을 붙인 주소 만들기
   const query = new URLSearchParams({ api_key: TMDB_API_KEY, language: 'ko-KR', ...params });
   // 자료 요청

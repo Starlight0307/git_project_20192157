@@ -10,6 +10,9 @@
 
 // 경기도 버스 API 기본 주소
 const BUS_API_BASE = 'https://apis.data.go.kr/6410000';
+// 키 파일(config.js)이 없으면(Vercel 배포) 서버가 키를 붙여 주는 /api/proxy 를 거침
+const BUS_KEY = typeof BUS_API_KEY === 'undefined' ? '' : BUS_API_KEY;
+const proxyUrl = (to, path, params) => `/api/proxy?${new URLSearchParams({ to, path, ...params })}`;
 
 // 자동 새로고침 간격(초) — 버스 위치 자료가 보통 30초 안팎으로 바뀜
 // shortcut: 개발용 키는 하루 호출 수가 제한됨, 화면을 오래 켜 둘 일이 많으면 간격을 늘리거나 운영 키로 신청할 것
@@ -74,10 +77,10 @@ const favoriteButton = document.getElementById('favoriteButton');
 
 // 경기도 버스 API를 호출하고 응답 본문(msgBody)을 돌려주는 함수 (결과 없음이면 null)
 async function fetchBusApi(path, params) {
-  // config.js 가 없거나 키가 비어 있으면 안내 오류
-  if (typeof BUS_API_KEY === 'undefined' || !BUS_API_KEY) throw new Error('API 키가 없어요. js/config.example.js를 복사해 js/config.js를 만들고 키를 넣어주세요.');
   // 키는 이미 인코딩된 값이라 그대로 붙이고, 나머지 조건만 인코딩
-  const url = `${BUS_API_BASE}${path}?serviceKey=${BUS_API_KEY}&format=json&${new URLSearchParams(params)}`;
+  const url = BUS_KEY
+    ? `${BUS_API_BASE}${path}?serviceKey=${BUS_KEY}&format=json&${new URLSearchParams(params)}`
+    : proxyUrl('gg', path, { format: 'json', ...params });
   // 요청 (8초 안에 응답이 없으면 실패)
   const response = await fetch(url, { signal: AbortSignal.timeout(8000) });
   // 응답을 글자로 받음 (오류일 때 JSON이 아닌 경우가 있어서)
@@ -100,13 +103,14 @@ async function fetchBusApi(path, params) {
 }
 
 // ----- 서울 API (서울시 버스정보시스템) -----
-// shortcut: 서울 API는 http 주소만 지원 → https로 배포하면 브라우저가 막음(혼합 콘텐츠), 그때는 서버(프록시)를 거치게 바꿀 것
+// 서울 API는 http 주소만 지원 → https 사이트에서는 브라우저가 막으므로 /api/proxy 를 거침
 const SEOUL_API_BASE = 'http://ws.bus.go.kr/api/rest';
 
 // 서울 API를 호출하고 itemList(항상 배열)를 돌려주는 함수
 async function fetchSeoulApi(path, params) {
-  if (typeof BUS_API_KEY === 'undefined' || !BUS_API_KEY) throw new Error('API 키가 없어요. js/config.example.js를 복사해 js/config.js를 만들고 키를 넣어주세요.');
-  const url = `${SEOUL_API_BASE}${path}?serviceKey=${BUS_API_KEY}&resultType=json&${new URLSearchParams(params)}`;
+  const url = BUS_KEY && location.protocol !== 'https:'
+    ? `${SEOUL_API_BASE}${path}?serviceKey=${BUS_KEY}&resultType=json&${new URLSearchParams(params)}`
+    : proxyUrl('seoul', path, { resultType: 'json', ...params });
   const response = await fetch(url, { signal: AbortSignal.timeout(8000) });
   const text = await response.text();
   // 활용신청이 안 된 키는 401 + "등록되지 않은 서비스키"

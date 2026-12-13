@@ -1,8 +1,7 @@
 // =============================================================
 // tour.js : 관광정보 (tour.html) — 한국관광공사 국문 관광정보 서비스(KorService2)
-// 키: 버스 앱과 같은 공공데이터포털 키(../mobile/12th_1/js/config.js 의 BUS_API_KEY)를 씀
+// 키: 내 컴퓨터에서는 버스 앱의 config.js(BUS_API_KEY), Vercel에서는 서버(/api/proxy)가 키를 붙임
 //     → 공공데이터포털에서 "한국관광공사_국문 관광정보 서비스_GW" 활용신청이 되어 있어야 함
-// shortcut: 키가 브라우저에 그대로 노출됨, 공개 배포할 때는 서버(프록시)에서 키를 붙이도록 바꿀 것
 // =============================================================
 (() => {
     const TOUR_API = 'https://apis.data.go.kr/B551011/KorService2';
@@ -33,9 +32,11 @@
     const toArray = (v) => v == null || v === '' ? [] : Array.isArray(v) ? v : [v];
 
     async function fetchTour(operation, params) {
-        if (typeof BUS_API_KEY === 'undefined' || !BUS_API_KEY) throw new Error('API 키가 없어요. mobile/12th_1/js/config.js 에 공공데이터포털 키를 넣어 주세요.');
+        const common = { MobileOS: 'ETC', MobileApp: 'Telemetry', _type: 'json', ...params };
         // 키는 이미 인코딩된 값이라 그대로 붙이고, 나머지 조건만 인코딩
-        const url = `${TOUR_API}/${operation}?serviceKey=${BUS_API_KEY}&MobileOS=ETC&MobileApp=Telemetry&_type=json&${new URLSearchParams(params)}`;
+        const url = typeof BUS_API_KEY !== 'undefined' && BUS_API_KEY
+            ? `${TOUR_API}/${operation}?serviceKey=${BUS_API_KEY}&${new URLSearchParams(common)}`
+            : `/api/proxy?${new URLSearchParams({ to: 'tour', path: `/${operation}`, ...common })}`;
         const res = await fetch(url, { signal: AbortSignal.timeout(10000) });
         const text = await res.text();
         if (text.includes('SERVICE_KEY')) throw new Error('이 키는 관광정보 서비스 활용신청이 안 되어 있어요. 공공데이터포털에서 "한국관광공사_국문 관광정보 서비스_GW"를 신청해 주세요.');
