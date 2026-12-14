@@ -1,3 +1,5 @@
+import org.gradle.internal.os.OperatingSystem
+
 plugins {
     id 'application'
 }
@@ -15,9 +17,17 @@ java {
     }
 }
 
+// [NEW] 빌드하는 컴퓨터의 운영체제에 맞는 LWJGL 네이티브(.dll/.dylib)를 넣는다
+def currentOs = OperatingSystem.current()
+def arch = System.getProperty('os.arch')
+def lwjglNatives = currentOs.isWindows() ? 'natives-windows'
+    : currentOs.isMacOsX() ? (arch == 'aarch64' ? 'natives-macos-arm64' : 'natives-macos')
+    : 'natives-linux'
+
 application {
     mainClass = 'com.voxelcraft.Main'
-    applicationDefaultJvmArgs = ['-XstartOnFirstThread']
+    // 맥은 GLFW 창을 메인 스레드에서 열어야 함
+    applicationDefaultJvmArgs = currentOs.isMacOsX() ? ['-XstartOnFirstThread'] : []
 }
 
 def lwjglVersion = '3.3.6'
@@ -32,13 +42,40 @@ dependencies {
     implementation 'org.lwjgl:lwjgl-openal'
     implementation "org.joml:joml:$jomlVersion"
 
-    runtimeOnly 'org.lwjgl:lwjgl::natives-macos-arm64'
-    runtimeOnly 'org.lwjgl:lwjgl-glfw::natives-macos-arm64'
-    runtimeOnly 'org.lwjgl:lwjgl-opengl::natives-macos-arm64'
-    runtimeOnly 'org.lwjgl:lwjgl-stb::natives-macos-arm64'
-    runtimeOnly 'org.lwjgl:lwjgl-openal::natives-macos-arm64'
+    runtimeOnly "org.lwjgl:lwjgl::$lwjglNatives"
+    runtimeOnly "org.lwjgl:lwjgl-glfw::$lwjglNatives"
+    runtimeOnly "org.lwjgl:lwjgl-opengl::$lwjglNatives"
+    runtimeOnly "org.lwjgl:lwjgl-stb::$lwjglNatives"
+    runtimeOnly "org.lwjgl:lwjgl-openal::$lwjglNatives"
 }
 
 tasks.named('run') {
     standardInput = System.in
+}
+
+// [NEW] 설치 파일 만들기: ./gradlew packageApp
+// 맥에서 실행하면 .dmg, 윈도우에서 실행하면 .exe (자바가 함께 들어가서 받는 사람은 자바 설치가 필요 없음)
+// jpackage 는 지금 운영체제용만 만들 수 있으므로 윈도우 exe 는 윈도우에서(GitHub Actions) 만든다
+tasks.register('packageApp', Exec) {
+    dependsOn 'installDist'
+    def jdk = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }.get().metadata.installationPath.asFile
+    def libDir = layout.buildDirectory.dir('install/VoxelCraft/lib').get().asFile
+    def dest = layout.buildDirectory.dir('package').get().asFile
+    def type = currentOs.isWindows() ? 'exe' : currentOs.isMacOsX() ? 'dmg' : 'deb'
+    doFirst { delete dest }
+    def command = [
+        new File(jdk, currentOs.isWindows() ? 'bin/jpackage.exe' : 'bin/jpackage').absolutePath,
+        '--type', type,
+        '--name', 'VoxelCraft',
+        '--app-version', version,
+        '--vendor', 'VoxelCraft',
+        '--description', 'VoxelCraft voxel sandbox game',
+        '--input', libDir.absolutePath,
+        '--main-jar', "VoxelCraft-${version}.jar",
+        '--main-class', 'com.voxelcraft.Main',
+        '--dest', dest.absolutePath,
+    ]
+    if (currentOs.isMacOsX()) command += ['--java-options', '-XstartOnFirstThread', '--mac-package-name', 'VoxelCraft']
+    if (currentOs.isWindows()) command += ['--win-shortcut', '--win-menu', '--win-dir-chooser', '--win-per-user-install']
+    commandLine command
 }

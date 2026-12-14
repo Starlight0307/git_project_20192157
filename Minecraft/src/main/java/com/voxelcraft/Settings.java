@@ -11,7 +11,7 @@ import java.util.Properties;
 public final class Settings {
     private Settings() {}
 
-    private static final Path FILE = Path.of("saves", "settings.properties");
+    private static final Path FILE = com.voxelcraft.world.WorldStorage.ROOT.resolve("settings.properties");  // [NEW] 월드와 같은 저장 폴더
 
     public static int renderDistance = 5;          // 청크 수 (3~10)
     public static float fov = 70f;                 // 시야각 (50~110)

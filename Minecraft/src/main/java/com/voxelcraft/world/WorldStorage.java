@@ -14,7 +14,24 @@ import java.util.stream.Stream;
 public final class WorldStorage {
     private WorldStorage() {}
 
-    public static final Path ROOT = Path.of("saves");
+    public static final Path ROOT = chooseRoot();
+
+    /**
+     * [NEW] 저장 폴더: 프로젝트 폴더에서 실행하면(개발 중) ./saves 를 그대로,
+     * 설치한 앱이면 쓰기 가능한 사용자 폴더 (맥: ~/Library/Application Support/VoxelCraft, 윈도우: %APPDATA%\VoxelCraft).
+     */
+    private static Path chooseRoot() {
+        Path local = Path.of("saves");
+        if (Files.isDirectory(local) || Files.exists(Path.of("build.gradle"))) return local;
+        String os = System.getProperty("os.name", "").toLowerCase();
+        Path home = Path.of(System.getProperty("user.home"));
+        if (os.contains("win")) {
+            String appData = System.getenv("APPDATA");
+            return (appData != null ? Path.of(appData) : home).resolve("VoxelCraft").resolve("saves");
+        }
+        if (os.contains("mac")) return home.resolve("Library/Application Support/VoxelCraft/saves");
+        return home.resolve(".voxelcraft/saves");
+    }
 
     public record WorldInfo(String name, Path folder, long seed, long lastPlayed) {}
 

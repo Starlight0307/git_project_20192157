@@ -10,6 +10,15 @@ JAVA_HOME=/tmp/jdk21/Contents/Home ./gradlew run
 
 macOS에서는 프로젝트의 application 설정에 `-XstartOnFirstThread`가 포함되어 있다.
 
+## 실행 방법
+- 설치 파일 (자바 설치 필요 없음)
+  - 맥: `VoxelCraft-1.0.0.dmg` 를 열고 VoxelCraft 를 응용 프로그램 폴더로 끌어다 놓기. 처음 열 때 "확인되지 않은 개발자" 경고가 나오면 앱을 Control+클릭 → 열기
+  - 윈도우: `VoxelCraft-1.0.0.exe` 설치 → 시작 메뉴·바탕화면의 VoxelCraft. "Windows의 PC 보호" 창이 나오면 추가 정보 → 실행
+  - 설치 파일은 GitHub 의 Actions → "VoxelCraft 설치 파일" → 최근 실행 → Artifacts 에서 내려받음 (main 에 푸시할 때마다 새로 만들어짐)
+  - 저장 위치: 맥 `~/Library/Application Support/VoxelCraft`, 윈도우 `%APPDATA%\VoxelCraft`
+- 직접 만들기: `Minecraft` 폴더에서 `./gradlew packageApp` (맥이면 dmg, 윈도우면 exe 가 `build/package` 에 생김, JDK 21 필요)
+- 개발용 실행: `./gradlew run` (프로젝트 폴더의 `saves` 를 씀)
+
 ## 조작
 
 - 화면 클릭: 마우스 시야 잠금

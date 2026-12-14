@@ -19,7 +19,9 @@ import static org.lwjgl.opengl.GL11.*;
  * (AWT 는 창을 띄우지 않는 headless 모드로만 써서 GLFW 와 부딪히지 않음 — Main 에서 java.awt.headless 를 켬)
  */
 public final class TextRenderer {
-    private static final String FONT_NAME = "Apple SD Gothic Neo";
+    // [NEW] 운영체제마다 있는 한글 글꼴 (맥: 애플 SD 산돌고딕 Neo, 윈도우: 맑은 고딕)
+    private static final String FONT_NAME = System.getProperty("os.name", "").toLowerCase().contains("win") ? "Malgun Gothic"
+        : System.getProperty("os.name", "").toLowerCase().contains("mac") ? "Apple SD Gothic Neo" : "SansSerif";
     private static final int MAX_CACHED = 256;
 
     private record Key(String text, int size, int rgb) {}
