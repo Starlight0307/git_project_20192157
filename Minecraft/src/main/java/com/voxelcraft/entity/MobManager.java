@@ -11,7 +11,13 @@ import com.voxelcraft.world.World;
 import org.joml.Matrix4f;
 import org.joml.Vector3f;
 
+import com.voxelcraft.net.NetSession;
+import com.voxelcraft.net.RemotePlayer;
+
 import java.util.ArrayList;
+import java.util.Collection;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.List;
 import java.util.Random;
 
@@ -28,6 +34,68 @@ public final class MobManager {
     private final Random random = new Random();
     private float spawnSeconds;
     private float lastRayDistance;
+    // [NEW] 멀티플레이
+    private boolean remote;                         // 손님: 몹은 호스트가 움직이고 여기서는 보이기만
+    private Collection<RemotePlayer> others = List.of();  // 호스트: 어둠방울이 쫓을 다른 사람들
+    private RemoteHit remoteHit;                    // 호스트: 다른 사람이 맞음 / 손님: 내가 몹을 때림
+
+    public interface RemoteHit {
+        void playerHurt(int playerId, int amount, float dirX, float dirZ);
+        void mobAttacked(int mobId, int damage, float dirX, float dirZ);
+        void giveItem(int playerId, ItemType item, int count, float x, float y, float z);
+    }
+
+    private DroppedItems drops;
+
+    public void setDrops(DroppedItems drops) { this.drops = drops; }
+    public void setRemote(boolean remote) { this.remote = remote; }
+    public void setOthers(Collection<RemotePlayer> others) { this.others = others; }
+    public void setRemoteHit(RemoteHit remoteHit) { this.remoteHit = remoteHit; }
+
+    /** 호스트: 보낼 몹 목록 */
+    public List<NetSession.MobState> snapshot() {
+        List<NetSession.MobState> list = new ArrayList<>(mobs.size());
+        for (Mob m : mobs) {
+            list.add(new NetSession.MobState(m.id, m.kind.ordinal(), m.position.x, m.position.y, m.position.z, m.yaw,
+                m.hurtSeconds > 0, m.isAlive() ? -1 : m.deathSeconds));
+        }
+        return list;
+    }
+
+    /** 손님: 받은 몹 목록으로 바꿈 (있던 몹은 목표만 옮김) */
+    public void applySnapshot(List<NetSession.MobState> states) {
+        Map<Integer, Mob> byId = new HashMap<>();
+        for (Mob m : mobs) byId.put(m.id, m);
+        List<Mob> next = new ArrayList<>(states.size());
+        for (NetSession.MobState s : states) {
+            Mob m = byId.get(s.id());
+            if (m == null) {
+                m = new Mob(s.id(), Mob.Kind.values()[s.kind()], s.x(), s.y(), s.z(), random);
+            }
+            m.targetX = s.x();
+            m.targetY = s.y();
+            m.targetZ = s.z();
+            float oldX = m.position.x, oldZ = m.position.z;
+            m.yaw = s.yaw();
+            if (s.hurt() && m.hurtSeconds <= 0) m.hurtSeconds = 0.3f;
+            m.deathSeconds = s.death();
+            m.onGround = Math.abs(s.y() - m.position.y) < 0.05f;
+            m.walkTime += (float) Math.hypot(s.x() - oldX, s.z() - oldZ) * 2;
+            next.add(m);
+        }
+        mobs.clear();
+        mobs.addAll(next);
+    }
+
+    /** 호스트: 손님이 몹을 때림 */
+    public void attackById(int attackerId, int mobId, int damage, float dirX, float dirZ) {
+        for (Mob m : mobs) {
+            if (m.id == mobId && m.isAlive()) {
+                attack(m, damage, new Vector3f(dirX, 0, dirZ));
+                m.lastAttacker = attackerId;  // attack() 이 0 으로 적은 것을 덮어씀
+            }
+        }
+    }
 
     public MobManager(World world, Player player) {
         this.world = world;
@@ -38,6 +106,14 @@ public final class MobManager {
 
     // ---------- 매 틱 ----------
     public void update(float dt) {
+        if (remote) {
+            for (Mob m : mobs) {
+                float k = Math.min(1, dt * 10);
+                m.position.add((m.targetX - m.position.x) * k, (m.targetY - m.position.y) * k, (m.targetZ - m.position.z) * k);
+                m.hurtSeconds = Math.max(0, m.hurtSeconds - dt);
+            }
+            return;
+        }
         spawnSeconds -= dt;
         if (spawnSeconds <= 0) {
             spawnSeconds = 1.0f;
@@ -62,12 +138,15 @@ public final class MobManager {
             }
             if (mob.isAlive()) {
                 if (mob.kind == Mob.Kind.PUFFHOG) thinkPuffhog(mob, dt, dx, dz);
-                else thinkGloomling(mob, dt, dx, dz, distance, playerFeet);
+                else thinkGloomling(mob, dt);
             }
-            boolean wasAlive = mob.isAlive();
             mob.physics(world, dt);
             if (mob.position.y < -10) mob.deathSeconds = 99;  // 세상 밖으로 떨어짐
-            if (wasAlive && !mob.isAlive()) giveDrops(mob);
+            // 쓰러진 뒤 한 번만 (맞는 순간은 update 밖이라 여기서 확인)
+            if (!mob.isAlive() && !mob.dropsGiven) {
+                mob.dropsGiven = true;
+                if (mob.lastAttacker >= 0) giveDrops(mob);  // 햇빛에 녹기만 한 몹은 아이템 없음
+            }
         }
     }
 
@@ -98,11 +177,28 @@ public final class MobManager {
         }
     }
 
-    private void thinkGloomling(Mob mob, float dt, float dx, float dz, float distance, float playerFeet) {
+    private void thinkGloomling(Mob mob, float dt) {
         mob.attackCooldown = Math.max(0, mob.attackCooldown - dt);
         mob.hopCooldown = Math.max(0, mob.hopCooldown - dt);
+        // [NEW] 가장 가까운 사람(나 또는 다른 플레이어)을 쫓음
+        Vector3f eye = player.getCamera().getPosition();
+        float tx = eye.x, tz = eye.z, playerFeet = eye.y - Config.PLAYER_HEIGHT;
+        int targetId = -1;
         boolean alive = !player.getVitals().isDead();
-        boolean chasing = alive && distance < 18;
+        float best = alive ? (float) Math.hypot(tx - mob.position.x, tz - mob.position.z) : Float.MAX_VALUE;
+        for (RemotePlayer other : others) {
+            if (!other.isVisible()) continue;
+            float d = (float) Math.hypot(other.x - mob.position.x, other.z - mob.position.z);
+            if (d < best) {
+                best = d;
+                tx = other.x;
+                tz = other.z;
+                playerFeet = other.feetY();
+                targetId = other.id;
+            }
+        }
+        float dx = tx - mob.position.x, dz = tz - mob.position.z, distance = best;
+        boolean chasing = best < 18;
         if (chasing) {
             mob.yaw = (float) Math.atan2(dz, dx);
             // 통통 튀며 다가감: 땅에 있으면 잠깐 멈췄다가 뜀
@@ -114,7 +210,8 @@ public final class MobManager {
             }
             float dy = Math.abs(playerFeet - mob.position.y);
             if (distance < 1.3f && dy < 1.6f && mob.attackCooldown <= 0) {
-                player.hurtBy(Config.GLOOMLING_DAMAGE, -dx, -dz);
+                if (targetId < 0) player.hurtBy(Config.GLOOMLING_DAMAGE, dx, dz);
+                else if (remoteHit != null) remoteHit.playerHurt(targetId, Config.GLOOMLING_DAMAGE, dx, dz);
                 mob.attackCooldown = 1.3f;
             }
         } else {
@@ -149,12 +246,56 @@ public final class MobManager {
         mob.wantZ = (float) Math.sin(mob.yaw) * strength;
     }
 
-    // shortcut: 떨어진 아이템을 땅에 놓지 않고 바로 인벤토리로 넣음 — 아이템 엔티티를 만들 때 바꾸기
+    /** [NEW] 쓰러진 몹 자리에 아이템을 떨어뜨림 (손님이 잡았으면 그 손님 화면에 떨어짐) */
     private void giveDrops(Mob mob) {
+        ItemType item = null;
+        int count = 0;
         if (mob.kind == Mob.Kind.PUFFHOG) {
-            player.getInventory().add(ItemType.MEAT, 1 + random.nextInt(2));
+            item = ItemType.MEAT;
+            count = 1 + random.nextInt(2);
         } else if (random.nextFloat() < 0.6f) {
-            player.getInventory().add(ItemType.COAL, 1);
+            item = ItemType.COAL;
+            count = 1;
+        }
+        if (item == null) return;
+        Vector3f p = mob.position;
+        if (mob.lastAttacker > 0 && remoteHit != null) remoteHit.giveItem(mob.lastAttacker, item, count, p.x, p.y + 0.5f, p.z);
+        else if (drops != null) drops.spawn(item, count, p.x, p.y + 0.5f, p.z);
+    }
+
+    /** [NEW] 몹 저장: 종류·위치·체력 (월드 폴더의 mobs.dat) */
+    public void save(java.nio.file.Path file) {
+        try (java.io.DataOutputStream out = new java.io.DataOutputStream(java.nio.file.Files.newOutputStream(file))) {
+            int alive = 0;
+            for (Mob m : mobs) if (m.isAlive()) alive++;
+            out.writeInt(alive);
+            for (Mob m : mobs) {
+                if (!m.isAlive()) continue;
+                out.writeByte(m.kind.ordinal());
+                out.writeFloat(m.position.x);
+                out.writeFloat(m.position.y);
+                out.writeFloat(m.position.z);
+                out.writeFloat(m.yaw);
+                out.writeInt(m.health);
+            }
+        } catch (java.io.IOException exception) {
+            System.err.println("몹 저장에 실패했습니다: " + exception.getMessage());
+        }
+    }
+
+    public void load(java.nio.file.Path file) {
+        if (!java.nio.file.Files.exists(file)) return;
+        try (java.io.DataInputStream in = new java.io.DataInputStream(java.nio.file.Files.newInputStream(file))) {
+            int count = in.readInt();
+            for (int i = 0; i < count; i++) {
+                Mob.Kind kind = Mob.Kind.values()[in.readUnsignedByte()];
+                Mob m = new Mob(kind, in.readFloat(), in.readFloat(), in.readFloat(), random);
+                m.yaw = in.readFloat();
+                m.health = in.readInt();
+                mobs.add(m);
+            }
+        } catch (java.io.IOException | RuntimeException exception) {
+            System.err.println("몹을 불러오지 못했습니다: " + exception.getMessage());
         }
     }
 
@@ -235,7 +376,15 @@ public final class MobManager {
     public float getLastRayDistance() { return lastRayDistance; }
 
     public void attack(Mob mob, int damage, Vector3f lookDirection) {
+        if (remote) {
+            // 손님: 호스트에게 알리고 소리·빨간 빛만 먼저 보여 줌
+            if (remoteHit != null) remoteHit.mobAttacked(mob.id, damage, lookDirection.x, lookDirection.z);
+            mob.hurtSeconds = 0.3f;
+            Sound.play(Sound.Effect.HIT, mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.8f);
+            return;
+        }
         if (!mob.hurt(damage, lookDirection.x, lookDirection.z)) return;
+        mob.lastAttacker = 0;
         Sound.play(Sound.Effect.HIT, mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.8f);
         Sound.play(mob.kind == Mob.Kind.PUFFHOG ? Sound.Effect.PUFF_HURT : Sound.Effect.GLOOM_HURT,
             mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.8f);

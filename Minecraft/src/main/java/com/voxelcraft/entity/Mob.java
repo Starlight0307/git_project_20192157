@@ -32,7 +32,12 @@ public final class Mob {
 
     private static final float DEATH_SECONDS = 0.7f;
 
+    private static int nextId = 1;
+    public final int id;            // [NEW] 멀티플레이에서 같은 몹을 가리키는 번호
     public final Kind kind;
+    public float targetX, targetY, targetZ;
+    public int lastAttacker = -1;  // [NEW] 마지막으로 때린 사람 번호 (0 = 호스트/혼자 하는 나, -1 = 아무도) — 아이템을 그 사람에게
+    public boolean dropsGiven;     // [NEW] 아이템을 이미 줬는지  // [NEW] 손님 화면: 호스트가 보낸 위치로 부드럽게 따라감
     public final Vector3f position = new Vector3f();
     public float yaw;              // 바라보는 방향(라디안), 앞 = (cos, sin)
     public float wantX;            // 가고 싶은 방향 (길이 0~1)
@@ -55,6 +60,11 @@ public final class Mob {
     public float hopCooldown;
 
     public Mob(Kind kind, float x, float y, float z, Random random) {
+        this(nextId++, kind, x, y, z, random);
+    }
+
+    public Mob(int id, Kind kind, float x, float y, float z, Random random) {
+        this.id = id;
         this.kind = kind;
         this.health = kind.maxHealth;
         position.set(x, y, z);
@@ -167,6 +177,7 @@ public final class Mob {
         float d = gloom.rayDistance(new Vector3f(0, 0.5f, 0), new Vector3f(1, 0, 0), 5);
         if (Math.abs(d - 2.6f) > 0.01f) throw new AssertionError("앞의 몹까지 거리 " + d);
         if (gloom.rayDistance(new Vector3f(0, 0.5f, 0), new Vector3f(-1, 0, 0), 5) >= 0) throw new AssertionError("뒤는 안 맞음");
+        if (hog.dropsGiven || hog.lastAttacker != -1) throw new AssertionError("hurt 만으로는 아이템·때린 사람이 정해지지 않음 (MobManager 가 정함)");
         System.out.println("Mob self-test OK");
     }
 }

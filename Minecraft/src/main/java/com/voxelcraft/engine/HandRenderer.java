@@ -185,7 +185,7 @@ public final class HandRenderer {
     }
 
     /** 모델의 X(가로)·Y(세로) 평면에 놓인 그림 한 장 */
-    private void addQuad(Matrix4f model, float x, float y, float width, float height, int tile) {
+    public void addQuad(Matrix4f model, float x, float y, float width, float height, int tile) {
         float[][] local = {{x, y}, {x + width, y}, {x + width, y + height}, {x, y + height}};
         float[][] corner = new float[4][];
         for (int v = 0; v < 4; v++) {

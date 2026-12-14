@@ -19,7 +19,8 @@ public final class TextureAtlas {
     public static final int TILE_COUNT = 16;
     public static final int TILE_SIZE = 32;
     public static final int ATLAS_SIZE = TILE_COUNT * TILE_SIZE;
-    private static final int LAST_TILE = 25;
+    private static final int LAST_TILE = 26;
+    public static final int TORCH_MODEL_TILE = 26;  // [NEW] 3D 횃불용 꽉 찬 그림 (위 불꽃, 아래 나무)
     public static final int CRACK_TILE = 32;     // [NEW] 32~41: 블록 금 10단계
     public static final int CRACK_STAGES = 10;
     public static final int SKIN_TILE = 42;      // [NEW] 손 피부
@@ -98,6 +99,8 @@ public final class TextureAtlas {
 
     // ---------- 타일 ----------
     private static int[] pixel(int tile, int x, int y) {
+        int[] crisp = Blocks16.pixel(tile, x / 2, y / 2);  // [NEW] 블록은 16px 픽셀아트를 2배로 (또렷하고 조화롭게)
+        if (crisp != null) return crisp;
         return switch (tile) {
             case 0 -> grass(tile, x, y);
             case 1 -> dirt(tile, x, y);
@@ -121,6 +124,7 @@ public final class TextureAtlas {
             case 15 -> pick(BEDROCK, tone(tile, x, y, 1.4f));
             case 24 -> grassSide(x, y);
             case 25 -> craftingTop(x, y);
+            case 26 -> torchModel(x, y);
             case 42 -> pick(SKIN, tone(tile, x, y, 0.5f));
             case 44 -> fluff(x, y);
             case 45 -> puffFace(x, y);
@@ -134,14 +138,14 @@ public final class TextureAtlas {
     }
 
     // ---------- 팔레트 (어두운 → 밝은 순). 색을 몇 가지로만 써서 깔끔한 픽셀아트 느낌 ----------
-    private static final int[] GRASS = {0x3B7424, 0x4A862C, 0x569636, 0x62A63E, 0x72B84A};
+    private static final int[] GRASS = {0x3A6626, 0x46752C, 0x528433, 0x5E923A, 0x6CA043};  // 형광 연두 대신 차분한 풀색
     private static final int[] DIRT = {0x5A3E27, 0x6A4A30, 0x785538, 0x866142, 0x946D4C};
     private static final int[] STONE = {0x5E5F63, 0x6C6D71, 0x7A7B7F, 0x88898D, 0x96979A};
     private static final int[] SAND = {0xC8B07A, 0xD5BE88, 0xDFC994, 0xE7D3A0, 0xEFDDAD};
     private static final int[] BARK = {0x3F2C19, 0x4D3720, 0x5B4227, 0x6A4D2F, 0x775837};
     private static final int[] RINGS = {0x8E653A, 0xA27748, 0xB48755, 0xC39663, 0xCFA36F};
     private static final int[] PLANK = {0x86603A, 0x976D43, 0xA67A4C, 0xB38755, 0xBF935F};
-    private static final int[] LEAF = {0x224F17, 0x2D6520, 0x387828, 0x438A31, 0x52A03C};
+    private static final int[] LEAF = {0x23461A, 0x2C5620, 0x356527, 0x3F742E, 0x4B8437};
     private static final int[] WATER = {0x2A58AE, 0x3264BC, 0x3A70C8, 0x447CD2, 0x5088DA};
     private static final int[] FLUFF = {0xCDBBA3, 0xDCCDB7, 0xE7DAC7, 0xF1E7D7, 0xFAF3E8};
     private static final int[] PINK = {0xC9787F, 0xD6868C, 0xE0949A, 0xE9A3A8, 0xF0B2B6};
@@ -243,7 +247,12 @@ public final class TextureAtlas {
     }
 
     private static int[] grass(int tile, int x, int y) {
-        return pick(GRASS, tone(tile, x, y, 1.15f));
+        // [NEW] 바탕 얼룩 + 세로 3px 풀잎 획 (끝은 밝고 뿌리는 어둡게)
+        float v = tone(tile, x, y, 0.85f);
+        float blade = rnd(tile + 100, x, y / 3);
+        if (blade > 0.8f) v += y % 3 == 0 ? 0.55f : 0.25f;
+        else if (blade < 0.14f) v -= 0.45f;
+        return pick(GRASS, v);  // pick 은 −1~1 값을 받음
     }
 
     private static int[] dirt(int tile, int x, int y) {
@@ -325,11 +334,20 @@ public final class TextureAtlas {
 
     private static int[] leaves(int tile, int x, int y) {
         // 잎 덩어리: 작은 잎 모양들이 겹친 느낌 (밝은 잎 윗면, 어두운 틈). 구멍은 드물게
-        float clump = smooth(tile, x, y, 0.38f);
-        float detail = Noise.noise2(x * 0.7f + 13, y * 0.7f + 29);
-        if (clump < -0.42f && detail < -0.2f) return CLEAR;
-        float v = clump * 1.2f + detail * 0.6f;
+        // [NEW] 잎 뭉치 사이로 틈이 보이고, 뭉치 윗가장자리는 밝게·아랫가장자리는 어둡게 (입체감)
+        if (leafAt(tile, x, y) < 0) return CLEAR;
+        float v = leafAt(tile, x, y) * 0.8f - 0.3f + (rnd(tile, x, y) - 0.5f) * 0.45f;
+        if (leafAt(tile, x, y - 1) < 0) v += 0.65f;
+        if (leafAt(tile, x, y + 1) < 0) v -= 0.6f;
         return pick(LEAF, v);
+    }
+
+    private static float leafAt(int tile, int x, int y) {
+        x = Math.floorMod(x, TILE_SIZE);
+        y = Math.floorMod(y, TILE_SIZE);
+        float clump = smooth(tile, x, y, 0.3f);
+        float detail = Noise.noise2(x * 0.5f + 13, y * 0.5f + 29);
+        return clump * 1.5f + detail * 0.25f + 0.32f;
     }
 
     private static int[] ore(int tile, int x, int y, int[] color, int[] edge) {
@@ -343,6 +361,19 @@ public final class TextureAtlas {
             if (d < radius + 0.9f) return edge;
         }
         return stone;
+    }
+
+    // [NEW] 투명한 곳이 없어 밉맵(멀리서 줄인 그림)에서도 횃불이 사라지지 않음
+    private static int[] torchModel(int x, int y) {
+        if (y < 14) {
+            float heat = 1 - y / 14f;                       // 위로 갈수록 뜨거움
+            float center = 1 - Math.abs(x - 15.5f) / 16f;   // 가운데가 밝음
+            float v = heat * 0.6f + center * 0.5f + (rnd(26, x, y) - 0.5f) * 0.12f;
+            return v > 0.85f ? hex(0xFFF7CF) : v > 0.62f ? hex(0xFFD461) : v > 0.42f ? hex(0xF59A2E) : hex(0xC8561C);
+        }
+        if (y < 18) return (x + y) % 3 == 0 ? hex(0x2B1E14) : hex(0x3D2A1A);  // 그을린 끝
+        int[] wood = x % 8 == 0 ? hex(0x6B4524) : x % 8 == 7 ? hex(0x9C6C3C) : hex(0x86592F);
+        return rnd(27, x, y) > 0.92f ? shade(wood, 0.82) : wood;
     }
 
     private static int[] torch(int x, int y) {

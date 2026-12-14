@@ -90,6 +90,7 @@ public final class Shader {
 
             vec3 toLinear(vec3 c) { return pow(c, vec3(2.2)); }
             vec3 toScreen(vec3 c) {
+                c *= 0.8;  // [NEW] 노출: 한낮 잔디가 형광색으로 뜨지 않게
                 c = c * (2.51 * c + 0.03) / (c * (2.43 * c + 0.59) + 0.14);  // 부드러운 톤매핑 (밝은 곳이 하얗게 날아가지 않게)
                 return pow(clamp(c, 0.0, 1.0), vec3(1.0 / 2.2));
             }
@@ -106,9 +107,26 @@ public final class Shader {
                 return sum / 9.0;
             }
             void main() {
-                vec4 texel = texture(atlas, textureUv);
+                // [NEW] 바둑판 반복 줄이기: 블록마다 다른 난수 h 로
+                //  (1) 땅 종류(잔디 윗면·흙·돌·모래) 윗면 무늬를 0/90/180/270도 돌리고 (2) 밝기를 살짝 다르게
+                vec3 cell = floor(vWorld - vNormal * 0.01);
+                float h = fract(sin(dot(cell, vec3(12.9898, 78.233, 37.719))) * 43758.5453);
+                vec2 tileOrigin = floor(textureUv * 16.0) / 16.0;
+                int tileId = int(tileOrigin.y * 16.0 + 0.5) * 16 + int(tileOrigin.x * 16.0 + 0.5);
+                vec2 uv = textureUv;
+                bool natural = tileId == 0 || tileId == 1 || tileId == 2 || tileId == 4;
+                if (natural && vNormal.y > 0.5 && waterPass < 0.5) {
+                    vec2 local = (textureUv - tileOrigin) * 16.0 - 0.5;
+                    int turn = int(h * 4.0);
+                    if (turn == 1) local = vec2(-local.y, local.x);
+                    else if (turn == 2) local = -local;
+                    else if (turn == 3) local = vec2(local.y, -local.x);
+                    uv = tileOrigin + clamp(local + 0.5, 0.002, 0.998) / 16.0;
+                }
+                vec4 texel = textureGrad(atlas, uv, dFdx(textureUv), dFdy(textureUv));
                 if (waterPass < 0.5 && texel.a < 0.5) discard;
                 vec3 albedo = toLinear(texel.rgb);
+                if (waterPass < 0.5) albedo *= 0.94 + 0.1 * fract(h * 7.31);
                 vec3 n = vNormal;
                 if (vEmissive > 0.5) {
                     fragmentColor = vec4(toScreen(albedo * 1.6), 1.0);

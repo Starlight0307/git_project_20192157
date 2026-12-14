@@ -197,32 +197,62 @@ public final class ChunkMesher {
     }
 
     // ---------- 횃불: 가운데 얇은 막대 ----------
+    /**
+     * [NEW] 횃불: 가는 막대(빛 받는 나무) + 위쪽 불씨 덩어리(스스로 빛남).
+     * 아래가 단단하면 곧게 서고, 아니면 붙은 벽 쪽 아래에서 시작해 벽 반대쪽으로 기운다.
+     * 그림은 꽉 찬(투명 없는) 횃불 전용 타일 26 을 써서 멀리서도 깨지지 않음.
+     */
     private void addTorch(int x, int y, int z) {
-        float wx = baseX + x, wz = baseZ + z;
-        float x0 = wx + 7 / 16f, x1 = wx + 9 / 16f, z0 = wz + 7 / 16f, z1 = wz + 9 / 16f;
-        float y0 = y, y1 = y + 26 / 32f;
-        int tile = 11;
-        float u0 = 14 / 32f, u1 = 18 / 32f, vTop = 6 / 32f, vBottom = 1f, vFlame = 10 / 32f;
-        float sky = skyAt(x, y, z) / 15f;
-        // 네 옆면 + 윗면 (스스로 빛나므로 명암 1, 블록 빛 1)
-        float[][] sides = {
-            {x1, z0, x0, z0}, {x0, z1, x1, z1}, {x0, z0, x0, z1}, {x1, z1, x1, z0}
-        };
-        for (float[] s : sides) {
-            quad(s[0], y0, s[1], s[2], y0, s[3], s[2], y1, s[3], s[0], y1, s[1],
-                tile, u0, vBottom, u1, vTop, sky);
+        float leanX = 0, leanZ = 0;
+        if (!blockAt(x, y - 1, z).isSolid()) {
+            int[][] sides = {{-1, 0}, {1, 0}, {0, -1}, {0, 1}};
+            for (int[] side : sides) {
+                if (blockAt(x + side[0], y, z + side[1]).isSolid()) {
+                    leanX = side[0];
+                    leanZ = side[1];
+                    break;
+                }
+            }
         }
-        quad(x0, y1, z1, x1, y1, z1, x1, y1, z0, x0, y1, z0, tile, u0, vFlame, u1, vTop, sky);
+        boolean wall = leanX != 0 || leanZ != 0;
+        float sky = skyAt(x, y, z) / 15f;
+        float[] torch = {baseX + x + 0.5f, wall ? y + 0.22f : y, baseZ + z + 0.5f, leanX, leanZ,
+            wall ? 0.44f : 0, wall ? 0.16f : 0};
+        float stick = 1 / 16f, ember = 1.35f / 16f;
+        // 막대: 타일 아래쪽 나무 부분, 불씨: 위쪽 불꽃 부분
+        torchBox(torch, 0, 1, stick, 0.42f, 1f, 0.58f, 0.52f, false, sky);
+        torchBox(torch, 1, 1.28f, ember, 0.38f, 0.42f, 0.62f, 0.1f, true, sky);
     }
 
-    private void quad(float ax, float ay, float az, float bx, float by, float bz,
-                      float cx, float cy, float cz, float dx, float dy, float dz,
-                      int tile, float u0, float v0, float u1, float v1, float sky) {
-        float[][] p = {{ax, ay, az, u0, v0}, {bx, by, bz, u1, v0}, {cx, cy, cz, u1, v1}, {dx, dy, dz, u0, v1}};
-        int[] order = {0, 1, 2, 0, 2, 3};
+    /** 기운 막대 상자 한 개. h 는 막대 길이(10/16) 비율, 바닥 → 위로 갈수록 벽에서 멀어짐 */
+    private void torchBox(float[] t, float h0, float h1, float half, float u0, float vBottom, float u1, float vTop,
+                          boolean glow, float sky) {
+        float length = 10 / 16f;
+        float[][] c = new float[8][];
+        int index = 0;
+        for (float h : new float[] {h0, h1}) {
+            float off = t[5] + (t[6] - t[5]) * h;
+            float px = t[0] + t[3] * off, pz = t[2] + t[4] * off, py = t[1] + h * length;
+            c[index++] = new float[] {px - half, py, pz - half};
+            c[index++] = new float[] {px + half, py, pz - half};
+            c[index++] = new float[] {px + half, py, pz + half};
+            c[index++] = new float[] {px - half, py, pz + half};
+        }
+        // 0..3 아래 (-,-)(+,-)(+,+)(-,+), 4..7 위
+        int[][] faces = {{1, 0, 4, 5, 2}, {3, 2, 6, 7, 3}, {0, 3, 7, 4, 4}, {2, 1, 5, 6, 5}};
+        for (int[] f : faces) {
+            float[] a = c[f[0]], b = c[f[1]], cc = c[f[2]], d = c[f[3]];
+            torchQuad(a, b, cc, d, u0, vBottom, u1, vTop, glow ? 6 : f[4], sky);
+        }
+        torchQuad(c[7], c[6], c[5], c[4], u0, vTop, u1, vTop + (u1 - u0), glow ? 6 : 0, sky);
+        if (glow) torchQuad(c[0], c[1], c[2], c[3], u0, vTop, u1, vTop + (u1 - u0), 6, sky);
+    }
+
+    private void torchQuad(float[] a, float[] b, float[] c, float[] d, float u0, float v0, float u1, float v1, int face, float sky) {
+        float[][] p = {{a[0], a[1], a[2], u0, v0}, {b[0], b[1], b[2], u1, v0}, {c[0], c[1], c[2], u1, v1}, {d[0], d[1], d[2], u0, v1}};
         float[] one = new float[FLOATS];
-        for (int i : order) {
-            float[] uv = tileUv(tile, p[i][3], p[i][4]);
+        for (int i : new int[] {0, 1, 2, 0, 2, 3}) {
+            float[] uv = tileUv(TextureAtlas.TORCH_MODEL_TILE, p[i][3], p[i][4]);
             one[0] = p[i][0];
             one[1] = p[i][1];
             one[2] = p[i][2];
@@ -231,10 +261,11 @@ public final class ChunkMesher {
             one[5] = 1f;
             one[6] = sky;
             one[7] = 1f;
-            one[8] = 6f;  // 6 = 스스로 빛나는 횃불 (셰이더에서 조명 무시)
+            one[8] = face;  // 6 = 스스로 빛남, 그 밖에는 보통 면처럼 빛을 받음
             appendOpaque(one, 0);
         }
     }
+
 
     private void appendOpaque(float[] source, int offset) {
         if (opaqueSize + FLOATS > opaque.length) opaque = Arrays.copyOf(opaque, opaque.length * 2);

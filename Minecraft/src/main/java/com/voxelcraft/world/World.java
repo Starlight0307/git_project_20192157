@@ -22,10 +22,39 @@ public final class World {
     // 빛 퍼뜨리기용 대기열 (청크 안 칸 번호 + 빛 세기)
     private int[] queue = new int[1 << 16];
 
+    // [NEW] 멀티플레이: 내가 바꾼 블록을 알려 줄 곳. 네트워크에서 받은 변경은 알리지 않음(quiet)
+    public interface ChangeListener {
+        void changed(int x, int y, int z, BlockType type);
+    }
+
+    private ChangeListener changeListener;
+    private boolean quiet;
+
+    public void setChangeListener(ChangeListener listener) {
+        changeListener = listener;
+    }
+
+    /** [NEW] 다른 사람이 바꾼 블록 적용 (다시 알리지 않음) */
+    public void setBlockFromNetwork(int x, int y, int z, BlockType type) {
+        quiet = true;
+        try {
+            if (isChunkLoaded(x, z)) setBlock(x, y, z, type);
+            else changedBlocks.put(blockKey(x, y, z), type);
+        } finally {
+            quiet = false;
+        }
+    }
+
     public World(Path saveDirectory, long seed, TextureAtlas textureAtlas) {
+        this(saveDirectory, seed, textureAtlas, Map.of());
+    }
+
+    /** initialChanges: 멀티플레이 접속 때 호스트에게서 받은 바뀐 블록 (청크를 만들기 전에 넣음) */
+    public World(Path saveDirectory, long seed, TextureAtlas textureAtlas, Map<Long, BlockType> initialChanges) {
         this.saveDirectory = saveDirectory;
         Noise.setSeed(seed);
         this.textureAtlas = textureAtlas;  // 아틀라스는 Main 이 하나만 만들어 모든 월드가 같이 씀
+        changedBlocks.putAll(initialChanges);
         loadChangedBlocks();
         loadTime();
         // 시작할 때는 둘레 청크를 한 번에 만들고, 빛을 다 계산한 뒤 메쉬를 만든다
@@ -146,6 +175,13 @@ public final class World {
         return Math.max(sky, block);
     }
 
+    /** [NEW] 횃불이 붙어 있을 곳이 있는지: 아래가 단단하거나 옆 벽 하나라도 단단하면 됨 */
+    public boolean isTorchSupported(int x, int y, int z) {
+        if (getBlock(x, y - 1, z).isSolid()) return true;
+        return getBlock(x - 1, y, z).isSolid() || getBlock(x + 1, y, z).isSolid()
+            || getBlock(x, y, z - 1).isSolid() || getBlock(x, y, z + 1).isSolid();
+    }
+
     /** [NEW] 멀티플레이: 다른 사람이 바꾼 블록도 같은 방법으로 적용 (저장 포함) */
     public Map<Long, BlockType> getChangedBlocks() {
         return changedBlocks;
@@ -181,6 +217,7 @@ public final class World {
         }
         chunk.setBlock(Math.floorMod(x, 16), y, Math.floorMod(z, 16), type);
         changedBlocks.put(blockKey(x, y, z), type);
+        if (!quiet && changeListener != null) changeListener.changed(x, y, z, type);
         // [NEW] 빛 다시 계산: 이 청크와 옆 청크. 빛이 바뀐 옆 청크만 메쉬를 다시 만든다
         computeLight(chunk);
         rebuildMesh(chunkX, chunkZ);

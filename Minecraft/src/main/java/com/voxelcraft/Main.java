@@ -18,6 +18,7 @@ import com.voxelcraft.world.Chunk;
 import com.voxelcraft.world.World;
 import com.voxelcraft.world.WorldStorage;
 import com.voxelcraft.world.WorldStorage.WorldInfo;
+import org.joml.Matrix4f;
 import org.joml.Vector3f;
 import org.lwjgl.opengl.GL;
 
@@ -34,7 +35,7 @@ import static org.lwjgl.opengl.GL11.*;
 /**
  * [NEW] 시작점: 창·그리기 도구를 만들고, 시작 화면(배경 월드) ↔ 게임(월드 세션) ↔ 메뉴(일시정지·설정)를 오간다.
  */
-public final class Main implements MenuSystem.Listener {
+public final class Main implements MenuSystem.Listener, com.voxelcraft.net.NetSession.Handler {
     private static final float FIXED_TICK_SECONDS = 1.0f / Config.TICKS_PER_SECOND;
     private static final long TITLE_SEED = 31337L;
 
@@ -62,6 +63,14 @@ public final class Main implements MenuSystem.Listener {
     private InventoryScreen inventoryScreen;
     private StatusHud statusHud;
     private com.voxelcraft.entity.MobManager mobs;  // [NEW] 몹
+    private com.voxelcraft.entity.DroppedItems drops;  // [NEW] 땅에 떨어진 아이템
+    private boolean deathHandled;  // [NEW] 쓰러진 순간 한 번만 가방을 흩뿌림
+    // [NEW] 멀티플레이 연결 (없으면 null) 과 보내기 간격
+    private com.voxelcraft.net.NetSession net;
+    private float poseSendSeconds;
+    private Path guestFolder;  // [NEW] 손님일 때 내 인벤토리·체력·위치를 둘 곳 (saves/servers/<주소>)
+    private float mobSendSeconds;
+    private float timeSendSeconds;
     private WorldInfo worldInfo;     // 싱글플레이 월드 (멀티 접속 중이면 null)
     private Runnable pendingAction;  // "불러오는 중" 화면을 한 번 그린 뒤 실행할 일
     private String loadingText = "";
@@ -134,47 +143,76 @@ public final class Main implements MenuSystem.Listener {
 
     // ---------- 월드 세션 ----------
     private void startSession(World newWorld, WorldInfo info) {
+        startSession(newWorld, info, info == null ? null : info.folder());
+    }
+
+    /** folder: 플레이어 저장 폴더 (싱글·호스트 = 월드 폴더, 손님 = saves/servers/<주소>, 없으면 null) */
+    private void startSession(World newWorld, WorldInfo info, Path folder) {
         closeTitle();
         world = newWorld;
         worldInfo = info;
         camera = new Camera();
         inventory = new Inventory();
         player = new Player(world, camera, inventory);
-        if (info != null) {
-            inventory.load(info.folder().resolve("inventory.dat"));
-            player.getVitals().load(info.folder().resolve("player.dat"));
-            if (!loadPosition(info.folder().resolve("position.dat"))) player.placeAtSpawn();
-            WorldStorage.touch(info);
+        if (folder != null) {
+            inventory.load(folder.resolve("inventory.dat"));
+            player.getVitals().load(folder.resolve("player.dat"));
+            if (!loadPosition(folder.resolve("position.dat"))) player.placeAtSpawn();
         } else {
             player.placeAtSpawn();
         }
+        if (info != null) WorldStorage.touch(info);
         inventoryScreen = new InventoryScreen(inventory);
         statusHud = new StatusHud();
         mobs = new com.voxelcraft.entity.MobManager(world, player);
         player.setMobs(mobs);
+        drops = new com.voxelcraft.entity.DroppedItems(world, player);
+        player.setDrops(drops);
+        mobs.setDrops(drops);
+        if (info != null) {
+            mobs.load(info.folder().resolve("mobs.dat"));  // [NEW] 저장해 둔 몹
+            drops.load(info.folder().resolve("items.dat"));
+        }
         appliedRenderDistance = Settings.renderDistance;
         menus.close();
         window.setUiOpen(false);
     }
 
     private void saveSession() {
-        if (world == null || worldInfo == null) return;
-        Path folder = worldInfo.folder();
+        if (world == null) return;
+        Path folder = worldInfo != null ? worldInfo.folder() : guestFolder;
+        if (folder == null) return;
+        try {
+            Files.createDirectories(folder);
+        } catch (IOException exception) {
+            System.err.println("저장 폴더를 만들지 못했습니다: " + exception.getMessage());
+            return;
+        }
         if (inventoryScreen.isOpen()) inventoryScreen.close();
         inventory.save(folder.resolve("inventory.dat"));
         player.getVitals().save(folder.resolve("player.dat"));
         savePosition(folder.resolve("position.dat"));
-        world.saveTime();
-        WorldStorage.touch(worldInfo);
+        if (worldInfo != null) {
+            world.saveTime();
+            mobs.save(folder.resolve("mobs.dat"));
+            drops.save(folder.resolve("items.dat"));
+            WorldStorage.touch(worldInfo);
+        }
     }
 
     private void endSession() {
+        if (net != null) {
+            net.close();
+            net = null;
+        }
         saveSession();
         if (world != null) world.cleanup();
         world = null;
         player = null;
         mobs = null;
+        drops = null;
         worldInfo = null;
+        guestFolder = null;
         if (statusHud != null) statusHud.cleanup();
     }
 
@@ -236,22 +274,142 @@ public final class Main implements MenuSystem.Listener {
 
     @Override
     public void joinServer(String address) {
-        menus.showMessage("멀티플레이 접속은 다음 단계에서 연결돼요.");
+        later("'" + address + "' 에 접속하는 중…", () -> {
+            try {
+                com.voxelcraft.net.NetSession[] holder = new com.voxelcraft.net.NetSession[1];
+                com.voxelcraft.net.NetSession.Welcome welcome = com.voxelcraft.net.NetSession.join(address, Settings.playerName, holder);
+                // 손님 월드는 저장하지 않음(폴더 null). 호스트가 바꾼 블록을 청크 만들기 전에 넣음
+                // [NEW] 손님 저장: 서버 주소마다 따로 (같은 서버에 다시 오면 이어서)
+                Path folder = WorldStorage.ROOT.resolve("servers").resolve(address.replaceAll("[^0-9A-Za-z._-]", "_"));
+                startSession(new World(null, welcome.seed(), atlas, welcome.changes()), null, folder);
+                guestFolder = folder;
+                world.setTimeTicks(welcome.timeTicks());
+                net = holder[0];
+                mobs.setRemote(true);
+                hookNet();
+            } catch (IOException | RuntimeException exception) {
+                menus.showMessage("접속하지 못했어요: " + exception.getMessage());
+            }
+        });
     }
 
     @Override
     public String openToLan() {
-        return "LAN 열기는 다음 단계에서 연결돼요.";
+        if (world == null || net != null) return "";
+        try {
+            net = com.voxelcraft.net.NetSession.openHost(Settings.playerName);
+            hookNet();
+            return "열렸어요! 다른 사람은 " + com.voxelcraft.net.NetSession.lanAddress() + " 로 접속하세요";
+        } catch (IOException exception) {
+            return "열지 못했어요: " + exception.getMessage();
+        }
+    }
+
+    /** [NEW] 내가 바꾼 블록 보내기, 몹이 다른 사람을 쫓고 때리게 연결 */
+    private void hookNet() {
+        world.setChangeListener((x, y, z, type) -> net.sendBlock(x, y, z, type));
+        mobs.setOthers(net.getPlayers().values());
+        mobs.setRemoteHit(new com.voxelcraft.entity.MobManager.RemoteHit() {
+            @Override
+            public void playerHurt(int playerId, int amount, float dirX, float dirZ) {
+                net.sendHurt(playerId, amount, dirX, dirZ);
+            }
+
+            @Override
+            public void mobAttacked(int mobId, int damage, float dirX, float dirZ) {
+                net.sendAttack(mobId, damage, dirX, dirZ);
+            }
+
+            @Override
+            public void giveItem(int playerId, com.voxelcraft.item.ItemType item, int count, float x, float y, float z) {
+                net.sendGive(playerId, item.getId(), count, x, y, z);
+            }
+        });
+    }
+
+    /** [NEW] 매 프레임: 받은 메시지 처리, 내 위치(20번/초)·몹(10번/초)·시간(3초마다) 보내기 */
+    private void updateNet(float dt) {
+        net.poll(this);
+        if (net == null || world == null) return;  // poll 중에 연결이 끊겨 시작 화면으로 갔을 수 있음
+        for (com.voxelcraft.net.RemotePlayer other : net.getPlayers().values()) other.update(dt);
+        poseSendSeconds -= dt;
+        if (poseSendSeconds <= 0) {
+            poseSendSeconds = 0.05f;
+            Vector3f p = camera.getPosition();
+            net.sendPose(p.x, p.y, p.z, camera.getYaw(), camera.getPitch());
+        }
+        if (net.isHost()) {
+            mobSendSeconds -= dt;
+            if (mobSendSeconds <= 0) {
+                mobSendSeconds = 0.1f;
+                net.sendMobs(mobs.snapshot());
+            }
+            timeSendSeconds -= dt;
+            if (timeSendSeconds <= 0) {
+                timeSendSeconds = 3;
+                net.sendTime(world.getTimeTicks());
+            }
+        }
+    }
+
+    // ---------- NetSession.Handler (main 스레드) ----------
+    @Override
+    public com.voxelcraft.net.NetSession.WorldSnapshot snapshot() {
+        return new com.voxelcraft.net.NetSession.WorldSnapshot(worldInfo.seed(), world.getTimeTicks(), world.getChangedBlocks());
+    }
+
+    @Override
+    public void onBlock(int x, int y, int z, BlockType type) {
+        if (world == null) return;  // 이미 연결이 끊겨 월드를 닫음
+        world.setBlockFromNetwork(x, y, z, type);
+    }
+
+    @Override
+    public void onTime(long ticks) {
+        if (world == null) return;  // 이미 연결이 끊겨 월드를 닫음
+        world.setTimeTicks(ticks);
+    }
+
+    @Override
+    public void onMobs(List<com.voxelcraft.net.NetSession.MobState> states) {
+        if (world == null) return;  // 이미 연결이 끊겨 월드를 닫음
+        mobs.applySnapshot(states);
+    }
+
+    @Override
+    public void onAttack(int attackerId, int mobId, int damage, float dirX, float dirZ) {
+        if (world == null) return;  // 이미 연결이 끊겨 월드를 닫음
+        mobs.attackById(attackerId, mobId, damage, dirX, dirZ);
+    }
+
+    @Override
+    public void onGive(byte itemId, int count, float x, float y, float z) {
+        if (world == null) return;
+        com.voxelcraft.item.ItemType item = com.voxelcraft.item.ItemType.fromId(itemId);
+        if (item != null) drops.spawn(item, count, x, y, z);
+    }
+
+    @Override
+    public void onHurt(int amount, float dirX, float dirZ) {
+        if (world == null) return;  // 이미 연결이 끊겨 월드를 닫음
+        player.hurtBy(amount, dirX, dirZ);
+    }
+
+    @Override
+    public void onDisconnected(String reason) {
+        endSession();
+        openTitle();
+        menus.showMessage(reason);
     }
 
     @Override
     public boolean isLanOpen() {
-        return false;
+        return net != null && net.isHost();
     }
 
     @Override
     public boolean isMultiplayerClient() {
-        return false;
+        return net != null && !net.isHost();
     }
 
     @Override
@@ -312,6 +470,10 @@ public final class Main implements MenuSystem.Listener {
             } else if (inGame) {
                 handleGameInput(keys, buttons, scroll, deltaSeconds);
             }
+            if (net != null) {
+                updateNet(deltaSeconds);
+                inGame = world != null;
+            }
 
             // 일시정지 중에는 월드 시간이 멈춤 (멀티플레이는 계속)
             boolean paused = inGame && menus.isOpen() && !isLanOpen() && !isMultiplayerClient();
@@ -320,6 +482,7 @@ public final class Main implements MenuSystem.Listener {
                 while (accumulator >= FIXED_TICK_SECONDS) {
                     player.fixedTick(FIXED_TICK_SECONDS);
                     mobs.update(FIXED_TICK_SECONDS);
+                    drops.update(FIXED_TICK_SECONDS);
                     world.tickTime();
                     accumulator -= FIXED_TICK_SECONDS;
                 }
@@ -339,12 +502,15 @@ public final class Main implements MenuSystem.Listener {
     /** 게임 조작: ESC 일시정지, E 인벤토리, 1~9·휠 핫바, 쓰러짐 */
     private void handleGameInput(List<Integer> keys, List<Integer> buttons, double scroll, float deltaSeconds) {
         if (player.getVitals().isDead()) {
-            if (!window.isUiOpen()) {
-                if (inventoryScreen.isOpen()) inventoryScreen.close();
+            if (!deathHandled) {
+                deathHandled = true;
+                if (inventoryScreen.isOpen()) inventoryScreen.close();  // 제작 칸 물건도 가방으로 돌아온 뒤
+                player.scatterInventory();
                 window.setUiOpen(true);
             }
             if (keys.contains(GLFW_KEY_R) || !buttons.isEmpty()) {
                 player.respawn();
+                deathHandled = false;
                 window.setUiOpen(false);
             }
             return;
@@ -363,6 +529,8 @@ public final class Main implements MenuSystem.Listener {
                 else openInventory(2);
             } else if (key >= GLFW_KEY_1 && key <= GLFW_KEY_9 && !inventoryScreen.isOpen()) {
                 inventory.setSelectedSlot(key - GLFW_KEY_1);
+            } else if (key == GLFW_KEY_Q && !inventoryScreen.isOpen()) {
+                player.dropHeld();  // [NEW] Q 로 버리기
             }
         }
         if (scroll != 0 && !inventoryScreen.isOpen()) {
@@ -423,9 +591,24 @@ public final class Main implements MenuSystem.Listener {
             hud.rect(0, 0, width, 260, 0x000000, 0.25f);
             hud.rect(0, height - 60, width, 60, 0x000000, 0.35f);
         }
+        if (inGame && net != null) drawNameTags(width, height);
         if (menus.isOpen()) menus.draw(gui, inGame);
         gui.end(atlas);
         if (inGame) statusHud.drawText(hud, player, width, height);
+    }
+
+    /** [NEW] 다른 플레이어 머리 위 이름표 (화면 좌표로 옮겨 그림) */
+    private void drawNameTags(int width, int height) {
+        Matrix4f viewProjection = camera.getProjectionMatrix((float) width / height).mul(new Matrix4f(camera.getViewMatrix()));
+        for (com.voxelcraft.net.RemotePlayer other : net.getPlayers().values()) {
+            if (!other.isVisible()) continue;
+            org.joml.Vector4f clip = new org.joml.Vector4f(other.x, other.feetY() + 2.15f, other.z, 1).mul(viewProjection);
+            if (clip.w <= 0.1f) continue;  // 뒤쪽
+            float sx = (clip.x / clip.w * 0.5f + 0.5f) * width, sy = (1 - (clip.y / clip.w * 0.5f + 0.5f)) * height;
+            float tw = gui.textWidth(other.name, 15);
+            hud.rect(sx - tw / 2 - 6, sy - 4, tw + 12, 26, 0x000000, 0.45f);
+            gui.label(other.name, sx, sy - 2, 15, 0xFFFFFF, true);
+        }
     }
 
     private void drawLoading() {
@@ -485,6 +668,11 @@ public final class Main implements MenuSystem.Listener {
             // [NEW] 몹은 물보다 먼저 그려 물속 몹이 물 너머로 보이게
             worldShader.unbind();
             mobs.render(handRenderer, view, aspect, atlas);
+            drops.render(handRenderer, view, aspect, atlas);
+            if (net != null) {
+                Matrix4f viewProjection = view.getProjectionMatrix(aspect).mul(new Matrix4f(view.getViewMatrix()));
+                for (com.voxelcraft.net.RemotePlayer other : net.getPlayers().values()) other.render(handRenderer, viewProjection, scene, atlas);
+            }
             worldShader.bind();
             atlas.bind();
         }

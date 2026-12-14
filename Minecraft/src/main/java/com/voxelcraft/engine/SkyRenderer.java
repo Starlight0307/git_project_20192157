@@ -52,7 +52,7 @@ public final class SkyRenderer {
         boolean sunUp = sunHeight > -0.04f;
         lightDirection.set(sunUp ? sunDirection : new Vector3f(sunDirection).negate());
         float sunStrength = smoothstep(-0.04f, 0.25f, sunHeight);
-        new Vector3f(1.0f, 0.93f, 0.82f).lerp(new Vector3f(1.0f, 0.55f, 0.28f), sunset).mul(2.0f * sunStrength, lightColor);
+        new Vector3f(1.0f, 0.93f, 0.82f).lerp(new Vector3f(1.0f, 0.55f, 0.28f), sunset).mul(1.6f * sunStrength, lightColor);  // [NEW] 2.0 은 한낮이 너무 하얗게 떠서 낮춤
         if (!sunUp) lightColor.set(0.10f, 0.13f, 0.24f).mul(smoothstep(0.0f, 0.3f, -sunHeight));
         new Vector3f(0.035f, 0.045f, 0.09f).lerp(new Vector3f(0.42f, 0.52f, 0.72f), day, skyAmbient).lerp(new Vector3f(0.5f, 0.38f, 0.34f), sunset * 0.4f);
     }

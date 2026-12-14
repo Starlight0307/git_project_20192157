@@ -153,12 +153,14 @@ public final class Player {
                         if (miningSeconds >= getMiningSeconds(hit.blockType())) {
                             world.setBlock(hit.blockX(), hit.blockY(), hit.blockZ(), BlockType.AIR);
                             Sound.play(Sound.forBlock(hit.blockType(), 1), hit.blockX() + 0.5f, hit.blockY() + 0.5f, hit.blockZ() + 0.5f, 0.9f);
+                            dropUnsupportedTorches(hit.blockX(), hit.blockY(), hit.blockZ());
                             // [NEW] 부순 블록을 아이템으로 받는다 (곡괭이 등급이 모자라면 없음)
                             ItemType drop = ItemType.dropOf(hit.blockType(), inventory.getHeldPickaxeTier());
-                            if (drop != null) inventory.add(drop, 1);
+                            float cx = hit.blockX() + 0.5f, cy = hit.blockY() + 0.3f, cz = hit.blockZ() + 0.5f;
+                            if (drop != null && drops != null) drops.spawn(drop, 1, cx, cy, cz);  // [NEW] 땅에 떨어짐
                             // [NEW] 나뭇잎에서 가끔 사과
                             if (hit.blockType() == BlockType.OAK_LEAVES && random.nextFloat() < Config.APPLE_DROP_CHANCE) {
-                                inventory.add(ItemType.APPLE, 1);
+                                if (drops != null) drops.spawn(ItemType.APPLE, 1, cx, cy, cz);
                             }
                             miningSeconds = 0.0f;
                             miningBlockKey = "";
@@ -231,6 +233,7 @@ public final class Player {
             && z + 1 > camera.getPosition().z - half && z < camera.getPosition().z + half
             && y + 1 > feet && y < feet + Config.PLAYER_HEIGHT;
         if (overlapsBody && held.getType().getBlock().isSolid()) return;
+        if (held.getType().getBlock() == BlockType.TORCH && !world.isTorchSupported(x, y, z)) return;  // [NEW] 허공에는 못 붙임
         world.setBlock(x, y, z, held.getType().getBlock());
         Sound.play(Sound.Effect.PLACE, x + 0.5f, y + 0.5f, z + 0.5f, 0.8f);
         inventory.consumeSelected();
@@ -259,6 +262,45 @@ public final class Player {
     /** 먹는 중이면 0~1 진행도, 아니면 0 */
     public float getEatProgress() {
         return eatSeconds / Config.EAT_SECONDS;
+    }
+
+    /** [NEW] 부순 블록에 붙어 있던 횃불(위·옆)이 기댈 곳을 잃으면 떨어져 인벤토리로 */
+    private void dropUnsupportedTorches(int x, int y, int z) {
+        int[][] around = {{0, 1, 0}, {1, 0, 0}, {-1, 0, 0}, {0, 0, 1}, {0, 0, -1}};
+        for (int[] d : around) {
+            int tx = x + d[0], ty = y + d[1], tz = z + d[2];
+            if (world.getBlock(tx, ty, tz) == BlockType.TORCH && !world.isTorchSupported(tx, ty, tz)) {
+                world.setBlock(tx, ty, tz, BlockType.AIR);
+                if (drops != null) drops.spawn(ItemType.TORCH, 1, tx + 0.5f, ty + 0.2f, tz + 0.5f);
+            }
+        }
+    }
+
+    private DroppedItems drops;
+
+    public void setDrops(DroppedItems drops) {
+        this.drops = drops;
+    }
+
+    /** [NEW] Q: 들고 있는 아이템 하나를 앞으로 던짐 */
+    public void dropHeld() {
+        ItemStack held = inventory.getSelected();
+        if (held == null || held.isEmpty() || drops == null) return;
+        drops.toss(held.getType(), 1, camera.getPosition(), camera.getFront(), 5);
+        inventory.consumeSelected();
+        swing();
+    }
+
+    /** [NEW] 쓰러지면 가방의 모든 아이템이 둘레에 흩어짐 */
+    public void scatterInventory() {
+        if (drops == null) return;
+        org.joml.Vector3f p = camera.getPosition();
+        for (int i = 0; i < Inventory.SIZE; i++) {
+            ItemStack stack = inventory.get(i);
+            if (stack == null || stack.isEmpty()) continue;
+            drops.spawn(stack.getType(), stack.getCount(), p.x, p.y - 1.2f, p.z);
+            inventory.set(i, null);
+        }
     }
 
     public void setMobs(MobManager mobs) {

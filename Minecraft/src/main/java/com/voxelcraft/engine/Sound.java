@@ -26,7 +26,7 @@ public final class Sound {
     public enum Effect {
         DIG_SOFT, DIG_HARD, DIG_WOOD, BREAK_SOFT, BREAK_HARD, BREAK_WOOD,
         STEP_SOFT, STEP_HARD, STEP_WOOD, PLACE,
-        HIT, PLAYER_HURT, EAT, CLICK,
+        HIT, PLAYER_HURT, EAT, CLICK, PICKUP,
         PUFF_IDLE, PUFF_HURT, GLOOM_IDLE, GLOOM_HOP, GLOOM_HURT
     }
 
@@ -138,6 +138,7 @@ public final class Sound {
             case EAT -> concat(noise(r, 0.05f, 0.5f, 60, 0.6f), silence(0.05f), noise(r, 0.05f, 0.5f, 60, 0.5f),
                 silence(0.04f), noise(r, 0.06f, 0.45f, 50, 0.5f));
             case CLICK -> tone(0.03f, 1300, 1100, 120, 0.5f);
+            case PICKUP -> tone(0.07f, 700, 1500, 40, 0.45f);  // 짧게 올라가는 '뽁'
             // 솜털돼지: 낮은 콧소리 두 번 (잡음에 120Hz 떨림)
             case PUFF_IDLE -> concat(grunt(r, 0.12f, 130), silence(0.06f), grunt(r, 0.09f, 150));
             case PUFF_HURT -> tone(0.13f, 620, 980, 18, 0.6f);
