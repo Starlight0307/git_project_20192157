@@ -818,7 +818,8 @@ async function openRouteGuide() {
   button.disabled = false;
   const name = (text) => encodeURIComponent(String(text).replace(/[,/]/g, ' '));
   const to = `${name(currentStation.stationName)},${currentStation.y},${currentStation.x}`;
-  const url = from ? `https://map.kakao.com/link/from/${name('내 위치')},${from.latitude},${from.longitude}/to/${to}` : `https://map.kakao.com/link/to/${to}`;
+  // 정류소까지는 보통 걸어가므로 도보 길찾기로 엶 (카카오맵에서 다른 수단으로 바꿀 수 있음)
+  const url = from ? `https://map.kakao.com/link/by/walk/${name('내 위치')},${from.latitude},${from.longitude}/${to}` : `https://map.kakao.com/link/to/${to}`;
   if (win) { win.opener = null; win.location.href = url; } else location.href = url;
   // 받은 위치도 지도에 표시하고, 내 위치와 정류소가 한 화면에 들어오게
   if (from && stationMap) {
