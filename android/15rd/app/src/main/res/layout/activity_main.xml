@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <!-- 1. 학년 선택 라디오 그룹 -->
+    <!-- (1) orientation="horizontal": 라디오 버튼을 가로로 배치, 그룹 안에서 하나만 선택됨 -->
+    <RadioGroup
+        android:id="@+id/radioGroupGrade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/radio1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="1학년" />
+
+        <RadioButton
+            android:id="@+id/radio2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2학년" />
+
+        <RadioButton
+            android:id="@+id/radio3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3학년" />
+    </RadioGroup>
+
+    <!-- 2. 관심 과목 체크박스 (5개 과목 다중 선택) -->
+    <!-- (2) 가로 LinearLayout: 체크박스 3개를 한 줄에 배치 (5개를 3 + 2 두 줄로 나눔) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/chkAndroid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="안드로이드앱" />
+
+        <CheckBox
+            android:id="@+id/chkWebApp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="웹앱" />
+
+        <CheckBox
+            android:id="@+id/chkJs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="자바스크립트" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/chkPython"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="파이썬" />
+
+        <CheckBox
+            android:id="@+id/chkAi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="인공지능" />
+    </LinearLayout>
+
+    <!-- 3. 제출 버튼 및 결과 출력 텍스트 뷰 -->
+    <!-- (3) @+id/btnSubmit: R.id 에 새 ID 등록, 코틀린에서 이 ID로 버튼을 찾아 클릭 이벤트 연결 -->
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="설문 제출하기" />
+
+    <TextView
+        android:id="@+id/textResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="제출 결과가 표시됩니다." />
+</LinearLayout>
