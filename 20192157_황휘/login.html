@@ -128,113 +128,82 @@
             
             <form id="login-form" class="form-container active">
                 <div class="mb-3 text-start">
-                    <label for="userId" class="form-label text-white-50 small fw-bold font-noto">아이디 (이메일)</label>
-                    <input type="email" class="form-control login-input" id="userId" placeholder="driver@f1.com" required>
+                    <label for="userId" class="form-label text-white-50 small fw-bold font-noto">이메일</label>
+                    <input type="email" class="form-control login-input" id="userId" placeholder="driver@f1.com" autocomplete="email" required>
                 </div>
                 <div class="mb-3 text-start">
                     <label for="userPw" class="form-label text-white-50 small fw-bold font-noto">비밀번호</label>
-                    <input type="password" class="form-control login-input" id="userPw" placeholder="••••••••" required>
+                    <input type="password" class="form-control login-input" id="userPw" placeholder="••••••••" autocomplete="current-password" required>
                 </div>
                 
                 <div class="form-check text-start mb-4">
                     <input class="form-check-input" type="checkbox" id="rememberId">
                     <label class="form-check-label text-white-50 small font-noto ms-1" for="rememberId" style="cursor: pointer;">
-                        아이디 기억하기
+                        이메일 기억하기
                     </label>
                 </div>
                 
                 <button type="submit" class="btn btn-custom btn-danger w-100 text-white rounded-3 mb-3">ACCESS DASHBOARD</button>
+
+                <p class="text-white-50 small font-noto my-3">또는 간편 로그인 (처음이면 자동으로 가입돼요)</p>
+                <button type="button" class="btn btn-light w-100 rounded-3 mb-2 fw-bold font-noto" onclick="oauthLogin('google')"><i class="fa-brands fa-google me-2"></i>Google로 계속하기</button>
+                <button type="button" class="btn w-100 rounded-3 mb-2 fw-bold font-noto" style="background:#FEE500;color:#191919;" onclick="oauthLogin('kakao')"><i class="fa-solid fa-comment me-2"></i>카카오로 계속하기</button>
                 
                 <div class="d-flex justify-content-between align-items-center font-noto small mt-4 login-links">
-                    <div>
-                        <a href="#" class="text-white-50 text-decoration-none" onclick="toggleForm('find-id')">아이디 찾기</a>
-                        <span class="text-secondary mx-2">|</span>
-                        <a href="#" class="text-white-50 text-decoration-none" onclick="toggleForm('find-pw')">비밀번호 찾기</a>
-                    </div>
+                    <a href="#" class="text-white-50 text-decoration-none" onclick="toggleForm('find-pw')">비밀번호 찾기</a>
                     <a href="#" class="text-white text-decoration-none fw-bold" onclick="toggleForm('register')">회원가입 <i class="fa-solid fa-arrow-right ms-1"></i></a>
                 </div>
             </form>
 
             <form id="register-form" class="form-container text-start">
                 <div class="mb-3">
-                    <label for="regId" class="form-label text-white-50 small fw-bold font-noto">아이디 (이메일)</label>
-                    <div class="input-group">
-                        <input type="email" class="form-control login-input" id="regId" placeholder="사용할 이메일 입력" required>
-                        <button class="btn btn-outline-danger fw-bold" type="button" id="btn-check-id">중복확인</button>
-                    </div>
-                    <small id="id-check-msg" class="text-danger mt-1 d-block" style="display:none;"></small>
+                    <label for="regId" class="form-label text-white-50 small fw-bold font-noto">이메일</label>
+                    <input type="email" class="form-control login-input" id="regId" placeholder="사용할 이메일 입력" autocomplete="email" required>
                 </div>
                 <div class="mb-3">
-                    <label for="regPw" class="form-label text-white-50 small fw-bold font-noto">비밀번호</label>
-                    <input type="password" class="form-control login-input" id="regPw" placeholder="비밀번호 설정" required>
+                    <label for="regPw" class="form-label text-white-50 small fw-bold font-noto">비밀번호 (8자 이상)</label>
+                    <input type="password" class="form-control login-input" id="regPw" placeholder="비밀번호 설정" minlength="8" autocomplete="new-password" required>
                 </div>
                 <div class="mb-3">
                     <label for="regPwConfirm" class="form-label text-white-50 small fw-bold font-noto">비밀번호 확인</label>
-                    <input type="password" class="form-control login-input" id="regPwConfirm" placeholder="비밀번호 재입력" required>
-                </div>
-                <div class="mb-3">
-                    <label for="regName" class="form-label text-white-50 small fw-bold font-noto">성함</label>
-                    <input type="text" class="form-control login-input" id="regName" placeholder="실명 입력" required>
-                </div>
-                <div class="mb-3">
-                    <label for="regPhone" class="form-label text-white-50 small fw-bold font-noto">전화번호</label>
-                    <input type="tel" class="form-control login-input" id="regPhone" placeholder="010-0000-0000 (하이픈 포함)" required>
+                    <input type="password" class="form-control login-input" id="regPwConfirm" placeholder="비밀번호 재입력" minlength="8" autocomplete="new-password" required>
                 </div>
                 <div class="mb-4">
-                    <label for="regGender" class="form-label text-white-50 small fw-bold font-noto">성별</label>
-                    <select class="form-select login-input" id="regGender" required>
-                        <option value="" disabled selected>성별 선택</option>
-                        <option value="M">남성</option>
-                        <option value="F">여성</option>
-                        <option value="O">선택 안 함</option>
-                    </select>
+                    <label for="regName" class="form-label text-white-50 small fw-bold font-noto">이름 (화면에 표시)</label>
+                    <input type="text" class="form-control login-input" id="regName" placeholder="이름 또는 닉네임" maxlength="30" required>
                 </div>
                 
                 <button type="submit" class="btn btn-custom btn-danger w-100 text-white rounded-3 mb-3">CREATE ACCOUNT</button>
+                <p class="text-white-50 small font-noto mb-0">가입 후 마이페이지에서 구글·카카오 계정을 연동하면 그 계정으로도 로그인할 수 있어요.</p>
                 
                 <div class="text-center font-noto small mt-4 login-links">
                     <a href="#" class="text-white-50 text-decoration-none fw-bold" onclick="toggleForm('login')"><i class="fa-solid fa-arrow-left me-1"></i> 로그인으로 돌아가기</a>
                 </div>
             </form>
 
-            <form id="find-id-form" class="form-container text-start">
-                <div class="mb-3">
-                    <label for="findIdName" class="form-label text-white-50 small fw-bold font-noto">가입하신 성함</label>
-                    <input type="text" class="form-control login-input" id="findIdName" placeholder="실명 입력" required>
-                </div>
+            <form id="find-pw-form" class="form-container text-start">
                 <div class="mb-4">
-                    <label for="findIdPhone" class="form-label text-white-50 small fw-bold font-noto">가입하신 전화번호</label>
-                    <input type="tel" class="form-control login-input" id="findIdPhone" placeholder="010-0000-0000" required>
+                    <label for="findPwId" class="form-label text-white-50 small fw-bold font-noto">가입한 이메일</label>
+                    <input type="email" class="form-control login-input" id="findPwId" placeholder="driver@f1.com" autocomplete="email" required>
                 </div>
                 
-                <button type="submit" class="btn btn-custom btn-secondary w-100 text-white rounded-3 mb-3">아이디 찾기</button>
+                <button type="submit" class="btn btn-custom btn-secondary w-100 text-white rounded-3 mb-3">재설정 메일 보내기</button>
                 
-                <div class="d-flex justify-content-between font-noto small mt-4 login-links">
+                <div class="font-noto small mt-4 login-links">
                     <a href="#" class="text-white-50 text-decoration-none fw-bold" onclick="toggleForm('login')"><i class="fa-solid fa-arrow-left me-1"></i> 로그인으로</a>
-                    <a href="#" class="text-white-50 text-decoration-none" onclick="toggleForm('find-pw')">비밀번호 찾기 <i class="fa-solid fa-arrow-right ms-1"></i></a>
                 </div>
             </form>
 
-            <form id="find-pw-form" class="form-container text-start">
+            <form id="new-pw-form" class="form-container text-start">
                 <div class="mb-3">
-                    <label for="findPwId" class="form-label text-white-50 small fw-bold font-noto">아이디 (이메일)</label>
-                    <input type="email" class="form-control login-input" id="findPwId" placeholder="driver@f1.com" required>
-                </div>
-                <div class="mb-3">
-                    <label for="findPwName" class="form-label text-white-50 small fw-bold font-noto">가입하신 성함</label>
-                    <input type="text" class="form-control login-input" id="findPwName" placeholder="실명 입력" required>
+                    <label for="newPw" class="form-label text-white-50 small fw-bold font-noto">새 비밀번호 (8자 이상)</label>
+                    <input type="password" class="form-control login-input" id="newPw" minlength="8" autocomplete="new-password" required>
                 </div>
                 <div class="mb-4">
-                    <label for="findPwPhone" class="form-label text-white-50 small fw-bold font-noto">가입하신 전화번호</label>
-                    <input type="tel" class="form-control login-input" id="findPwPhone" placeholder="010-0000-0000" required>
+                    <label for="newPwConfirm" class="form-label text-white-50 small fw-bold font-noto">새 비밀번호 확인</label>
+                    <input type="password" class="form-control login-input" id="newPwConfirm" minlength="8" autocomplete="new-password" required>
                 </div>
-                
-                <button type="submit" class="btn btn-custom btn-secondary w-100 text-white rounded-3 mb-3">비밀번호 찾기</button>
-                
-                <div class="d-flex justify-content-between font-noto small mt-4 login-links">
-                    <a href="#" class="text-white-50 text-decoration-none fw-bold" onclick="toggleForm('login')"><i class="fa-solid fa-arrow-left me-1"></i> 로그인으로</a>
-                    <a href="#" class="text-white-50 text-decoration-none" onclick="toggleForm('find-id')">아이디 찾기 <i class="fa-solid fa-arrow-right ms-1"></i></a>
-                </div>
+                <button type="submit" class="btn btn-custom btn-danger w-100 text-white rounded-3 mb-3">비밀번호 변경</button>
             </form>
 
         </div>
@@ -245,183 +214,129 @@
     <script src="script/common.js"></script>
     
     <script>
-        if (!localStorage.getItem('f1_users_db')) {
-            localStorage.setItem('f1_users_db', JSON.stringify([]));
+        // 로그인·가입·비밀번호 재설정은 Supabase Auth 가 처리 (비밀번호는 서버에 암호화되어 저장)
+        const here = (file) => new URL(file, window.location.href).href;
+        const subtitles = {
+            login: "나만의 F1 대시보드에 접속하세요.",
+            register: "새로운 레이싱 팀원이 되어주세요.",
+            'find-pw': "가입한 이메일로 비밀번호 재설정 링크를 보내드려요.",
+            'new-pw': "새 비밀번호를 입력해 주세요."
+        };
+        function toggleForm(type) {
+            document.querySelectorAll('.form-container').forEach(form => form.classList.remove('active'));
+            document.getElementById((subtitles[type] ? type : 'login') + '-form').classList.add('active');
+            document.getElementById('form-subtitle').innerText = subtitles[type] || subtitles.login;
         }
-        window.addEventListener('DOMContentLoaded', () => {
+
+        async function sb() {
+            if (!SUPABASE_URL) {
+                alert("로그인 서버(Supabase) 설정이 아직 안 되어 있어요. script/common.js 의 SUPABASE_URL·SUPABASE_ANON_KEY 를 채워 주세요.");
+                throw new Error('Supabase 설정 없음');
+            }
+            return getSupabase();
+        }
+        // Supabase 영어 오류를 한국어로
+        function authErrorText(error) {
+            const m = (error && error.message) || '';
+            if (/Invalid login credentials/i.test(m)) return "이메일 또는 비밀번호가 일치하지 않습니다.";
+            if (/Email not confirmed/i.test(m)) return "이메일 인증이 아직 안 됐어요. 받은 메일의 링크를 눌러 주세요.";
+            if (/already registered/i.test(m)) return "이미 가입된 이메일입니다. 로그인하거나 비밀번호 찾기를 이용해 주세요.";
+            if (/Password should be/i.test(m)) return "비밀번호는 8자 이상으로 정해 주세요.";
+            if (/rate limit|security purposes/i.test(m)) return "요청이 너무 잦아요. 잠시 후 다시 시도해 주세요.";
+            return "처리 중 오류가 났어요: " + m;
+        }
+
+        window.addEventListener('DOMContentLoaded', async () => {
             const savedId = localStorage.getItem('f1_saved_id');
             if (savedId) {
                 document.getElementById('userId').value = savedId;
                 document.getElementById('rememberId').checked = true;
             }
+            if (!SUPABASE_URL) return;
+            const { data: { session } } = await (await getSupabase()).auth.getSession();
+            if (!session) return;
+            // 재설정 메일의 링크(login.html?reset=1)로 들어오면 새 비밀번호 입력 화면, 아니면 이미 로그인된 것이니 홈으로
+            if (new URLSearchParams(window.location.search).has('reset')) toggleForm('new-pw');
+            else window.location.href = 'index.html';
         });
 
-        let isIdChecked = false;
-        let checkedIdValue = "";
-        function toggleForm(type) {
-            document.querySelectorAll('.form-container').forEach(form => form.classList.remove('active'));
-            const subtitle = document.getElementById('form-subtitle');
-            
-            if (type === 'register') {
-                document.getElementById('register-form').classList.add('active');
-                subtitle.innerText = "새로운 레이싱 팀원이 되어주세요.";
-                isIdChecked = false;
-                checkedIdValue = "";
-                document.getElementById('id-check-msg').innerText = "";
-            } else if (type === 'find-id') {
-                document.getElementById('find-id-form').classList.add('active');
-                subtitle.innerText = "가입 정보를 입력하여 아이디를 찾으세요.";
-            } else if (type === 'find-pw') {
-                document.getElementById('find-pw-form').classList.add('active');
-                subtitle.innerText = "계정 정보를 확인하여 비밀번호를 찾으세요.";
-            } else {
-                document.getElementById('login-form').classList.add('active');
-                subtitle.innerText = "나만의 F1 대시보드에 접속하세요.";
-            }
-        }
-
-        // -----------------------------------------
-        // 기능 1. 아이디 중복 확인
-        // -----------------------------------------
-        document.getElementById('btn-check-id').addEventListener('click', function() {
-            const idInput = document.getElementById('regId').value.trim();
-            const msgObj = document.getElementById('id-check-msg');
-            msgObj.style.display = 'block';
-
-            if (!idInput) {
-                msgObj.className = 'text-danger mt-1 d-block small';
-                msgObj.innerText = "아이디(이메일)를 입력해주세요.";
-                return;
-            }
-
-            let users = JSON.parse(localStorage.getItem('f1_users_db'));
-            const isDuplicate = users.some(user => user.id === idInput);
-
-            if (isDuplicate) {
-                msgObj.className = 'text-danger mt-1 d-block small';
-                msgObj.innerText = "이미 사용 중인 아이디입니다.";
-                isIdChecked = false;
-            } else {
-                msgObj.className = 'text-success mt-1 d-block small fw-bold';
-                msgObj.innerText = "사용 가능한 아이디입니다!";
-                isIdChecked = true;
-                checkedIdValue = idInput; // 중복확인 통과한 아이디 기억
-            }
-        });
-
-        // -----------------------------------------
-        // 기능 2. 회원가입 제출
-        // -----------------------------------------
-        document.getElementById('register-form').addEventListener('submit', function(e) {
+        // 회원가입 (이메일)
+        document.getElementById('register-form').addEventListener('submit', async function(e) {
             e.preventDefault();
-            
-            const id = document.getElementById('regId').value.trim();
-            const pw = document.getElementById('regPw').value.trim();
-            const pwConfirm = document.getElementById('regPwConfirm').value.trim();
+            const email = document.getElementById('regId').value.trim();
+            const pw = document.getElementById('regPw').value;
             const name = document.getElementById('regName').value.trim();
-            const phone = document.getElementById('regPhone').value.trim();
-            const gender = document.getElementById('regGender').value;
-
-            if (!isIdChecked || id !== checkedIdValue) {
-                alert("아이디 중복확인을 다시 진행해주세요.");
-                return;
-            }
-            if (pw !== pwConfirm) {
+            if (pw !== document.getElementById('regPwConfirm').value) {
                 alert("비밀번호가 서로 일치하지 않습니다.");
                 return;
             }
-
-            let users = JSON.parse(localStorage.getItem('f1_users_db'));
-            users.push({
-                id: id,
-                password: pw,
-                name: name,
-                phone: phone,
-                gender: gender
+            const { data, error } = await (await sb()).auth.signUp({
+                email, password: pw,
+                options: { data: { name }, emailRedirectTo: here('index.html') }
             });
-            localStorage.setItem('f1_users_db', JSON.stringify(users));
-            
-            alert(`${name}님, 회원가입이 완료되었습니다! 생성된 계정으로 로그인해주세요.`);
-            document.getElementById('register-form').reset();
+            if (error) { alert(authErrorText(error)); return; }
+            // 이메일 인증을 켠 상태에서는 이미 가입된 이메일이어도 오류 대신 빈 identities 가 옴
+            if (data.user && data.user.identities && data.user.identities.length === 0) {
+                alert(authErrorText({ message: 'already registered' }));
+                return;
+            }
+            if (data.session) {
+                alert(`${name}님, 가입이 완료되었습니다!`);
+                window.location.href = 'index.html';
+            } else {
+                alert(`${email} 로 인증 메일을 보냈어요. 메일의 링크를 누르면 가입이 완료됩니다.`);
+                document.getElementById('register-form').reset();
+                toggleForm('login');
+            }
+        });
+
+        // 로그인 (이메일)
+        document.getElementById('login-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const email = document.getElementById('userId').value.trim();
+            const pw = document.getElementById('userPw').value;
+            const { data, error } = await (await sb()).auth.signInWithPassword({ email, password: pw });
+            if (error) { alert(authErrorText(error)); return; }
+
+            if (document.getElementById('rememberId').checked) localStorage.setItem('f1_saved_id', email);
+            else localStorage.removeItem('f1_saved_id');
+            const name = displayNameOf(data.user);
+            localStorage.setItem('f1_logged_in', 'true');
+            localStorage.setItem('f1_current_user', name);
+            alert(`${name}님 환영합니다!`);
+            window.location.href = 'index.html';
+        });
+
+        // 구글·카카오 로그인 (처음이면 자동 가입, 같은 이메일로 인증된 계정이 있으면 Supabase 가 그 계정에 연결)
+        async function oauthLogin(provider) {
+            const { error } = await (await sb()).auth.signInWithOAuth({
+                provider, options: { redirectTo: here('index.html') }
+            });
+            if (error) alert(authErrorText(error));
+        }
+
+        // 비밀번호 찾기: 재설정 링크를 메일로 보냄
+        document.getElementById('find-pw-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const email = document.getElementById('findPwId').value.trim();
+            const { error } = await (await sb()).auth.resetPasswordForEmail(email, { redirectTo: here('login.html?reset=1') });
+            if (error) { alert(authErrorText(error)); return; }
+            alert(`${email} 로 비밀번호 재설정 메일을 보냈어요. (가입된 이메일일 때만 도착해요)`);
             toggleForm('login');
         });
 
-        // -----------------------------------------
-        // 기능 3. 로그인 처리
-        // -----------------------------------------
-        document.getElementById('login-form').addEventListener('submit', function(e) {
-            e.preventDefault(); 
-            
-            const inputId = document.getElementById('userId').value.trim();
-            const inputPw = document.getElementById('userPw').value.trim();
-            const isRememberChecked = document.getElementById('rememberId').checked;
-            
-            let users = JSON.parse(localStorage.getItem('f1_users_db'));
-            const matchedUser = users.find(user => user.id === inputId && user.password === inputPw);
-            
-            if (matchedUser) {
-                localStorage.setItem('f1_logged_in', 'true');
-                localStorage.setItem('f1_current_user', matchedUser.name); 
-                
-                if (isRememberChecked) {
-                    localStorage.setItem('f1_saved_id', inputId); // 아이디 저장
-                } else {
-                    localStorage.removeItem('f1_saved_id'); // 아이디 저장 해제
-                }
-                
-                alert(`${matchedUser.name}님 환영합니다!`);
-                window.location.href = 'index.html'; 
-            } else {
-                alert("아이디 또는 비밀번호가 일치하지 않습니다.");
-            }
-        });
-
-        // -----------------------------------------
-        // 기능 4. 아이디 찾기
-        // -----------------------------------------
-        document.getElementById('find-id-form').addEventListener('submit', function(e) {
+        // 재설정 링크로 들어온 뒤 새 비밀번호 저장
+        document.getElementById('new-pw-form').addEventListener('submit', async function(e) {
             e.preventDefault();
-            
-            const inputName = document.getElementById('findIdName').value.trim();
-            const inputPhone = document.getElementById('findIdPhone').value.trim();
-            
-            let users = JSON.parse(localStorage.getItem('f1_users_db'));
-            const foundUser = users.find(user => user.name === inputName && user.phone === inputPhone);
-            
-            if (foundUser) {
-                alert(`고객님의 아이디는 [ ${foundUser.id} ] 입니다.\n확인을 누르시면 로그인 화면으로 이동합니다.`);
-                
-                // 찾은 아이디를 로그인 창에 바로 꽂아주는 센스
-                document.getElementById('userId').value = foundUser.id;
-                toggleForm('login');
-            } else {
-                alert("입력하신 정보로 가입된 계정을 찾을 수 없습니다.");
+            const pw = document.getElementById('newPw').value;
+            if (pw !== document.getElementById('newPwConfirm').value) {
+                alert("비밀번호가 서로 일치하지 않습니다.");
+                return;
             }
-        });
-
-        // -----------------------------------------
-        // 기능 5. 비밀번호 찾기
-        // -----------------------------------------
-        document.getElementById('find-pw-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const inputId = document.getElementById('findPwId').value.trim();
-            const inputName = document.getElementById('findPwName').value.trim();
-            const inputPhone = document.getElementById('findPwPhone').value.trim();
-            
-            let users = JSON.parse(localStorage.getItem('f1_users_db'));
-            const foundUser = users.find(user => user.id === inputId && user.name === inputName && user.phone === inputPhone);
-            
-            if (foundUser) {
-                alert(`본인 확인이 완료되었습니다.\n고객님의 비밀번호는 [ ${foundUser.password} ] 입니다.\n로그인 화면으로 이동합니다.`);
-                
-                // 편의를 위해 로그인 창으로 이동하며 아이디 채워넣기
-                document.getElementById('userId').value = foundUser.id;
-                document.getElementById('userPw').value = ""; // 비밀번호는 초기화
-                toggleForm('login');
-            } else {
-                alert("입력하신 정보와 일치하는 계정을 찾을 수 없습니다.");
-            }
+            const { error } = await (await sb()).auth.updateUser({ password: pw });
+            if (error) { alert(authErrorText(error)); return; }
+            alert("비밀번호가 변경되었습니다.");
+            window.location.href = 'index.html';
         });
     </script>
     <script src="script/hover-en.js"></script>

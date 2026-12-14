@@ -2,7 +2,7 @@
 // board_server.js : 게시판 글을 함께 보기 위한 작은 서버 (설치할 패키지 없음, Node만 있으면 됨)
 // 실행: node tools/board_server.js (사이트 폴더에서) → 화면에 나오는 주소로 접속
 // 하는 일: ① 사이트 파일을 그대로 보여줌 (과제 저장소에서는 ../mobile 앱도 보이도록 한 칸 위 기준)
-//          ② /api/board → Vercel과 같은 api/board.js 를 그대로 실행 (저장은 data/board.json)
+//          ② /api/board → Vercel과 같은 api/board.js 를 그대로 실행 (저장은 Supabase)
 // =============================================================
 const http = require('http');
 const fs = require('fs');

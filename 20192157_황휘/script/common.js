@@ -185,6 +185,7 @@ let selectedYear = "2026";
 document.addEventListener('DOMContentLoaded', () => {
     loadNavbar();
     loadFooter();
+    syncAuth();
 
     // 메인 홈페이지 기능 (home.js)
     if (document.getElementById('race-name') && typeof fetchLiveF1Data === "function") fetchLiveF1Data();
@@ -368,11 +369,13 @@ function checkLoginStatus() {
             btn.classList.add('btn-outline-secondary');
             btn.href = '#'; 
             
-            btn.onclick = function(e) {
+            btn.onclick = async function(e) {
                 e.preventDefault();
-                localStorage.removeItem('f1_logged_in'); 
+                if (SUPABASE_URL) await (await getSupabase()).auth.signOut().catch(() => {});
+                localStorage.removeItem('f1_logged_in');
+                localStorage.removeItem('f1_current_user');
                 alert("로그아웃 처리되었습니다.");
-                
+
                 if (window.location.pathname.includes('dashboard')) {
                     window.location.href = 'index.html';
                 } else {
@@ -396,6 +399,42 @@ function checkLoginStatus() {
             menu.style.display = 'none';
         }
     });
+}
+
+// ===== 회원 로그인 (Supabase Auth: 이메일·구글·카카오) =====
+// Supabase 대시보드 > Project Settings > API 의 Project URL 과 anon(public) key. anon key 는 공개용이라 코드에 둬도 됨.
+const SUPABASE_URL = 'https://qqzlqncqmlvvuyouptgd.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFxemxxbmNxbWx2dnV5b3VwdGdkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcyMDAyODQsImV4cCI6MjExMjc3NjI4NH0.FxNJDrpH3xlQ0lof_gl2Sg6_2tS8jVBsHyCRNL3wDcg';
+let supabasePromise;
+function getSupabase() {
+    supabasePromise ||= import('https://esm.sh/@supabase/supabase-js@2')
+        .then(m => m.createClient(SUPABASE_URL, SUPABASE_ANON_KEY));
+    return supabasePromise;
+}
+function displayNameOf(user) {
+    const m = user.user_metadata || {};
+    return m.name || m.full_name || m.nickname || m.user_name || (user.email || '').split('@')[0] || 'Driver';
+}
+// 다른 페이지들이 바로 읽는 f1_logged_in / f1_current_user 를 실제 로그인 상태(Supabase 세션)에 맞춤
+async function syncAuth() {
+    localStorage.removeItem('f1_users_db'); // 예전 방식이 브라우저에 평문으로 저장한 비밀번호 목록 삭제
+    if (!SUPABASE_URL) return;
+    try {
+        const sb = await getSupabase();
+        const { data: { session } } = await sb.auth.getSession();
+        if (session) {
+            localStorage.setItem('f1_logged_in', 'true');
+            localStorage.setItem('f1_current_user', displayNameOf(session.user));
+        } else {
+            localStorage.removeItem('f1_logged_in');
+            localStorage.removeItem('f1_current_user');
+            if (window.location.pathname.includes('dashboard')) { window.location.href = 'login.html'; return; }
+        }
+        checkLoginStatus();
+        document.dispatchEvent(new CustomEvent('f1-auth', { detail: session }));
+    } catch (e) {
+        console.error('로그인 상태 확인 실패:', e);
+    }
 }
 
 const observer = new MutationObserver((mutations, obs) => {

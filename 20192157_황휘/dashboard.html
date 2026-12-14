@@ -81,6 +81,12 @@
                 Welcome, <span class="text-danger" id="display-user-name">Driver</span>!
             </h1>
             <p class="text-white-50 font-noto">PROJECT_TELEMETRY 마이페이지에 오신 것을 환영합니다.</p>
+            <!-- 계정 연동: 이메일로 가입한 계정에 구글·카카오를 붙이면 그 계정으로도 같은 회원으로 로그인됨 -->
+            <div id="account-links" class="d-none d-flex flex-wrap justify-content-center align-items-center gap-2 mt-3 font-noto">
+                <span class="text-white-50 small me-1">계정 연동</span>
+                <button type="button" class="btn btn-sm btn-light fw-bold rounded-pill" data-provider="google"><i class="fa-brands fa-google me-1"></i><span>Google 연동하기</span></button>
+                <button type="button" class="btn btn-sm fw-bold rounded-pill" style="background:#FEE500;color:#191919;" data-provider="kakao"><i class="fa-solid fa-comment me-1"></i><span>카카오 연동하기</span></button>
+            </div>
         </div>
     </header>
 
@@ -202,6 +208,34 @@
     <script src="script/dashboard.js"></script>
     
     <script>
+        // 연동된 계정 표시 + 안 된 쪽은 연동 버튼 (Supabase 의 Manual linking 이 켜져 있어야 함)
+        document.addEventListener('f1-auth', async (e) => {
+            if (!e.detail) return;
+            document.getElementById('display-user-name').innerText = localStorage.getItem('f1_current_user') || 'Driver';
+            const client = await getSupabase();
+            const { data } = await client.auth.getUserIdentities();
+            const linked = new Set(((data && data.identities) || []).map(i => i.provider));
+            const box = document.getElementById('account-links');
+            box.classList.remove('d-none');
+            box.querySelectorAll('button[data-provider]').forEach(btn => {
+                const provider = btn.dataset.provider;
+                const label = provider === 'google' ? 'Google' : '카카오';
+                if (linked.has(provider)) {
+                    btn.disabled = true;
+                    btn.querySelector('span').innerText = `${label} 연동됨`;
+                    return;
+                }
+                btn.onclick = async () => {
+                    const { error } = await client.auth.linkIdentity({
+                        provider, options: { redirectTo: window.location.href }
+                    });
+                    if (error) alert(/manual linking/i.test(error.message)
+                        ? "계정 연동 기능이 서버에서 꺼져 있어요. (Supabase > Authentication > Manual linking)"
+                        : `${label} 연동 실패: ${error.message}`);
+                };
+            });
+        });
+
         document.addEventListener("DOMContentLoaded", () => {
             const userName = localStorage.getItem('f1_current_user') || 'Driver';
             document.getElementById('display-user-name').innerText = userName;

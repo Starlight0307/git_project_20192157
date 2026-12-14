@@ -1,9 +1,8 @@
 // ==================== //
 // 게시판 (board.html) — 공지사항 · 커뮤니티 · 중고장터, 댓글 · 반응 · 중고장터 사진
 // ==================== //
-// 글은 서버(api/board.js)에 저장돼 접속한 모든 사람이 함께 봄
-//  - Vercel: Upstash Redis 에 저장
-//  - 내 컴퓨터: node 20192157_황휘/tools/board_server.js 로 열면 data/board.json 에 저장
+// 글은 서버(api/board.js)를 거쳐 Supabase 에 저장돼 접속한 모든 사람이 함께 봄 (supabase/board.sql)
+//  - 로그인 회원은 공지사항을 쓸 수 있고, 관리자는 남의 글도 비밀번호 없이 삭제
 // 브라우저에는 '내가 누른 반응 · 닉네임' 같은 개인 기록만 남김
 (() => {
     const API_URL = '/api/board';
@@ -64,6 +63,23 @@
         if (!res.ok) throw new Error(data.error || `게시판 서버에 연결하지 못했어요. (${res.status})`);
         return data;
     }
+
+    // 로그인했으면 Supabase 로그인 토큰 (서버가 회원·관리자인지 확인할 때 씀)
+    async function accessToken() {
+        if (!isLoggedIn() || typeof getSupabase !== 'function' || !SUPABASE_URL) return null;
+        try { return (await (await getSupabase()).auth.getSession()).data.session?.access_token || null; } catch (e) { return null; }
+    }
+    // 관리자면 삭제할 때 비밀번호를 묻지 않음 (진짜 확인은 DB 가 함)
+    let isAdmin = false;
+    (async () => {
+        if (!(await accessToken())) return;
+        const { data } = await (await getSupabase()).rpc('board_is_admin');
+        isAdmin = data === true;
+        if (isAdmin) {
+            els.deletePassword.placeholder = '관리자: 비밀번호 없이 삭제';
+            els.deletePassword.required = false;
+        }
+    })().catch(() => {});
 
     const summarize = ({ images, comments, ...rest }) => ({ ...rest, imageCount: (images || []).length, commentCount: (comments || []).length });
 
@@ -375,7 +391,8 @@
         let post;
         try {
             const images = market ? pendingPhotos : [];
-            ({ post } = await api('POST', { action: 'create', post: {
+            // 공지사항은 서버가 로그인 토큰으로 회원인지 확인함
+            ({ post } = await api('POST', { action: 'create', accessToken: await accessToken(), post: {
                 author, password, title, content,
                 category: els.category.value,
                 price: market ? els.price.value.trim() : '',
@@ -429,7 +446,7 @@
         const id = openPostId;
         if (!id) return;
         try {
-            await api('POST', { action: 'delete', id, password: els.deletePassword.value });
+            await api('POST', { action: 'delete', id, password: els.deletePassword.value, accessToken: await accessToken() });
         } catch (err) {
             els.deleteError.textContent = err.message;
             els.deletePassword.select();
