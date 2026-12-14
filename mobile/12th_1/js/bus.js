@@ -55,10 +55,10 @@ let listedStations = [];
 let myPosition = null;
 // 지도와 지도 위 표시 묶음 (처음 정류소를 열 때 만듦)
 let stationMap = null;
-let mapMarkers = null;
+let mapMarkers = [];
 // 노선도: 지금 보고 있는 노선 { routeId, routeName, color, stops } 과 지도 위 노선 선
 let currentRoute = null;
-let routeLayer = null;
+let routeLayer = [];
 // 실시간 버스 위치: 지도 위 버스 표시 묶음과 자동 갱신 타이머
 let liveBusLayer = null;
 let liveBusTimer = null;
@@ -512,8 +512,9 @@ function renderArrivalSub() {
 // 내 위치와 지금 정류소 사이 직선거리 글자 ("74m"), 둘 중 하나라도 모르면 null
 function getMyDistanceText() {
   // 내 위치·정류소 좌표·지도 프로그램(거리 계산용)이 모두 있어야 계산 가능
-  if (!myPosition || !currentStation?.x || typeof L === 'undefined') return null;
-  return formatDistance(L.latLng(myPosition.latitude, myPosition.longitude).distanceTo([currentStation.y, currentStation.x]));
+  if (!myPosition || !currentStation?.x || typeof kakao === 'undefined') return null;
+  const line = new kakao.maps.Polyline({ path: [latLng(myPosition.latitude, myPosition.longitude), latLng(currentStation.y, currentStation.x)] });
+  return formatDistance(line.getLength());
 }
 
 // 요약 숫자 3칸(노선 수·5분 안 도착·가장 먼저 오는 버스)을 그리는 함수 (arrivalData 가 없으면 "—")
@@ -699,86 +700,108 @@ function updateClock() {
 
 // ===== ⑥-2 지도 =====
 
+// ----- 카카오맵 도우미 -----
+// 위도·경도 → 카카오 좌표
+const latLng = (lat, lng) => new kakao.maps.LatLng(lat, lng);
+
+// 지도 위에 HTML 표시(핀·점·버스) 하나를 올리고 layer 배열에 담음 (나중에 clearLayer 로 한꺼번에 지움)
+function addOverlay(layer, lat, lng, html, { className = '', title = '', onClick = null, zIndex = 0, yAnchor = 0.5 } = {}) {
+  const element = document.createElement('div');
+  element.className = className;
+  element.innerHTML = html;
+  if (title) element.title = title;
+  if (onClick) { element.style.cursor = 'pointer'; element.addEventListener('click', onClick); }
+  const overlay = new kakao.maps.CustomOverlay({ position: latLng(lat, lng), content: element, xAnchor: 0.5, yAnchor, zIndex, clickable: true });
+  overlay.setMap(stationMap);
+  layer.push(overlay);
+  return overlay;
+}
+
+// 묶음에 담긴 표시·선·원을 모두 지도에서 내림
+function clearLayer(layer) {
+  layer.forEach(item => item.setMap(null));
+  layer.length = 0;
+}
+
+// 지도 이동 (level: 카카오 확대 단계, 숫자가 작을수록 가까이. 움직임 줄이기 설정이면 바로)
+function moveMap(lat, lng, level) {
+  const animate = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (stationMap.getLevel() !== level) stationMap.setLevel(level, { animate });
+  if (animate) stationMap.panTo(latLng(lat, lng)); else stationMap.setCenter(latLng(lat, lng));
+}
+
+// 점들이 한 화면에 다 들어오게 맞춤 (points: [[위도, 경도], ...], minLevel 보다 더 가까이는 안 감)
+function fitMap(points, padding = 40, minLevel = 3) {
+  const bounds = new kakao.maps.LatLngBounds();
+  points.forEach(([lat, lng]) => bounds.extend(latLng(lat, lng)));
+  stationMap.setBounds(bounds, padding, padding, padding, padding);
+  if (stationMap.getLevel() < minLevel) stationMap.setLevel(minLevel);
+}
+
 // 선택한 정류소를 지도 가운데에 표시하는 함수 (결과 목록의 다른 정류소·내 위치도 함께)
 function showStationOnMap(station, moveToStation = true) {
   // 지도 상자
   const mapBox = document.getElementById('stationMap');
-  // 지도 프로그램(Leaflet)을 못 불러왔거나(인터넷 끊김 등) 좌표가 없는 정류소면 지도 숨김
+  // 카카오맵을 못 불러왔거나(인터넷 끊김, 등록 안 된 주소 등) 좌표가 없는 정류소면 지도 숨김
   // (좌표 저장 전에 만든 즐겨찾기는 좌표가 없음 → 다시 검색해서 즐겨찾기하면 표시됨)
-  if (typeof L === 'undefined' || !station.x || !station.y) { mapBox.hidden = true; return; }
+  if (typeof kakao === 'undefined' || !kakao.maps?.Map || !station.x || !station.y) { mapBox.hidden = true; return; }
   // 지도 보이기
   mapBox.hidden = false;
   // 처음 만드는 지도인지 (처음엔 날아갈 출발점이 없어서 바로 위치를 정해야 함)
   const isNewMap = !stationMap;
-  // 처음 한 번만 지도 만들기 (마우스 휠 확대는 페이지 스크롤과 겹쳐서 끔)
+  // 처음 한 번만 지도 만들기 (마우스 휠 확대는 페이지 스크롤과 겹쳐서 끔, 확대 버튼은 그대로)
   if (isNewMap) {
-    stationMap = L.map(mapBox, { scrollWheelZoom: false, zoomControl: true });
-    // OpenStreetMap 지도 그림 (출처 표기는 이용 조건)
-    // shortcut: OSM 공용 서버는 많은 사용량을 허용하지 않음, 실제 서비스로 키우면 카카오맵 등 키 발급 지도나 유료 타일로 바꿀 것
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(stationMap);
-    // 표시들을 한꺼번에 지우고 다시 그리기 위한 묶음
-    mapMarkers = L.layerGroup().addTo(stationMap);
+    stationMap = new kakao.maps.Map(mapBox, { center: latLng(station.y, station.x), level: 3 });
+    stationMap.setZoomable(false);
+    stationMap.addControl(new kakao.maps.ZoomControl(), kakao.maps.ControlPosition.RIGHT);
     // 지도 오른쪽 위 "내 위치 보기" 버튼
-    addLocateButton();
-    // 첫 위치를 바로 정함 (위치가 없는 지도는 그려지지 않음)
-    stationMap.setView([station.y, station.x], 17);
+    addLocateButton(mapBox);
   }
   // 숨겨져 있다가 보이면 크기를 다시 계산해야 지도가 깨지지 않음
-  stationMap.invalidateSize();
+  stationMap.relayout();
   // 이전 표시 지우기
-  mapMarkers.clearLayers();
+  clearLayer(mapMarkers);
   // 결과 목록의 다른 정류소: 작은 점 (누르면 그 정류소로 이동)
   listedStations.filter(other => other.x && other.y && other.stationId !== station.stationId).forEach(other => {
-    L.marker([other.y, other.x], { icon: L.divIcon({ className: 'map-dot', iconSize: [16, 16] }), title: other.stationName })
-      .bindTooltip(escapeHtml(other.stationName), { direction: 'top', offset: [0, -8] })
-      .on('click', () => selectStation(other))
-      .addTo(mapMarkers);
+    addOverlay(mapMarkers, other.y, other.x, '', { className: 'map-dot', title: other.stationName, onClick: () => selectStation(other) });
   });
   // 내 위치 (알고 있으면)
   drawMyPosition();
-  // 선택한 정류소: 큰 핀 + 퍼지는 원 (이름 말풍선은 늘 보이게)
-  L.marker([station.y, station.x], { icon: L.divIcon({ className: 'map-pin', html: `<span>${icon('bus')}</span>`, iconSize: [44, 44], iconAnchor: [22, 40] }), zIndexOffset: 1000, title: station.stationName })
-    .bindTooltip(escapeHtml(station.stationName), { permanent: true, direction: 'top', offset: [0, -40], className: 'map-label' })
-    .addTo(mapMarkers);
-  // 두 번째 정류소부터는 부드럽게 날아가듯 이동 (움직임 줄이기 설정이면 바로)
+  // 선택한 정류소: 큰 핀 + 퍼지는 원 + 늘 보이는 이름 말풍선
+  addOverlay(mapMarkers, station.y, station.x, `<span>${icon('bus')}</span><div class="map-label">${escapeHtml(station.stationName)}</div>`,
+    { className: 'map-pin', title: station.stationName, zIndex: 10, yAnchor: 40 / 44 });
+  // 두 번째 정류소부터는 부드럽게 이동
   if (isNewMap || !moveToStation) return;
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) stationMap.setView([station.y, station.x], 17);
-  else stationMap.flyTo([station.y, station.x], 17, { duration: 0.9 });
+  moveMap(station.y, station.x, 3);
 }
 
 // 내 위치를 지도에 그리는 함수 (오차 범위 원 + 파란 점)
 function drawMyPosition() {
   // 위치를 모르거나 지도가 없으면 생략
-  if (!myPosition || !mapMarkers) return;
-  // 위치
-  const latLng = [myPosition.latitude, myPosition.longitude];
+  if (!myPosition || !stationMap) return;
   // 오차 범위 (옅은 파란 원, 오차가 클수록 큼)
-  if (myPosition.accuracy) L.circle(latLng, { radius: myPosition.accuracy, color: '#2563eb', weight: 1, fillColor: '#3b82f6', fillOpacity: 0.12, interactive: false }).addTo(mapMarkers);
+  if (myPosition.accuracy) {
+    const circle = new kakao.maps.Circle({ center: latLng(myPosition.latitude, myPosition.longitude), radius: myPosition.accuracy,
+      strokeWeight: 1, strokeColor: '#2563eb', strokeOpacity: 1, fillColor: '#3b82f6', fillOpacity: 0.12 });
+    circle.setMap(stationMap);
+    mapMarkers.push(circle);
+  }
   // 파란 점
-  L.marker(latLng, { icon: L.divIcon({ className: 'map-me', iconSize: [18, 18] }), title: '내 위치', interactive: false, zIndexOffset: 500 }).addTo(mapMarkers);
+  addOverlay(mapMarkers, myPosition.latitude, myPosition.longitude, '', { className: 'map-me', title: '내 위치', zIndex: 5 });
 }
 
 // 지도 오른쪽 위에 "내 위치 보기" 버튼을 붙이는 함수
-function addLocateButton() {
-  // Leaflet 지도 조작 버튼 틀을 이용해 버튼 하나 만들기
-  const LocateControl = L.Control.extend({
-    onAdd() {
-      // 버튼 요소 (확대 버튼과 같은 유리 막대 모양)
-      const button = L.DomUtil.create('button', 'leaflet-bar locate-button');
-      button.type = 'button';
-      button.id = 'locateButton';
-      button.innerHTML = icon('locate');
-      button.title = '내 위치 보기';
-      button.setAttribute('aria-label', '내 위치 보기');
-      // 버튼을 눌러도 지도가 같이 움직이거나 확대되지 않게
-      L.DomEvent.disableClickPropagation(button);
-      // 누르면 내 위치 보기
-      L.DomEvent.on(button, 'click', showMyLocation);
-      return button;
-    }
-  });
-  // 오른쪽 위에 붙이기
-  new LocateControl({ position: 'topright' }).addTo(stationMap);
+function addLocateButton(mapBox) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'locate-button';
+  button.id = 'locateButton';
+  button.innerHTML = icon('locate');
+  button.title = '내 위치 보기';
+  button.setAttribute('aria-label', '내 위치 보기');
+  // 누르면 내 위치 보기
+  button.addEventListener('click', showMyLocation);
+  mapBox.appendChild(button);
 }
 
 // "내 위치 보기" 버튼 동작: 위치를 받아 지도에 그리고, 내 위치와 정류소가 한 화면에 들어오게 맞춤
@@ -793,8 +816,7 @@ async function showMyLocation() {
     // 지도 다시 그리기 (내 위치 포함) — 정류소로 날아가지 않도록 표시만 다시 그림
     showStationOnMap(currentStation, false);
     // 내 위치와 정류소를 함께 보이게 (너무 가까우면 17배율까지만)
-    const bounds = L.latLngBounds([[myPosition.latitude, myPosition.longitude], [currentStation.y, currentStation.x]]);
-    stationMap.flyToBounds(bounds.pad(0.4), { maxZoom: 17, duration: 0.9 });
+    fitMap([[myPosition.latitude, myPosition.longitude], [currentStation.y, currentStation.x]], 60, 3);
     // 버튼 켜짐 표시
     button.classList.add('is-active');
   } catch (error) {
@@ -983,19 +1005,21 @@ function renderRouteStops() {
 // 지도에 노선 선 + 정류소 점 그리기
 function drawRouteOnMap() {
   if (!stationMap) return;
-  routeLayer?.remove();
+  clearLayer(routeLayer);
   const points = currentRoute.stops.filter(stop => stop.x && stop.y);
   if (!points.length) return;
   const lineColor = getComputedStyle(document.documentElement).getPropertyValue(`--route-${currentRoute.color}`).trim() || '#2f6bff';
-  routeLayer = L.layerGroup().addTo(stationMap);
   // 실제 도로 경로가 있으면 그 모양으로, 없으면 정류소를 직선으로 이음
-  const line = currentRoute.path?.length ? currentRoute.path : points.map(stop => [stop.y, stop.x]);
-  L.polyline(line, { color: '#000', weight: 9, opacity: 0.35 }).addTo(routeLayer);   // 어두운 지도에서도 선이 또렷하게 테두리
-  L.polyline(line, { color: lineColor, weight: 5, opacity: 0.95, lineJoin: 'round' }).addTo(routeLayer);
-  points.forEach(stop => L.circleMarker([stop.y, stop.x], { radius: 4, color: lineColor, weight: 2, fillColor: '#fff', fillOpacity: 1 })
-    .bindTooltip(`${stop.seq}. ${escapeHtml(stop.stationName)}`, { direction: 'top' })
-    .addTo(routeLayer));
-  stationMap.flyToBounds(L.latLngBounds(points.map(stop => [stop.y, stop.x])).pad(0.1), { duration: 0.9 });
+  const path = (currentRoute.path?.length ? currentRoute.path : points.map(stop => [stop.y, stop.x])).map(([lat, lng]) => latLng(lat, lng));
+  // 테두리(어두운 굵은 선) 위에 노선 색 선
+  [{ strokeWeight: 9, strokeColor: '#000', strokeOpacity: 0.35 }, { strokeWeight: 5, strokeColor: lineColor, strokeOpacity: 0.95 }].forEach(style => {
+    const line = new kakao.maps.Polyline({ path, ...style });
+    line.setMap(stationMap);
+    routeLayer.push(line);
+  });
+  points.forEach(stop => addOverlay(routeLayer, stop.y, stop.x, '', { className: 'route-dot', title: `${stop.seq}. ${stop.stationName}` })
+    .getContent().style.setProperty('--route-color', lineColor));
+  fitMap(points.map(stop => [stop.y, stop.x]), 30, 1);
 }
 
 // ----- 실시간 버스 위치 -----
@@ -1010,7 +1034,7 @@ function startLiveBuses() {
 function stopLiveBuses() {
   clearInterval(liveBusTimer);
   liveBusTimer = null;
-  liveBusLayer?.remove();
+  if (liveBusLayer) clearLayer(liveBusLayer);
   liveBusLayer = null;
 }
 
@@ -1049,12 +1073,10 @@ function renderLiveBuses(buses) {
   });
   // 지도
   if (!stationMap) return;
-  liveBusLayer?.remove();
-  liveBusLayer = L.layerGroup().addTo(stationMap);
-  buses.forEach(bus => L.marker([bus.lat, bus.lng], {
-    icon: L.divIcon({ className: `live-bus-marker route-${currentRoute.color}`, html: `<span>${icon('bus')}</span><b>${escapeHtml(bus.plateNo.slice(-4))}</b>`, iconSize: [36, 36], iconAnchor: [18, 18] }),
-    zIndexOffset: 2000, title: bus.plateNo
-  }).bindTooltip(`${escapeHtml(bus.plateNo)}${bus.crowded ? ' · ' + escapeHtml(bus.crowded) : ''}`, { direction: 'top', offset: [0, -16] }).addTo(liveBusLayer));
+  if (liveBusLayer) clearLayer(liveBusLayer);
+  liveBusLayer = [];
+  buses.forEach(bus => addOverlay(liveBusLayer, bus.lat, bus.lng, `<span>${icon('bus')}</span><b>${escapeHtml(bus.plateNo.slice(-4))}</b>`,
+    { className: `live-bus-marker route-${currentRoute.color}`, title: `${bus.plateNo}${bus.crowded ? ' · ' + bus.crowded : ''}`, zIndex: 20 }));
 }
 
 // 노선도 닫기 (정류소를 바꾸거나 "도착정보로"를 누를 때)
@@ -1062,10 +1084,9 @@ function closeRoute() {
   if (!currentRoute) return;
   currentRoute = null;
   stopLiveBuses();
-  routeLayer?.remove();
-  routeLayer = null;
+  clearLayer(routeLayer);
   if (lastArrivals) renderArrivals(lastArrivals, false);
-  if (currentStation?.x && stationMap) stationMap.flyTo([currentStation.y, currentStation.x], 17, { duration: 0.6 });
+  if (currentStation?.x && stationMap) moveMap(currentStation.y, currentStation.x, 3);
 }
 
 // 목록 칸 클릭: 노선도 열기 / 닫기 / 정류소로 지도 이동
@@ -1074,10 +1095,10 @@ function handleBusListClick(event) {
   if (routeButton) { showRoute(routeButton.dataset.routeId, routeButton.dataset.routeName, routeButton.dataset.routeColor, routeButton.dataset.routeCity); return; }
   if (event.target.closest('.route-back')) { closeRoute(); return; }
   const liveChip = event.target.closest('.live-bus-chip');
-  if (liveChip && stationMap) { stationMap.flyTo([Number(liveChip.dataset.lat), Number(liveChip.dataset.lng)], 16, { duration: 0.6 }); return; }
+  if (liveChip && stationMap) { moveMap(Number(liveChip.dataset.lat), Number(liveChip.dataset.lng), 4); return; }
   const stopButton = event.target.closest('.route-stop-button');
   const stop = stopButton && currentRoute?.stops?.find(item => item.seq === Number(stopButton.dataset.stopSeq));
-  if (stop?.x && stationMap) stationMap.flyTo([stop.y, stop.x], 17, { duration: 0.6 });
+  if (stop?.x && stationMap) moveMap(stop.y, stop.x, 3);
 }
 
 // HTML이 모두 준비되면 시작

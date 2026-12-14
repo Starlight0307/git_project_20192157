@@ -10,7 +10,6 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;700;900&family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/motion.css">
     <link rel="stylesheet" href="css/bgm.css">
@@ -70,12 +69,13 @@
 
         .tour-map-wrap { position: sticky; top: 84px; height: calc(100vh - 104px); min-height: 360px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); }
         .tour-result-map { height: 100%; background: #0c0c0f; }
-        .tour-map-wrap .leaflet-tile-pane, .tour-map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) grayscale(0.7) brightness(0.8) contrast(0.95); }
+        /* 카카오맵 지도 그림만 어둡게 (핀·글씨는 그대로) */
+        .tour-map-wrap img[src*="mts.kakaocdn.net"], .tour-map img[src*="mts.kakaocdn.net"] { filter: invert(1) hue-rotate(180deg) grayscale(0.7) brightness(0.8) contrast(0.95); }
         .tour-pin { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #e10600; border: 2px solid #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6); transition: transform 0.2s; }
         .tour-pin span { transform: rotate(45deg); font-size: 0.7rem; font-weight: 800; color: #fff; }
         .tour-pin.is-hot { transform: rotate(-45deg) scale(1.35); background: #fff; }
         .tour-pin.is-hot span { color: #e10600; }
-        .tour-map-wrap .leaflet-container a { color: #ccc; }
+        .tour-map-label { padding: 3px 10px; border-radius: 999px; background: rgba(0, 0, 0, 0.75); color: #fff; font-size: 0.78rem; font-weight: 700; white-space: nowrap; }
 
         /* 상세 */
         .tour-modal .modal-content { background: #17171c; color: #fff; border: 0; border-radius: 14px; overflow: hidden; }
@@ -136,7 +136,7 @@
             </div>
             <div class="tour-map-wrap"><div class="tour-result-map" id="tourResultMap" aria-label="검색 결과 지도"></div></div>
         </div>
-        <p class="text-white-50 small mt-3">자료 출처: 한국관광공사 국문 관광정보 서비스 (공공데이터포털), 지도 © OpenStreetMap</p>
+        <p class="text-white-50 small mt-3">자료 출처: 한국관광공사 국문 관광정보 서비스 (공공데이터포털), 지도 © Kakao</p>
     </main>
 
     <div class="modal fade tour-modal" id="tourModal" tabindex="-1" aria-labelledby="tourModalTitle" aria-hidden="true">
@@ -155,7 +155,8 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- 카카오맵 (JavaScript 키는 웹페이지용 공개 키, 카카오 앱에 등록한 사이트 주소에서만 동작) -->
+    <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=46287b7a3d3e925ab3144c75d4a3dac6"></script>
     <script src="script/common.js"></script>
     <script src="script/hover-en.js"></script>
     <script src="script/motion.js"></script>

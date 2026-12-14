@@ -25,7 +25,6 @@
     let items = [];
     let modalMap = null;
     let resultMap = null;
-    let pinLayer = null;
     const pins = [];             // items 와 같은 순서의 지도 핀
 
     // ---------- API ----------
@@ -65,12 +64,12 @@
             </button>`;
     }
 
-    // ---------- 결과 지도 ----------
+    // ---------- 결과 지도 (카카오맵) ----------
+    const hasKakao = () => typeof kakao !== 'undefined' && !!kakao.maps?.Map;
     function initResultMap() {
-        if (typeof L === 'undefined') return;
-        resultMap = L.map('tourResultMap', { zoomControl: true, scrollWheelZoom: true }).setView([36.4, 127.8], 7);
-        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap' }).addTo(resultMap);
-        pinLayer = L.layerGroup().addTo(resultMap);
+        if (!hasKakao()) return;
+        resultMap = new kakao.maps.Map($('tourResultMap'), { center: new kakao.maps.LatLng(36.4, 127.8), level: 13 });
+        resultMap.addControl(new kakao.maps.ZoomControl(), kakao.maps.ControlPosition.RIGHT);
     }
 
     function addPins(list, start) {
@@ -79,29 +78,36 @@
             const x = Number(item.mapx), y = Number(item.mapy);
             if (!x || !y) { pins.push(null); return; }
             const index = start + i;
-            const pin = L.marker([y, x], {
-                icon: L.divIcon({ className: '', html: `<div class="tour-pin"><span>${index + 1}</span></div>`, iconSize: [26, 26], iconAnchor: [13, 26] }),
-                title: item.title, riseOnHover: true
-            }).addTo(pinLayer);
-            pin.on('click', () => openDetail(items[index]));
-            pin.on('mouseover', () => highlight(index, true));
-            pin.on('mouseout', () => highlight(index, false));
+            // 번호 핀 (HTML) — 누르면 상세, 올리면 카드와 같이 강조
+            const el = document.createElement('div');
+            el.className = 'tour-pin';
+            el.title = item.title;
+            el.innerHTML = `<span>${index + 1}</span>`;
+            el.addEventListener('click', () => openDetail(items[index]));
+            el.addEventListener('mouseenter', () => highlight(index, true));
+            el.addEventListener('mouseleave', () => highlight(index, false));
+            const pin = new kakao.maps.CustomOverlay({ position: new kakao.maps.LatLng(y, x), content: el, yAnchor: 1, clickable: true });
+            pin.setMap(resultMap);
             pins.push(pin);
         });
-        const points = pins.filter(Boolean).map(pin => pin.getLatLng());
-        if (points.length) resultMap.fitBounds(L.latLngBounds(points), { padding: [30, 30], maxZoom: 14 });
+        const points = pins.filter(Boolean);
+        if (!points.length) return;
+        const bounds = new kakao.maps.LatLngBounds();
+        points.forEach(pin => bounds.extend(pin.getPosition()));
+        resultMap.setBounds(bounds, 30, 30, 30, 30);
+        if (resultMap.getLevel() < 5) resultMap.setLevel(5);   // 핀이 하나뿐이어도 너무 가까이 가지 않게
     }
 
     // 카드 ↔ 지도 핀 같이 강조
     function highlight(index, on) {
         els.grid.querySelector(`.tour-card[data-index="${index}"]`)?.classList.toggle('is-hot', on);
         const pin = pins[index];
-        pin?.getElement()?.firstElementChild?.classList.toggle('is-hot', on);
-        if (on) pin?.setZIndexOffset(1000); else pin?.setZIndexOffset(0);
+        pin?.getContent().classList.toggle('is-hot', on);
+        pin?.setZIndex(on ? 10 : 0);
     }
 
     async function load(reset) {
-        if (reset) { page = 1; items = []; els.grid.innerHTML = ''; pins.length = 0; pinLayer?.clearLayers(); }
+        if (reset) { page = 1; items = []; els.grid.innerHTML = ''; pins.forEach(pin => pin?.setMap(null)); pins.length = 0; }
         els.more.hidden = true;
         els.status.innerHTML = '<span class="spinner-border spinner-border-sm text-danger me-2"></span>불러오는 중…';
         try {
@@ -179,13 +185,14 @@
                 </aside>
             </div>`;
         const x = Number(detail.mapx), y = Number(detail.mapy);
-        if (!x || !y || typeof L === 'undefined') { $('tourMap').hidden = true; return; }
-        modalMap?.remove();
-        modalMap = L.map('tourMap', { scrollWheelZoom: false }).setView([y, x], 15);
-        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(modalMap);
-        L.marker([y, x]).addTo(modalMap).bindPopup(escapeHtml(item.title)).openPopup();
+        if (!x || !y || !hasKakao()) { $('tourMap').hidden = true; return; }
+        const position = new kakao.maps.LatLng(y, x);
+        modalMap = new kakao.maps.Map($('tourMap'), { center: position, level: 4 });
+        modalMap.setZoomable(false);   // 휠 확대는 상세 창 스크롤과 겹쳐서 끔
+        new kakao.maps.CustomOverlay({ position, content: `<div class="tour-pin is-hot"><span>★</span></div>`, yAnchor: 1 }).setMap(modalMap);
+        new kakao.maps.CustomOverlay({ position, content: `<div class="tour-map-label">${escapeHtml(item.title)}</div>`, yAnchor: 2.6 }).setMap(modalMap);
         // 모달이 다 열린 뒤 크기를 다시 계산해야 지도가 꽉 참
-        setTimeout(() => modalMap.invalidateSize(), 300);
+        setTimeout(() => { modalMap.relayout(); modalMap.setCenter(position); }, 300);
     }
 
     // ---------- 시작 ----------

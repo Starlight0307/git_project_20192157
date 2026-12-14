@@ -15,9 +15,7 @@
   <!-- 한글 웹폰트(Pretendard) 불러오기 -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <!-- 화면 꾸미기 CSS 파일 연결 -->
-  <!-- 지도 프로그램(Leaflet) 디자인 -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <!-- 화면 꾸미기 CSS 파일 연결 (Leaflet 다음에 불러와 지도 모양을 덮어씀) -->
+  <!-- 화면 꾸미기 CSS 파일 연결 -->
   <link rel="stylesheet" href="css/bus.css">
 </head>
 <body>
@@ -184,8 +182,8 @@
 
   <!-- API 키 설정 먼저 불러오기 (bus.js가 이 키를 사용) -->
   <script src="js/config.js"></script>
-  <!-- 지도 프로그램(Leaflet, 키 없이 쓰는 오픈소스 지도) -->
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- 카카오맵 (JavaScript 키는 웹페이지용 공개 키, 카카오 앱에 등록한 사이트 주소에서만 동작) -->
+  <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=46287b7a3d3e925ab3144c75d4a3dac6"></script>
   <!-- 화면 동작 스크립트 -->
   <script src="js/bus.js"></script>
 </body>
