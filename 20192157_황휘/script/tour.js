@@ -66,10 +66,62 @@
 
     // ---------- 결과 지도 (카카오맵) ----------
     const hasKakao = () => typeof kakao !== 'undefined' && !!kakao.maps?.Map;
+
+    // ---------- 내 위치 · 길찾기 ----------
+    let myPos = null;        // { lat, lng } 한 번 받으면 기억
+    let meDot = null;        // 결과 지도 위 파란 점
+    function locateMe() {
+        return new Promise((resolve, reject) => {
+            if (!navigator.geolocation) return reject(new Error('이 브라우저는 위치 기능을 지원하지 않아요.'));
+            navigator.geolocation.getCurrentPosition(pos => {
+                myPos = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+                drawMe();
+                resolve(myPos);
+            }, err => reject(new Error(err.code === 1 ? '위치 권한이 꺼져 있어요. 주소창에서 위치 권한을 허용해 주세요.' : '현재 위치를 알 수 없어요.')),
+            { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+        });
+    }
+    function drawMe() {
+        if (!resultMap || !myPos) return;
+        meDot?.setMap(null);
+        meDot = new kakao.maps.CustomOverlay({ position: new kakao.maps.LatLng(myPos.lat, myPos.lng), content: '<div class="tour-me" title="내 위치"></div>', zIndex: 5 });
+        meDot.setMap(resultMap);
+    }
+    // 카카오맵 길찾기 주소 (이름의 , / 는 주소 구분자라 공백으로)
+    const placeName = (name) => encodeURIComponent(String(name).replace(/[,/]/g, ' '));
+    const routeUrl = (name, lat, lng, from) => from
+        ? `https://map.kakao.com/link/from/${placeName('내 위치')},${from.lat},${from.lng}/to/${placeName(name)},${lat},${lng}`
+        : `https://map.kakao.com/link/to/${placeName(name)},${lat},${lng}`;
+    // 새 탭은 클릭 순간에 열어야 팝업 차단에 안 걸림 → 먼저 열고 위치를 받은 뒤 주소를 넣음
+    async function openRoute(name, lat, lng) {
+        const win = window.open('', '_blank');
+        let from = myPos;
+        if (!from) { try { from = await locateMe(); } catch (e) { /* 위치를 못 받으면 도착지만 넣어 열고, 출발지는 카카오맵에서 고름 */ } }
+        const url = routeUrl(name, lat, lng, from);
+        if (win) { win.opener = null; win.location.href = url; } else location.href = url;
+    }
     function initResultMap() {
         if (!hasKakao()) return;
         resultMap = new kakao.maps.Map($('tourResultMap'), { center: new kakao.maps.LatLng(36.4, 127.8), level: 13 });
         resultMap.addControl(new kakao.maps.ZoomControl(), kakao.maps.ControlPosition.RIGHT);
+        // 지도 왼쪽 위 "내 위치" 버튼: 내 위치를 파란 점으로 보여 주고 그쪽으로 이동
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'tour-locate';
+        button.innerHTML = '<i class="fa-solid fa-location-crosshairs"></i> 내 위치';
+        button.addEventListener('click', async () => {
+            button.disabled = true;
+            try {
+                const { lat, lng } = await locateMe();
+                resultMap.setCenter(new kakao.maps.LatLng(lat, lng));
+                if (resultMap.getLevel() > 8) resultMap.setLevel(8);
+            } catch (error) {
+                els.status.textContent = error.message;
+            } finally {
+                button.disabled = false;
+            }
+        });
+        $('tourResultMap').parentElement.appendChild(button);
     }
 
     function addPins(list, start) {
@@ -143,6 +195,8 @@
         if (!navigator.geolocation) { els.status.textContent = '이 브라우저는 위치 기능을 지원하지 않아요.'; return; }
         els.status.innerHTML = '<span class="spinner-border spinner-border-sm text-danger me-2"></span>현재 위치를 찾는 중…';
         navigator.geolocation.getCurrentPosition(pos => {
+            myPos = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+            drawMe();
             const params = { mapX: pos.coords.longitude, mapY: pos.coords.latitude, radius: 5000, arrange: 'S' };   // S: 가까운 순(이미지 있는 것)
             if (filter.type) params.contentTypeId = filter.type;
             query = { operation: 'locationBasedList2', params, label: `내 주변 5km ${TYPES[filter.type] || '전체'}` };
@@ -181,16 +235,22 @@
                         ${detail.tel ? `<li><i class="fa-solid fa-phone"></i><span>${escapeHtml(detail.tel.replace(/<[^>]*>/g, ''))}</span></li>` : ''}
                         ${url ? `<li><i class="fa-solid fa-globe"></i><a href="${escapeHtml(url)}" target="_blank" rel="noopener" class="link-light">${escapeHtml(url)}</a></li>` : ''}
                     </ul>
+                    <button type="button" class="btn btn-danger btn-sm w-100 fw-bold mb-2" id="tourRouteBtn" hidden><i class="fa-solid fa-route me-1"></i>내 위치에서 길찾기 (카카오맵)</button>
                     <div class="tour-map" id="tourMap"></div>
                 </aside>
             </div>`;
         const x = Number(detail.mapx), y = Number(detail.mapy);
+        if (x && y) {
+            $('tourRouteBtn').hidden = false;
+            $('tourRouteBtn').addEventListener('click', () => openRoute(item.title, y, x));
+        }
         if (!x || !y || !hasKakao()) { $('tourMap').hidden = true; return; }
         const position = new kakao.maps.LatLng(y, x);
         modalMap = new kakao.maps.Map($('tourMap'), { center: position, level: 4 });
         modalMap.setZoomable(false);   // 휠 확대는 상세 창 스크롤과 겹쳐서 끔
         new kakao.maps.CustomOverlay({ position, content: `<div class="tour-pin is-hot"><span>★</span></div>`, yAnchor: 1 }).setMap(modalMap);
         new kakao.maps.CustomOverlay({ position, content: `<div class="tour-map-label">${escapeHtml(item.title)}</div>`, yAnchor: 2.6 }).setMap(modalMap);
+        if (myPos) new kakao.maps.CustomOverlay({ position: new kakao.maps.LatLng(myPos.lat, myPos.lng), content: '<div class="tour-me" title="내 위치"></div>' }).setMap(modalMap);
         // 모달이 다 열린 뒤 크기를 다시 계산해야 지도가 꽉 참
         setTimeout(() => { modalMap.relayout(); modalMap.setCenter(position); }, 300);
     }

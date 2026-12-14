@@ -744,6 +744,8 @@ function showStationOnMap(station, moveToStation = true) {
   const mapBox = document.getElementById('stationMap');
   // 카카오맵을 못 불러왔거나(인터넷 끊김, 등록 안 된 주소 등) 좌표가 없는 정류소면 지도 숨김
   // (좌표 저장 전에 만든 즐겨찾기는 좌표가 없음 → 다시 검색해서 즐겨찾기하면 표시됨)
+  // 길찾기 버튼은 좌표만 있으면 보임 (카카오맵 페이지로 넘어가므로 지도가 없어도 됨)
+  document.getElementById('routeGuideButton').hidden = !station.x || !station.y;
   if (typeof kakao === 'undefined' || !kakao.maps?.Map || !station.x || !station.y) { mapBox.hidden = true; return; }
   // 지도 보이기
   mapBox.hidden = false;
@@ -802,6 +804,27 @@ function addLocateButton(mapBox) {
   // 누르면 내 위치 보기
   button.addEventListener('click', showMyLocation);
   mapBox.appendChild(button);
+}
+
+// "길찾기" 버튼: 내 위치 → 지금 정류소 카카오맵 길찾기를 새 탭으로 엶 (이름의 , / 는 주소 구분자라 공백으로)
+async function openRouteGuide() {
+  if (!currentStation?.x) return;
+  // 새 탭은 클릭 순간에 열어야 팝업 차단에 안 걸림 → 먼저 열고 위치를 받은 뒤 주소를 넣음
+  const win = window.open('', '_blank');
+  const button = document.getElementById('routeGuideButton');
+  button.disabled = true;
+  let from = myPosition;
+  if (!from) { try { from = await locateMe(); } catch (error) { /* 위치를 못 받으면 도착지만 넣어 열고, 출발지는 카카오맵에서 고름 */ } }
+  button.disabled = false;
+  const name = (text) => encodeURIComponent(String(text).replace(/[,/]/g, ' '));
+  const to = `${name(currentStation.stationName)},${currentStation.y},${currentStation.x}`;
+  const url = from ? `https://map.kakao.com/link/from/${name('내 위치')},${from.latitude},${from.longitude}/to/${to}` : `https://map.kakao.com/link/to/${to}`;
+  if (win) { win.opener = null; win.location.href = url; } else location.href = url;
+  // 받은 위치도 지도에 표시하고, 내 위치와 정류소가 한 화면에 들어오게
+  if (from && stationMap) {
+    showStationOnMap(currentStation, false);
+    fitMap([[from.latitude, from.longitude], [currentStation.y, currentStation.x]], 60, 3);
+  }
 }
 
 // "내 위치 보기" 버튼 동작: 위치를 받아 지도에 그리고, 내 위치와 정류소가 한 화면에 들어오게 맞춤
@@ -939,6 +962,7 @@ function startBusApp() {
   });
   // 내 주변 정류장 버튼
   document.getElementById('nearbyButton').addEventListener('click', handleNearbyClick);
+  document.getElementById('routeGuideButton').addEventListener('click', openRouteGuide);
   // 새로고침·즐겨찾기 버튼
   refreshButton.addEventListener('click', loadArrivals);
   busList.addEventListener('click', handleBusListClick);

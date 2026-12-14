@@ -150,7 +150,9 @@
       <div class="dash-grid">
         <!-- 지도 칸 -->
         <section class="panel map-panel" aria-label="정류소 위치 지도">
-          <p class="panel-title"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> 정류소 위치</p>
+          <p class="panel-title"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> 정류소 위치
+            <!-- 내 위치에서 이 정류소까지 카카오맵 길찾기 (좌표가 있는 정류소를 고르면 나타남) -->
+            <button type="button" class="route-guide-button" id="routeGuideButton" hidden>길찾기</button></p>
           <div class="map-frame">
             <!-- 지도가 없을 때 보이는 안내 -->
             <div class="map-empty"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg><span>정류소를 고르면 지도가 나와요</span></div>
