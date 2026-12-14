@@ -154,4 +154,19 @@ public final class Mob {
         }
         return near;
     }
+
+    /** [NEW] 자체 확인: 맞기·무적 시간·쓰러짐·시선 맞추기 */
+    public static void main(String[] arguments) {
+        Mob hog = new Mob(Kind.PUFFHOG, 0, 0, 0, new Random(1));
+        if (!hog.hurt(5, 1, 0) || hog.health != 3 || hog.knockX <= 0) throw new AssertionError("첫 타격은 들어가고 밀려남");
+        if (hog.hurt(5, 1, 0)) throw new AssertionError("무적 시간에는 안 맞음");
+        hog.invincibleSeconds = 0;
+        hog.hurt(5, 1, 0);
+        if (hog.isAlive()) throw new AssertionError("체력 0 이면 쓰러짐");
+        Mob gloom = new Mob(Kind.GLOOMLING, 3, 0, 0, new Random(1));
+        float d = gloom.rayDistance(new Vector3f(0, 0.5f, 0), new Vector3f(1, 0, 0), 5);
+        if (Math.abs(d - 2.6f) > 0.01f) throw new AssertionError("앞의 몹까지 거리 " + d);
+        if (gloom.rayDistance(new Vector3f(0, 0.5f, 0), new Vector3f(-1, 0, 0), 5) >= 0) throw new AssertionError("뒤는 안 맞음");
+        System.out.println("Mob self-test OK");
+    }
 }

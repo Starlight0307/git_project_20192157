@@ -101,6 +101,7 @@ public final class Main implements MenuSystem.Listener {
         atlas = new com.voxelcraft.engine.TextureAtlas();
         gui = new Gui(hud, new TextRenderer());
         handRenderer = new com.voxelcraft.engine.HandRenderer();
+        com.voxelcraft.engine.Sound.init();
         menus = new MenuSystem(this);
         WorldStorage.adoptLegacyWorld();
         openTitle();
@@ -391,6 +392,7 @@ public final class Main implements MenuSystem.Listener {
 
     // ---------- 그리기 ----------
     private void render(List<Integer> keys, List<Integer> buttons, String chars) {
+        com.voxelcraft.engine.Sound.updateListener(world != null ? camera : titleCamera);
         int width = window.getWidth(), height = window.getHeight();
         glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
         if (world != null) {
@@ -505,6 +507,7 @@ public final class Main implements MenuSystem.Listener {
         hud.cleanup();
         atlas.cleanup();
         handRenderer.cleanup();
+        com.voxelcraft.engine.Sound.cleanup();
         worldShader.cleanup();
         window.cleanup();
     }

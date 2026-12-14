@@ -51,8 +51,8 @@ public final class Config {
     // [NEW] 몹·전투
     public static final int MEAT_FOOD = 6;
     public static final int MAX_PUFFHOGS = 8;
-    public static final int MAX_GLOOMLINGS = 6;
-    public static final int GLOOMLING_DAMAGE = 3;
+    public static final int MAX_GLOOMLINGS = 4;
+    public static final int GLOOMLING_DAMAGE = 2;
     public static final float ATTACK_COOLDOWN_SECONDS = 0.45f;
     public static final float KNOCKBACK_SPEED = 7.0f;
     public static final float APPLE_DROP_CHANCE = 0.12f;      // 나뭇잎을 부술 때 사과가 나올 확률

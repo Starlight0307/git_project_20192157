@@ -128,6 +128,7 @@ public final class Gui {
         label(labelText, x + w / 2, y + (h - size * 1.45f) / 2 + (down ? 2 : 0), size, enabled ? (over ? 0xFFFFFF : TEXT) : 0x5D6677, true);
         if (enabled && clicked && over) {
             consumedClick = true;
+            com.voxelcraft.engine.Sound.playUi(com.voxelcraft.engine.Sound.Effect.CLICK);
             return true;
         }
         return false;

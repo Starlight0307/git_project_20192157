@@ -2,6 +2,7 @@ package com.voxelcraft.entity;
 
 import com.voxelcraft.Config;
 import com.voxelcraft.engine.Camera;
+import com.voxelcraft.engine.Sound;
 import com.voxelcraft.engine.Window;
 import com.voxelcraft.item.Inventory;
 import com.voxelcraft.item.ItemStack;
@@ -37,6 +38,8 @@ public final class Player {
     private float attackCooldown;
     private float knockX;
     private float knockZ;
+    private float digSoundSeconds;  // [NEW] 캐는 소리 간격
+    private float stepDistance;     // [NEW] 발소리 간격
     // [NEW] W 두 번 눌러 달리기: W 를 뗀 시각, 달리기 잠금(W 를 떼거나 멈추면 풀림)
     private static final double DOUBLE_TAP_SECONDS = 0.3;
     private double lastForwardRelease = -10;
@@ -99,7 +102,17 @@ public final class Player {
             float moveX = (float) ((Math.cos(yawRadians) * forwardInput - Math.sin(yawRadians) * rightInput) * speed * deltaSeconds);
             float moveZ = (float) ((Math.sin(yawRadians) * forwardInput + Math.cos(yawRadians) * rightInput) * speed * deltaSeconds);
             moveHorizontal(moveX, moveZ);
-            if (isOnGround) walkDistance += (float) Math.hypot(moveX, moveZ);
+            if (isOnGround) {
+                float moved = (float) Math.hypot(moveX, moveZ);
+                walkDistance += moved;
+                stepDistance += moved;
+                if (stepDistance > 1.7f) {
+                    stepDistance = 0;
+                    float feet = camera.getPosition().y - Config.PLAYER_HEIGHT - 0.1f;
+                    BlockType under = world.getBlock((int) Math.floor(camera.getPosition().x), (int) Math.floor(feet), (int) Math.floor(camera.getPosition().z));
+                    if (under.isSolid()) Sound.play(Sound.forBlock(under, 2), camera.getPosition().x, feet, camera.getPosition().z, sneaking ? 0.2f : 0.45f);
+                }
+            }
             if (sprinting) vitals.addExhaustion((float) Math.hypot(moveX, moveZ) * Config.EXHAUSTION_PER_SPRINT_METER);
         }
 
@@ -132,8 +145,14 @@ public final class Player {
                         miningSeconds += deltaSeconds;
                         miningTarget = new int[] {hit.blockX(), hit.blockY(), hit.blockZ()};
                         miningProgress = miningSeconds / getMiningSeconds(hit.blockType());
+                        digSoundSeconds -= deltaSeconds;
+                        if (digSoundSeconds <= 0) {
+                            digSoundSeconds = 0.25f;
+                            Sound.play(Sound.forBlock(hit.blockType(), 0), hit.blockX() + 0.5f, hit.blockY() + 0.5f, hit.blockZ() + 0.5f, 0.5f);
+                        }
                         if (miningSeconds >= getMiningSeconds(hit.blockType())) {
                             world.setBlock(hit.blockX(), hit.blockY(), hit.blockZ(), BlockType.AIR);
+                            Sound.play(Sound.forBlock(hit.blockType(), 1), hit.blockX() + 0.5f, hit.blockY() + 0.5f, hit.blockZ() + 0.5f, 0.9f);
                             // [NEW] 부순 블록을 아이템으로 받는다 (곡괭이 등급이 모자라면 없음)
                             ItemType drop = ItemType.dropOf(hit.blockType(), inventory.getHeldPickaxeTier());
                             if (drop != null) inventory.add(drop, 1);
@@ -213,6 +232,7 @@ public final class Player {
             && y + 1 > feet && y < feet + Config.PLAYER_HEIGHT;
         if (overlapsBody && held.getType().getBlock().isSolid()) return;
         world.setBlock(x, y, z, held.getType().getBlock());
+        Sound.play(Sound.Effect.PLACE, x + 0.5f, y + 0.5f, z + 0.5f, 0.8f);
         inventory.consumeSelected();
     }
 
@@ -230,6 +250,7 @@ public final class Player {
         eatSeconds += deltaSeconds;
         if (eatSeconds >= Config.EAT_SECONDS) {
             vitals.eat(inventory.getSelected().getType().getFoodValue());
+            Sound.play(Sound.Effect.EAT, camera.getPosition().x, camera.getPosition().y, camera.getPosition().z, 0.8f);
             inventory.consumeSelected();
             eatSeconds = 0;
         }
@@ -249,6 +270,7 @@ public final class Player {
         int before = vitals.getHealth();
         vitals.damage(amount, false);
         if (vitals.getHealth() == before) return;
+        Sound.play(Sound.Effect.PLAYER_HURT, camera.getPosition().x, camera.getPosition().y, camera.getPosition().z, 0.8f);
         float length = (float) Math.hypot(dirX, dirZ);
         if (length > 0.001f) {
             knockX = dirX / length * Config.KNOCKBACK_SPEED;
@@ -357,7 +379,11 @@ public final class Player {
                 // [NEW] 발을 부딪힌 블록의 윗면(아래 칸 + 1)에 올린다. 예전엔 아랫면에 맞춰 매번 한 칸씩 땅에 박히다 뚫고 떨어졌음
                 camera.getPosition().y = (float) (Math.floor(nextY - Config.PLAYER_HEIGHT + 0.05f) + 1 + Config.PLAYER_HEIGHT - 0.05f);
                 velocityY = 0.0f;
-                if (!isOnGround) vitals.damage(Vitals.fallDamage(fallStartY - camera.getPosition().y), false);  // [NEW] 착지 순간 낙하 피해
+                if (!isOnGround) {
+                    int fall = Vitals.fallDamage(fallStartY - camera.getPosition().y);
+                    vitals.damage(fall, false);
+                    if (fall > 0) Sound.play(Sound.Effect.PLAYER_HURT, camera.getPosition().x, camera.getPosition().y, camera.getPosition().z, 0.8f);
+                }  // [NEW] 착지 순간 낙하 피해
                 isOnGround = true;
                 return;
             }

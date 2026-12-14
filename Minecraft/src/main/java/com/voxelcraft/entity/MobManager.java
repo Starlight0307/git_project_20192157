@@ -3,6 +3,7 @@ package com.voxelcraft.entity;
 import com.voxelcraft.Config;
 import com.voxelcraft.engine.Camera;
 import com.voxelcraft.engine.HandRenderer;
+import com.voxelcraft.engine.Sound;
 import com.voxelcraft.engine.TextureAtlas;
 import com.voxelcraft.item.ItemType;
 import com.voxelcraft.world.BlockType;
@@ -40,7 +41,7 @@ public final class MobManager {
         spawnSeconds -= dt;
         if (spawnSeconds <= 0) {
             spawnSeconds = 1.0f;
-            for (int attempt = 0; attempt < 4; attempt++) trySpawn();
+            for (int attempt = 0; attempt < 4; attempt++) trySpawn(attempt == 0);
         }
         Vector3f eye = player.getCamera().getPosition();
         float playerFeet = eye.y - Config.PLAYER_HEIGHT;
@@ -55,6 +56,10 @@ public final class MobManager {
             }
             // 청크가 아직 안 불러졌으면 멈춰 둠 (허공으로 떨어지지 않게)
             if (!world.isChunkLoaded((int) Math.floor(mob.position.x), (int) Math.floor(mob.position.z))) continue;
+            if (mob.isAlive() && distance < 16 && random.nextFloat() < dt / 8) {
+                Sound.play(mob.kind == Mob.Kind.PUFFHOG ? Sound.Effect.PUFF_IDLE : Sound.Effect.GLOOM_IDLE,
+                    mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.6f);
+            }
             if (mob.isAlive()) {
                 if (mob.kind == Mob.Kind.PUFFHOG) thinkPuffhog(mob, dt, dx, dz);
                 else thinkGloomling(mob, dt, dx, dz, distance, playerFeet);
@@ -105,11 +110,12 @@ public final class MobManager {
             if (mob.onGround && mob.hopCooldown <= 0 && distance > 1.0f) {
                 mob.velocityY = 6.5f;
                 mob.hopCooldown = 0.55f;
+                Sound.play(Sound.Effect.GLOOM_HOP, mob.position.x, mob.position.y, mob.position.z, 0.4f);
             }
             float dy = Math.abs(playerFeet - mob.position.y);
             if (distance < 1.3f && dy < 1.6f && mob.attackCooldown <= 0) {
                 player.hurtBy(Config.GLOOMLING_DAMAGE, -dx, -dz);
-                mob.attackCooldown = 1.0f;
+                mob.attackCooldown = 1.3f;
             }
         } else {
             // 플레이어가 멀면 천천히 서성임
@@ -129,6 +135,7 @@ public final class MobManager {
                 mob.burnSeconds -= 1;
                 mob.health -= 2;
                 mob.hurtSeconds = 0.25f;
+                Sound.play(Sound.Effect.GLOOM_HURT, mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.5f);
                 if (mob.health <= 0) mob.deathSeconds = 0;
             }
         } else {
@@ -152,7 +159,7 @@ public final class MobManager {
     }
 
     // ---------- 생기기 ----------
-    private void trySpawn() {
+    private void trySpawn(boolean allowHostile) {
         int puffhogs = 0, gloomlings = 0;
         for (Mob mob : mobs) {
             if (mob.kind == Mob.Kind.PUFFHOG) puffhogs++;
@@ -169,8 +176,8 @@ public final class MobManager {
                 }
             }
         }
-        if (gloomlings < Config.MAX_GLOOMLINGS) {
-            int[] spot = randomSpot(eye, 16, 40, random.nextBoolean());
+        if (allowHostile && gloomlings < Config.MAX_GLOOMLINGS) {
+            int[] spot = randomSpot(eye, 24, 44, random.nextBoolean());
             if (spot != null && world.getBrightness(spot[0], spot[1], spot[2]) < 0.3f) {
                 spawnNear(Mob.Kind.GLOOMLING, spot);
             }
@@ -228,7 +235,11 @@ public final class MobManager {
     public float getLastRayDistance() { return lastRayDistance; }
 
     public void attack(Mob mob, int damage, Vector3f lookDirection) {
-        if (mob.hurt(damage, lookDirection.x, lookDirection.z) && mob.kind == Mob.Kind.PUFFHOG) {
+        if (!mob.hurt(damage, lookDirection.x, lookDirection.z)) return;
+        Sound.play(Sound.Effect.HIT, mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.8f);
+        Sound.play(mob.kind == Mob.Kind.PUFFHOG ? Sound.Effect.PUFF_HURT : Sound.Effect.GLOOM_HURT,
+            mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.8f);
+        if (mob.kind == Mob.Kind.PUFFHOG) {
             mob.fleeSeconds = 4;
             mob.thinkSeconds = 0;
         }
