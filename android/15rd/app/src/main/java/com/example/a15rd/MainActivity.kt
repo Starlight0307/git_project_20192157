@@ -66,8 +66,8 @@ class MainActivity : AppCompatActivity() {
             // ★ 2개 이상 필수 선택 유효성 검사 (Validation Check) ★
             // (9) 2개 미만이면 경고 Toast 와 실패 문구 표시
             if (selectedSubjects.size < 2) {
-                Toast.makeText(applicationContext, "⚠ 2개 이상 선택해 주세요!", Toast.LENGTH_SHORT).show()
-                textResult.text = "⚠ 제출 실패: 최소 2개 이상 선택해야 합니다."
+                Toast.makeText(applicationContext, "⚠ 관심 과목을 2개 이상 선택해 주세요! (학년 제외)", Toast.LENGTH_SHORT).show()
+                textResult.text = "⚠ 제출 실패: 관심 과목을 최소 2개 이상 선택해야 합니다. (지금 ${selectedSubjects.size}개)"
                 // (10) 람다만 빠져나가 아래 제출 성공 코드를 실행하지 않음
                 return@setOnClickListener
             }
