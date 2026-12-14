@@ -12,16 +12,20 @@ import java.util.Random;
  */
 public final class Mob {
     public enum Kind {
-        PUFFHOG("솜털돼지", 8, 0.9f, 1.0f, 1.6f),
-        GLOOMLING("어둠방울", 16, 0.8f, 1.15f, 3.0f);
+        PUFFHOG("솜털돼지", 8, 0.9f, 1.0f, 1.6f, false),
+        GLOOMLING("어둠방울", 16, 0.8f, 1.15f, 3.0f, true),
+        PEBBLECRAB("바위게", 12, 0.9f, 0.6f, 2.2f, false),  // [NEW] 바닷가 게: 건드리면 화내고 꼬집음
+        THORNSPITTER("가시쏘개", 14, 0.7f, 1.6f, 2.4f, true);  // [NEW] 밤의 원거리 몹: 거리를 두고 가시를 쏨
 
         public final String koreanName;
         public final int maxHealth;
         public final float width;
         public final float height;
         public final float speed;
+        public final boolean hostile;  // 늘 공격하는지
 
-        Kind(String koreanName, int maxHealth, float width, float height, float speed) {
+        Kind(String koreanName, int maxHealth, float width, float height, float speed, boolean hostile) {
+            this.hostile = hostile;
             this.koreanName = koreanName;
             this.maxHealth = maxHealth;
             this.width = width;

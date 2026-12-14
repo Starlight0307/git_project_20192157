@@ -12,7 +12,21 @@ public final class Inventory {
     public static final int SIZE = 36;
 
     private final ItemStack[] slots = new ItemStack[SIZE];
+    private final ItemStack[] armor = new ItemStack[4];  // [NEW] 0 머리, 1 몸, 2 다리, 3 발
     private int selectedSlot;
+
+    public ItemStack getArmor(int slot) { return armor[slot]; }
+
+    public void setArmor(int slot, ItemStack stack) {
+        armor[slot] = stack == null || stack.isEmpty() ? null : stack;
+    }
+
+    /** [NEW] 입은 갑옷 방어 점수 합 */
+    public int getArmorPoints() {
+        int points = 0;
+        for (ItemStack piece : armor) if (piece != null) points += piece.getType().getArmorPoints();
+        return points;
+    }
 
     public ItemStack get(int slot) { return slots[slot]; }
 
@@ -40,6 +54,18 @@ public final class Inventory {
         if (held == null) return;
         held.setCount(held.getCount() - 1);
         if (held.isEmpty()) slots[selectedSlot] = null;
+    }
+
+    /** [NEW] 그 종류 하나를 꺼내 씀 (화살 등). 없으면 false */
+    public boolean removeOne(ItemType type) {
+        for (int i = 0; i < SIZE; i++) {
+            if (slots[i] != null && slots[i].getType() == type) {
+                slots[i].setCount(slots[i].getCount() - 1);
+                if (slots[i].isEmpty()) slots[i] = null;
+                return true;
+            }
+        }
+        return false;
     }
 
     /** [NEW] 아이템을 넣는다: 같은 종류 칸부터 채우고 남으면 빈 칸(핫바 먼저). 못 넣은 개수를 돌려준다 */
@@ -71,6 +97,7 @@ public final class Inventory {
                     output.writeByte(stack == null ? 0 : stack.getType().getId());
                     output.writeByte(stack == null ? 0 : stack.getCount());
                 }
+                for (ItemStack piece : armor) output.writeByte(piece == null ? 0 : piece.getType().getId());  // [NEW] 갑옷 (뒤에 붙여 예전 파일도 읽힘)
             }
         } catch (IOException exception) {
             System.err.println("인벤토리 저장에 실패했습니다: " + exception.getMessage());
@@ -85,6 +112,10 @@ public final class Inventory {
                 ItemType type = ItemType.fromId(input.readByte());
                 int count = input.readUnsignedByte();
                 slots[i] = type == null || count == 0 ? null : new ItemStack(type, count);
+            }
+            for (int i = 0; i < armor.length && input.available() > 0; i++) {
+                ItemType type = ItemType.fromId(input.readByte());
+                armor[i] = type == null ? null : new ItemStack(type, 1);
             }
         } catch (IOException exception) {
             System.err.println("인벤토리 저장 데이터를 읽지 못해 빈 인벤토리로 시작합니다: " + exception.getMessage());

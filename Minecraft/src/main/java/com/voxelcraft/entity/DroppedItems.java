@@ -67,6 +67,15 @@ public final class DroppedItems {
         items.add(item);
     }
 
+    /** [NEW] 경험치 구슬 (type 없음, count = 점수) */
+    public void spawnXp(int points, float x, float y, float z) {
+        while (points > 0) {
+            int one = Math.min(points, 4);  // 큰 덩어리 대신 작은 구슬 여러 개
+            points -= one;
+            spawn(null, one, x, y, z);
+        }
+    }
+
     /** 눈앞으로 던짐 (Q, 쓰러질 때) */
     public void toss(ItemType type, int count, Vector3f eye, Vector3f direction, float speed) {
         Item item = new Item(type, count, random.nextFloat() * 360);
@@ -92,6 +101,12 @@ public final class DroppedItems {
             float dx = eye.x - item.position.x, dy = bodyY - item.position.y, dz = eye.z - item.position.z;
             float distance = (float) Math.sqrt(dx * dx + dy * dy + dz * dz);
             if (canPick && item.pickupDelay <= 0 && distance < 1.8f) {
+                if (distance < 0.7f && item.type == null) {
+                    player.getVitals().addXp(item.count);
+                    Sound.play(Sound.Effect.XP, item.position.x, item.position.y, item.position.z, 0.4f);
+                    items.remove(i);
+                    continue;
+                }
                 if (distance < 0.7f) {
                     int left = player.getInventory().add(item.type, item.count);
                     if (left < item.count) {
@@ -111,6 +126,10 @@ public final class DroppedItems {
                 }
             }
             physics(item, dt);
+            // [NEW] 용암에 빠지면 타서 없어짐
+            if (world.getBlock((int) Math.floor(item.position.x), (int) Math.floor(item.position.y), (int) Math.floor(item.position.z)) == BlockType.LAVA) {
+                items.remove(i);
+            }
         }
         mergeSeconds -= dt;
         if (mergeSeconds <= 0) {
@@ -156,7 +175,7 @@ public final class DroppedItems {
             Item first = items.get(a);
             for (int b = items.size() - 1; b > a; b--) {
                 Item second = items.get(b);
-                if (second.type != first.type || first.count + second.count > first.type.getMaxStack()) continue;
+                if (first.type == null || second.type != first.type || first.count + second.count > first.type.getMaxStack()) continue;
                 if (first.position.distanceSquared(second.position) < 1.2f) {
                     first.count += second.count;
                     first.age = Math.min(first.age, second.age);
@@ -177,11 +196,15 @@ public final class DroppedItems {
             float bob = (float) Math.sin(time * 2.5f + item.spin) * 0.06f + 0.15f;
             Matrix4f model = new Matrix4f().translate(item.position.x, item.position.y + bob, item.position.z)
                 .rotateY((float) Math.toRadians(item.spin + time * 60));
-            int copies = item.count >= 16 ? 3 : item.count >= 2 ? 2 : 1;  // 여러 개면 겹쳐 보이게
+            int copies = item.type == null ? 1 : item.count >= 16 ? 3 : item.count >= 2 ? 2 : 1;  // 여러 개면 겹쳐 보이게
             for (int k = 0; k < copies; k++) {
                 Matrix4f one = new Matrix4f(model).translate(k * 0.07f, k * 0.06f, k * -0.05f);
-                BlockType block = item.type.getBlock();
-                if (block != null && block != BlockType.TORCH) {
+                BlockType block = item.type == null ? null : item.type.getBlock();
+                if (item.type == null) {
+                    // 경험치 구슬: 작은 빛나는 그림 (늘 카메라 쪽을 대충 보게 두 장)
+                    boxes.addQuad(one, -0.12f, -0.12f, 0.24f, 0.24f, 63);
+                    boxes.addQuad(new Matrix4f(one).rotateY((float) Math.PI), -0.12f, -0.12f, 0.24f, 0.24f, 63);
+                } else if (block != null && block != BlockType.TORCH && !block.isPlant() && block.getLayer() != BlockType.Layer.DOOR) {
                     int[] tiles = new int[6];
                     for (int face = 0; face < 6; face++) tiles[face] = ChunkMesher.tileFor(block, face);
                     boxes.addBox(one, -SIZE / 2, -SIZE / 2, -SIZE / 2, SIZE / 2, SIZE / 2, SIZE / 2, tiles, false);
@@ -193,15 +216,18 @@ public final class DroppedItems {
             }
             Vector3f p = item.position;
             float light = world.getBrightness((int) Math.floor(p.x), (int) Math.floor(p.y + 0.3f), (int) Math.floor(p.z));
-            boxes.draw(viewProjection, 0.2f + 0.85f * light, atlas);
+            boxes.draw(viewProjection, item.type == null ? 1.2f : 0.2f + 0.85f * light, atlas);
         }
     }
 
     // ---------- 저장 ----------
     public void save(Path file) {
         try (DataOutputStream out = new DataOutputStream(Files.newOutputStream(file))) {
-            out.writeInt(items.size());
+            int saved = 0;
+            for (Item item : items) if (item.type != null) saved++;
+            out.writeInt(saved);
             for (Item item : items) {
+                if (item.type == null) continue;  // 경험치 구슬은 저장 안 함
                 out.writeByte(item.type.getId());
                 out.writeInt(item.count);
                 out.writeFloat(item.position.x);

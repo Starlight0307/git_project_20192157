@@ -122,7 +122,7 @@ public final class HandRenderer {
 
         if (holding) {
             BlockType block = held.getType().getBlock();
-            if (block != null && block != BlockType.TORCH) {
+            if (block != null && block != BlockType.TORCH && !block.isPlant() && block.getLayer() != BlockType.Layer.DOOR) {
                 // 블록: 손 위에 작은 상자, 45도 돌려서
                 Matrix4f item = new Matrix4f(arm).translate(0, 0.17f, -0.4f).rotateY((float) Math.toRadians(45)).rotateX((float) Math.toRadians(-8));
                 int[] tiles = new int[6];

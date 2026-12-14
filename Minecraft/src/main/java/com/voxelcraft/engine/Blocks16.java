@@ -44,6 +44,29 @@ final class Blocks16 {
             case 15 -> bedrock(x, y);
             case 24 -> grassSide(x, y);
             case 25 -> craftingTop(x, y);
+            case 49 -> furnaceFront(x, y, false);
+            case 50 -> furnaceFront(x, y, true);
+            case 51 -> furnaceSide(x, y);
+            case 52 -> furnaceTop(x, y);
+            case 53 -> chestFront(x, y);
+            case 54 -> chestSide(x, y);
+            case 55 -> chestTop(x, y);
+            case 56 -> bedTop(x, y);
+            case 57 -> bedSide(x, y);
+            case 62 -> lava(x, y);
+            case 78 -> farmland(x, y);
+            case 84 -> starsteelOre(x, y);
+            case 90 -> thorn(x, y);
+            case 92 -> cactusTop(x, y);
+            case 93 -> cactusSide(x, y);
+            case 94 -> snow(x, y);
+            case 95 -> snowySide(x, y);
+            case 96 -> ice(x, y);
+            case 91 -> spitterFace(x, y);
+            case 72 -> door(x, y, false);
+            case 73 -> door(x, y, true);
+            case 66 -> crabShell(x, y);
+            case 67 -> crabFace(x, y);
             default -> null;
         };
     }
@@ -223,6 +246,176 @@ final class Blocks16 {
         if (x == 15 || y == 15) return c(0xA9C4CA);
         if ((x - y == 4 && x >= 5 && x <= 9) || (x - y == 6 && x >= 8 && x <= 10)) return new int[] {255, 255, 255, 190};
         return CLEAR;
+    }
+
+    // ---------- [NEW] 화로: 매끈한 돌 테두리 + 앞면 불구멍 ----------
+    private static int[] furnaceSide(int x, int y) {
+        if (y == 0 || x == 0) return c(COBBLE[4]);
+        if (y == 15 || x == 15) return c(COBBLE[1]);
+        if (y == 1 || y == 14) return c(COBBLE[2]);
+        return stone(x, y, 5);
+    }
+
+    private static int[] furnaceTop(int x, int y) {
+        if (x == 0 || y == 0 || x == 15 || y == 15) return c(COBBLE[1]);
+        if (x == 1 || y == 1) return c(COBBLE[4]);
+        return stone(x, y, 6);
+    }
+
+    private static int[] furnaceFront(int x, int y, boolean lit) {
+        if (y >= 3 && y <= 4 && x >= 5 && x <= 10) return c(0x2A2A2A);          // 위쪽 바람구멍
+        if (x >= 4 && x <= 11 && y >= 8 && y <= 13) {
+            if (y == 8 || x == 4) return c(0x1A1A1A);                            // 구멍 안쪽 그늘
+            if (!lit) return c(0x262626);
+            float heat = (y - 8) / 5f + h(111, x, y) * 0.5f;                     // 아래로 갈수록 뜨거움
+            return c(heat > 1.1f ? 0xFFE27A : heat > 0.8f ? 0xFFAA33 : heat > 0.5f ? 0xE0641C : 0x5A1E0C);
+        }
+        if (y == 7 && x >= 3 && x <= 12) return c(COBBLE[4]);                    // 구멍 위 턱 (밝음)
+        if (y == 14 && x >= 3 && x <= 12) return c(COBBLE[1]);
+        return furnaceSide(x, y);
+    }
+
+    // ---------- [NEW] 상자: 판자 + 어두운 테 + 뚜껑 선 + 쇠 모서리 ----------
+    private static int[] chestSide(int x, int y) {
+        boolean corner = (x <= 1 || x >= 14) && (y <= 1 || y >= 14);
+        if (corner) return c(x <= 1 && y <= 1 ? 0xC9C9C9 : 0x8C8C8C);
+        if (x == 0 || x == 15 || y == 0 || y == 15) return c(PLANK[0]);
+        if (y == 5) return c(PLANK[0]);                                         // 뚜껑 이음선
+        if (y == 4) return c(PLANK[4]);
+        return c(PLANK[(h(121, x >> 1, y) > 0.7f ? 3 : 2)]);
+    }
+
+    private static int[] chestFront(int x, int y) {
+        if (x >= 7 && x <= 8 && y >= 4 && y <= 7) return c(y == 4 ? 0xE6E6E6 : y == 7 ? 0x7A7A7A : 0xBDBDBD);  // 자물쇠
+        if ((x == 6 || x == 9) && y >= 4 && y <= 7) return c(0x3A2A1A);
+        return chestSide(x, y);
+    }
+
+    private static int[] chestTop(int x, int y) {
+        if (x == 0 || x == 15 || y == 0 || y == 15) return c(PLANK[0]);
+        if (x == 1 || y == 1) return c(PLANK[4]);
+        return c(PLANK[(h(122, x, y >> 1) > 0.75f ? 3 : 2)]);
+    }
+
+    // ---------- [NEW] 침대: 흰 베개 + 청록 이불(바느질 무늬), 옆은 이불 끝 + 나무 틀 ----------
+    private static final int[] BLANKET = {0x1F6E6A, 0x26807B, 0x2E918B, 0x38A29B};
+
+    private static int[] bedTop(int x, int y) {
+        if (x == 0 || x == 15) return c(PLANK[1]);
+        if (y <= 4) {                                                            // 베개
+            if (y == 0 || y == 4 || x == 1 || x == 14) return c(0xC9C2B2);
+            return c(y == 1 ? 0xFBF8F0 : 0xEDE7DA);
+        }
+        if ((x + y) % 4 == 0) return c(BLANKET[3]);                              // 바느질 마름모
+        return c(BLANKET[y == 5 ? 0 : (h(131, x, y) > 0.8f ? 1 : 2)]);
+    }
+
+    private static int[] bedSide(int x, int y) {
+        if (y <= 5) return c(BLANKET[y == 0 ? 3 : y == 5 ? 0 : 2]);             // 이불이 옆으로 늘어짐
+        if (y <= 10) return c(y == 6 ? PLANK[4] : y == 10 ? PLANK[0] : PLANK[2]); // 나무 틀
+        if (x <= 2 || x >= 13) return c(x == 0 || x == 13 ? PLANK[3] : PLANK[1]); // 다리
+        return c(0x2B2017);                                                      // 침대 밑 그늘
+    }
+
+    // ---------- [NEW] 용암: 뜨거운 덩어리 사이로 밝은 줄기 ----------
+    private static final int[] LAVA = {0xA8320C, 0xC94916, 0xE8691F, 0xFF922F, 0xFFC45A};
+
+    private static int[] lava(int x, int y) {
+        float v = soft(141, x, y);
+        if (h(142, x, y) > 0.9f || h(142, x - 1, y) > 0.9f) v += 0.3f;
+        return pick(LAVA, (v - 0.2f) * 1.6f);
+    }
+
+    // ---------- [NEW] 바위게: 청회색 등딱지(판 무늬) / 앞면에 자루 눈 ----------
+    private static final int[] SHELL = {0x45505A, 0x55626C, 0x66737C, 0x77858D, 0x8C9AA1};
+
+    private static int[] crabShell(int x, int y) {
+        boolean seam = (x % 6 == 0) || (y % 6 == 0);
+        if (seam) return c(SHELL[0]);
+        boolean lit = x % 6 == 1 || y % 6 == 1;
+        return c(SHELL[lit ? 4 : (h(151, x, y) > 0.7f ? 3 : 2)]);
+    }
+
+    private static int[] crabFace(int x, int y) {
+        if ((x == 4 || x == 11) && y >= 3 && y <= 6) return c(y == 3 ? 0xF2F2F2 : 0x111111);  // 눈
+        if (y >= 10 && y <= 11 && x >= 5 && x <= 10) return c(0x2A1E1E);                         // 입
+        return crabShell(x, y);
+    }
+
+    /** [NEW] 별철 광석: 돌 바탕에 청록·보라 별 모양 반짝이 (십자 4픽셀 + 가운데 흰 점) */
+    private static int[] starsteelOre(int x, int y) {
+        int[][] stars = {{3, 3}, {11, 2}, {7, 8}, {13, 11}, {3, 12}};
+        for (int i = 0; i < stars.length; i++) {
+            int dx = Math.abs(x - stars[i][0]), dy = Math.abs(y - stars[i][1]);
+            if (dx == 0 && dy == 0) return c(0xF2FFFF);
+            if (dx + dy == 1) return c(i % 2 == 0 ? 0x5FE6E0 : 0xA58CFF);
+            if (dx == 1 && dy == 1) return c(i % 2 == 0 ? 0x2E8C9A : 0x5E4AB0);
+        }
+        return stone(x, y, 84);
+    }
+
+    // ---------- [NEW] 사막·설원 ----------
+    private static int[] cactusSide(int x, int y) {
+        if (x == 0 || x == 15) return c(0x1F4A1C);                                   // 세로 골 그늘
+        if ((x == 4 || x == 11) && y % 4 == 1) return c(0xE8E8C0);                    // 가시
+        return c(x == 1 || x == 2 ? 0x6FA84A : h(191, x, y >> 2) > 0.7f ? 0x4E8A38 : 0x3F7A2E);
+    }
+
+    private static int[] cactusTop(int x, int y) {
+        float d = Math.max(Math.abs(x - 7.5f), Math.abs(y - 7.5f));
+        if (d > 6.5f) return c(0x2E6428);
+        return c(d < 2 ? 0x8CC060 : (x + y) % 5 == 0 ? 0xE8E8C0 : 0x5E9C42);
+    }
+
+    private static final int[] SNOW = {0xD8E2EC, 0xE4ECF3, 0xEEF3F8, 0xF7FAFC};
+
+    private static int[] snow(int x, int y) {
+        return pick(SNOW, soft(201, x, y) * 1.3f - 0.1f);
+    }
+
+    private static int[] snowySide(int x, int y) {
+        int depth = 3 + (h(202, x, 0) > 0.5f ? 1 : 0) + (h(203, x, 0) > 0.85f ? 1 : 0);
+        if (y < depth) return y == depth - 1 ? c(0xC4D0DC) : snow(x, y);
+        return dirt(x, y);
+    }
+
+    private static int[] ice(int x, int y) {
+        if ((x - y == 3 || x - y == 4) && x > 5 && x < 13) return c(0xE6F4FF);         // 반짝이는 금
+        if (x + y == 18 && x > 6 && x < 14) return c(0x9CC4EE);
+        return c(h(204, x >> 1, y >> 1) > 0.6f ? 0xA8CCF0 : 0x8FB8E6);
+    }
+
+    /** [NEW] 가시쏘개: 짙은 초록 줄기 껍질에 밝은 가시 점 */
+    private static int[] thorn(int x, int y) {
+        if ((x * 5 + y * 3) % 9 == 0) return c(0xD9E8A0);       // 가시 끝
+        if ((x * 5 + y * 3) % 9 == 1) return c(0x2C4A1E);       // 가시 그늘
+        return c(x % 4 == 0 ? 0x2F5A22 : h(181, x, y) > 0.7f ? 0x4C8434 : 0x3E7029);
+    }
+
+    private static int[] spitterFace(int x, int y) {
+        if (y >= 9 && y <= 12 && x >= 5 && x <= 10) return c(y == 9 ? 0x1A0A0A : 0x4A1414);   // 둥근 입
+        if (y >= 4 && y <= 6 && (x == 4 || x == 11)) return c(y == 4 ? 0xFFF4B0 : 0xE0B020);   // 노란 눈
+        return thorn(x, y);
+    }
+
+    /** [NEW] 밭: 어둡고 촉촉한 흙에 가로 고랑 4줄 */
+    private static int[] farmland(int x, int y) {
+        if (y % 4 == 0) return c(0x3E2A1A);                      // 고랑 그늘
+        if (y % 4 == 1) return c(h(171, x, y) > 0.6f ? 0x6E4C32 : 0x5E412B);  // 이랑 윗면 (밝음)
+        return c(h(172, x, y) > 0.8f ? 0x553A26 : 0x4A3322);
+    }
+
+    /** [NEW] 나무 문: 테두리 + 세로 널빤지. 위칸엔 네 칸 창(투명), 아래칸엔 쇠 손잡이 */
+    private static int[] door(int x, int y, boolean upper) {
+        if (x == 0 || x == 15 || (upper && y == 0) || (!upper && y == 15)) return c(PLANK[0]);
+        if (x == 1 || (upper && y == 1)) return c(PLANK[4]);
+        if (upper && x >= 3 && x <= 12 && y >= 3 && y <= 10) {
+            if (x == 7 || x == 8 || y == 6 || y == 7) return c(PLANK[1]);  // 창살
+            return CLEAR;                                               // 유리 없는 창
+        }
+        if (!upper && x >= 11 && x <= 12 && y >= 2 && y <= 4) return c(y == 2 ? 0xD6D6D6 : 0x8A8A8A);  // 손잡이
+        if (x % 5 == 0) return c(PLANK[1]);                                                          // 널빤지 사이
+        return c(PLANK[h(161, x, y >> 2) > 0.7f ? 3 : 2]);
     }
 
     private static int[] craftingTop(int x, int y) {

@@ -46,6 +46,9 @@ public final class MobManager {
     }
 
     private DroppedItems drops;
+    private Projectiles projectiles;  // [NEW] 가시쏘개가 쏘는 가시
+
+    public void setProjectiles(Projectiles projectiles) { this.projectiles = projectiles; }
 
     public void setDrops(DroppedItems drops) { this.drops = drops; }
     public void setRemote(boolean remote) { this.remote = remote; }
@@ -104,6 +107,14 @@ public final class MobManager {
 
     public List<Mob> getMobs() { return mobs; }
 
+    /** [NEW] 근처에 싸우려는 몹이 있는지 (잠들 수 있는지 볼 때) */
+    public boolean hostileNear(Vector3f eye, float radius) {
+        for (Mob m : mobs) {
+            if (m.isAlive() && m.kind.hostile && m.position.distance(eye.x, eye.y - Config.PLAYER_HEIGHT, eye.z) < radius) return true;
+        }
+        return false;
+    }
+
     // ---------- 매 틱 ----------
     public void update(float dt) {
         if (remote) {
@@ -125,7 +136,7 @@ public final class MobManager {
             Mob mob = mobs.get(i);
             float dx = eye.x - mob.position.x, dz = eye.z - mob.position.z;
             float distance = (float) Math.hypot(dx, dz);
-            float despawn = mob.kind == Mob.Kind.GLOOMLING ? 56 : 96;
+            float despawn = mob.kind.hostile ? 56 : 96;
             if (mob.isGone() || distance > despawn) {
                 mobs.remove(i);
                 continue;
@@ -133,15 +144,34 @@ public final class MobManager {
             // 청크가 아직 안 불러졌으면 멈춰 둠 (허공으로 떨어지지 않게)
             if (!world.isChunkLoaded((int) Math.floor(mob.position.x), (int) Math.floor(mob.position.z))) continue;
             if (mob.isAlive() && distance < 16 && random.nextFloat() < dt / 8) {
-                Sound.play(mob.kind == Mob.Kind.PUFFHOG ? Sound.Effect.PUFF_IDLE : Sound.Effect.GLOOM_IDLE,
+                Sound.play(switch (mob.kind) {
+                        case PUFFHOG -> Sound.Effect.PUFF_IDLE;
+                        case GLOOMLING -> Sound.Effect.GLOOM_IDLE;
+                        case PEBBLECRAB -> Sound.Effect.CRAB_CLICK;
+                        case THORNSPITTER -> Sound.Effect.SPIT;
+                    },
                     mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.6f);
             }
             if (mob.isAlive()) {
-                if (mob.kind == Mob.Kind.PUFFHOG) thinkPuffhog(mob, dt, dx, dz);
-                else thinkGloomling(mob, dt);
+                switch (mob.kind) {
+                    case PUFFHOG -> thinkPuffhog(mob, dt, dx, dz);
+                    case GLOOMLING -> thinkGloomling(mob, dt);
+                    case PEBBLECRAB -> thinkCrab(mob, dt);
+                    case THORNSPITTER -> thinkSpitter(mob, dt);
+                }
             }
             mob.physics(world, dt);
             if (mob.position.y < -10) mob.deathSeconds = 99;  // 세상 밖으로 떨어짐
+            // [NEW] 용암에 빠진 몹은 탐
+            if (mob.isAlive() && world.getBlock((int) Math.floor(mob.position.x), (int) Math.floor(mob.position.y + 0.2f), (int) Math.floor(mob.position.z)) == BlockType.LAVA) {
+                mob.burnSeconds += dt;
+                if (mob.burnSeconds >= 0.5f) {
+                    mob.burnSeconds = 0;
+                    mob.health -= 2;
+                    mob.hurtSeconds = 0.25f;
+                    if (mob.health <= 0) mob.deathSeconds = 0;
+                }
+            }
             // 쓰러진 뒤 한 번만 (맞는 순간은 update 밖이라 여기서 확인)
             if (!mob.isAlive() && !mob.dropsGiven) {
                 mob.dropsGiven = true;
@@ -223,9 +253,14 @@ public final class MobManager {
             }
             face(mob, 0.3f);
         }
+        burnInSun(mob, dt);
+    }
+
+    /** [NEW] 밤 몹(어둠방울·가시쏘개): 햇빛에 닿으면 녹음 */
+    private void burnInSun(Mob mob, float dt) {
         // 햇빛에 닿으면 녹음: 1초마다 2 피해
         int bx = (int) Math.floor(mob.position.x), by = (int) Math.floor(mob.position.y + 0.5f), bz = (int) Math.floor(mob.position.z);
-        boolean sunlit = world.getDaylight() > 0.55f && world.getSkyLight(bx, by, bz) >= 12;
+        boolean sunlit = world.getDaylight() > 0.55f && world.getSkyLight(bx, by, bz) >= 12 && world.getRain() < 0.5f;  // 비 오면 안 녹음
         if (sunlit) {
             mob.burnSeconds += dt;
             if (mob.burnSeconds >= 1) {
@@ -240,6 +275,35 @@ public final class MobManager {
         }
     }
 
+    /** [NEW] 가시쏘개: 가장 가까운 사람과 6~11칸 거리를 두며 2초마다 가시를 쏨 */
+    private void thinkSpitter(Mob mob, float dt) {
+        mob.attackCooldown = Math.max(0, mob.attackCooldown - dt);
+        Vector3f eye = player.getCamera().getPosition();
+        float tx = eye.x, tz = eye.z, ty = eye.y - 0.3f;
+        float best = player.getVitals().isDead() ? Float.MAX_VALUE : (float) Math.hypot(tx - mob.position.x, tz - mob.position.z);
+        for (RemotePlayer other : others) {
+            if (!other.isVisible()) continue;
+            float d = (float) Math.hypot(other.x - mob.position.x, other.z - mob.position.z);
+            if (d < best) { best = d; tx = other.x; tz = other.z; ty = other.y - 0.3f; }
+        }
+        if (best < 20) {
+            mob.yaw = (float) Math.atan2(tz - mob.position.z, tx - mob.position.x);
+            face(mob, best > 11 ? 1 : best < 6 ? -0.8f : 0);
+            if (best < 16 && mob.attackCooldown <= 0 && projectiles != null) {
+                projectiles.shootThorn(new Vector3f(mob.position.x, mob.position.y + 1.3f, mob.position.z), tx, ty, tz, 3);
+                mob.attackCooldown = 2.2f;
+            }
+        } else {
+            mob.thinkSeconds -= dt;
+            if (mob.thinkSeconds <= 0) {
+                mob.thinkSeconds = 2 + random.nextFloat() * 3;
+                mob.yaw = random.nextFloat() * (float) Math.PI * 2;
+            }
+            face(mob, 0.4f);
+        }
+        burnInSun(mob, dt);
+    }
+
     /** 바라보는 방향으로 strength 만큼 가고 싶어 함 */
     private static void face(Mob mob, float strength) {
         mob.wantX = (float) Math.cos(mob.yaw) * strength;
@@ -248,19 +312,72 @@ public final class MobManager {
 
     /** [NEW] 쓰러진 몹 자리에 아이템을 떨어뜨림 (손님이 잡았으면 그 손님 화면에 떨어짐) */
     private void giveDrops(Mob mob) {
-        ItemType item = null;
-        int count = 0;
-        if (mob.kind == Mob.Kind.PUFFHOG) {
-            item = ItemType.MEAT;
-            count = 1 + random.nextInt(2);
-        } else if (random.nextFloat() < 0.6f) {
-            item = ItemType.COAL;
-            count = 1;
+        switch (mob.kind) {
+            case PUFFHOG -> {
+                drop(mob, ItemType.MEAT, 1 + random.nextInt(2));
+                drop(mob, ItemType.FLUFF, 1 + random.nextInt(2));  // [NEW] 침대 재료
+                drop(mob, null, 1 + random.nextInt(3));             // 경험치
+            }
+            case GLOOMLING -> {
+                if (random.nextFloat() < 0.6f) drop(mob, ItemType.COAL, 1);
+                drop(mob, null, 5);
+            }
+            case PEBBLECRAB -> {
+                drop(mob, ItemType.CRAB_SHELL, 1 + random.nextInt(2));
+                drop(mob, null, 3);
+            }
+            case THORNSPITTER -> {
+                if (random.nextFloat() < 0.7f) drop(mob, ItemType.ARROW, 1 + random.nextInt(2));
+                drop(mob, ItemType.STICK, 1);
+                drop(mob, null, 5);
+            }
         }
-        if (item == null) return;
+    }
+
+    /** item == null 이면 경험치 구슬 count 점 */
+    private void drop(Mob mob, ItemType item, int count) {
         Vector3f p = mob.position;
         if (mob.lastAttacker > 0 && remoteHit != null) remoteHit.giveItem(mob.lastAttacker, item, count, p.x, p.y + 0.5f, p.z);
-        else if (drops != null) drops.spawn(item, count, p.x, p.y + 0.5f, p.z);
+        else if (drops != null) {
+            if (item == null) drops.spawnXp(count, p.x, p.y + 0.5f, p.z);
+            else drops.spawn(item, count, p.x, p.y + 0.5f, p.z);
+        }
+    }
+
+    /** [NEW] 바위게: 평소엔 옆걸음으로 어슬렁, 맞으면 8초 동안 가장 가까운 사람을 쫓아가 꼬집음 */
+    private void thinkCrab(Mob mob, float dt) {
+        mob.attackCooldown = Math.max(0, mob.attackCooldown - dt);
+        if (mob.fleeSeconds > 0) {  // 게에게 fleeSeconds = 화난 시간
+            mob.fleeSeconds -= dt;
+            Vector3f eye = player.getCamera().getPosition();
+            float tx = eye.x, tz = eye.z;
+            int targetId = -1;
+            float best = player.getVitals().isDead() ? Float.MAX_VALUE : (float) Math.hypot(tx - mob.position.x, tz - mob.position.z);
+            for (RemotePlayer other : others) {
+                if (!other.isVisible()) continue;
+                float d = (float) Math.hypot(other.x - mob.position.x, other.z - mob.position.z);
+                if (d < best) { best = d; tx = other.x; tz = other.z; targetId = other.id; }
+            }
+            float dx = tx - mob.position.x, dz = tz - mob.position.z;
+            mob.yaw = (float) Math.atan2(dz, dx);
+            mob.speedScale = 1.3f;
+            face(mob, best > 1.0f ? 1 : 0);
+            if (best < 1.4f && mob.attackCooldown <= 0) {
+                if (targetId < 0) player.hurtBy(2, dx, dz);
+                else if (remoteHit != null) remoteHit.playerHurt(targetId, 2, dx, dz);
+                mob.attackCooldown = 1.2f;
+                Sound.play(Sound.Effect.CRAB_CLICK, mob.position.x, mob.position.y + 0.3f, mob.position.z, 0.8f);
+            }
+            return;
+        }
+        mob.speedScale = 0.7f;
+        mob.thinkSeconds -= dt;
+        if (mob.thinkSeconds <= 0) {
+            mob.thinkSeconds = 1.5f + random.nextFloat() * 3;
+            mob.yaw = random.nextFloat() * (float) Math.PI * 2;
+            mob.wantX = random.nextFloat() < 0.6f ? 1 : 0;
+        }
+        face(mob, mob.wantX != 0 || mob.wantZ != 0 ? 1 : 0);
     }
 
     /** [NEW] 몹 저장: 종류·위치·체력 (월드 폴더의 mobs.dat) */
@@ -301,10 +418,14 @@ public final class MobManager {
 
     // ---------- 생기기 ----------
     private void trySpawn(boolean allowHostile) {
-        int puffhogs = 0, gloomlings = 0;
+        int puffhogs = 0, gloomlings = 0, crabs = 0, spitters = 0;
         for (Mob mob : mobs) {
-            if (mob.kind == Mob.Kind.PUFFHOG) puffhogs++;
-            else gloomlings++;
+            switch (mob.kind) {
+                case PUFFHOG -> puffhogs++;
+                case GLOOMLING -> gloomlings++;
+                case PEBBLECRAB -> crabs++;
+                case THORNSPITTER -> spitters++;
+            }
         }
         Vector3f eye = player.getCamera().getPosition();
         if (puffhogs < Config.MAX_PUFFHOGS) {
@@ -316,6 +437,17 @@ public final class MobManager {
                     spawnNear(Mob.Kind.PUFFHOG, spot);
                 }
             }
+        }
+        if (crabs < Config.MAX_CRABS) {
+            // [NEW] 바위게: 물가 모래 위
+            int[] spot = randomSpot(eye, 18, 40, true);
+            boolean nearWater = spot != null && (world.getBlock(spot[0] + 2, spot[1] - 1, spot[2]) == BlockType.WATER || world.getBlock(spot[0] - 2, spot[1] - 1, spot[2]) == BlockType.WATER
+                || world.getBlock(spot[0], spot[1] - 1, spot[2] + 2) == BlockType.WATER || world.getBlock(spot[0], spot[1] - 1, spot[2] - 2) == BlockType.WATER);
+            if (nearWater && world.getBlock(spot[0], spot[1] - 1, spot[2]) == BlockType.SAND) spawnNear(Mob.Kind.PEBBLECRAB, spot);  // 사막이 아니라 물가만
+        }
+        if (allowHostile && spitters < Config.MAX_SPITTERS) {
+            int[] spot = randomSpot(eye, 24, 44, random.nextBoolean());
+            if (spot != null && world.getBrightness(spot[0], spot[1], spot[2]) < 0.3f && random.nextFloat() < 0.5f) spawnNear(Mob.Kind.THORNSPITTER, spot);
         }
         if (allowHostile && gloomlings < Config.MAX_GLOOMLINGS) {
             int[] spot = randomSpot(eye, 24, 44, random.nextBoolean());
@@ -353,7 +485,8 @@ public final class MobManager {
     }
 
     private boolean isOpen(int x, int y, int z) {
-        return world.getBlock(x, y, z) == BlockType.AIR && world.getBlock(x, y + 1, z) == BlockType.AIR;
+        BlockType feet = world.getBlock(x, y, z), head = world.getBlock(x, y + 1, z);
+        return !feet.isSolid() && !head.isSolid() && feet != BlockType.WATER && feet != BlockType.LAVA;  // 풀 위에도 생김
     }
 
     // ---------- 전투 ----------
@@ -386,11 +519,13 @@ public final class MobManager {
         if (!mob.hurt(damage, lookDirection.x, lookDirection.z)) return;
         mob.lastAttacker = 0;
         Sound.play(Sound.Effect.HIT, mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.8f);
-        Sound.play(mob.kind == Mob.Kind.PUFFHOG ? Sound.Effect.PUFF_HURT : Sound.Effect.GLOOM_HURT,
+        Sound.play(mob.kind == Mob.Kind.PUFFHOG ? Sound.Effect.PUFF_HURT : mob.kind == Mob.Kind.GLOOMLING ? Sound.Effect.GLOOM_HURT : Sound.Effect.CRAB_CLICK,
             mob.position.x, mob.position.y + 0.5f, mob.position.z, 0.8f);
         if (mob.kind == Mob.Kind.PUFFHOG) {
-            mob.fleeSeconds = 4;
+            mob.fleeSeconds = 4;   // 도망
             mob.thinkSeconds = 0;
+        } else if (mob.kind == Mob.Kind.PEBBLECRAB) {
+            mob.fleeSeconds = 8;   // 화남
         }
     }
 
@@ -402,8 +537,12 @@ public final class MobManager {
             float death = mob.getDeathProgress();
             Matrix4f model = new Matrix4f().translate(mob.position).rotateY(-mob.yaw);
             if (!mob.isAlive()) model.rotateX((float) Math.toRadians(90 * Math.min(1, death * 1.6f)));  // 옆으로 쓰러짐
-            if (mob.kind == Mob.Kind.PUFFHOG) addPuffhog(boxes, model, mob);
-            else addGloomling(boxes, model, mob);
+            switch (mob.kind) {
+                case PUFFHOG -> addPuffhog(boxes, model, mob);
+                case GLOOMLING -> addGloomling(boxes, model, mob);
+                case PEBBLECRAB -> addCrab(boxes, model, mob);
+                case THORNSPITTER -> addSpitter(boxes, model, mob);
+            }
 
             int bx = (int) Math.floor(mob.position.x), by = (int) Math.floor(mob.position.y + 0.5f), bz = (int) Math.floor(mob.position.z);
             float light = world.getBrightness(bx, by, bz);
@@ -439,6 +578,46 @@ public final class MobManager {
         boxes.addBox(model, 0.36f, 0.42f, -0.25f, 0.78f, 0.88f, 0.25f, head, false);
         boxes.addBox(model, 0.5f, 0.88f, 0.13f, 0.6f, 0.98f, 0.23f, all(PINK_TILE), false);
         boxes.addBox(model, 0.5f, 0.88f, -0.23f, 0.6f, 0.98f, -0.13f, all(PINK_TILE), false);
+    }
+
+    /** [NEW] 가시쏘개: 가는 줄기 몸통 + 둥근 머리(앞 = 입) + 가시. 걸을 때 좌우로 흔들림 */
+    private static void addSpitter(HandRenderer boxes, Matrix4f model, Mob mob) {
+        float sway = (float) Math.sin(mob.walkTime * 2) * 0.08f;
+        Matrix4f body = new Matrix4f(model).rotateX(sway);
+        int[] thorn = all(TextureAtlas.THORN_TILE);
+        boxes.addBox(body, -0.16f, 0, -0.16f, 0.16f, 0.9f, 0.16f, thorn, false);
+        int[] head = all(TextureAtlas.THORN_TILE);
+        head[5] = TextureAtlas.SPITTER_FACE_TILE;  // +X = 입
+        float puff = mob.attackCooldown > 2.0f ? 0.05f : 0;  // 쏘는 순간 머리가 부풂
+        boxes.addBox(body, -0.32f - puff, 0.9f, -0.32f - puff, 0.32f + puff, 1.55f + puff, 0.32f + puff, head, false);
+        for (int i = 0; i < 4; i++) {
+            Matrix4f spike = new Matrix4f(body).translate(0, 0.35f + (i % 2) * 0.3f, 0).rotateY((float) (i * Math.PI / 2 + 0.4f));
+            boxes.addBox(spike, 0.14f, -0.03f, -0.03f, 0.36f, 0.03f, 0.03f, thorn, false);
+        }
+    }
+
+    /** [NEW] 바위게: 납작한 등딱지 + 앞 집게 두 개 + 양옆 다리 3쌍. 옆걸음이라 몸을 90도 돌려 그림 */
+    private static void addCrab(HandRenderer boxes, Matrix4f model, Mob mob) {
+        Matrix4f body = new Matrix4f(model).rotateY((float) Math.PI / 2);
+        float step = (float) Math.sin(mob.walkTime * 6) * 0.35f;
+        int shell = TextureAtlas.CRAB_SHELL_TILE;
+        int[] shellAll = all(shell);
+        for (int side = -1; side <= 1; side += 2) {
+            for (int leg = 0; leg < 3; leg++) {
+                float lx = -0.25f + leg * 0.25f;
+                float swing = (leg % 2 == 0 ? step : -step) * side;
+                Matrix4f l = new Matrix4f(body).translate(lx, 0.25f, side * 0.38f).rotateX(side * (0.9f + swing));
+                boxes.addBox(l, -0.04f, -0.3f, -0.04f, 0.04f, 0, 0.04f, shellAll, false);
+            }
+        }
+        int[] top = all(shell);
+        top[5] = TextureAtlas.CRAB_FACE_TILE;  // +X = 앞(눈)
+        boxes.addBox(body, -0.36f, 0.18f, -0.4f, 0.36f, 0.5f, 0.4f, top, false);
+        float pinch = mob.attackCooldown > 0.9f ? 0.25f : 0;  // 꼬집는 순간 집게를 듦
+        for (int side = -1; side <= 1; side += 2) {
+            Matrix4f claw = new Matrix4f(body).translate(0.4f, 0.32f + pinch, side * 0.22f).rotateZ(pinch);
+            boxes.addBox(claw, 0, -0.08f, -0.09f, 0.22f, 0.1f, 0.09f, shellAll, false);
+        }
     }
 
     /** 어둠방울: 아래가 넓은 물방울 모양 3단 + 꼭지. 뛸 때 길쭉, 내려앉을 때 납작 */

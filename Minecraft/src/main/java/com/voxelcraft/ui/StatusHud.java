@@ -8,6 +8,17 @@ import com.voxelcraft.item.ItemStack;
 /** [NEW] 핫바 위 체력(하트)·배고픔(빵) 줄, 든 아이템 이름, 먹는 중 막대, 맞았을 때 붉은 화면, 쓰러짐 화면. */
 public final class StatusHud {
     // 하트 9×8 (# = 색, o = 밝은 점)
+    // [NEW] 방패 (갑옷 점수 2 마다 하나)
+    private static final String[] SHIELD = {
+        "#########",
+        "#oo#####.",
+        "#o#######",
+        "#########",
+        ".#######.",
+        ".#######.",
+        "..#####..",
+        "...###...",
+    };
     private static final String[] HEART = {
         ".##...##.",
         "#oo#.####",
@@ -87,6 +98,17 @@ public final class StatusHud {
             int value = vitals.getHunger() - i * 2;
             if (value >= 2) hud.bitmap(BREAD, x, y + 1, PIXEL, 0xC4843C, 0xF0C27A, 1);
             else if (value == 1) hud.bitmap(BREAD_RIGHT, x, y + 1, PIXEL, 0xC4843C, 0xF0C27A, 1);
+        }
+        // [NEW] 경험치 막대 (핫바 바로 위) + 레벨 숫자
+        Vitals v = vitals;
+        float barY = screenHeight - 40 - 22 - 7;
+        hud.rect(left, barY, hotbarWidth, 4, 0x10160C, 0.85f);
+        hud.rect(left, barY, hotbarWidth * v.getXpProgress(), 4, 0x8FE24A, 0.95f);
+        if (v.getLevel() > 0) hud.numberRightAligned(v.getLevel(), screenWidth / 2f + 5, barY - 2, 2);
+        // [NEW] 갑옷: 하트 줄 위에 방패
+        int armor = player.getInventory().getArmorPoints();
+        for (int i = 0; i < (armor + 1) / 2; i++) {
+            hud.bitmap(SHIELD, left + i * ICON_STEP, y - 20, PIXEL, 0xB8BCC6, 0xF2F4F8, armor - i * 2 >= 2 ? 1 : 0.55f);
         }
         float eat = player.getEatProgress();
         if (eat > 0) {

@@ -20,7 +20,31 @@ public final class Recipes {
             Map.of('C', ItemType.COBBLESTONE, 'S', ItemType.STICK), ItemType.STONE_PICKAXE, 1),
         // [NEW] 칼: 재료 두 개 위, 막대기 하나 아래
         new Recipe(new String[] {"P", "P", "S"}, Map.of('P', ItemType.OAK_PLANKS, 'S', ItemType.STICK), ItemType.WOODEN_SWORD, 1),
-        new Recipe(new String[] {"C", "C", "S"}, Map.of('C', ItemType.COBBLESTONE, 'S', ItemType.STICK), ItemType.STONE_SWORD, 1)
+        new Recipe(new String[] {"C", "C", "S"}, Map.of('C', ItemType.COBBLESTONE, 'S', ItemType.STICK), ItemType.STONE_SWORD, 1),
+        // [NEW] 화로·상자·침대 (침대 매트리스는 솜털돼지 솜털)
+        new Recipe(new String[] {"CCC", "C C", "CCC"}, Map.of('C', ItemType.COBBLESTONE), ItemType.FURNACE, 1),
+        new Recipe(new String[] {"PPP", "P P", "PPP"}, Map.of('P', ItemType.OAK_PLANKS), ItemType.CHEST, 1),
+        new Recipe(new String[] {"FFF", "PPP"}, Map.of('F', ItemType.FLUFF, 'P', ItemType.OAK_PLANKS), ItemType.BED, 1),
+        // [NEW] 철 도구와 갑옷
+        new Recipe(new String[] {"III", " S ", " S "}, Map.of('I', ItemType.IRON_INGOT, 'S', ItemType.STICK), ItemType.IRON_PICKAXE, 1),
+        new Recipe(new String[] {"I", "I", "S"}, Map.of('I', ItemType.IRON_INGOT, 'S', ItemType.STICK), ItemType.IRON_SWORD, 1),
+        new Recipe(new String[] {"III", "I I"}, Map.of('I', ItemType.IRON_INGOT), ItemType.IRON_HELMET, 1),
+        new Recipe(new String[] {"I I", "III", "III"}, Map.of('I', ItemType.IRON_INGOT), ItemType.IRON_CHESTPLATE, 1),
+        new Recipe(new String[] {"III", "I I", "I I"}, Map.of('I', ItemType.IRON_INGOT), ItemType.IRON_LEGGINGS, 1),
+        new Recipe(new String[] {"I I", "I I"}, Map.of('I', ItemType.IRON_INGOT), ItemType.IRON_BOOTS, 1),
+        new Recipe(new String[] {"PP", "PP", "PP"}, Map.of('P', ItemType.OAK_PLANKS), ItemType.DOOR, 3),
+        // [NEW] 농사
+        new Recipe(new String[] {"PP", " S", " S"}, Map.of('P', ItemType.OAK_PLANKS, 'S', ItemType.STICK), ItemType.WOODEN_HOE, 1),
+        new Recipe(new String[] {"WWW"}, Map.of('W', ItemType.WHEAT), ItemType.BREAD, 1),
+        new Recipe(new String[] {"S S", "SSS", "S S"}, Map.of('S', ItemType.STICK), ItemType.LADDER, 3),
+        new Recipe(new String[] {"SSS"}, Map.of('S', ItemType.STONE), ItemType.STONE_SLAB, 6),
+        new Recipe(new String[] {"PPP"}, Map.of('P', ItemType.OAK_PLANKS), ItemType.PLANK_SLAB, 6),
+        // [NEW] 별철 도구
+        new Recipe(new String[] {"GGG", " S ", " S "}, Map.of('G', ItemType.STARSTEEL, 'S', ItemType.STICK), ItemType.STARSTEEL_PICKAXE, 1),
+        new Recipe(new String[] {"G", "G", "S"}, Map.of('G', ItemType.STARSTEEL, 'S', ItemType.STICK), ItemType.STARSTEEL_SWORD, 1),
+        // [NEW] 활(시위는 솜털을 꼰 실)·화살(조약돌 촉 + 막대 + 솜털 깃)
+        new Recipe(new String[] {" SF", "S F", " SF"}, Map.of('S', ItemType.STICK, 'F', ItemType.FLUFF), ItemType.BOW, 1),
+        new Recipe(new String[] {"C", "S", "F"}, Map.of('C', ItemType.COBBLESTONE, 'S', ItemType.STICK, 'F', ItemType.FLUFF), ItemType.ARROW, 4)
     );
 
     /** 제작 칸(size×size, 왼쪽 위부터 줄 순서)에 맞는 결과. 없으면 null */
@@ -78,6 +102,15 @@ public final class Recipes {
         sword[4] = new ItemStack(ItemType.COBBLESTONE, 1);
         sword[7] = new ItemStack(ItemType.STICK, 1);
         check(match(sword, 3), ItemType.STONE_SWORD, 1, "돌 칼");
+        ItemStack[] furnace = new ItemStack[9];
+        for (int i = 0; i < 9; i++) if (i != 4) furnace[i] = new ItemStack(ItemType.COBBLESTONE, 1);
+        check(match(furnace, 3), ItemType.FURNACE, 1, "화로");
+        ItemStack[] boots = new ItemStack[9];
+        boots[3] = new ItemStack(ItemType.IRON_INGOT, 1);
+        boots[5] = new ItemStack(ItemType.IRON_INGOT, 1);
+        boots[6] = new ItemStack(ItemType.IRON_INGOT, 1);
+        boots[8] = new ItemStack(ItemType.IRON_INGOT, 1);
+        check(match(boots, 3), ItemType.IRON_BOOTS, 1, "철 장화 (아래 두 줄)");
         System.out.println("Recipes self-test OK");
     }
 

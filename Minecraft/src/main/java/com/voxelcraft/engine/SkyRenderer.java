@@ -36,6 +36,19 @@ public final class SkyRenderer {
     }
 
     /** dayFraction: 0 해 뜰 때, 0.25 정오, 0.5 해 질 때, 0.75 자정 */
+    private float rain;
+
+    /** [NEW] 비 0~1 을 반영한 하늘·햇빛 (update 다음에 부름) */
+    public void applyRain(float rain) {
+        this.rain = rain;
+        if (rain <= 0) return;
+        Vector3f grey = new Vector3f(0.42f, 0.45f, 0.5f).mul(0.3f + 0.7f * (1 - night));
+        horizon.lerp(grey, rain * 0.7f);
+        zenith.lerp(grey.mul(0.85f), rain * 0.75f);
+        lightColor.mul(1 - rain * 0.75f);     // 해가 구름에 가림
+        skyAmbient.mul(1 - rain * 0.3f);
+    }
+
     public void update(float dayFraction) {
         double angle = dayFraction * Math.PI * 2;
         sunDirection.set((float) Math.cos(angle), (float) Math.sin(angle), 0.25f).normalize();
@@ -52,9 +65,10 @@ public final class SkyRenderer {
         boolean sunUp = sunHeight > -0.04f;
         lightDirection.set(sunUp ? sunDirection : new Vector3f(sunDirection).negate());
         float sunStrength = smoothstep(-0.04f, 0.25f, sunHeight);
-        new Vector3f(1.0f, 0.93f, 0.82f).lerp(new Vector3f(1.0f, 0.55f, 0.28f), sunset).mul(1.6f * sunStrength, lightColor);  // [NEW] 2.0 은 한낮이 너무 하얗게 떠서 낮춤
-        if (!sunUp) lightColor.set(0.10f, 0.13f, 0.24f).mul(smoothstep(0.0f, 0.3f, -sunHeight));
-        new Vector3f(0.035f, 0.045f, 0.09f).lerp(new Vector3f(0.42f, 0.52f, 0.72f), day, skyAmbient).lerp(new Vector3f(0.5f, 0.38f, 0.34f), sunset * 0.4f);
+        new Vector3f(1.0f, 0.93f, 0.82f).lerp(new Vector3f(1.0f, 0.55f, 0.28f), sunset).mul(0.42f * sunStrength, lightColor);  // [NEW] 2.0 은 한낮이 너무 하얗게 떠서 낮춤
+        if (!sunUp) lightColor.set(0.04f, 0.05f, 0.08f).mul(smoothstep(0.0f, 0.3f, -sunHeight));
+        // [NEW] 하늘빛(그늘에서도 받는 밝기): 낮엔 거의 흰색 0.6, 밤엔 어둑한 푸른빛, 노을엔 살짝 주황
+        new Vector3f(0.10f, 0.11f, 0.17f).lerp(new Vector3f(0.60f, 0.61f, 0.63f), day, skyAmbient).lerp(new Vector3f(0.62f, 0.48f, 0.40f), sunset * 0.35f);
     }
 
     public void render(Camera camera, float aspect, float timeSeconds) {
@@ -69,6 +83,7 @@ public final class SkyRenderer {
         shader.setVec3("zenithColor", zenith.x, zenith.y, zenith.z);
         shader.setVec3("horizonColor", horizon.x, horizon.y, horizon.z);
         shader.setFloat("night", night);
+        shader.setFloat("rain", rain);
         shader.setFloat("time", timeSeconds);
         Vector3f p = camera.getPosition();
         shader.setVec3("cameraPos", p.x, p.y, p.z);

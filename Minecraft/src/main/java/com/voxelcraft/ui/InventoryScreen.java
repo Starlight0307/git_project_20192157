@@ -3,6 +3,8 @@ package com.voxelcraft.ui;
 import com.voxelcraft.item.Inventory;
 import com.voxelcraft.item.ItemStack;
 import com.voxelcraft.item.Recipes;
+import com.voxelcraft.item.Smelting;
+import com.voxelcraft.world.BlockEntities;
 
 /**
  * [NEW] 핫바(평소)와 인벤토리 창(E, 제작대)을 그리고 마우스 클릭을 처리한다.
@@ -22,6 +24,11 @@ public final class InventoryScreen {
     private int gridSize = 2;          // 2 = 내 인벤토리 제작, 3 = 제작대
     private final ItemStack[] grid = new ItemStack[9];
     private ItemStack cursor;           // 마우스로 집은 아이템
+    // [NEW] 창 종류: 제작(인벤토리·제작대) / 화로 / 상자
+    private enum Mode { CRAFT, FURNACE, CHEST }
+    private Mode mode = Mode.CRAFT;
+    private BlockEntities.Furnace furnace;
+    private BlockEntities.Chest chest;
 
     public InventoryScreen(Inventory inventory) {
         this.inventory = inventory;
@@ -31,11 +38,26 @@ public final class InventoryScreen {
 
     public void open(int craftingSize) {
         gridSize = craftingSize;
+        mode = Mode.CRAFT;
+        open = true;
+    }
+
+    public void openFurnace(BlockEntities.Furnace furnace) {
+        this.furnace = furnace;
+        mode = Mode.FURNACE;
+        open = true;
+    }
+
+    public void openChest(BlockEntities.Chest chest) {
+        this.chest = chest;
+        mode = Mode.CHEST;
         open = true;
     }
 
     /** 닫을 때 제작 칸과 마우스에 든 아이템은 인벤토리로 돌려놓는다 */
     public void close() {
+        furnace = null;
+        chest = null;
         for (int i = 0; i < grid.length; i++) {
             returnToInventory(grid[i]);
             grid[i] = null;
@@ -82,6 +104,29 @@ public final class InventoryScreen {
             panelY(screenHeight) + PANEL_PADDING + (craftHeight() - SLOT) / 2};
     }
 
+    // [NEW] 갑옷 4칸 (인벤토리 창 왼쪽 2×2), 화로 3칸, 상자 27칸
+    private float[] armorPosition(int slot, int screenWidth, int screenHeight) {
+        float left = panelX(screenWidth) + PANEL_PADDING;
+        float top = panelY(screenHeight) + PANEL_PADDING + (craftHeight() - (2 * SLOT + GAP)) / 2;
+        return new float[] {left + (slot % 2) * (SLOT + GAP), top + (slot / 2) * (SLOT + GAP)};
+    }
+
+    private float[] furnacePosition(int which, int screenWidth, int screenHeight) {
+        float center = panelX(screenWidth) + panelWidth() / 2;
+        float top = panelY(screenHeight) + PANEL_PADDING;
+        return switch (which) {
+            case 0 -> new float[] {center - 90, top};                                  // 구울 것
+            case 1 -> new float[] {center - 90, top + 2 * (SLOT + GAP)};               // 연료
+            default -> new float[] {center + 50, top + SLOT + GAP};                     // 결과
+        };
+    }
+
+    private float[] chestPosition(int slot, int screenWidth, int screenHeight) {
+        float left = panelX(screenWidth) + PANEL_PADDING;
+        float top = panelY(screenHeight) + PANEL_PADDING;
+        return new float[] {left + (slot % 9) * (SLOT + GAP), top + (slot / 9) * (SLOT + GAP)};
+    }
+
     private static boolean inside(float[] position, double mouseX, double mouseY) {
         return mouseX >= position[0] && mouseX < position[0] + SLOT && mouseY >= position[1] && mouseY < position[1] + SLOT;
     }
@@ -89,14 +134,39 @@ public final class InventoryScreen {
     // ---------- 클릭 ----------
     /** [NEW] 왼쪽 클릭 = 집기·내려놓기·바꾸기·합치기, 오른쪽 클릭 = 절반 집기·하나만 놓기 */
     public void click(double mouseX, double mouseY, boolean rightButton, int screenWidth, int screenHeight) {
-        if (inside(resultPosition(screenWidth, screenHeight), mouseX, mouseY)) {
-            takeResult();
-            return;
-        }
-        for (int cell = 0; cell < gridSize * gridSize; cell++) {
-            if (inside(gridPosition(cell, screenWidth, screenHeight), mouseX, mouseY)) {
-                grid[cell] = clickSlot(grid[cell], rightButton);
+        if (mode == Mode.FURNACE) {
+            if (inside(furnacePosition(0, screenWidth, screenHeight), mouseX, mouseY)) { furnace.input = clickSlot(furnace.input, rightButton); return; }
+            if (inside(furnacePosition(1, screenWidth, screenHeight), mouseX, mouseY)) { furnace.fuel = clickSlot(furnace.fuel, rightButton); return; }
+            if (inside(furnacePosition(2, screenWidth, screenHeight), mouseX, mouseY)) { furnace.output = takeOnly(furnace.output); return; }
+        } else if (mode == Mode.CHEST) {
+            for (int slot = 0; slot < BlockEntities.CHEST_SIZE; slot++) {
+                if (inside(chestPosition(slot, screenWidth, screenHeight), mouseX, mouseY)) {
+                    chest.slots[slot] = clickSlot(chest.slots[slot], rightButton);
+                    return;
+                }
+            }
+        } else {
+            if (inside(resultPosition(screenWidth, screenHeight), mouseX, mouseY)) {
+                takeResult();
                 return;
+            }
+            for (int cell = 0; cell < gridSize * gridSize; cell++) {
+                if (inside(gridPosition(cell, screenWidth, screenHeight), mouseX, mouseY)) {
+                    grid[cell] = clickSlot(grid[cell], rightButton);
+                    return;
+                }
+            }
+            if (gridSize == 2) {
+                for (int slot = 0; slot < 4; slot++) {
+                    if (!inside(armorPosition(slot, screenWidth, screenHeight), mouseX, mouseY)) continue;
+                    // 갑옷 칸에는 맞는 갑옷만
+                    if (cursor == null || cursor.getType().getArmorSlot() == slot) {
+                        ItemStack old = inventory.getArmor(slot);
+                        inventory.setArmor(slot, cursor);
+                        cursor = old;
+                    }
+                    return;
+                }
             }
         }
         for (int slot = 0; slot < Inventory.SIZE; slot++) {
@@ -136,6 +206,21 @@ public final class InventoryScreen {
         ItemStack swapped = cursor;
         cursor = slot;
         return swapped;
+    }
+
+    /** [NEW] 꺼내기만 되는 칸 (화로 결과) */
+    private ItemStack takeOnly(ItemStack slot) {
+        if (slot == null) return null;
+        if (cursor == null) {
+            cursor = slot;
+            return null;
+        }
+        if (cursor.getType() == slot.getType()) {
+            int moved = Math.min(slot.getCount(), cursor.getType().getMaxStack() - cursor.getCount());
+            cursor.setCount(cursor.getCount() + moved);
+            slot.setCount(slot.getCount() - moved);
+        }
+        return slot.isEmpty() ? null : slot;
     }
 
     /** 결과 칸을 누르면 재료를 하나씩 쓰고 결과를 마우스로 집는다 */
@@ -180,20 +265,16 @@ public final class InventoryScreen {
         hud.rect(x, y, panelWidth(), panelHeight(), PANEL_COLOR, 0.96f);
         hud.outline(x, y, panelWidth(), panelHeight(), 2, ACCENT, 0.6f);
 
-        for (int cell = 0; cell < gridSize * gridSize; cell++) {
-            float[] position = gridPosition(cell, screenWidth, screenHeight);
-            drawSlot(hud, position[0], position[1], grid[cell], inside(position, mouseX, mouseY));
+        if (mode == Mode.CHEST) {
+            for (int slot = 0; slot < BlockEntities.CHEST_SIZE; slot++) {
+                float[] position = chestPosition(slot, screenWidth, screenHeight);
+                drawSlot(hud, position[0], position[1], chest.slots[slot], inside(position, mouseX, mouseY));
+            }
+        } else if (mode == Mode.FURNACE) {
+            drawFurnace(hud, x, y, screenWidth, screenHeight, mouseX, mouseY);
+        } else {
+            drawCrafting(hud, x, y, screenWidth, screenHeight, mouseX, mouseY);
         }
-        // 제작 화살표 (자체 모양: 세 칸짜리 막대 + 끝 삼각 계단)
-        float arrowX = x + panelWidth() / 2 - 26;
-        float arrowY = y + PANEL_PADDING + craftHeight() / 2;
-        hud.rect(arrowX, arrowY - 3, 34, 6, ACCENT, 0.9f);
-        for (int step = 0; step < 4; step++) {
-            hud.rect(arrowX + 34 + step * 3, arrowY - 9 + step * 3, 3, 18 - step * 6, ACCENT, 0.9f);
-        }
-        float[] result = resultPosition(screenWidth, screenHeight);
-        drawSlot(hud, result[0], result[1], Recipes.match(grid, gridSize), inside(result, mouseX, mouseY));
-        hud.outline(result[0] - 3, result[1] - 3, SLOT + 6, SLOT + 6, 2, ACCENT, 0.7f);
 
         for (int slot = 0; slot < Inventory.SIZE; slot++) {
             float[] position = slotPosition(slot, screenWidth, screenHeight);
@@ -205,6 +286,52 @@ public final class InventoryScreen {
         if (cursor != null) {
             drawStack(hud, (float) mouseX - SLOT / 2, (float) mouseY - SLOT / 2, cursor);
         }
+    }
+
+    private void drawArrow(HudRenderer hud, float arrowX, float arrowY, float progress) {
+        // 제작 화살표 (자체 모양: 세 칸짜리 막대 + 끝 삼각 계단). progress 만큼 밝게 채움
+        hud.rect(arrowX, arrowY - 3, 34, 6, 0x2A3242, 0.9f);
+        hud.rect(arrowX, arrowY - 3, 34 * Math.min(1, progress), 6, ACCENT, 0.9f);
+        for (int step = 0; step < 4; step++) {
+            hud.rect(arrowX + 34 + step * 3, arrowY - 9 + step * 3, 3, 18 - step * 6, progress >= 1 ? ACCENT : 0x2A3242, 0.9f);
+        }
+    }
+
+    private void drawCrafting(HudRenderer hud, float x, float y, int screenWidth, int screenHeight, double mouseX, double mouseY) {
+        for (int cell = 0; cell < gridSize * gridSize; cell++) {
+            float[] position = gridPosition(cell, screenWidth, screenHeight);
+            drawSlot(hud, position[0], position[1], grid[cell], inside(position, mouseX, mouseY));
+        }
+        drawArrow(hud, x + panelWidth() / 2 - 26, y + PANEL_PADDING + craftHeight() / 2, 1);
+        float[] result = resultPosition(screenWidth, screenHeight);
+        drawSlot(hud, result[0], result[1], Recipes.match(grid, gridSize), inside(result, mouseX, mouseY));
+        hud.outline(result[0] - 3, result[1] - 3, SLOT + 6, SLOT + 6, 2, ACCENT, 0.7f);
+        if (gridSize == 2) {
+            // [NEW] 갑옷 칸: 비어 있으면 갑옷 그림을 흐리게
+            int[] hints = {58, 59, 60, 61};
+            for (int slot = 0; slot < 4; slot++) {
+                float[] position = armorPosition(slot, screenWidth, screenHeight);
+                drawSlot(hud, position[0], position[1], inventory.getArmor(slot), inside(position, mouseX, mouseY));
+                if (inventory.getArmor(slot) == null) hud.icon(position[0] + 8, position[1] + 8, SLOT - 16, hints[slot], 0.25f);
+            }
+        }
+    }
+
+    private void drawFurnace(HudRenderer hud, float x, float y, int screenWidth, int screenHeight, double mouseX, double mouseY) {
+        float[][] p = new float[3][];
+        ItemStack[] stacks = {furnace.input, furnace.fuel, furnace.output};
+        for (int i = 0; i < 3; i++) {
+            p[i] = furnacePosition(i, screenWidth, screenHeight);
+            drawSlot(hud, p[i][0], p[i][1], stacks[i], inside(p[i], mouseX, mouseY));
+        }
+        // 불꽃: 남은 연료만큼 높이 (구울 것과 연료 칸 사이)
+        float flame = furnace.burnTotal > 0 ? furnace.burnLeft / furnace.burnTotal : 0;
+        float fx = p[0][0] + SLOT / 2 - 7, fy = p[0][1] + SLOT + GAP + 4, fh = SLOT - 8;
+        hud.rect(fx, fy, 14, fh, 0x2A3242, 0.9f);
+        hud.rect(fx, fy + fh * (1 - flame), 14, fh * flame, 0xF59A2E, 0.95f);
+        hud.rect(fx + 4, fy + fh * (1 - flame), 6, fh * flame * 0.6f, 0xFFE27A, 0.95f);
+        drawArrow(hud, p[0][0] + SLOT + 40, p[2][1] + SLOT / 2, furnace.cookSeconds / Smelting.COOK_SECONDS);
+        hud.outline(p[2][0] - 3, p[2][1] - 3, SLOT + 6, SLOT + 6, 2, ACCENT, 0.7f);
     }
 
     private void drawSlot(HudRenderer hud, float x, float y, ItemStack stack, boolean hover) {

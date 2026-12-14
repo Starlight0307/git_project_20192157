@@ -26,7 +26,7 @@ public final class Sound {
     public enum Effect {
         DIG_SOFT, DIG_HARD, DIG_WOOD, BREAK_SOFT, BREAK_HARD, BREAK_WOOD,
         STEP_SOFT, STEP_HARD, STEP_WOOD, PLACE,
-        HIT, PLAYER_HURT, EAT, CLICK, PICKUP,
+        HIT, PLAYER_HURT, EAT, CLICK, PICKUP, XP, CRAB_CLICK, RAIN, BOW, SPIT,
         PUFF_IDLE, PUFF_HURT, GLOOM_IDLE, GLOOM_HOP, GLOOM_HURT
     }
 
@@ -40,6 +40,22 @@ public final class Sound {
     private static final int[] sources = new int[SOURCES];
     private static int nextSource;
     private static final Random random = new Random();
+    private static int rainSource;  // [NEW] 계속 도는 빗소리
+
+    /** [NEW] 빗소리 크기 0~1 (0 이면 멈춤) */
+    public static void setRain(float level) {
+        if (!ready) return;
+        if (rainSource == 0) {
+            rainSource = alGenSources();
+            alSourcei(rainSource, AL_BUFFER, buffers.get(Effect.RAIN));
+            alSourcei(rainSource, AL_LOOPING, AL_TRUE);
+            alSourcei(rainSource, AL_SOURCE_RELATIVE, AL_TRUE);
+        }
+        alSourcef(rainSource, AL_GAIN, level * 0.6f);
+        boolean playing = alGetSourcei(rainSource, AL_SOURCE_STATE) == AL_PLAYING;
+        if (level > 0.01f && !playing) alSourcePlay(rainSource);
+        if (level <= 0.01f && playing) alSourceStop(rainSource);
+    }
 
     public static void init() {
         try {
@@ -139,6 +155,11 @@ public final class Sound {
                 silence(0.04f), noise(r, 0.06f, 0.45f, 50, 0.5f));
             case CLICK -> tone(0.03f, 1300, 1100, 120, 0.5f);
             case PICKUP -> tone(0.07f, 700, 1500, 40, 0.45f);  // 짧게 올라가는 '뽁'
+            case XP -> concat(tone(0.06f, 1400, 1600, 30, 0.35f), tone(0.08f, 1900, 2100, 30, 0.3f));  // 띠링
+            case CRAB_CLICK -> concat(noise(r, 0.02f, 0.9f, 200, 0.7f), silence(0.04f), noise(r, 0.02f, 0.9f, 200, 0.6f));  // 딱딱
+            case RAIN -> rain(r);
+            case BOW -> mix(tone(0.16f, 320, 140, 22, 0.5f), noise(r, 0.05f, 0.6f, 60, 0.4f));  // 시위 튕김
+            case SPIT -> mix(noise(r, 0.09f, 0.5f, 30, 0.7f), tone(0.09f, 220, 420, 25, 0.35f));  // 퉤
             // 솜털돼지: 낮은 콧소리 두 번 (잡음에 120Hz 떨림)
             case PUFF_IDLE -> concat(grunt(r, 0.12f, 130), silence(0.06f), grunt(r, 0.09f, 150));
             case PUFF_HURT -> tone(0.13f, 620, 980, 18, 0.6f);
@@ -207,6 +228,22 @@ public final class Sound {
         return out;
     }
 
+    /** [NEW] 빗소리: 2초짜리 잡음, 앞뒤를 겹쳐 반복해도 이음매가 안 들리게 */
+    private static float[] rain(Random r) {
+        float[] base = noise(r, 2.2f, 0.35f, 0, 0.35f);
+        int n = samples(2f), fade = base.length - n;
+        float[] out = new float[n];
+        for (int i = 0; i < n; i++) {
+            out[i] = base[i];
+            if (i < fade) {
+                float k = i / (float) fade;
+                out[i] = base[i] * k + base[n + i] * (1 - k);
+            }
+            if (r.nextFloat() > 0.9993f) out[i] += 0.5f;  // 굵은 빗방울 톡
+        }
+        return out;
+    }
+
     private static float[] silence(float seconds) {
         return new float[samples(seconds)];
     }
@@ -246,6 +283,7 @@ public final class Sound {
     public static void cleanup() {
         if (!ready) return;
         for (int source : sources) alDeleteSources(source);
+        if (rainSource != 0) alDeleteSources(rainSource);
         for (int buffer : buffers.values()) alDeleteBuffers(buffer);
         alcMakeContextCurrent(0);
         alcDestroyContext(context);

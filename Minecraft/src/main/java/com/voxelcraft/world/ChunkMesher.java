@@ -67,6 +67,9 @@ public final class ChunkMesher {
                     BlockType block = BlockType.fromId(blocks[Chunk.index(x, y, z)]);
                     if (block == BlockType.AIR) continue;
                     if (block.getLayer() == BlockType.Layer.TORCH) addTorch(x, y, z);
+                    else if (block.getLayer() == BlockType.Layer.PLANT) addPlant(block, x, y, z);
+                    else if (block.getLayer() == BlockType.Layer.DOOR) addDoor(block, x, y, z);
+                    else if (block.getLayer() == BlockType.Layer.SLAB) addSlab(block, x, y, z);
                     else addBlockFaces(block, x, y, z);
                 }
             }
@@ -129,12 +132,13 @@ public final class ChunkMesher {
     // ---------- 블록 면 ----------
     private void addBlockFaces(BlockType block, int x, int y, int z) {
         boolean isWater = block == BlockType.WATER;
-        boolean waterTop = isWater && blockAt(x, y + 1, z) != BlockType.WATER;
+        boolean liquid = isWater || block == BlockType.LAVA;  // [NEW] 용암도 물처럼 맞닿은 면은 숨기고 윗면을 낮춤
+        boolean waterTop = liquid && blockAt(x, y + 1, z) != block;
         for (int face = 0; face < 6; face++) {
             int[] n = NORMALS[face];
             BlockType neighbor = blockAt(x + n[0], y + n[1], z + n[2]);
-            boolean visible = isWater
-                ? neighbor != BlockType.WATER && !neighbor.isOpaque()
+            boolean visible = liquid
+                ? neighbor != block && !neighbor.isOpaque()
                 : !neighbor.isOpaque() && (neighbor != block || block == BlockType.OAK_LEAVES);  // 잎은 안쪽 면도 그려 빽빽하게
             if (!visible) continue;
             addFace(block, face, x, y, z, isWater, waterTop);
@@ -144,6 +148,11 @@ public final class ChunkMesher {
     private void addFace(BlockType block, int face, int x, int y, int z, boolean isWater, boolean waterTop) {
         int[] n = NORMALS[face];
         int tile = tileFor(block, face);
+        // [NEW] 화로·상자는 놓을 때 정한 방향에만 앞면 그림
+        if (face >= 2 && (block == BlockType.FURNACE || block == BlockType.FURNACE_LIT || block == BlockType.CHEST)) {
+            boolean front = world.getBlockEntities().facing(baseX + x, y, baseZ + z) == face;
+            tile = tileFor(block, front ? 3 : 2);
+        }
         float[] corner = new float[4 * FLOATS];
         int[] ao = new int[4];
         // 바깥 칸(면 앞)을 기준으로 두 옆 축
@@ -182,10 +191,10 @@ public final class ChunkMesher {
             corner[o + 2] = pz;
             corner[o + 3] = uv[0];
             corner[o + 4] = uv[1];
-            corner[o + 5] = isWater ? 1.0f : AO_CURVE[ao[v]];  // 면 방향 명암은 이제 셰이더가 햇빛 방향으로 계산
+            corner[o + 5] = isWater || block == BlockType.LAVA ? 1.0f : AO_CURVE[ao[v]];  // 면 방향 명암은 이제 셰이더가 햇빛 방향으로 계산
             corner[o + 6] = skySum / (count * 15f);
             corner[o + 7] = blockSum / (count * 15f);
-            corner[o + 8] = face;
+            corner[o + 8] = block == BlockType.LAVA ? 6 : face;  // 용암은 스스로 빛남
         }
         // 그늘이 대각선으로 고르게 보이도록 삼각형 나누는 방향을 고름
         boolean flip = ao[0] + ao[2] < ao[1] + ao[3];
@@ -222,6 +231,131 @@ public final class ChunkMesher {
         // 막대: 타일 아래쪽 나무 부분, 불씨: 위쪽 불꽃 부분
         torchBox(torch, 0, 1, stick, 0.42f, 1f, 0.58f, 0.52f, false, sky);
         torchBox(torch, 1, 1.28f, ember, 0.38f, 0.42f, 0.62f, 0.1f, true, sky);
+    }
+
+    /**
+     * [NEW] 풀·꽃: 칸 대각선 두 장을 X 자로 세우고 앞뒤 모두 그림. 칸마다 위치를 살짝 흔들어 줄 맞춰 보이지 않게.
+     */
+    private void addPlant(BlockType block, int x, int y, int z) {
+        int tile = tileFor(block, 0);
+        float jx = (Noise.random01(baseX + x, y, baseZ + z) - 0.5f) * 0.3f, jz = (Noise.random01(baseZ + z, y, baseX + x) - 0.5f) * 0.3f;
+        float cx = baseX + x + 0.5f + jx, cz = baseZ + z + 0.5f + jz, r = 0.45f, h = block == BlockType.TALL_GRASS ? 0.9f : 0.8f;
+        float sky = skyAt(x, y, z) / 15f, light = blockLightAt(x, y, z) / 15f;
+        float[][][] planes = {
+            {{cx - r, cz - r}, {cx + r, cz + r}},
+            {{cx - r, cz + r}, {cx + r, cz - r}},
+        };
+        for (float[][] p : planes) {
+            float[] a = {p[0][0], y, p[0][1]}, b = {p[1][0], y, p[1][1]}, c = {p[1][0], y + h, p[1][1]}, d = {p[0][0], y + h, p[0][1]};
+            plantQuad(a, b, c, d, tile, sky, light);
+            plantQuad(b, a, d, c, tile, sky, light);  // 뒷면
+        }
+    }
+
+    /**
+     * [NEW] 문: 칸 한쪽 가장자리에 붙은 얇은 판(3/16). 열리면 옆 가장자리로 90도 돌아감.
+     * 넓은 두 면은 문 그림, 얇은 가장자리는 판자.
+     */
+    private void addDoor(BlockType block, int x, int y, int z) {
+        int facing = world.getBlockEntities().facing(baseX + x, y, baseZ + z);
+        if (block == BlockType.LADDER) {
+            addLadder(facing, x, y, z);
+            return;
+        }
+        boolean open = block == BlockType.DOOR_LOWER_OPEN || block == BlockType.DOOR_UPPER_OPEN;
+        if (open) facing = switch (facing) { case 2 -> 5; case 5 -> 3; case 3 -> 4; default -> 2; };
+        float t = 3 / 16f;
+        float x0 = 0, x1 = 1, z0 = 0, z1 = 1;
+        switch (facing) {
+            case 2 -> z1 = t;
+            case 3 -> z0 = 1 - t;
+            case 4 -> x1 = t;
+            default -> x0 = 1 - t;
+        }
+        int tile = tileFor(block, 2);
+        float sky = skyAt(x, y, z) / 15f, light = blockLightAt(x, y, z) / 15f;
+        boolean thinZ = facing == 2 || facing == 3;
+        for (int face = 0; face < 6; face++) {
+            boolean wide = thinZ ? face == 2 || face == 3 : face == 4 || face == 5;
+            boxFace(face, baseX + x + x0, y, baseZ + z + z0, baseX + x + x1, y + 1, baseZ + z + z1, wide ? tile : 7, sky, light);
+        }
+    }
+
+    /** [NEW] 사다리: 붙은 벽 쪽 가장자리의 아주 얇은 판(1/16), 앞뒤 넓은 면만 (구멍은 그림이 투명) */
+    private void addLadder(int facing, int x, int y, int z) {
+        float t = 1 / 16f, x0 = 0, x1 = 1, z0 = 0, z1 = 1;
+        switch (facing) {
+            case 2 -> z1 = t;
+            case 3 -> z0 = 1 - t;
+            case 4 -> x1 = t;
+            default -> x0 = 1 - t;
+        }
+        float sky = skyAt(x, y, z) / 15f, light = blockLightAt(x, y, z) / 15f;
+        int[] faces = facing == 2 || facing == 3 ? new int[] {2, 3} : new int[] {4, 5};
+        for (int face : faces) boxFace(face, baseX + x + x0, y, baseZ + z + z0, baseX + x + x1, y + 1, baseZ + z + z1, 83, sky, light);
+    }
+
+    /** [NEW] 상자 모양의 면 하나. UV 는 칸 안 위치로 정해 낮은 면(반 블록)에서도 그림이 늘어나지 않음 */
+    private void boxFace(int face, float x0, float y0, float z0, float x1, float y1, float z1, int tile, float sky, float light) {
+        float ox = (float) Math.floor(x0 + 0.001f), oy = (float) Math.floor(y0 + 0.001f), oz = (float) Math.floor(z0 + 0.001f);
+        float[][] p = new float[4][];
+        for (int v = 0; v < 4; v++) {
+            int[] c = CORNERS[face][v];
+            float px = c[0] == 1 ? x1 : x0, py = c[1] == 1 ? y1 : y0, pz = c[2] == 1 ? z1 : z0;
+            float lx = px - ox, ly = py - oy, lz = pz - oz;
+            float u = face <= 1 ? lx : face <= 3 ? lx : lz;
+            float w = face <= 1 ? lz : 1 - ly;
+            p[v] = new float[] {px, py, pz, Math.max(0, Math.min(1, u)), Math.max(0, Math.min(1, w))};
+        }
+        float[] one = new float[FLOATS];
+        for (int i : new int[] {0, 1, 2, 0, 2, 3}) {
+            float[] uv = tileUv(tile, p[i][3], p[i][4]);
+            one[0] = p[i][0];
+            one[1] = p[i][1];
+            one[2] = p[i][2];
+            one[3] = uv[0];
+            one[4] = uv[1];
+            one[5] = 1f;
+            one[6] = sky;
+            one[7] = light;
+            one[8] = face;
+            appendOpaque(one, 0);
+        }
+    }
+
+    /** [NEW] 반 블록: 아래 절반. 윗면은 늘, 나머지는 옆이 꽉 막히지 않았을 때만 */
+    private void addSlab(BlockType block, int x, int y, int z) {
+        int tile = tileFor(block, 0);
+        float sky = skyAt(x, y, z) / 15f, light = blockLightAt(x, y, z) / 15f;
+        for (int face = 0; face < 6; face++) {
+            int[] n = NORMALS[face];
+            if (face != 0 && blockAt(x + n[0], y + n[1], z + n[2]).isOpaque()) continue;
+            if (face >= 2) {
+                // 옆면은 그 칸 빛으로 (반 블록 자체 칸은 위쪽이 트여 밝음)
+                float s = Math.max(skyAt(x + n[0], y + n[1], z + n[2]), skyAt(x, y, z) - 1) / 15f;
+                boxFace(face, baseX + x, y, baseZ + z, baseX + x + 1, y + 0.5f, baseZ + z + 1, tile, s, light);
+            } else {
+                boxFace(face, baseX + x, y, baseZ + z, baseX + x + 1, y + 0.5f, baseZ + z + 1, tile, sky, light);
+            }
+        }
+    }
+
+    private void plantQuad(float[] a, float[] b, float[] c, float[] d, int tile, float sky, float light) {
+        float[][] p = {{a[0], a[1], a[2], 0, 1}, {b[0], b[1], b[2], 1, 1}, {c[0], c[1], c[2], 1, 0}, {d[0], d[1], d[2], 0, 0}};
+        float[] one = new float[FLOATS];
+        for (int i : new int[] {0, 1, 2, 0, 2, 3}) {
+            float[] uv = tileUv(tile, p[i][3], p[i][4]);
+            one[0] = p[i][0];
+            one[1] = p[i][1];
+            one[2] = p[i][2];
+            one[3] = uv[0];
+            one[4] = uv[1];
+            one[5] = 1f;
+            one[6] = sky;
+            one[7] = light;
+            one[8] = 0;  // 윗면처럼 밝게
+            appendOpaque(one, 0);
+        }
     }
 
     /** 기운 막대 상자 한 개. h 는 막대 길이(10/16) 비율, 바닥 → 위로 갈수록 벽에서 멀어짐 */
@@ -306,6 +440,29 @@ public final class ChunkMesher {
             case IRON_ORE -> 10;
             case TORCH -> 11;
             case CRAFTING_TABLE -> top ? 25 : bottom ? 7 : 12;
+            // [NEW] 앞면(문·불구멍)은 facing 으로 따로 고름 — 여기는 손에 든 모양용 기본(남쪽 = 앞)
+            case FURNACE -> top || bottom ? 52 : face == 3 ? 49 : 51;
+            case FURNACE_LIT -> top || bottom ? 52 : face == 3 ? 50 : 51;
+            case CHEST -> top || bottom ? 55 : face == 3 ? 53 : 54;
+            case BED -> top ? 56 : bottom ? 7 : 57;
+            case LAVA -> 62;
+            case DOOR_LOWER, DOOR_LOWER_OPEN -> 72;
+            case DOOR_UPPER, DOOR_UPPER_OPEN -> 73;
+            case FARMLAND -> top ? 78 : 1;
+            case LADDER -> 83;
+            case STARSTEEL_ORE -> 84;
+            case CACTUS -> top || bottom ? 92 : 93;
+            case SNOWY_GRASS -> top ? 94 : bottom ? 1 : 95;
+            case ICE -> 96;
+            case STONE_SLAB -> 2;
+            case PLANK_SLAB -> 7;
+            case WHEAT_0 -> 79;
+            case WHEAT_1 -> 80;
+            case WHEAT_2 -> 81;
+            case WHEAT_3 -> 82;
+            case TALL_GRASS -> 68;
+            case RED_FLOWER -> 69;
+            case YELLOW_FLOWER -> 70;
             case WATER -> 13;
             case GLASS -> 14;
             default -> 15;

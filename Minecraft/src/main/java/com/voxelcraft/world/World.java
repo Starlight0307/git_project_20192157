@@ -28,6 +28,14 @@ public final class World {
     }
 
     private ChangeListener changeListener;
+    private final BlockEntities blockEntities = new BlockEntities();  // [NEW] 화로·상자 내용
+
+    public BlockEntities getBlockEntities() { return blockEntities; }
+
+    /** [NEW] 화로·상자 저장 (월드 폴더가 있을 때만) */
+    public void saveBlockEntities() {
+        if (saveDirectory != null) blockEntities.save(saveDirectory.resolve("containers.dat"));
+    }
     private boolean quiet;
 
     public void setChangeListener(ChangeListener listener) {
@@ -51,11 +59,18 @@ public final class World {
 
     /** initialChanges: 멀티플레이 접속 때 호스트에게서 받은 바뀐 블록 (청크를 만들기 전에 넣음) */
     public World(Path saveDirectory, long seed, TextureAtlas textureAtlas, Map<Long, BlockType> initialChanges) {
+        this(saveDirectory, seed, textureAtlas, initialChanges, Map.of());
+    }
+
+    /** initialFacings: 멀티 접속 때 받은 화로·상자·문 방향 (메쉬 만들기 전에 넣어야 앞면이 맞음) */
+    public World(Path saveDirectory, long seed, TextureAtlas textureAtlas, Map<Long, BlockType> initialChanges, Map<Long, Byte> initialFacings) {
         this.saveDirectory = saveDirectory;
         Noise.setSeed(seed);
         this.textureAtlas = textureAtlas;  // 아틀라스는 Main 이 하나만 만들어 모든 월드가 같이 씀
         changedBlocks.putAll(initialChanges);
+        blockEntities.applyFacings(initialFacings, initialChanges);
         loadChangedBlocks();
+        if (saveDirectory != null) blockEntities.load(saveDirectory.resolve("containers.dat"));  // 메쉬(앞면 방향)보다 먼저
         loadTime();
         // 시작할 때는 둘레 청크를 한 번에 만들고, 빛을 다 계산한 뒤 메쉬를 만든다
         int distance = com.voxelcraft.Settings.renderDistance;
@@ -76,6 +91,55 @@ public final class World {
     // ---------- 시간 ----------
     public void tickTime() {
         timeTicks++;
+        // [NEW] 날씨: 맑음 6~15분, 비 2~5분이 번갈아. 비 세기는 5초에 걸쳐 오르내림
+        if (--weatherTicks <= 0) {
+            raining = !raining;
+            int minutes = raining ? 2 + weatherRandom.nextInt(4) : 6 + weatherRandom.nextInt(10);
+            weatherTicks = minutes * 60 * Config.TICKS_PER_SECOND;
+        }
+        if (growsCrops && timeTicks % Config.TICKS_PER_SECOND == 0) growCrops();
+        float step = 1f / (5 * Config.TICKS_PER_SECOND);
+        rainLevel = Math.max(0, Math.min(1, rainLevel + (raining ? step : -step)));
+    }
+
+    private boolean growsCrops = true;  // [NEW] 손님은 호스트가 키운 결과만 받음
+
+    public void setGrowsCrops(boolean value) { growsCrops = value; }
+
+    /** [NEW] 1초마다: 심은 작물마다 1/25 확률로 한 단계 자람 (빛이 있어야) → 다 자라기까지 평균 75초 */
+    private void growCrops() {
+        List<Long> crops = new ArrayList<>();
+        for (Map.Entry<Long, BlockType> e : changedBlocks.entrySet()) {
+            if (e.getValue().isCrop() && e.getValue() != BlockType.WHEAT_3) crops.add(e.getKey());
+        }
+        for (long k : crops) {
+            if (weatherRandom.nextInt(25) != 0) continue;
+            int[] p = decodeBlockKey(k);
+            if (!isChunkLoaded(p[0], p[2]) || getBrightness(p[0], p[1], p[2]) < 0.3f) continue;
+            BlockType now = getBlock(p[0], p[1], p[2]);
+            BlockType next = switch (now) {
+                case WHEAT_0 -> BlockType.WHEAT_1;
+                case WHEAT_1 -> BlockType.WHEAT_2;
+                case WHEAT_2 -> BlockType.WHEAT_3;
+                default -> null;
+            };
+            if (next != null) setBlock(p[0], p[1], p[2], next);
+        }
+    }
+
+    private boolean raining;
+    private float rainLevel;
+    private int weatherTicks = 8 * 60 * Config.TICKS_PER_SECOND;
+    private final java.util.Random weatherRandom = new java.util.Random();
+
+    /** 비 세기 0~1 */
+    public float getRain() { return rainLevel; }
+    public boolean isRaining() { return raining; }
+
+    /** 멀티플레이: 호스트 날씨 따라가기 */
+    public void setRaining(boolean value) {
+        if (raining != value) weatherTicks = 60 * 60 * Config.TICKS_PER_SECOND;  // 손님 쪽은 스스로 바꾸지 않음
+        raining = value;
     }
 
     public long getTimeTicks() {
@@ -387,7 +451,7 @@ public final class World {
         float distance = 0;
         while (distance <= maxDistance) {
             BlockType type = getBlock(x, y, z);
-            if (type != BlockType.AIR && type != BlockType.WATER) {
+            if (type != BlockType.AIR && type != BlockType.WATER && type != BlockType.LAVA) {  // 액체는 지나침
                 return new RaycastHit(x, y, z, previousX, previousY, previousZ, type, distance);
             }
             previousX = x;

@@ -26,6 +26,16 @@ public final class Chunk {
         return Math.max(8, Math.min(Config.CHUNK_SIZE_Y - 20, height));
     }
 
+    /** [NEW] 기온 -1(추움)~1(더움): 아주 큰 노이즈라 수백 칸에 걸쳐 사막·숲·설원이 바뀜. 높은 산은 더 추움 */
+    public static float temperature(int worldX, int worldZ) {
+        float t = Noise.fbm2(worldX * 0.0025f + 700, worldZ * 0.0025f - 300, 2) * 1.6f;
+        int height = terrainHeight(worldX, worldZ);
+        return t - Math.max(0, height - Config.SEA_LEVEL - 40) * 0.02f;
+    }
+
+    public static boolean isDesert(int worldX, int worldZ) { return temperature(worldX, worldZ) > 0.35f; }
+    public static boolean isSnowy(int worldX, int worldZ) { return temperature(worldX, worldZ) < -0.35f; }
+
     private void generate() {
         for (int x = 0; x < Config.CHUNK_SIZE_X; x++) {
             for (int z = 0; z < Config.CHUNK_SIZE_Z; z++) {
@@ -33,6 +43,8 @@ public final class Chunk {
                 int worldZ = chunkZ * Config.CHUNK_SIZE_Z + z;
                 int height = terrainHeight(worldX, worldZ);
                 boolean beach = height <= Config.SEA_LEVEL + 1;
+                boolean desert = isDesert(worldX, worldZ), snowy = !desert && isSnowy(worldX, worldZ);
+                if (snowy) beach = false;  // 설원 바닷가는 모래 대신 눈
                 for (int y = 0; y < Config.CHUNK_SIZE_Y; y++) {
                     BlockType type = BlockType.AIR;
                     if (y == 0 || (y < 4 && Noise.random01(worldX, y, worldZ) < 0.5f)) {
@@ -42,25 +54,54 @@ public final class Chunk {
                         float roll = Noise.random01(worldX, y, worldZ);
                         if (y < 110 && roll < 0.012f) type = BlockType.COAL_ORE;
                         else if (y < 64 && roll > 0.993f) type = BlockType.IRON_ORE;
+                        else if (y < 16 && roll > 0.9885f && roll <= 0.993f && Noise.random01(worldX, y + 500, worldZ) < 0.25f) type = BlockType.STARSTEEL_ORE;  // [NEW] 깊은 곳 드물게
                     } else if (y < height) {
-                        type = beach ? BlockType.SAND : BlockType.DIRT;
+                        type = beach || desert ? BlockType.SAND : BlockType.DIRT;
                     } else if (y == height) {
-                        type = beach ? BlockType.SAND : BlockType.GRASS_BLOCK;
+                        type = beach || desert ? BlockType.SAND : snowy ? BlockType.SNOWY_GRASS : BlockType.GRASS_BLOCK;
                     } else if (y <= Config.SEA_LEVEL) {
-                        type = BlockType.WATER;
+                        type = snowy && y == Config.SEA_LEVEL ? BlockType.ICE : BlockType.WATER;  // [NEW] 설원 바다는 위가 얼음
                     }
                     // [NEW] 동굴: 3차원 노이즈가 0 근처인 얇은 띠를 비워 굴처럼 이어지게 (물 아래·지표 바로 밑은 막음)
                     if (type != BlockType.BEDROCK && type != BlockType.WATER && type != BlockType.AIR
                         && y > 4 && y < height - 3) {
                         float a = Noise.fbm3(worldX * 0.045f, y * 0.07f, worldZ * 0.045f, 2);
                         float b = Noise.fbm3(worldX * 0.045f + 40, y * 0.07f + 40, worldZ * 0.045f + 40, 2);
-                        if (a * a + b * b < 0.004f) type = BlockType.AIR;
+                        if (a * a + b * b < 0.004f) type = y <= 10 ? BlockType.LAVA : BlockType.AIR;  // [NEW] 깊은 굴은 용암으로 참
                     }
                     setBlock(x, y, z, type);
                 }
             }
         }
         plantTrees();
+        plantFlowers();
+    }
+
+    /** [NEW] 잔디 위 풀(군데군데 무리 지어)과 드문 꽃밭 */
+    private void plantFlowers() {
+        for (int x = 0; x < Config.CHUNK_SIZE_X; x++) {
+            for (int z = 0; z < Config.CHUNK_SIZE_Z; z++) {
+                int worldX = chunkX * Config.CHUNK_SIZE_X + x;
+                int worldZ = chunkZ * Config.CHUNK_SIZE_Z + z;
+                int ground = topSolid(x, z);
+                if (ground >= 0 && ground + 4 < Config.CHUNK_SIZE_Y && getBlock(x, ground, z) == BlockType.SAND
+                    && ground > Config.SEA_LEVEL + 1 && isDesert(worldX, worldZ) && Noise.random01(worldX, 903, worldZ) < 0.006f) {
+                    // [NEW] 사막 선인장 1~3칸
+                    int tall = 1 + (int) (Noise.random01(worldX, 904, worldZ) * 3);
+                    for (int dy = 1; dy <= tall; dy++) setBlock(x, ground + dy, z, BlockType.CACTUS);
+                    continue;
+                }
+                if (ground < 0 || ground + 1 >= Config.CHUNK_SIZE_Y || getBlock(x, ground, z) != BlockType.GRASS_BLOCK) continue;
+                if (getBlock(x, ground + 1, z) != BlockType.AIR) continue;
+                float meadow = Noise.fbm2(worldX * 0.03f + 90, worldZ * 0.03f + 90, 2);  // 풀이 많은 곳·적은 곳
+                float roll = Noise.random01(worldX, 901, worldZ);
+                if (roll < 0.012f + Math.max(0, meadow) * 0.02f) {
+                    setBlock(x, ground + 1, z, Noise.random01(worldX, 902, worldZ) < 0.5f ? BlockType.RED_FLOWER : BlockType.YELLOW_FLOWER);
+                } else if (roll < 0.08f + Math.max(0, meadow) * 0.35f) {
+                    setBlock(x, ground + 1, z, BlockType.TALL_GRASS);
+                }
+            }
+        }
     }
 
     /**
@@ -77,7 +118,8 @@ public final class Chunk {
                 float chance = 0.004f + Math.max(0, forest) * 0.05f;
                 if (Noise.random01(worldX, 777, worldZ) > chance) continue;
                 int ground = topSolid(x, z);
-                if (ground < 0 || getBlock(x, ground, z) != BlockType.GRASS_BLOCK || ground + 9 >= Config.CHUNK_SIZE_Y) continue;
+                BlockType groundType = ground < 0 ? BlockType.AIR : getBlock(x, ground, z);
+                if ((groundType != BlockType.GRASS_BLOCK && groundType != BlockType.SNOWY_GRASS) || ground + 9 >= Config.CHUNK_SIZE_Y) continue;
                 if (hasLogNearby(x, ground + 1, z)) continue;  // 나무끼리 붙지 않게
                 int trunk = 4 + (int) (Noise.random01(worldX, 778, worldZ) * 3);
                 setBlock(x, ground, z, BlockType.DIRT);

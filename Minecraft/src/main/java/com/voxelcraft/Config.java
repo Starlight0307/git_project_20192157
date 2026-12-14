@@ -49,9 +49,12 @@ public final class Config {
     public static final float EAT_SECONDS = 1.6f;             // 우클릭을 이만큼 누르고 있으면 먹음
     public static final int APPLE_FOOD = 4;
     // [NEW] 몹·전투
-    public static final int MEAT_FOOD = 6;
+    public static final int MEAT_FOOD = 3;           // 날고기는 조금만
+    public static final int COOKED_MEAT_FOOD = 8;    // [NEW] 화로에 구우면 든든
     public static final int MAX_PUFFHOGS = 8;
     public static final int MAX_GLOOMLINGS = 4;
+    public static final int MAX_CRABS = 4;
+    public static final int MAX_SPITTERS = 3;
     public static final int GLOOMLING_DAMAGE = 2;
     public static final float ATTACK_COOLDOWN_SECONDS = 0.45f;
     public static final float KNOCKBACK_SPEED = 7.0f;

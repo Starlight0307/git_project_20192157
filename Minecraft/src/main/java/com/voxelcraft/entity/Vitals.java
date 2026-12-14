@@ -19,6 +19,31 @@ public final class Vitals {
     private float regenTimer;
     private float invincibleTimer;
     private float hurtFlash;  // 맞았을 때 화면이 붉어지는 정도 (1 → 0)
+    // [NEW] 경험치: 레벨과 이번 레벨에서 모은 점수
+    private int level;
+    private int xp;
+
+    public int getLevel() { return level; }
+    /** 다음 레벨까지 채운 비율 0~1 */
+    public float getXpProgress() { return xp / (float) xpToNext(level); }
+    public static int xpToNext(int level) { return 7 + level * 2; }
+
+    public void addXp(int points) {
+        xp += points;
+        while (xp >= xpToNext(level)) {
+            xp -= xpToNext(level);
+            level++;
+        }
+    }
+
+    /** 쓰러질 때 흘리는 경험치 (가진 것의 일부) 를 돌려주고 모두 잃음 */
+    public int loseXp() {
+        int total = xp;
+        for (int l = 0; l < level; l++) total += xpToNext(l);
+        level = 0;
+        xp = 0;
+        return Math.min(100, total / 2);
+    }
 
     public int getHealth() { return health; }
     public int getHunger() { return hunger; }
@@ -86,6 +111,8 @@ public final class Vitals {
                 output.writeInt(health);
                 output.writeInt(hunger);
                 output.writeFloat(exhaustion);
+                output.writeInt(level);  // [NEW] 뒤에 붙여 예전 파일도 읽힘
+                output.writeInt(xp);
             }
         } catch (IOException exception) {
             System.err.println("체력·배고픔 저장에 실패했습니다: " + exception.getMessage());
@@ -98,6 +125,10 @@ public final class Vitals {
             health = Math.max(1, Math.min(Config.MAX_HEALTH, input.readInt()));  // 쓰러진 채 저장됐으면 1로
             hunger = Math.max(0, Math.min(Config.MAX_HUNGER, input.readInt()));
             exhaustion = input.readFloat();
+            if (input.available() >= 8) {
+                level = input.readInt();
+                xp = input.readInt();
+            }
         } catch (IOException exception) {
             System.err.println("체력·배고픔 저장 데이터를 읽지 못해 가득 찬 상태로 시작합니다: " + exception.getMessage());
         }
@@ -124,6 +155,9 @@ public final class Vitals {
         check(v.isDead(), "쓰러짐");
         v.reset();
         check(v.getHealth() == Config.MAX_HEALTH && v.getHunger() == Config.MAX_HUNGER, "다시 시작");
+        Vitals xpCheck = new Vitals();
+        xpCheck.addXp(7 + 9 + 1);
+        if (xpCheck.getLevel() != 2 || xpCheck.xp != 1) throw new AssertionError("경험치 7 → 레벨1, 9 더 → 레벨2, 1 남음");
         System.out.println("Vitals self-test OK");
     }
 

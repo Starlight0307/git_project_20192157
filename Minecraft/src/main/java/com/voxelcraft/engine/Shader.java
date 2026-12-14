@@ -88,12 +88,6 @@ public final class Shader {
             uniform float waterPass;
             uniform float time;
 
-            vec3 toLinear(vec3 c) { return pow(c, vec3(2.2)); }
-            vec3 toScreen(vec3 c) {
-                c *= 0.8;  // [NEW] 노출: 한낮 잔디가 형광색으로 뜨지 않게
-                c = c * (2.51 * c + 0.03) / (c * (2.43 * c + 0.59) + 0.14);  // 부드러운 톤매핑 (밝은 곳이 하얗게 날아가지 않게)
-                return pow(clamp(c, 0.0, 1.0), vec3(1.0 / 2.2));
-            }
             float shadow() {
                 if (shadowsOn < 0.5) return 1.0;
                 vec3 p = vLightPos.xyz / vLightPos.w * 0.5 + 0.5;
@@ -125,23 +119,23 @@ public final class Shader {
                 }
                 vec4 texel = textureGrad(atlas, uv, dFdx(textureUv), dFdy(textureUv));
                 if (waterPass < 0.5 && texel.a < 0.5) discard;
-                vec3 albedo = toLinear(texel.rgb);
-                if (waterPass < 0.5) albedo *= 0.94 + 0.1 * fract(h * 7.31);
+                // [NEW] 블록 게임다운 조명: 텍스처 색(화면 색 그대로)에 밝기를 곱하기만 함 (톤매핑 없음 → 색이 진하고 또렷)
+                vec3 albedo = texel.rgb;
+                if (waterPass < 0.5) albedo *= 0.95 + 0.07 * fract(h * 7.31);
                 vec3 n = vNormal;
                 if (vEmissive > 0.5) {
-                    fragmentColor = vec4(toScreen(albedo * 1.6), 1.0);
+                    fragmentColor = vec4(min(albedo * 1.08, vec3(1.0)), 1.0);
                     return;
                 }
-                float sky = vSky * vSky;                 // 햇빛 단계 → 밝기
-                float block = pow(vBlock, 1.8);
-                // 직사광: 하늘이 트인 곳에서만, 면이 빛을 향할수록
+                // 면 방향마다 고정 밝기: 위 100%, 앞뒤 80%, 옆 60%, 아래 50% (빛이 어디서 오든 입체감이 늘 같음)
+                float faceShade = n.y > 0.5 ? 1.0 : n.y < -0.5 ? 0.5 : abs(n.z) > 0.5 ? 0.8 : 0.6;
+                float sky = pow(vSky, 1.4);
+                float block = pow(vBlock, 1.5);
+                // 해: 하늘이 트인 곳에서, 면이 해를 향할수록 조금 더 (그림자 속은 하늘빛만)
                 float direct = max(dot(n, lightDirection), 0.0) * shadow() * smoothstep(0.35, 0.9, vSky);
-                // 하늘빛: 위를 향한 면은 하늘을, 옆·아래 면은 땅 반사를 더 받음
-                float hemisphere = 0.55 + 0.45 * n.y - 0.08 * abs(n.x);
-                vec3 light = lightColor * direct + skyAmbient * sky * hemisphere;
-                light *= vAo;
-                light += vec3(1.0, 0.62, 0.32) * block * 1.1 * mix(1.0, vAo, 0.6);  // 따뜻한 횃불 빛
-                light += vec3(0.012, 0.012, 0.018);                                  // 아주 어두운 곳도 형체는 보이게
+                vec3 light = (skyAmbient * sky + lightColor * direct) * faceShade * vAo;
+                light += vec3(1.0, 0.72, 0.45) * block * 0.95 * faceShade * mix(1.0, vAo, 0.6);  // 따뜻한 횃불 빛
+                light = max(light, vec3(0.035) * faceShade);                                      // 아주 어두운 곳도 형체는 보이게
                 vec3 color = albedo * light;
                 float alpha = 1.0;
                 if (waterPass > 0.5) {
@@ -149,12 +143,12 @@ public final class Shader {
                     vec3 wn = normalize(vec3(cos(vWorld.x * 0.9 + time * 1.6) * 0.08, 1.0, sin(vWorld.z * 0.8 + time * 1.2) * 0.08));
                     vec3 v = normalize(cameraPos - vWorld);
                     float fresnel = 0.04 + 0.96 * pow(1.0 - max(dot(wn, v), 0.0), 5.0);
-                    vec3 reflected = toLinear(mix(horizonColor, zenithColor, clamp(reflect(-v, wn).y, 0.0, 1.0)));
+                    vec3 reflected = mix(horizonColor, zenithColor, clamp(reflect(-v, wn).y, 0.0, 1.0));
                     float spec = pow(max(dot(reflect(-lightDirection, wn), v), 0.0), 120.0) * smoothstep(0.35, 0.9, vSky);
-                    color = mix(color, reflected * max(sky, 0.15), fresnel * 0.8) + lightColor * spec * 2.0;
+                    color = mix(color, reflected * max(sky, 0.15), fresnel * 0.6) + lightColor * spec * 3.0;
                     alpha = mix(0.62, 0.95, fresnel);
                 }
-                vec3 outColor = toScreen(color);
+                vec3 outColor = clamp(color, 0.0, 1.0);
                 float fog = smoothstep(fogStart, fogEnd, length(vWorld - cameraPos));
                 outColor = mix(outColor, fogColor, fog);
                 fragmentColor = vec4(outColor, alpha);
@@ -244,6 +238,7 @@ public final class Shader {
             uniform float night;
             uniform float time;
             uniform vec3 cameraPos;
+            uniform float rain;  // [NEW] 비 0~1: 해·달을 가리고 구름을 두껍고 어둡게
             float hash(vec3 p) { return fract(sin(dot(p, vec3(12.9898, 78.233, 37.719))) * 43758.5453); }
             float hash2(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
             float noise(vec2 p) {
@@ -264,11 +259,11 @@ public final class Shader {
                 if (up < 0.0) color = mix(horizonColor, horizonColor * 0.55, clamp(-up * 3.0, 0.0, 1.0));
                 // 해: 둥근 원판 + 번지는 빛
                 float sunDot = dot(dir, sunDirection);
-                color += vec3(1.0, 0.85, 0.6) * pow(max(sunDot, 0.0), 60.0) * 0.45 * (1.0 - night);
-                if (sunDot > 0.9992) color = mix(color, vec3(1.0, 0.97, 0.88), 1.0 - night * 0.8);
+                color += vec3(1.0, 0.85, 0.6) * pow(max(sunDot, 0.0), 60.0) * 0.45 * (1.0 - night) * (1.0 - rain);
+                if (sunDot > 0.9992) color = mix(color, vec3(1.0, 0.97, 0.88), (1.0 - night * 0.8) * (1.0 - rain));
                 // 달: 해 반대편, 차갑고 흐린 원판
                 float moonDot = dot(dir, -sunDirection);
-                if (moonDot > 0.9994) color = mix(color, vec3(0.86, 0.9, 1.0), night);
+                if (moonDot > 0.9994) color = mix(color, vec3(0.86, 0.9, 1.0), night * (1.0 - rain));
                 color += vec3(0.5, 0.6, 0.9) * pow(max(moonDot, 0.0), 120.0) * 0.25 * night;
                 // 별: 밤에만, 하늘 위쪽
                 if (night > 0.01 && up > 0.0) {
@@ -280,9 +275,9 @@ public final class Shader {
                 if (up > 0.02) {
                     float t = (200.0 - cameraPos.y) / dir.y;
                     vec2 p = (cameraPos.xz + dir.xz * t) * 0.006 + vec2(time * 0.008, time * 0.003);
-                    float cloud = smoothstep(0.52, 0.72, fbm(p));
+                    float cloud = smoothstep(0.52 - rain * 0.4, 0.72 - rain * 0.3, fbm(p));
                     float fade = smoothstep(0.02, 0.2, up);
-                    vec3 cloudColor = mix(vec3(1.0), horizonColor * 1.1, 0.25) * mix(1.0, 0.18, night);
+                    vec3 cloudColor = mix(vec3(1.0), horizonColor * 1.1, 0.25) * mix(1.0, 0.18, night) * mix(1.0, 0.55, rain);
                     color = mix(color, cloudColor, cloud * fade * 0.85);
                 }
                 fragmentColor = vec4(color, 1.0);
