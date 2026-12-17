@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-16T23:05:24+00:00",
+ "updated": "2026-12-17T10:06:53+00:00",
  "failed": [
-  "report"
+  "report",
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1807,6 +1808,8 @@
      "date": "2026-12-16T17:24:23+00:00",
      "author": "",
      "id": "69ae1290c2",
+     "titleKo": "페라리 CEO는 Fred Vasseur의 F1 팀 보스 퇴임을 설명합니다.",
+     "descKo": "이틀 전까지만 해도 프레드 바쇠르(Fred Vasseur)는 수요일에 언론과 함께 페라리의 연례 크리스마스 오찬에 참석할 예정이었습니다. 그의 평소 역할은 포뮬러 1 팀의 팀장이었습니다. 그의…",
      "lead": [
       "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His resignation on Monday , however, followed by the team's official statement, swept away that certainty and opened a new chapter.",
       "The news inevitably took most of the attention during the lunch, held in Maranello and instead attended by Benedetto Vigna, Ferrari's CEO and now also interim F1 team principal. Vigna explained what led Vasseur to leave his role after four years in charge.",
@@ -1816,9 +1819,7 @@
       "이틀 전까지만 해도 프레드 바쇠르(Fred Vasseur)는 수요일에 언론과 함께 페라리의 연례 크리스마스 오찬에 참석할 예정이었습니다. 그의 평소 역할은 포뮬러 1 팀의 팀장이었습니다. 그러나 월요일 그의 사임과 뒤이은 구단의 공식 성명은 그러한 확신을 일소하고 새로운 장을 열었습니다.",
       "이 소식은 필연적으로 페라리의 CEO이자 현재 임시 F1 팀장이기도 한 Benedetto Vigna가 참석한 Maranello에서 열린 점심 시간 동안 가장 많은 관심을 끌었습니다. Vigna는 Vasseur가 4년 동안 자신의 자리를 떠난 이유를 설명했습니다.",
       "\"프레드와 저는 이것을 강조하고 싶습니다. 그는 개인적인 이유로 떠났습니다.\"라고 Vigna는 말했습니다."
-     ],
-     "titleKo": "페라리 CEO는 Fred Vasseur의 F1 팀 보스 퇴임을 설명합니다.",
-     "descKo": "이틀 전까지만 해도 프레드 바쇠르(Fred Vasseur)는 수요일에 언론과 함께 페라리의 연례 크리스마스 오찬에 참석할 예정이었습니다. 그의 평소 역할은 포뮬러 1 팀의 팀장이었습니다. 그의…"
+     ]
     },
     {
      "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
@@ -1828,6 +1829,8 @@
      "date": "2026-12-16T17:07:40+00:00",
      "author": "",
      "id": "ed17dc5fb1",
+     "titleKo": "페라리가 차기 F1 팀 보스에게 원하는 것: \"우리는 유명인이 아닌 리더십이 필요합니다\"",
+     "descKo": "Benedetto Vigna는 Ferrari Formula 1 조직의 임시 보스일 뿐일지 모르지만 지난 월요일까지 Fred Vasseur가 차지했던 자리에서 그는 매우 편안해 보였습니다. 페라리에서…",
      "lead": [
       "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman before settling into a long media session.",
       "A new team principal will be named, but the impression is that Vigna, who kept his distance from the day-to-day running of the F1 team throughout the Vasseur era, is now getting closer to it. It is reminiscent of Sergio Marchionne, who was drawn gradually into F1 - though that is only an impression, of course.",
@@ -1837,9 +1840,7 @@
       "Benedetto Vigna는 Ferrari Formula 1 조직의 임시 보스일 뿐일지 모르지만 지난 월요일까지 Fred Vasseur가 차지했던 자리에서 그는 매우 편안해 보였습니다. Maranello에서 열린 Ferrari의 전통적인 크리스마스 미디어 오찬에서 Vigna는 긴 미디어 세션에 착수하기 전에 프랑스인에게 감사를 표하고 싶었습니다.",
       "새로운 팀장이 선임될 예정이지만, 바서르 시대 내내 F1 팀의 일상적인 운영과 거리를 두었던 비냐가 이제 점점 가까워지고 있다는 인상이다. 물론 인상일 뿐이지만 점차 F1에 빠져들었던 세르지오 마르키오네(Sergio Marchionne)를 연상시킨다.",
       "Vigna는 최고 경영진의 세계에 훨씬 더 가까운 업무에 다른 언어를 사용합니다. F1 팀은 이제 1,600명의 직원을 보유한 기업이 되었으며, Vigna가 여러 번 인용한 수치와 그 규모에 따른 요구 사항을 고려하면 이는 놀라운 일이 아닙니다. 사용된 어휘는 약간 덜 경주적이고 좀 더 기업적이지만 과제는 동일합니다."
-     ],
-     "titleKo": "페라리가 차기 F1 팀 보스에게 원하는 것: \"우리는 유명인이 아닌 리더십이 필요합니다\"",
-     "descKo": "Benedetto Vigna는 Ferrari Formula 1 조직의 임시 보스일 뿐일지 모르지만 지난 월요일까지 Fred Vasseur가 차지했던 자리에서 그는 매우 편안해 보였습니다. 페라리에서…"
+     ]
     },
     {
      "title": "Ferrari reveals name and launch date for 2027 F1 car",
@@ -1849,6 +1850,8 @@
      "date": "2026-12-16T17:01:03+00:00",
      "author": "",
      "id": "3efadb55fb",
+     "titleKo": "페라리, 2027년 F1 자동차 이름과 출시일 공개",
+     "descKo": "페라리는 올해 자동차의 명명 전통에 따라 2027년 포뮬러 1의 도전자 SF-27이라는 이름을 붙였으며 2월 17일 마라넬로에서 출시될 예정입니다. 이탈리아인은…",
      "lead": [
       "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello.",
       "The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with select media, including Motorsport.com, at the Scuderia's headquarters in Maranello.",
@@ -1858,9 +1861,7 @@
       "페라리는 올해 자동차의 명명 전통에 따라 2027년 포뮬러 1의 도전자 SF-27이라는 이름을 붙였으며 2월 17일 마라넬로에서 출시될 예정입니다.",
       "이탈리아 브랜드의 CEO인 베네데토 비냐(Benedetto Vigna)는 마라넬로에 있는 스쿠데리아 본사에서 Motorsport.com을 포함한 일부 미디어와 함께 페라리의 연례 크리스마스 오찬에서 이름과 출시일을 공개했습니다.",
       "F1은 2년 전 런던에서 열린 F1 75주년 기념 행사의 성공에 이어 밀라노에서 두 번째 대량 출시 행사를 개최하고 있지만 팀은 여전히 ​​자유롭게 별도의 출시 행사를 개최할 수 있습니다."
-     ],
-     "titleKo": "페라리, 2027년 F1 자동차 이름과 출시일 공개",
-     "descKo": "페라리는 올해 자동차의 명명 전통에 따라 2027년 포뮬러 1의 도전자 SF-27이라는 이름을 붙였으며 2월 17일 마라넬로에서 출시될 예정입니다. 이탈리아인은…"
+     ]
     },
     {
      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
@@ -1870,6 +1871,8 @@
      "date": "2026-12-16T16:53:58+00:00",
      "author": "",
      "id": "38daa6d962",
+     "titleKo": "캐딜락 F1 소유자, 미국 범죄 수사에서 제외",
+     "descKo": "Cadillac Formula 1의 주주인 Mark Walter는 더 이상 보험 회사 간의 사기 가능성에 대한 조사 대상이 아닙니다. 66세의 미국인은 다음과 같은 상황에 직면했습니다.",
      "lead": [
       "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies.",
       "The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September .",
@@ -1879,9 +1882,7 @@
       "Cadillac Formula 1의 주주인 Mark Walter는 더 이상 보험 회사 간의 사기 가능성에 대한 조사 대상이 아닙니다.",
       "66세의 미국인은 지난 9월 플로리다 남부 지방법원에 집단소송을 제기했다.",
       "고소장은 월터가 델라웨어 생명 보험(Delaware Life Insurance), 그룹 1001과 함께 자신의 조직인 TWG 글로벌을 이용해 연방 조사를 은폐하고 보험 계약자의 자금에서 자금을 유용하려는 계획을 실행했다고 주장했습니다."
-     ],
-     "titleKo": "캐딜락 F1 소유자, 미국 범죄 수사에서 제외",
-     "descKo": "Cadillac Formula 1의 주주인 Mark Walter는 더 이상 보험 회사 간의 사기 가능성에 대한 조사 대상이 아닙니다. 66세의 미국인은 다음과 같은 상황에 직면했습니다."
+     ]
     },
     {
      "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
@@ -1995,6 +1996,27 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
+     "title": "Cadillac's new US F1 driver plan after Herta rejection",
+     "desc": "Colton Herta and Cadillac have rejected each other for the 2027 F1 season. So what does that mean for Cadillac's US F1 driver mission?",
+     "link": "https://www.the-race.com/formula-1/cadillac-new-us-f1-driver-plan-after-herta-rejection/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460339_HiRes.jpg",
+     "date": "2026-12-17T09:35:32+00:00",
+     "author": "Josh Suttill",
+     "id": "add58071f9",
+     "lead": [
+      "Colton Herta and Cadillac have rejected each other for the 2027 Formula 1 season - Cadillac didn't give him Valtteri Bottas's race seat, and Herta shunned the reserve driver second prize.",
+      "Team principal Marcin Budkowski told The Race \"the team didn't feel Colton was fully ready\" for the race seat, nor was the team \"fully ready for a driver without F1 experience\".",
+      "Hence why it instead offered him the 2027 reserve role to make himself a contender to take the seat in 2028, an offer Herta has rejected ."
+     ],
+     "leadKo": [
+      "Colton Herta and Cadillac have rejected each other for the 2027 Formula 1 season - Cadillac didn't give him Valtteri Bottas's race seat, and Herta shunned the reserve driver second prize.",
+      "Team principal Marcin Budkowski told The Race \"the team didn't feel Colton was fully ready\" for the race seat, nor was the team \"fully ready for a driver without F1 experience\".",
+      "Hence why it instead offered him the 2027 reserve role to make himself a contender to take the seat in 2028, an offer Herta has rejected ."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
      "title": "What we learned from Ferrari's first post-Vasseur event",
      "desc": "Ferrari's annual media Christmas lunch took on added significance considering Fred Vasseur's resignation. Here's what we learned from it",
      "link": "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/",
@@ -2002,6 +2024,8 @@
      "date": "2026-12-16T17:07:45+00:00",
      "author": "Jon Noble",
      "id": "025c1ec5e7",
+     "titleKo": "Ferrari의 첫 번째 Vasseur 이후 이벤트에서 배운 것",
+     "descKo": "페라리의 연례 미디어 크리스마스 점심은 Fred Vasseur의 사임을 고려하여 더욱 중요해졌습니다. 우리가 그로부터 배운 것은 다음과 같습니다.",
      "lead": [
       "Ferrari's annual Christmas lunch with the media had an unusual significance this year, coming just two days after its Formula 1 team principal Fred Vasseur's shock resignation.",
       "With the news still so fresh, and the selection process for a replacement only just under way, the responsibility for explaining the next steps and what impact this has on the future was put on Benedetto Vigna, Ferrari's CEO.",
@@ -2011,9 +2035,7 @@
       "언론과 함께하는 페라리의 연례 크리스마스 오찬은 올해 포뮬러 1 팀장인 프레드 바쇠르(Fred Vasseur)가 충격적으로 사임한 지 이틀 만에 특별한 의미를 가졌습니다.",
       "뉴스가 여전히 신선하고 교체를 위한 선택 프로세스가 이제 막 진행 중인 상황에서 다음 단계와 이것이 미래에 어떤 영향을 미칠지 설명하는 책임은 페라리의 CEO인 베네데토 비냐(Benedetto Vigna)에게 주어졌습니다.",
       "Vigna는 John Elkann 회장과 함께 2027 시즌까지 팀을 이끌고 싶은 사람이 누구인지 파악하기 위해 임시 팀장의 책임을 맡았습니다."
-     ],
-     "titleKo": "Ferrari의 첫 번째 Vasseur 이후 이벤트에서 배운 것",
-     "descKo": "페라리의 연례 미디어 크리스마스 점심은 Fred Vasseur의 사임을 고려하여 더욱 중요해졌습니다. 우리가 그로부터 배운 것은 다음과 같습니다."
+     ]
     },
     {
      "title": "US government ends investigation into Cadillac F1 owner's firms",
@@ -2160,27 +2182,6 @@
       "Fred Vasseur의 지위가 한동안 불안정해 보였지만, Ferrari Formula 1 팀장으로서의 그의 갑작스러운 사임은 엄청난 폭탄입니다.",
       "그리고 이는 팀, 드라이버 및 2027 시즌의 미래에 여러 가지 영향을 미치는 결정입니다.",
       "페라리의 발표 문구를 보면 페라리가 교체를 고려하고 있다는 이야기가 끈질기게 나왔음에도 불구하고 팀이 계획한 변화를 만든 것이 아니라 \"개인적인 이유\"로 사임을 제안한 것이 바쇠르였다는 것이 분명해졌습니다."
-     ]
-    },
-    {
-     "title": "Our verdict on Vasseur's sudden Ferrari F1 exit",
-     "desc": "Fred Vasseur has resigned from Ferrari. Here's our take on the bombshell news",
-     "link": "https://www.the-race.com/formula-1/our-verdict-on-fred-vasseur-sudden-ferrari-f1-exit/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1456412_HiRes.jpg",
-     "date": "2026-12-14T10:32:50+00:00",
-     "author": "Scott Mitchell-Malm",
-     "id": "220563e125",
-     "titleKo": "바쇠르의 갑작스러운 페라리 F1 퇴장에 대한 우리의 평가",
-     "descKo": "프레드 바수어가 페라리에서 사임했습니다. 충격적인 소식에 대한 저희의 견해를 알려드립니다.",
-     "lead": [
-      "After months (years?) of speculation, denial and even a new long-term contract just a year ago, Fred Vasseur has resigned as Ferrari Formula 1 team principal with immediate effect.",
-      "Here's our team's snap take on this bombshell news.",
-      "\"Personal reasons\" is always quite a vague and frustrating catch-all that can mean anything from leaving before he was pushed to something more serious and literally personal on his side. Obviously, I hope it's not the latter."
-     ],
-     "leadKo": [
-      "수개월(수년?) 동안의 추측, 부인, 심지어 1년 전 체결된 새로운 장기 계약에도 불구하고, 프레드 바수르(Fred Vasseur)는 즉시 효력을 발휘하는 방식으로 페라리 포뮬러원 팀 대표직에서 사임했습니다.",
-      "이 충격적인 소식에 대한 저희 팀의 즉석 반응을 전해드립니다.",
-      "'개인적인 사정'은 항상 상당히 모호하고 답답한 포괄적인 표현으로, 그가 해고되기 전에 사직하는 것부터 더 심각하고 문자 그대로 개인적인 사유까지 무엇이든 의미할 수 있습니다. 물론 후자는 아니길 바랍니다."
      ]
     }
    ]
