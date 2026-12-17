@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-17T10:06:53+00:00",
+ "updated": "2026-12-17T16:39:13+00:00",
  "failed": [
-  "report",
-  "column"
+  "report"
  ],
  "tabs": {
   "report": {
@@ -1801,193 +1800,193 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
-     "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
-     "desc": "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His…",
-     "link": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YMdw4Mg2/s6/frederic-vasseur-team-principa-2.jpg",
-     "date": "2026-12-16T17:24:23+00:00",
+     "title": "Former F1 driver Adrian Sutil's fraud trial opens over alleged double-financing of hypercars",
+     "desc": "Former Formula 1 driver Adrian Sutil's trial began at Stuttgart's Regional Court on Wednesday, after the 43-year-old was arrested in 2025. Prosecutors have charged him with…",
+     "link": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0oOMPg10/s6/adrian-sutil-force-india-f1-vj-a10883524-b708-2.jpg",
+     "date": "2026-12-17T16:17:38+00:00",
      "author": "",
-     "id": "69ae1290c2",
-     "titleKo": "페라리 CEO는 Fred Vasseur의 F1 팀 보스 퇴임을 설명합니다.",
-     "descKo": "이틀 전까지만 해도 프레드 바쇠르(Fred Vasseur)는 수요일에 언론과 함께 페라리의 연례 크리스마스 오찬에 참석할 예정이었습니다. 그의 평소 역할은 포뮬러 1 팀의 팀장이었습니다. 그의…",
+     "id": "42523f091b",
      "lead": [
-      "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His resignation on Monday , however, followed by the team's official statement, swept away that certainty and opened a new chapter.",
-      "The news inevitably took most of the attention during the lunch, held in Maranello and instead attended by Benedetto Vigna, Ferrari's CEO and now also interim F1 team principal. Vigna explained what led Vasseur to leave his role after four years in charge.",
-      "\"With Fred, and I want to stress this, he left for personal reasons,\" Vigna said."
+      "Former Formula 1 driver Adrian Sutil's trial began at Stuttgart's Regional Court on Wednesday, after the 43-year-old was arrested in 2025.",
+      "Prosecutors have charged him with aggravated fraud and embezzlement, both allegedly committed jointly with others. According to the indictment, as reported by the dpa news agency , the case covers 60 counts of embezzlement between November 2020 and October 2025.",
+      "After retiring from racing at the end of 2014, the German driver traded hypercars through companies in Germany and Switzerland. Prosecutors allege that when demand and prices fell during the COVID pandemic, he struggled to keep up payments on cars financed by Swiss banks and leasing firms."
      ],
      "leadKo": [
-      "이틀 전까지만 해도 프레드 바쇠르(Fred Vasseur)는 수요일에 언론과 함께 페라리의 연례 크리스마스 오찬에 참석할 예정이었습니다. 그의 평소 역할은 포뮬러 1 팀의 팀장이었습니다. 그러나 월요일 그의 사임과 뒤이은 구단의 공식 성명은 그러한 확신을 일소하고 새로운 장을 열었습니다.",
-      "이 소식은 필연적으로 페라리의 CEO이자 현재 임시 F1 팀장이기도 한 Benedetto Vigna가 참석한 Maranello에서 열린 점심 시간 동안 가장 많은 관심을 끌었습니다. Vigna는 Vasseur가 4년 동안 자신의 자리를 떠난 이유를 설명했습니다.",
-      "\"프레드와 저는 이것을 강조하고 싶습니다. 그는 개인적인 이유로 떠났습니다.\"라고 Vigna는 말했습니다."
-     ]
+      "전 F1 드라이버 아드리안 수틸(43세)이 2025년 체포된 후 수요일 슈투트가르트 지방 법원에서 재판이 시작됐다.",
+      "검찰은 그를 가중 사기와 횡령 혐의로 기소했는데, 둘 다 다른 사람들과 공동으로 저지른 것으로 추정됩니다. dpa 통신사가 보도한 기소장에 따르면 이 사건은 2020년 11월부터 2025년 10월 사이에 발생한 횡령 건수 60건에 해당합니다.",
+      "2014년 말 경주에서 은퇴한 독일 드라이버는 독일과 스위스의 회사를 통해 하이퍼카를 거래했습니다. 검찰은 코로나19 팬데믹 기간 동안 수요와 가격이 하락하자 그가 스위스 은행과 리스 회사가 자금을 지원하는 자동차 대금 지불을 유지하는 데 어려움을 겪었다고 주장합니다."
+     ],
+     "titleKo": "전직 F1 드라이버 아드리안 수틸(Adrian Sutil)의 하이퍼카 이중 자금 조달 혐의에 대한 사기 재판이 시작되었습니다.",
+     "descKo": "전 F1 드라이버 아드리안 수틸(Adrian Sutil)의 재판은 43세의 그가 2025년에 체포된 후 수요일 슈투트가르트 지방 법원에서 시작되었습니다. 검찰은 그를…"
     },
     {
-     "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
-     "desc": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's…",
-     "link": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg",
-     "date": "2026-12-16T17:07:40+00:00",
+     "title": "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"",
+     "desc": "Jeremy Clarkson has become the latest celebrity to take aim at Lewis Hamilton over the comments the seven-time Formula 1 world champion made about wealth during the Abu Dhabi…",
+     "link": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0rVPa4O0/s6/lewis-hamilton-ferrari-a10883520-b708-2.jpg",
+     "date": "2026-12-17T15:49:11+00:00",
      "author": "",
-     "id": "ed17dc5fb1",
-     "titleKo": "페라리가 차기 F1 팀 보스에게 원하는 것: \"우리는 유명인이 아닌 리더십이 필요합니다\"",
-     "descKo": "Benedetto Vigna는 Ferrari Formula 1 조직의 임시 보스일 뿐일지 모르지만 지난 월요일까지 Fred Vasseur가 차지했던 자리에서 그는 매우 편안해 보였습니다. 페라리에서…",
+     "id": "17cf136b8d",
      "lead": [
-      "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman before settling into a long media session.",
-      "A new team principal will be named, but the impression is that Vigna, who kept his distance from the day-to-day running of the F1 team throughout the Vasseur era, is now getting closer to it. It is reminiscent of Sergio Marchionne, who was drawn gradually into F1 - though that is only an impression, of course.",
-      "Vigna brings a different language to the job, much closer to the world of top management. That is hardly a surprise, since F1 teams are now businesses with 1,600 employees, a figure Vigna cited several times, and the needs that come with that size. The vocabulary used is a little less racing and a little more corporate, but the challenges are the same."
+      "Jeremy Clarkson has become the latest celebrity to take aim at Lewis Hamilton over the comments the seven-time Formula 1 world champion made about wealth during the Abu Dhabi Grand Prix weekend.",
+      "Writing in The Sunday Times , Clarkson commented on what Hamilton sai as he urged people of his generation to spend less time on social media.",
+      "\"Let's examine the case of Lewis Hamilton. He's a lovely chap, I'm sure. Nice to his mother. Gives loads to charity,\" Clarkson wrote ."
      ],
      "leadKo": [
-      "Benedetto Vigna는 Ferrari Formula 1 조직의 임시 보스일 뿐일지 모르지만 지난 월요일까지 Fred Vasseur가 차지했던 자리에서 그는 매우 편안해 보였습니다. Maranello에서 열린 Ferrari의 전통적인 크리스마스 미디어 오찬에서 Vigna는 긴 미디어 세션에 착수하기 전에 프랑스인에게 감사를 표하고 싶었습니다.",
-      "새로운 팀장이 선임될 예정이지만, 바서르 시대 내내 F1 팀의 일상적인 운영과 거리를 두었던 비냐가 이제 점점 가까워지고 있다는 인상이다. 물론 인상일 뿐이지만 점차 F1에 빠져들었던 세르지오 마르키오네(Sergio Marchionne)를 연상시킨다.",
-      "Vigna는 최고 경영진의 세계에 훨씬 더 가까운 업무에 다른 언어를 사용합니다. F1 팀은 이제 1,600명의 직원을 보유한 기업이 되었으며, Vigna가 여러 번 인용한 수치와 그 규모에 따른 요구 사항을 고려하면 이는 놀라운 일이 아닙니다. 사용된 어휘는 약간 덜 경주적이고 좀 더 기업적이지만 과제는 동일합니다."
-     ]
+      "제레미 클락슨(Jeremy Clarkson)은 아부다비 그랑프리 주말 동안 7차례 포뮬러 1 세계 챔피언을 차지한 루이스 해밀턴이 부에 대해 한 발언에 대해 루이스 해밀턴을 겨냥한 최신 유명 인사가 되었습니다.",
+      "Clarkson은 The Sunday Times에 기고하면서 해밀턴이 자신의 세대에게 소셜 미디어에 보내는 시간을 줄이도록 촉구하면서 말한 내용에 대해 논평했습니다.",
+      "\"루이스 해밀턴의 사례를 살펴보자. 그는 사랑스러운 친구일 것이다. 나는 확신한다. 그의 어머니에게 반갑다. 자선단체에 많은 것을 기부한다\"고 클락슨은 썼다."
+     ],
+     "titleKo": "제레미 클락슨은 루이스 해밀턴이 \"알고리즘에서 자신의 의견을 얻는 것 같다\"고 말했습니다.",
+     "descKo": "제레미 클락슨(Jeremy Clarkson)은 포뮬러 1 세계 챔피언 7회 우승을 차지한 루이스 해밀턴이 아부다비 대회에서 부에 관해 한 발언에 대해 루이스 해밀턴을 겨냥한 최신 유명 인사가 되었습니다."
     },
     {
-     "title": "Ferrari reveals name and launch date for 2027 F1 car",
-     "desc": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello. The Italian…",
-     "link": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0mXyZq56/s6/lewis-hamilton-ferrari.jpg",
-     "date": "2026-12-16T17:01:03+00:00",
+     "title": "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari",
+     "desc": "On paper, Christian Horner looks like the obvious answer to Ferrari’s sudden leadership crisis. Out of Formula 1 since Red Bull dismissed him in July 2025, the 53-year-old brings…",
+     "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/24QewOeY/s6/christian-horner-red-bull-raci-a10883107-b704-2.jpg",
+     "date": "2026-12-17T13:00:03+00:00",
      "author": "",
-     "id": "3efadb55fb",
-     "titleKo": "페라리, 2027년 F1 자동차 이름과 출시일 공개",
-     "descKo": "페라리는 올해 자동차의 명명 전통에 따라 2027년 포뮬러 1의 도전자 SF-27이라는 이름을 붙였으며 2월 17일 마라넬로에서 출시될 예정입니다. 이탈리아인은…",
+     "id": "cfffdb5d18",
      "lead": [
-      "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello.",
-      "The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with select media, including Motorsport.com, at the Scuderia's headquarters in Maranello.",
-      "F1 is holding its second mass launch event in Milan , following the success of its F1 75 anniversary event in London two years ago, but teams are still free to hold their own separate launches."
+      "On paper, Christian Horner looks like the obvious answer to Ferrari ’s sudden leadership crisis. Out of Formula 1 since Red Bull dismissed him in July 2025, the 53-year-old brings 20 years of pitwall command, six constructors’ titles, and eight drivers’ crowns - and requires zero gardening leave.",
+      "Speaking on an emergency episode of High Performance Racing after Fred Vasseur resigned with immediate effect on 14 December, host Jake Humphrey argued Horner \"makes the most sense\" as a ready-made winner \"at home waiting for an opportunity\".",
+      "Former Aston Martin and Alpine team principal Otmar Szafnauer was not nearly as convinced. While acknowledging Horner’s past comments that he would consider Ferrari even without an ownership stake, Szafnauer immediately flagged two practical obstacles waiting in Maranello."
      ],
      "leadKo": [
-      "페라리는 올해 자동차의 명명 전통에 따라 2027년 포뮬러 1의 도전자 SF-27이라는 이름을 붙였으며 2월 17일 마라넬로에서 출시될 예정입니다.",
-      "이탈리아 브랜드의 CEO인 베네데토 비냐(Benedetto Vigna)는 마라넬로에 있는 스쿠데리아 본사에서 Motorsport.com을 포함한 일부 미디어와 함께 페라리의 연례 크리스마스 오찬에서 이름과 출시일을 공개했습니다.",
-      "F1은 2년 전 런던에서 열린 F1 75주년 기념 행사의 성공에 이어 밀라노에서 두 번째 대량 출시 행사를 개최하고 있지만 팀은 여전히 ​​자유롭게 별도의 출시 행사를 개최할 수 있습니다."
-     ]
+      "서류상으로는 크리스티안 호너가 페라리의 갑작스러운 리더십 위기에 대한 확실한 해답처럼 보입니다. 2025년 7월 Red Bull이 그를 해고한 이후 Formula 1에서 53세의 이 선수는 20년간의 피트월 지휘권, 6개의 컨스트럭터 타이틀, 8개의 드라이버 크라운을 획득했으며 정원 가꾸기 휴가가 전혀 필요하지 않습니다.",
+      "Fred Vasseur가 12월 14일 즉시 사임한 후 High Performance Racing의 긴급 에피소드에 대해 진행자 Jake Humphrey는 Horner가 \"집에서 기회를 기다리고 있는\" 준비된 승자로서 \"가장 의미가 있다\"고 주장했습니다.",
+      "전 Aston Martin 및 Alpine 팀장인 Otmar Szafnauer는 그다지 확신하지 못했습니다. Szafnauer는 소유권 지분 없이도 Ferrari를 고려할 것이라는 Horner의 과거 발언을 인정하면서 Maranello에 기다리고 있는 두 가지 실질적인 장애물을 즉시 표시했습니다."
+     ],
+     "titleKo": "Otmar Szafnauer는 Christian Horner가 Ferrari를 인수하는 데 두 가지 주요 장애물을 표시했습니다.",
+     "descKo": "서류상으로는 크리스티안 호너가 페라리의 갑작스러운 리더십 위기에 대한 확실한 해답처럼 보입니다. 2025년 7월 Red Bull이 그를 해고한 이후 Formula 1에서 53세의 이 선수는…"
     },
     {
-     "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-     "desc": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a…",
-     "link": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s6/sergio-perez-cadillac-racing.jpg",
-     "date": "2026-12-16T16:53:58+00:00",
+     "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
+     "desc": "Matteo Togninalli is reportedly set to leave his role as Ferrari's head of track engineering, according to Italian outlet AutoRacer. The Italian publication has suggested an…",
+     "link": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2eZg8gaY/s6/charles-leclerc-ferrari-lewis-a10883475-b704-2.jpg",
+     "date": "2026-12-17T12:58:12+00:00",
      "author": "",
-     "id": "38daa6d962",
-     "titleKo": "캐딜락 F1 소유자, 미국 범죄 수사에서 제외",
-     "descKo": "Cadillac Formula 1의 주주인 Mark Walter는 더 이상 보험 회사 간의 사기 가능성에 대한 조사 대상이 아닙니다. 66세의 미국인은 다음과 같은 상황에 직면했습니다.",
+     "id": "4ea86237c1",
      "lead": [
-      "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies.",
-      "The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September .",
-      "Said complaint alleged that Walter used his organisations - TWG Global, alongside Delaware Life Insurance and Group 1001 - to execute a scheme aimed at concealing federal investigations and diverting money from policyholders' funds."
+      "Matteo Togninalli is reportedly set to leave his role as Ferrari's head of track engineering, according to Italian outlet AutoRacer .",
+      "The Italian publication has suggested an official announcement could wait until a new team principal is in place, or until the new year.",
+      "Togninalli is the senior Ferrari engineer at every race weekend, overseeing the groups working on both cars. He started with the Maranello outfit's Remote Garage in 2005, joined the team as a vehicle dynamics engineer in 2008 and took over the track engineering department in 2015."
      ],
      "leadKo": [
-      "Cadillac Formula 1의 주주인 Mark Walter는 더 이상 보험 회사 간의 사기 가능성에 대한 조사 대상이 아닙니다.",
-      "66세의 미국인은 지난 9월 플로리다 남부 지방법원에 집단소송을 제기했다.",
-      "고소장은 월터가 델라웨어 생명 보험(Delaware Life Insurance), 그룹 1001과 함께 자신의 조직인 TWG 글로벌을 이용해 연방 조사를 은폐하고 보험 계약자의 자금에서 자금을 유용하려는 계획을 실행했다고 주장했습니다."
-     ]
+      "이탈리아 매체인 AutoRacer에 따르면 마테오 토니날리는 페라리의 트랙 엔지니어링 책임자 자리에서 물러날 예정이라고 합니다.",
+      "이탈리아 출판물은 새로운 팀장이 선임되거나 새해가 될 때까지 공식 발표가 미뤄질 수 있다고 제안했습니다.",
+      "Togninali는 주말마다 수석 Ferrari 엔지니어로 두 자동차를 작업하는 그룹을 감독합니다. 그는 2005년 Maranello 장비의 Remote Garage에서 시작하여 2008년에 차량 역학 엔지니어로 팀에 합류했으며 2015년에 트랙 엔지니어링 부서를 맡았습니다."
+     ],
+     "titleKo": "페라리 트랙 엔지니어링 책임자는 Fred Vasseur가 떠난 후 떠날 예정이라고 합니다.",
+     "descKo": "이탈리아 언론인 AutoRacer에 따르면 마테오 토그날리는 페라리의 트랙 엔지니어링 책임자 자리에서 물러날 예정이라고 합니다. 이탈리아 출판물은 다음을 제안했습니다…"
     },
     {
-     "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
-     "desc": "Lando Norris believes Mercedes is poised to continue its title winning form in the 2027 Formula 1 season, but has \"very good confidence\" in his McLaren squad going toe to toe with…",
-     "link": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6grQJz7Y/s6/lando-norris-mclaren-max-verst.jpg",
-     "date": "2026-12-16T15:00:04+00:00",
+     "title": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title",
+     "desc": "Gianpiero Lambiase has revealed that he had \"given up all hope\" of Max Verstappen winning the 2021 world championship for most of the Abu Dhabi title decider. Verstappen's title…",
+     "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883470-b707-2.jpg",
+     "date": "2026-12-17T12:33:22+00:00",
      "author": "",
-     "id": "ef33367208",
-     "titleKo": "Lando Norris: Mercedes는 F1 2027에서 이길 팀으로 남을 것입니다.",
-     "descKo": "Lando Norris는 Mercedes가 2027년 Formula 1 시즌에도 타이틀 우승을 계속할 준비가 되어 있다고 믿지만 그의 McLaren 팀이 다음과 같은 경쟁을 벌이는 것에 대해 \"매우 좋은 자신감\"을 갖고 있습니다.",
+     "id": "123be7673f",
      "lead": [
-      "Lando Norris believes Mercedes is poised to continue its title winning form in the 2027 Formula 1 season, but has \"very good confidence\" in his McLaren squad going toe to toe with the works' team.",
-      "Following a dominant start, Mercedes and Kimi Antonelli wrapped up both world championships with several rounds to spare. Mercedes' advantage gradually shrunk as Ferrari , McLaren and Red Bull all enjoyed brief spells at the front, with the Silver Arrows only winning two out of the last eight races following a tricky Malaysia upgrade.",
-      "But Norris reckons the German marque's devastating performance in Qatar showed it is still the team to beat next year, when it will be able to unleash more performance from both its car and power unit. But the 2025 world champion also shared confidence in his own McLaren team of being able to continue its progress over the second half of 2026."
+      "Gianpiero Lambiase has revealed that he had \"given up all hope\" of Max Verstappen winning the 2021 world championship for most of the Abu Dhabi title decider.",
+      "Verstappen's title rival Lewis Hamilton controlled the race until a late safety car for Nicholas Latifi's crash. The Dutchman pitted for fresh soft tyres, and when racing resumed for the final lap, he passed Hamilton, still on old hard tyres, to win his first title.",
+      "The restart procedure drew fierce criticism, and race director Michael Masi was removed from his post early in 2022. But from the Red Bull pitwall, the picture changed in an instant."
      ],
      "leadKo": [
-      "Lando Norris는 Mercedes가 2027년 Formula 1 시즌에도 타이틀 우승을 계속할 준비가 되어 있다고 믿지만 그의 McLaren 팀이 작업 팀과 맞붙을 것이라는 점에 대해 \"매우 좋은 자신감\"을 갖고 있습니다.",
-      "압도적인 출발에 이어 Mercedes와 Kimi Antonelli는 몇 라운드를 남기고 두 세계 챔피언십을 모두 마무리했습니다. Mercedes의 이점은 Ferrari, McLaren 및 Red Bull이 모두 선두에서 짧은 시간을 즐기면서 점차 줄어들었고 Silver Arrows는 까다로운 말레이시아 업그레이드 이후 마지막 8개 레이스 중 2개만 승리했습니다.",
-      "그러나 Norris는 카타르에서의 독일 브랜드의 엄청난 성과를 통해 자동차와 동력 장치 모두에서 더 많은 성능을 발휘할 수 있는 내년에도 여전히 이길 수 있는 팀임을 보여주었다고 생각합니다. 그러나 2025년 세계 챔피언인 그는 또한 자신의 McLaren 팀이 2026년 하반기에도 계속 발전할 수 있다는 자신감을 공유했습니다."
-     ]
+      "Gianpiero Lambiase는 대부분의 아부다비 타이틀 결정자에게 Max Verstappen이 2021년 세계 선수권 대회에서 우승할 것이라는 \"모든 희망을 포기했다\"고 밝혔습니다.",
+      "Verstappen의 타이틀 라이벌인 Lewis Hamilton은 Nicholas Latifi의 충돌에 대한 안전 차량이 늦어질 때까지 경주를 통제했습니다. 더치맨은 새 소프트 타이어를 찾기 위해 노력했고 마지막 랩을 위해 경주가 재개되었을 때 여전히 오래된 하드 타이어를 착용한 해밀턴을 제치고 첫 번째 타이틀을 획득했습니다.",
+      "재개 절차는 거센 비난을 불러일으켰고, 레이스 디렉터 마이클 마시(Michael Masi)는 2022년 초 직위에서 해임되었습니다. 그러나 레드불 피트월에서는 상황이 순식간에 바뀌었습니다."
+     ],
+     "titleKo": "Gianpiero Lambiase는 Max Verstappen의 Abu Dhabi 2021 타이틀 이전에 \"모든 희망을 포기했습니다\"",
+     "descKo": "Gianpiero Lambiase는 대부분의 아부다비 타이틀 결정자에게 Max Verstappen이 2021년 세계 선수권 대회에서 우승할 것이라는 \"모든 희망을 포기했다\"고 밝혔습니다. Verstappen's title…"
     },
     {
-     "title": "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari",
-     "desc": "As Ferrari searches for a permanent successor to Fred Vasseur before the 2027 Formula 1 season, Sky Sports pundit Karun Chandhok sees a clear frontrunner working just across Italy…",
-     "link": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/24QGRDgY/s6/sebastian-vettel-red-bull-raci-a10882959-b704-2.jpg",
-     "date": "2026-12-16T12:53:37+00:00",
+     "title": "Will Audi’s 2027 F1 season actually be a write-off?",
+     "desc": "The 2026 Formula 1 season marked the first time an engine manufacturer made its world championship debut in 24 years – and there were actually two of them at once: Red Bull Ford…",
+     "link": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg",
+     "date": "2026-12-17T11:47:44+00:00",
      "author": "",
-     "id": "8469df32f1",
-     "titleKo": "Karun Chandhok은 Ferrari의 Fred Vasseur 교체를 위해 자신이 \"가장 좋아하는\" 선수를 공개합니다.",
-     "descKo": "Ferrari가 2027년 Formula 1 시즌 이전에 Fred Vasseur의 영구 후임자를 찾고 있는 가운데, Sky Sports 전문가 Karun Chandhok은 이탈리아 전역에서 활동할 확실한 선두 주자를 봅니다.",
+     "id": "d71fc4f243",
      "lead": [
-      "As Ferrari searches for a permanent successor to Fred Vasseur before the 2027 Formula 1 season, Sky Sports pundit Karun Chandhok sees a clear frontrunner working just across Italy in MotoGP.",
-      "Speaking on Sky Sports' The F1 Show bonus episode on 14 December, the former F1 driver backed Massimo Rivola - CEO of Aprilia Racing - for the Maranello hot seat, aligning with reporter Craig Slater’s report that \"people in Italy are telling me that Massimo Rivola is the pole-position runner\" ahead of Ferrari endurance chief Antonello Coletta.",
-      "\"Massimo Rivola would be the favourite in my opinion,\" Chandhok said, citing both his Maranello roots and a telling endorsement from one of Formula 1’s harshest taskmasters."
+      "The 2026 Formula 1 season marked the first time an engine manufacturer made its world championship debut in 24 years – and there were actually two of them at once: Red Bull Ford and Audi .",
+      "It hasn’t been easy for the German constructor, which has been lagging on pacesetter Red Bull by more than 4% in the ADUO ranking, which is based on the internal combustion engine.",
+      "Nico Hulkenberg and Gabriel Bortoleto both struggled on power-sensitive tracks, clinching their highest qualifying results in ninth at Suzuka, Barcelona, Spa-Francorchamps, Zandvoort, and a wet Interlagos. Hulkenberg took the team’s best race finish with eighth in Singapore."
      ],
      "leadKo": [
-      "Ferrari가 2027년 Formula 1 시즌 이전에 Fred Vasseur의 영구 후임자를 찾고 있는 가운데, Sky Sports 전문가 Karun Chandhok은 MotoGP에서 이탈리아 전역에서 활동할 확실한 선두 주자를 봅니다.",
-      "12월 14일 스카이 스포츠의 F1 쇼 보너스 에피소드에서 전직 F1 드라이버는 Aprilia Racing의 CEO인 마시모 리볼라(Massimo Rivola)를 마라넬로 핫 시트에 지지했습니다. 이는 페라리 지구력 수석 안토넬로 콜레타(Antonello Coletta)보다 앞서 \"이탈리아 사람들이 마시모 리볼라가 폴 포지션 러너라고 말하고 있습니다\"라는 기자 크레이그 슬레이터(Craig Slater)의 보고와 일치합니다.",
-      "Chandok은 자신의 Maranello 출신과 Formula 1의 가장 가혹한 작업 책임자 중 한 사람의 강력한 지지를 인용하면서 \"내 생각에는 Massimo Rivola가 가장 좋아할 것입니다\"라고 말했습니다."
-     ]
+      "2026년 포뮬러 1 시즌은 엔진 제조업체가 24년 만에 처음으로 월드 챔피언십에 데뷔한 시즌이었습니다. 실제로 두 팀, 즉 Red Bull Ford와 Audi가 동시에 참가했습니다.",
+      "내연기관을 기반으로 한 ADUO 순위에서 선두주자 레드불에 4% 이상 뒤처져 있는 독일 건설사로서는 쉽지 않은 일이다.",
+      "Nico Hulkenberg와 Gabriel Bortoleto는 둘 다 파워에 민감한 트랙에서 고군분투하며 Suzuka, Barcelona, ​​Spa-Francorchamps, Zandvoort 및 Wet Interlagos에서 9위로 가장 높은 예선 결과를 얻었습니다. Hulkenberg는 싱가포르에서 8위로 팀 최고의 레이스 피니시를 기록했습니다."
+     ],
+     "titleKo": "아우디의 2027 F1 시즌은 실제로 상각이 될까요?",
+     "descKo": "2026년 포뮬러 1 시즌은 엔진 제조업체가 24년 만에 처음으로 월드 챔피언십에 데뷔한 시즌이었습니다. 실제로 동시에 두 팀이 있었습니다: Red Bull Ford…"
     },
     {
-     "title": "Toto Wolff dislikes team orders: “That shines a shadow onto a championship”",
-     "desc": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and…",
-     "link": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YE9EKkwY/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-12-16T11:04:03+00:00",
+     "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
+     "desc": "Until Monday morning, Ferrari's annual Christmas lunch in Maranello was shaping up to be a chance to catch up with its team principal Fred Vasseur to grill him over the team's…",
+     "link": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YP74kXG2/s6/scuderia-ferrari-lunch.jpg",
+     "date": "2026-12-17T11:05:28+00:00",
      "author": "",
-     "id": "c7d0d5a73a",
-     "titleKo": "토토 울프는 팀 명령을 싫어한다: “챔피언십에 그림자가 드리워진다”",
-     "descKo": "\"경주는 이제 그만.\" 이것이 Mercedes Formula 1 팀장인 Toto Wolff가 카타르 그랑프리의 오프닝 랩에서 Silver Arrows의 전투를 처리한 방법입니다. 조지 러셀과…",
+     "id": "887d45b9bf",
      "lead": [
-      "This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix.",
-      "George Russell and Kimi Antonelli locked out the front row at Lusail, and the new world champion pushed his team-mate hard until Wolff intervened – as early as lap four – to secure the 1-2, though Russell did end up second after incurring damage early on.",
-      "“Normally the clear communication protocol is that the race engineers speak to the drivers,” Wolff explained on the Nu Silver Arrows Radio Show."
+      "Until Monday morning, Ferrari's annual Christmas lunch in Maranello was shaping up to be a chance to catch up with its team principal Fred Vasseur to grill him over the team's achievements and failings in the 2026 Formula 1 season.",
+      "That changed on Monday morning, when Ferrari announced the bombshell news that Vasseur had handed in his badge due to \"personal reasons\" . Some wondered if Wednesday's lunch would be cancelled altogether, but instead it proved an opportunity - on paper, at least - for CEO and interim team principal Benedetto Vigna to address the many questions that arose.",
+      "Phones cameras taped for confidentiality reasons, the media invited to the event gathered on a crisp morning at the Gestione Sportiva for a look around the sprawling campus, enjoying a tour of the remote garage - a mission control room featuring several rows of desks facing a giant wall of LED screens."
      ],
      "leadKo": [
-      "이것이 Mercedes Formula 1 팀장인 Toto Wolff가 카타르 그랑프리의 오프닝 랩에서 Silver Arrows의 전투를 처리한 방법입니다.",
-      "George Russell과 Kimi Antonelli는 Lusail의 앞줄을 막았고, 새로운 세계 챔피언은 Wolff가 개입할 때까지 팀 동료를 세게 밀어붙였습니다(이르면 4랩에). 1-2를 확보했지만 Russell은 초반에 피해를 입은 후 2위를 차지했습니다.",
-      "Wolff는 Nu Silver Arrows Radio Show에서 “일반적으로 명확한 통신 프로토콜은 경주 엔지니어가 운전자와 대화하는 것입니다.”라고 설명했습니다."
-     ]
+      "월요일 아침까지 마라넬로에서 열리는 페라리의 연례 크리스마스 점심 식사는 팀장인 프레드 바쇠르(Fred Vasseur)를 만나 2026년 포뮬러 1 시즌에서 팀의 성과와 실패에 대해 이야기를 나누는 기회가 될 예정이었습니다.",
+      "월요일 아침, 페라리가 바세르가 \"개인적인 이유\"로 인해 배지를 제출했다는 폭탄 소식을 발표하면서 상황이 바뀌었습니다. 어떤 사람들은 수요일 점심 식사가 완전히 취소될지 궁금해했지만, 적어도 서류상으로는 CEO이자 임시 팀장인 Benedetto Vigna가 제기된 많은 질문을 해결할 수 있는 기회가 되었음을 입증했습니다.",
+      "기밀 유지를 위해 휴대폰 카메라에 녹화된 이벤트에 초대된 미디어는 상쾌한 아침에 Gestione Sportiva에 모여 넓은 캠퍼스를 둘러보고 원격 차고(거대한 LED 스크린 벽을 마주하고 여러 줄의 책상이 있는 임무 제어실)를 둘러보았습니다."
+     ],
+     "titleKo": "F1 팀 보스 검색이 증가하는 가운데 페라리의 흥미로운 크리스마스 점심 식사 내부",
+     "descKo": "월요일 아침까지 마라넬로에서 열리는 페라리의 연례 크리스마스 점심 식사는 팀장인 프레드 바쇠르(Fred Vasseur)를 만나 팀의 이야기를 함께 나누는 기회가 될 예정이었습니다."
     },
     {
-     "title": "Why Ferrari's deficit in F1 is not just about power",
-     "desc": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals.…",
-     "link": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
-     "date": "2026-12-16T09:37:13+00:00",
+     "title": "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff",
+     "desc": "Fred Vasseur’s Ferrari exit did not unfold quietly over email. Hours before Maranello confirmed his immediate resignation on Monday, 14 December, the 58-year-old stood beside…",
+     "link": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10883052-b704-2.jpg",
+     "date": "2026-12-17T11:02:26+00:00",
      "author": "",
-     "id": "d443c8926e",
-     "titleKo": "F1에서 페라리의 적자가 단지 파워만의 문제가 아닌 이유",
-     "descKo": "루이스 해밀턴(Lewis Hamilton)에 따르면, 페라리는 동력 장치가 더 좋았더라면 2026년 포뮬러 1 시즌을 월드 챔피언십으로 마무리할 수 있었을 것이며, 이는 몇몇 경쟁사들이 공유하는 견해입니다.",
+     "id": "9fe43efa3f",
      "lead": [
-      "According to Lewis Hamilton , Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better , a view shared by several of its rivals. Last summer, Lando Norris even suggested that the Scuderia would “embarrass” the opposition with a more competitive engine.",
-      "The reality, however, is considerably more complex than that, as its now former team principal Fred Vasseur rightly pointed out . When Motorsport.com put Hamilton’s claim that Ferrari was 30 to 40bhp down on Mercedes and Red Bull to him, Vasseur responded: \"First, I will never give you a number. The number is his number.\"",
-      "More importantly, the performance of the power unit cannot be viewed in isolation from the chassis, particularly because Ferrari approached the development of the two as an integrated whole – including in terms of packaging."
+      "Fred Vasseur’s Ferrari exit did not unfold quietly over email.",
+      "Hours before Maranello confirmed his immediate resignation on Monday, 14 December, the 58-year-old stood beside executive chairman John Elkann inside the factory to break the news in person to roughly 40 senior department heads - while Lewis Hamilton and Charles Leclerc were not even in the room.",
+      "Reporting on Sky Sports F1’s The F1 Show bonus episode, Craig Slater revealed Vasseur decided to leave \"in the aftermath of Abu Dhabi\" and informed Elkann shortly before Monday’s announcement."
      ],
      "leadKo": [
-      "루이스 해밀턴(Lewis Hamilton)에 따르면, 페라리는 동력 장치가 더 좋았더라면 2026년 포뮬러 1 시즌을 월드 챔피언십으로 마무리할 수 있었을 것이며, 이는 여러 경쟁사들이 공유하는 견해입니다. 지난 여름, Lando Norris는 Scuderia가 더 경쟁력 있는 엔진으로 상대를 \"당황하게 만들\" 것이라고 제안하기도 했습니다.",
-      "그러나 현실은 그것보다 훨씬 더 복잡합니다. 현재 전임 팀장인 Fred Vasseur가 올바르게 지적한 바와 같습니다. Motorsport.com이 페라리가 메르세데스와 레드불에 비해 30~40마력 낮다는 해밀턴의 주장을 제기했을 때, Vasseur는 \"먼저, 나는 결코 당신에게 숫자를 알려주지 않을 것입니다. 숫자는 그의 숫자입니다.\"라고 대답했습니다.",
-      "더 중요한 것은 동력 장치의 성능을 섀시와 분리하여 볼 수 없다는 것입니다. 특히 Ferrari가 패키징 측면을 포함하여 두 가지의 개발을 통합된 전체로서 접근했기 때문입니다."
-     ]
+      "Fred Vasseur의 페라리 퇴장은 이메일을 통해 조용히 펼쳐지지 않았습니다.",
+      "마라넬로가 12월 14일 월요일 자신의 즉각적인 사임을 확인하기 몇 시간 전, 58세의 이 58세는 공장 내부에서 존 엘칸(John Elkann) 회장 옆에 서서 약 40명의 고위 부서장들에게 직접 소식을 전했습니다. 반면 루이스 해밀턴과 찰스 르클레르는 방에 있지도 않았습니다.",
+      "Sky Sports F1의 The F1 Show 보너스 에피소드에 대해 Craig Slater는 Vasseur가 \"아부다비의 여파로\" 떠나기로 결정했으며 월요일 발표 직전에 Elkann에게 알렸다고 밝혔습니다."
+     ],
+     "titleKo": "John Elkann은 Fred Vasseur 퇴사 발표에서 고위 직원에게 '강력한' 경고를 전달합니다.",
+     "descKo": "Fred Vasseur의 페라리 퇴장은 이메일을 통해 조용히 펼쳐지지 않았습니다. 마라넬로가 12월 14일 월요일에 즉각 사임을 확인하기 몇 시간 전, 58세의 이 58세 노인은…"
     },
     {
-     "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
-     "desc": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur. Speaking on Sky Sports News after Vasseur resigned from his role as team principal with…",
-     "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg",
-     "date": "2026-12-16T00:40:18+00:00",
+     "title": "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner",
+     "desc": "Ferrari has not dialled Christian Horner’s number yet - but Maranello is not shutting the door either. Speaking on Sky Sports F1’s The F1 Show bonus episode after Fred Vasseur’s…",
+     "link": "https://www.motorsport.com/f1/news/craig-slater-ferrari-would-be-silly-not-to-evaluate-christian-horner/10882972/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Mv2/s6/lewis-hamilton-ferrari-a10882972-b704-2.jpg",
+     "date": "2026-12-17T10:35:19+00:00",
      "author": "",
-     "id": "8dcc3d16de",
-     "titleKo": "Jacques Villeneuve: Fred Vasseur는 루이스 해밀턴과 Charles Leclerc 충돌에서 무력했습니다.",
-     "descKo": "Jacques Villeneuve는 페라리의 리더십 붕괴를 Fred Vasseur에게만 국한시키지 않습니다. Vasseur가 팀장직에서 사임한 후 Sky Sports News에서 다음과 같이 말했습니다.",
+     "id": "68dfcb0b38",
      "lead": [
-      "Jacques Villeneuve is not pinning Ferrari ’s leadership collapse solely on Fred Vasseur.",
-      "Speaking on Sky Sports News after Vasseur resigned from his role as team principal with immediate effect citing \"personal reasons\", the 1997 Formula 1 world champion aimed his sharpest fire straight at Maranello’s cockpit - accusing Lewis Hamilton and Charles Leclerc of turning Ferrari’s 2026 season into a costly power struggle.",
-      "While Ferrari finished runner-up in the constructors’ standings on 545 points, Villeneuve insisted the late-season unravelling did the real damage."
+      "Ferrari has not dialled Christian Horner’s number yet - but Maranello is not shutting the door either.",
+      "Speaking on Sky Sports F1’s The F1 Show bonus episode after Fred Vasseur’s sudden 14 December resignation, reporter Craig Slater confirmed from Horner’s camp that \"there has been no approach over these last days\".",
+      "Still, Ferrari insiders are not brushing aside a free agent who guided Red Bull to eight drivers’ and six constructors’ titles before his July 2025 departure."
      ],
      "leadKo": [
-      "Jacques Villeneuve는 페라리의 리더십 붕괴를 Fred Vasseur에게만 국한시키지 않습니다.",
-      "Vasseur가 \"개인적인 이유\"를 이유로 즉시 팀장직을 사임한 후 Sky Sports News에서 1997년 Formula 1 세계 챔피언은 Maranello의 조종석에 그의 가장 날카로운 사격을 가했습니다. Lewis Hamilton과 Charles Leclerc가 Ferrari의 2026 시즌을 비용이 많이 드는 권력 투쟁으로 만들었다고 비난했습니다.",
-      "페라리는 545점으로 건설사 순위에서 준우승을 차지했지만 빌뇌브는 시즌 후반의 문제가 실질적인 피해를 입혔다고 주장했습니다."
-     ]
+      "페라리는 아직 크리스티안 호너의 번호로 전화를 걸지 않았지만 마라넬로 역시 문을 닫지 않았습니다.",
+      "Fred Vasseur가 12월 14일 갑작스럽게 사임한 이후 Sky Sports F1의 The F1 Show 보너스 에피소드에 대해 Craig Slater 기자는 Horner 캠프에서 \"최근 며칠 동안 접근 방식이 없었다\"고 확인했습니다.",
+      "그럼에도 불구하고 페라리 내부자들은 2025년 7월 떠나기 전에 레드불을 8명의 드라이버 타이틀과 6개의 컨스트럭터 타이틀로 이끌었던 자유계약선수(FA)를 무시하지 않고 있습니다."
+     ],
+     "titleKo": "크레이그 슬레이터: 페라리를 평가하지 않는 것은 어리석은 일이다. 크리스티안 호너",
+     "descKo": "페라리는 아직 크리스티안 호너의 번호로 전화를 걸지 않았지만 마라넬로 역시 문을 닫지 않았습니다. Fred Vasseur의 이후 Sky Sports F1의 The F1 Show 보너스 에피소드에 대해 말하면서…"
     }
    ]
   },
@@ -1995,6 +1994,27 @@
    "source": "The Race",
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
+    {
+     "title": "Renault seeks to buy back then sell Otro Capital’s Alpine F1 stake",
+     "desc": "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team",
+     "link": "https://www.the-race.com/business/renault-seeks-to-buy-back-then-sell-otro-capitals-alpine-f1-stake/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460979_HiRes.jpg",
+     "date": "2026-12-17T14:07:30+00:00",
+     "author": "The Race Team",
+     "id": "5d397286eb",
+     "lead": [
+      "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team.",
+      "Otro Capital is a private equity firm that purchased 24% of the Alpine F1 team for €200m in 2023, a purchase that was backed by athletes including golfer Rory McIlroy, boxer Anthony Joshua, and NFL player Travis Kelce.",
+      "Renault CEO Francois Provost told The Race’s Jon Noble in July 2026: “The partnership with Otro was not successful .”"
+     ],
+     "leadKo": [
+      "르노는 알파인 포뮬러 1 팀의 Otro Capital 지분을 매입 및 매각하려고 합니다.",
+      "Otro Capital은 2023년에 Alpine F1 팀의 24%를 2억 유로에 구매한 사모펀드 회사입니다. 이 구매는 골퍼 Rory McIlroy, 복서 Anthony Joshua, NFL 선수 Travis Kelce를 포함한 운동선수들의 지원을 받았습니다.",
+      "르노 CEO 프랑수아 프로보스트(Francois Provost)는 2026년 7월 The Race의 Jon Noble에게 \"Otro와의 파트너십은 성공하지 못했습니다.\"라고 말했습니다."
+     ],
+     "titleKo": "르노, 오트로 캐피탈의 알파인 F1 지분 매입 후 매각 추진",
+     "descKo": "르노는 알파인 포뮬러 1 팀의 Otro Capital 지분을 매입 및 매각하려고 합니다."
+    },
     {
      "title": "Cadillac's new US F1 driver plan after Herta rejection",
      "desc": "Colton Herta and Cadillac have rejected each other for the 2027 F1 season. So what does that mean for Cadillac's US F1 driver mission?",
@@ -2009,12 +2029,12 @@
       "Hence why it instead offered him the 2027 reserve role to make himself a contender to take the seat in 2028, an offer Herta has rejected ."
      ],
      "leadKo": [
-      "Colton Herta and Cadillac have rejected each other for the 2027 Formula 1 season - Cadillac didn't give him Valtteri Bottas's race seat, and Herta shunned the reserve driver second prize.",
-      "Team principal Marcin Budkowski told The Race \"the team didn't feel Colton was fully ready\" for the race seat, nor was the team \"fully ready for a driver without F1 experience\".",
-      "Hence why it instead offered him the 2027 reserve role to make himself a contender to take the seat in 2028, an offer Herta has rejected ."
+      "Colton Herta와 Cadillac은 2027 Formula 1 시즌에서 서로를 거부했습니다. Cadillac은 Valtteri Bottas의 레이스 시트를 그에게 주지 않았고 Herta는 예비 드라이버 2위를 기피했습니다.",
+      "팀장인 Marcin Budkowski는 The Race에 \"팀은 Colton이 레이스 좌석에 대한 준비가 완전히 되어 있지 않다고 느꼈고\" 팀도 \"F1 경험이 없는 드라이버에 대한 준비가 완전히 되어 있지 않았습니다\"라고 말했습니다.",
+      "따라서 2028년 의석을 차지할 경쟁자가 되기 위해 그에게 2027년 예비 역할을 제안한 이유는 Herta가 거부했습니다."
      ],
-     "titleKo": "",
-     "descKo": ""
+     "titleKo": "Herta 거부 후 캐딜락의 새로운 미국 F1 드라이버 계획",
+     "descKo": "Colton Herta와 Cadillac은 2027 F1 시즌을 위해 서로를 거부했습니다. 그렇다면 이는 Cadillac의 미국 F1 드라이버 임무에 대해 무엇을 의미합니까?"
     },
     {
      "title": "What we learned from Ferrari's first post-Vasseur event",
@@ -2161,27 +2181,6 @@
       "Fred Vasseur의 갑작스러운 팀장 사임으로 인해 Ferrari는 2027년 F1 시즌이 시작되기 전에 대체자를 찾기 위한 선발 과정에 갇혀 있게 되었습니다.",
       "겨울철은 자동차가 출시되고 경주가 진행되면 되돌릴 수 없는 많은 결정으로 인해 앞으로의 캠페인의 기반을 마련하는 데 매우 중요하기 때문에 타이밍이 이상적이지는 않습니다.",
       "이는 새 임명이 일을 매우 다르게 하기를 원할 경우 2028년이 되어서야 또는 심지어 그 이후에도 그들의 영향력이 제대로 나타날 수 있다는 것을 의미합니다."
-     ]
-    },
-    {
-     "title": "What Vasseur exit bombshell means for Ferrari",
-     "desc": "Even if Fred Vasseur's position has looked precarious for some time, his sudden resignation as Ferrari F1 team principal is a huge decision",
-     "link": "https://www.the-race.com/formula-1/fred-vasseur-f1-exit-bombshell-what-it-means-ferrari/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/12-mexico-gp-2026-fri_212ceddb-b655-4784-ba11-7617a963fbaf.jpg",
-     "date": "2026-12-14T14:29:10+00:00",
-     "author": "Josh Suttill",
-     "id": "5a3ab7d76c",
-     "titleKo": "Vasseur의 출구 폭탄이 페라리에게 의미하는 것",
-     "descKo": "비록 Fred Vasseur의 지위가 한동안 위태로워 보였지만, 그의 갑작스런 페라리 F1 팀장 사임은 큰 결정입니다.",
-     "lead": [
-      "Even if Fred Vasseur's position has looked precarious for some time, his sudden resignation as Ferrari Formula 1 team principal is a huge bombshell.",
-      "And it's a decision that has multiple ramifications for the future of its team, its drivers and its 2027 season.",
-      "The wording of Ferrari's announcement makes it clear that it was Vasseur who offered his resignation for \"personal reasons\", rather than the team making a planned change, even if there has been persistent talk of Ferrari considering a swap."
-     ],
-     "leadKo": [
-      "Fred Vasseur의 지위가 한동안 불안정해 보였지만, Ferrari Formula 1 팀장으로서의 그의 갑작스러운 사임은 엄청난 폭탄입니다.",
-      "그리고 이는 팀, 드라이버 및 2027 시즌의 미래에 여러 가지 영향을 미치는 결정입니다.",
-      "페라리의 발표 문구를 보면 페라리가 교체를 고려하고 있다는 이야기가 끈질기게 나왔음에도 불구하고 팀이 계획한 변화를 만든 것이 아니라 \"개인적인 이유\"로 사임을 제안한 것이 바쇠르였다는 것이 분명해졌습니다."
      ]
     }
    ]
