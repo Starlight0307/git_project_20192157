@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-18T00:46:54+00:00",
+ "updated": "2026-12-18T06:39:31+00:00",
  "failed": [
-  "report",
-  "column"
+  "report"
  ],
  "tabs": {
   "report": {
@@ -1801,6 +1800,27 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
+     "desc": "Former Formula 1 driver Jack Doohan will embark on a full-season programme with Toyota in Japan’s Super GT series. The Australian will drive a Toyota Supra for Team SARD in the…",
+     "link": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg",
+     "date": "2026-12-18T04:25:32+00:00",
+     "author": "",
+     "id": "33d97247ee",
+     "lead": [
+      "Former Formula 1 driver Jack Doohan will embark on a full-season programme with Toyota in Japan’s Super GT series.",
+      "The Australian will drive a Toyota Supra for Team SARD in the flagship GT500 category, sharing the #39 entry with 2021 champion Yuhi Sekiguchi .",
+      "Doohan recently took part in a Super Formula test at Suzuka for TOM’S, having been invited by Toyota to sample the SF-23. This was his second consecutive appearance in the end-of-year rookie test following a fraught maiden outing with Kondo in 2025, which led to suggestions that he could switch to Japan’s premier single-seater series."
+     ],
+     "leadKo": [
+      "전 포뮬러 1 드라이버 잭 두한(Jack Doohan)이 일본 슈퍼 GT 시리즈에서 토요타와 함께 풀 시즌 프로그램에 나선다.",
+      "호주인은 플래그십 GT500 카테고리에서 Team SARD를 위해 Toyota Supra를 운전할 예정이며 2021년 챔피언 Yuhi Sekiguchi와 #39 출품작을 공유합니다.",
+      "두한은 최근 토요타의 초대를 받아 SF-23을 샘플링하기 위해 스즈카에서 TOM’S의 슈퍼 포뮬러 테스트에 참가했습니다. 이는 2025년 곤도와의 험난한 처녀출전에 이어 연말 신인 테스트에 두 번째 연속 출전한 것이었고, 이로 인해 일본 최고의 1인승 시리즈로 전환할 수 있다는 제안이 나왔습니다."
+     ],
+     "titleKo": "전 F1 드라이버 잭 두한(Jack Doohan), 슈퍼 GT에서 토요타 공장 드라이브 확보",
+     "descKo": "전 포뮬러 1 드라이버 잭 두한(Jack Doohan)이 일본 슈퍼 GT 시리즈에서 토요타와 함께 풀 시즌 프로그램에 나선다. 호주인은 Team SARD를 위해 Toyota Supra를 운전할 예정입니다."
+    },
+    {
      "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
      "desc": "Fred Vasseur’s abrupt 14 December resignation did not just leave Ferrari scrambling for leadership - it raised an uncomfortable question about what sits on Maranello’s drawing…",
      "link": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1967,27 +1987,6 @@
       "Fred Vasseur가 12월 14일 즉시 사임한 후 High Performance Racing의 긴급 에피소드에 대해 진행자 Jake Humphrey는 Horner가 \"집에서 기회를 기다리고 있는\" 준비된 승자로서 \"가장 의미가 있다\"고 주장했습니다.",
       "전 Aston Martin 및 Alpine 팀장인 Otmar Szafnauer는 그다지 확신하지 못했습니다. Szafnauer는 소유권 지분 없이도 Ferrari를 고려할 것이라는 Horner의 과거 발언을 인정하면서 Maranello에 기다리고 있는 두 가지 실질적인 장애물을 즉시 표시했습니다."
      ]
-    },
-    {
-     "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
-     "desc": "Matteo Togninalli is reportedly set to leave his role as Ferrari's head of track engineering, according to Italian outlet AutoRacer. The Italian publication has suggested an…",
-     "link": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2eZg8gaY/s6/charles-leclerc-ferrari-lewis-a10883475-b704-2.jpg",
-     "date": "2026-12-17T12:58:12+00:00",
-     "author": "",
-     "id": "4ea86237c1",
-     "titleKo": "페라리 트랙 엔지니어링 책임자는 Fred Vasseur가 떠난 후 떠날 예정이라고 합니다.",
-     "descKo": "이탈리아 언론인 AutoRacer에 따르면 마테오 토그날리는 페라리의 트랙 엔지니어링 책임자 자리에서 물러날 예정이라고 합니다. 이탈리아 출판물은 다음을 제안했습니다…",
-     "lead": [
-      "Matteo Togninalli is reportedly set to leave his role as Ferrari's head of track engineering, according to Italian outlet AutoRacer .",
-      "The Italian publication has suggested an official announcement could wait until a new team principal is in place, or until the new year.",
-      "Togninalli is the senior Ferrari engineer at every race weekend, overseeing the groups working on both cars. He started with the Maranello outfit's Remote Garage in 2005, joined the team as a vehicle dynamics engineer in 2008 and took over the track engineering department in 2015."
-     ],
-     "leadKo": [
-      "이탈리아 매체인 AutoRacer에 따르면 마테오 토니날리는 페라리의 트랙 엔지니어링 책임자 자리에서 물러날 예정이라고 합니다.",
-      "이탈리아 출판물은 새로운 팀장이 선임되거나 새해가 될 때까지 공식 발표가 미뤄질 수 있다고 제안했습니다.",
-      "Togninali는 주말마다 수석 Ferrari 엔지니어로 두 자동차를 작업하는 그룹을 감독합니다. 그는 2005년 Maranello 장비의 Remote Garage에서 시작하여 2008년에 차량 역학 엔지니어로 팀에 합류했으며 2015년에 트랙 엔지니어링 부서를 맡았습니다."
-     ]
     }
    ]
   },
@@ -1995,6 +1994,27 @@
    "source": "The Race",
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
+    {
+     "title": "Audi to exploit F1's forgotten tech trick for 2027",
+     "desc": "Audi plans to exploit a tech trick for its 2027 F1 engine that was controversially put to use by Mercedes and Red Bull this season",
+     "link": "https://www.the-race.com/formula-1/audi-to-exploit-f1-forgotten-tech-trick-for-2027/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/A2619204_large.jpg",
+     "date": "2026-12-18T06:31:04+00:00",
+     "author": "Jon Noble",
+     "id": "4c69a4684f",
+     "lead": [
+      "Audi plans to exploit a tech trick for its 2027 Formula 1 engine that was controversially put to use by Mercedes and Red Bull this season.",
+      "Ahead of the start of the 2026 campaign, Mercedes and Red Bull were under the spotlight amid complaints from rivals that they had found a clever way around F1's compression ratio rules.",
+      "Rivals believed both manufacturers were getting around the new 16:1 limit (down from 18:1 under the previous ruleset) through the use of materials that ensured that the power unit complied with the cap when measured at ambient temperatures but increased it for more performance when at higher operating temperatures."
+     ],
+     "leadKo": [
+      "아우디는 올 시즌 메르세데스와 레드불이 논란의 여지가 있는 2027년형 포뮬러 1 엔진에 대한 기술 트릭을 활용할 계획이다.",
+      "2026년 캠페인 시작을 앞두고 메르세데스와 레드불은 F1의 압축비 규칙을 교묘하게 우회하는 방법을 찾았다는 라이벌들의 불만 속에 주목을 받았습니다.",
+      "라이벌들은 두 제조업체 모두 주변 온도에서 측정했을 때 전원 장치가 캡을 준수하도록 보장하지만 더 높은 작동 온도에서는 더 많은 성능을 위해 이를 증가시키는 재료를 사용하여 새로운 16:1 제한(이전 규칙 세트의 18:1에서 감소)을 피하고 있다고 믿었습니다."
+     ],
+     "titleKo": "아우디, F1의 잊혀진 기술을 2027년에 활용",
+     "descKo": "아우디는 올 시즌 메르세데스와 레드불이 논란의 여지가 있는 2027년형 F1 엔진에 기술 트릭을 활용할 계획이다."
+    },
     {
      "title": "Renault seeks to buy back then sell Otro Capital’s Alpine F1 stake",
      "desc": "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team",
@@ -2161,27 +2181,6 @@
       "Fred Vasseur의 페라리 임기는 갑작스런 사임 이후 끝났습니다.",
       "2026년 11월 초, 멕시코 시티에서 열린 반독점 인터뷰에서 Vasseur와 길게 대화한 후 Edd Straw는 Ferrari의 2026년 동력 장치가 매우 실제적인 Fred Vasseur의 승리를 숨겼다고 주장했습니다.",
       "아래에서 원본 릴리스를 편집하지 않고 읽을 수 있습니다."
-     ]
-    },
-    {
-     "title": "The options Ferrari has to replace Vasseur",
-     "desc": "After Fred Vasseur's sudden Ferrari exit, who will lead Ferrari now?",
-     "link": "https://www.the-race.com/formula-1/the-options-ferrari-has-to-replace-fred-vasseur/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459724_HiRes.jpg",
-     "date": "2026-12-14T17:30:08+00:00",
-     "author": "Jon Noble",
-     "id": "9bb2c271b0",
-     "titleKo": "Ferrari가 Vasseur를 대체해야 하는 옵션",
-     "descKo": "Fred Vasseur의 갑작스런 페라리 퇴장 이후, 이제 누가 페라리를 이끌게 될까요?",
-     "lead": [
-      "Fred Vasseur’s surprise resignation as team principal has left Ferrari locked in a selection process to find a replacement before the start of the 2027 F1 season.",
-      "The timing is far from ideal, as the winter months are critical for laying down the foundations for the campaign ahead with many decisions irreversible once the car is launched and the racing is under way.",
-      "And that means, should the new appointment want to do things very differently, then it may well not be until 2028 or even beyond that before their influence is able to properly be seen."
-     ],
-     "leadKo": [
-      "Fred Vasseur의 갑작스러운 팀장 사임으로 인해 Ferrari는 2027년 F1 시즌이 시작되기 전에 대체자를 찾기 위한 선발 과정에 갇혀 있게 되었습니다.",
-      "겨울철은 자동차가 출시되고 경주가 진행되면 되돌릴 수 없는 많은 결정으로 인해 앞으로의 캠페인의 기반을 마련하는 데 매우 중요하기 때문에 타이밍이 이상적이지는 않습니다.",
-      "이는 새 임명이 일을 매우 다르게 하기를 원할 경우 2028년이 되어서야 또는 심지어 그 이후에도 그들의 영향력이 제대로 나타날 수 있다는 것을 의미합니다."
      ]
     }
    ]
