@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-18T22:50:42+00:00",
+ "updated": "2026-12-19T02:14:59+00:00",
  "failed": [
-  "report"
+  "report",
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1807,6 +1808,8 @@
      "date": "2026-12-18T20:00:02+00:00",
      "author": "",
      "id": "d98cd8277a",
+     "titleKo": "마틴 브런들(Martin Brundle)은 F1의 런던 마라톤 경주 뒤에 숨은 개인적인 “운명의 뒤틀림”을 밝힙니다.",
+     "descKo": "전 F1 드라이버이자 스카이 스포츠 전문가인 마틴 브런들(Martin Brundle)은 F1의 런던 마라톤 프로젝트가 개인적으로 \"운명의 뒤틀림\"을 안고 있다고 말합니다. 왜냐하면 F1의 두 자선 단체 중 하나를 후원하고 있는 사람이…",
      "lead": [
       "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities stopped doctors amputating his foot 42 years ago.",
       "All 11 teams, plus F1 and the FIA, will have representatives on the startline in London on 24 April for the 2027 marathon, with the money raised split equally between the Grand Prix Trust and the Brain & Spine Foundation.",
@@ -1816,18 +1819,18 @@
       "전 F1 드라이버이자 스카이 스포츠 전문가인 마틴 브런들(Martin Brundle)은 F1의 런던 마라톤 프로젝트가 개인적으로 \"운명의 뒤틀림\"을 안고 있다고 말합니다. 두 자선 단체 중 한 곳의 후원자가 42년 전에 의사가 자신의 발을 절단하는 것을 막았기 때문입니다.",
       "F1과 FIA를 포함한 11개 팀 모두 2027년 마라톤을 위해 4월 24일 런던에서 출발선에 대표자를 두게 되며, 모금된 자금은 Grand Prix Trust와 Brain & Spine Foundation에 균등하게 분배됩니다.",
       "Brundle은 F1 3회 챔피언 재키 스튜어트 경(Sir Jackie Stewart)이 어려운 시기에 F1 커뮤니티의 사람들을 돕기 위해 1987년에 설립한 Grand Prix Trust의 회장입니다. F1의 오랜 의료 책임자인 시드 왓킨스(Sid Watkins) 교수와 신경외과 의사인 피터 햄린(Peter Hamlyn)은 1992년에 뇌 및 척추 재단(Brain & Spine Foundation)을 설립했습니다."
-     ],
-     "titleKo": "마틴 브런들(Martin Brundle)은 F1의 런던 마라톤 경주 뒤에 숨은 개인적인 “운명의 뒤틀림”을 밝힙니다.",
-     "descKo": "전 F1 드라이버이자 스카이 스포츠 전문가인 마틴 브런들(Martin Brundle)은 F1의 런던 마라톤 프로젝트가 개인적으로 \"운명의 뒤틀림\"을 안고 있다고 말합니다. 왜냐하면 F1의 두 자선 단체 중 하나를 후원하고 있는 사람이…"
+     ]
     },
     {
      "title": "Cadillac opens factory for F1 2030 V8 engines",
      "desc": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for…",
      "link": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow.jpg",
+     "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
      "date": "2026-12-18T19:58:50+00:00",
      "author": "",
      "id": "84e2aed010",
+     "titleKo": "캐딜락, F1 2030 V8 엔진 공장 오픈",
+     "descKo": "General Motors는 제조업체와 F1 팀의 대주주인 TWG 간의 합작 투자인 GM Performance Power Units를 공개했습니다.",
      "lead": [
       "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations.",
       "Located in Concord, North Carolina next to GM's Charlotte Technical Center, the 238,000 square feet facility \"brings together the people, tools and advanced testing and manufacturing capabilities needed to build a full-works team\" as the first of its kind in the United States.",
@@ -1837,9 +1840,7 @@
       "제너럴 모터스(GM)는 제조업체와 F1 팀의 대주주인 TWG 간의 합작 투자인 GM 퍼포먼스 파워 유닛(GM Performance Power Units)을 공개했습니다. 이 회사는 2030년 규정에 맞는 엔진을 구축할 것입니다.",
       "GM의 Charlotte Technical Center 옆에 있는 노스캐롤라이나주 콩코드에 위치한 238,000평방피트 규모의 이 시설은 미국 최초의 \"전체 작업 팀을 구성하는 데 필요한 사람, 도구, 고급 테스트 및 제조 기능을 통합\"합니다.",
       "새로운 공장은 동력 장치 구축, 동력 장치 작동, 교정, 테스트 계획 및 분석을 포함한 많은 핵심 기능을 새 공장으로 이전하여 콩코드의 다른 곳에 있는 기존 동력 장치 시설을 보완합니다."
-     ],
-     "titleKo": "캐딜락, F1 2030 V8 엔진 공장 오픈",
-     "descKo": "General Motors는 제조업체와 F1 팀의 대주주인 TWG 간의 합작 투자인 GM Performance Power Units를 공개했습니다."
+     ]
     },
     {
      "title": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat",
@@ -1849,6 +1850,8 @@
      "date": "2026-12-18T19:00:04+00:00",
      "author": "",
      "id": "1071df274d",
+     "titleKo": "Max Verstappen: 2026년 F1 타이틀 패배 이후 \"중요한 것은 단 한 가지\"",
+     "descKo": "Max Verstappen은 시즌 종료 갈라나 P1이 아닌 다른 곳에서 마무리하는 것에 대한 그의 무관심을 결코 숨기지 않았습니다. 12월 12일 토요일, 포뮬러 1 세계 챔피언 4회가…",
      "lead": [
       "Max Verstappen has never hidden his indifference to end-of-season galas - or to finishing anywhere other than P1.",
       "On Saturday 12 December, the four-time Formula 1 world champion missed the 2026 FIA Awards in Shanghai, marking the second consecutive year he skipped the governing body’s annual prize-giving ceremony after illness kept him away from Tashkent in 2025.",
@@ -1858,9 +1861,7 @@
       "Max Verstappen은 시즌 종료 갈라나 P1이 아닌 다른 곳에서 마무리하는 것에 대한 그의 무관심을 결코 숨기지 않았습니다.",
       "12월 12일 토요일, 4회에 걸친 포뮬러 1 세계 챔피언은 상하이에서 열린 2026 FIA 어워드에 불참하여 2025년 타슈켄트를 방문할 수 없게 된 후 질병으로 인해 2년 연속으로 이사회의 연례 시상식에 불참했습니다.",
       "준우승 트로피를 획득하기 위해 무대에 오른 메르세데스 듀오 키미 안토넬리(Kimi Antonelli)와 조지 러셀(George Russell)과 합류하는 대신, 29세의 레드불 드라이버는 홀 위에 투사되는 34초 분량의 짧은 사전 녹화 영상을 통해 등장했습니다."
-     ],
-     "titleKo": "Max Verstappen: 2026년 F1 타이틀 패배 이후 \"중요한 것은 단 한 가지\"",
-     "descKo": "Max Verstappen은 시즌 종료 갈라나 P1이 아닌 다른 곳에서 마무리하는 것에 대한 그의 무관심을 결코 숨기지 않았습니다. 12월 12일 토요일, 포뮬러 1 세계 챔피언 4회가…"
+     ]
     },
     {
      "title": "Red Bull adds another Dutch talent to its F1 junior programme",
@@ -2002,6 +2003,8 @@
      "date": "2026-12-18T19:00:09+00:00",
      "author": "Scott Mitchell-Malm",
      "id": "98b09243c8",
+     "titleKo": "캐딜락 F1 2030년 엔진 미국 공장 오픈",
+     "descKo": "2030년 캐딜락 팀을 위한 제너럴 모터스의 포뮬러 1 엔진을 제작할 새 본사가 공식 개장했습니다.",
      "lead": [
       "The new headquarters that will build General Motors’ works Formula 1 engine for the Cadillac team for 2030 has been officially opened.",
       "GM Performance Power Units, a joint venture by GM and Cadillac F1 team majority owner TWG, has unveiled a 238,000sq ft facility at Defender Way in Concord, North Carolina, sited near GM’s main technical centre.",
@@ -2011,9 +2014,7 @@
       "2030년 캐딜락 팀을 위한 제너럴 모터스의 포뮬러 1 엔진을 제작할 새 본사가 공식적으로 문을 열었습니다.",
       "GM과 Cadillac F1 팀 대주주인 TWG의 합작 투자 회사인 GM Performance Power Units는 GM의 주요 기술 센터 근처에 위치한 노스캐롤라이나주 콩코드의 Defender Way에서 238,000평방피트 규모의 시설을 공개했습니다.",
       "9개의 다이노 셀, 6개의 구성 요소 테스트 셀, 배터리 테스트 연구소 및 개발 기계 공장을 갖춘 이곳에서는 Cadillac의 미래 F1 엔진의 제작, 다이노 작동 및 보정을 처리합니다."
-     ],
-     "titleKo": "캐딜락 F1 2030년 엔진 미국 공장 오픈",
-     "descKo": "2030년 캐딜락 팀을 위한 제너럴 모터스의 포뮬러 1 엔진을 제작할 새 본사가 공식 개장했습니다."
+     ]
     },
     {
      "title": "Another Ferrari leader leaves amid speculation of Hamilton friction",
