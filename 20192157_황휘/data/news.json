@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-21T02:10:58+00:00",
+ "updated": "2026-12-21T08:59:09+00:00",
  "failed": [
-  "report"
+  "report",
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1807,6 +1808,8 @@
      "date": "2026-12-20T23:55:12+00:00",
      "author": "",
      "id": "ec36fa8f17",
+     "titleKo": "Eddie Irvine에 따르면 Ferrari는 Lewis Hamilton이나 Charles Leclerc를 선호하는 것을 정당화할 수 없습니다.",
+     "descKo": "전 F1 드라이버인 에디 어바인은 페라리가 루이스 해밀턴이나 샤를 르클레르를 주력 드라이버로 삼는 것을 정당화하기 어려울 것이라고 주장했습니다. 해밀턴과 르클레르는...",
      "lead": [
       "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver.",
       "Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later. The Maranello duo ended the season fifth and sixth in the standings, 21 points apart.",
@@ -1816,9 +1819,7 @@
       "전 Formula 1 드라이버인 Eddie Irvine은 Ferrari가 Lewis Hamilton이나 Charles Leclerc를 리드 드라이버로 만드는 것을 정당화하기 위해 고군분투할 것이라고 주장했습니다.",
       "해밀턴과 르클레르는 팀 동료로서 두 번째 시즌을 맞이하며 훨씬 더 대등한 경쟁을 펼쳤습니다. 7회 챔피언은 6월 바르셀로나에서 우승했으며, 르클레르는 한 달 후 영국 그랑프리에서 우승을 차지했습니다. 마라넬로 듀오는 21점 차로 시즌을 5위와 6위로 마감했습니다.",
       "페라리에서 미하엘 슈마허와 함께 4시즌을 보낸 어바인은 F1.com과의 인터뷰에서 두 사람의 친밀감이 바로 이번 결정을 매우 어렵게 만드는 이유라고 밝혔습니다."
-     ],
-     "titleKo": "Eddie Irvine에 따르면 Ferrari는 Lewis Hamilton이나 Charles Leclerc를 선호하는 것을 정당화할 수 없습니다.",
-     "descKo": "전 F1 드라이버인 에디 어바인은 페라리가 루이스 해밀턴이나 샤를 르클레르를 주력 드라이버로 삼는 것을 정당화하기 어려울 것이라고 주장했습니다. 해밀턴과 르클레르는..."
+     ]
     },
     {
      "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
