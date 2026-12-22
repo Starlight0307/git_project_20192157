@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-21T19:02:05+00:00",
+ "updated": "2026-12-22T01:28:49+00:00",
  "failed": [
-  "report"
+  "report",
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1800,6 +1801,27 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
+     "desc": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone. The…",
+     "link": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2jEAGWk0/s6/lando-norris-mclaren-oscar-pia-a10884291-b706-2.jpg",
+     "date": "2026-12-21T19:00:04+00:00",
+     "author": "",
+     "id": "037d256c78",
+     "lead": [
+      "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone.",
+      "The Woking outfit finished the 2026 season fourth in the standings after securing consecutive titles in 2024 and 2025.",
+      "Speaking on The F1 Show ’s review of the year , Collins said McLaren was the biggest disappointment among the leading teams at the start of the year, given it had the same power unit as champions Mercedes."
+     ],
+     "leadKo": [
+      "애스턴 마틴의 전 전략가이자 스카이 스포츠 포뮬러원(Sky Sports Formula 1)의 분석가인 버니 콜린스(Bernie Collins)는 맥라렌이 2026년 시즌의 어려움을 메르세데스 엔진만 탓할 수 없다고 주장했습니다.",
+      "워킹 소속팀은 2024년과 2025년에 연속으로 우승을 차지한 후 2026년 시즌을 4위로 마감했습니다.",
+      "콜린스는 The F1 Show의 연말 결산 에서 맥라렌이 챔피언팀인 메르세데스와 동일한 파워 유닛을 사용했음에도 불구하고 올해 초 선두 팀들 중 가장 실망스러운 성적을 거뒀다고 말했습니다."
+     ],
+     "titleKo": "버니 콜린스, \"맥라렌은 모든 불만을 엔진 탓으로 돌릴 수 없다\"고 말해",
+     "descKo": "애스턴 마틴의 전 전략가이자 스카이 스포츠 포뮬러원(F1) 분석가인 버니 콜린스가 맥라렌이 2026년 시즌의 어려움을 메르세데스 엔진 탓으로만 돌릴 수 없다고 주장했습니다."
+    },
+    {
      "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
      "desc": "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team. The F1…",
      "link": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1807,6 +1829,8 @@
      "date": "2026-12-21T18:00:03+00:00",
      "author": "",
      "id": "27ec89aa79",
+     "titleKo": "F1 발표자는 페라리에서 성공을 회복할 수 있는 \"한 사람\"을 식별합니다",
+     "descKo": "Sky Sports F1 진행자 Simon Lazenby는 전 Red Bull Racing CEO이자 팀 수석인 Christian Horner를 Ferrari를 승리하는 팀으로 만들 수 있는 사람으로 지목했습니다. F1은…",
      "lead": [
       "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team.",
       "The F1 Show ’s review of the year , which was recorded before Fred Vasseur announced his departure from his role as Ferrari team principal, featured a discussion between Lazenby, lead commentator David Croft, former Formula 1 driver Karun Chandhok and pundit Bernie Collins about Ferrari's season.",
@@ -1816,9 +1840,7 @@
       "Sky Sports F1 진행자 Simon Lazenby는 전 Red Bull Racing CEO이자 팀 수석인 Christian Horner를 Ferrari를 승리하는 팀으로 만들 수 있는 사람으로 지목했습니다.",
       "Fred Vasseur가 페라리 팀장직을 사임하기 전에 녹음된 올해의 F1 쇼 리뷰에는 Lazenby, 수석 해설자 David Croft, 전 Formula 1 드라이버 Karun Chandhok 및 전문가 Bernie Collins가 페라리의 시즌에 대해 토론한 내용이 포함되어 있습니다.",
       "Croft는 \"페라리의 문화를 바꿀 수 있는 사람\"이 누구인지, 그리고 팀장 위의 상사가 그 사람에게 변화를 만들 수 있는 자유를 줄 것인지 물었습니다."
-     ],
-     "titleKo": "F1 발표자는 페라리에서 성공을 회복할 수 있는 \"한 사람\"을 식별합니다",
-     "descKo": "Sky Sports F1 진행자 Simon Lazenby는 전 Red Bull Racing CEO이자 팀 수석인 Christian Horner를 Ferrari를 승리하는 팀으로 만들 수 있는 사람으로 지목했습니다. F1은…"
+     ]
     },
     {
      "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
@@ -1828,6 +1850,8 @@
      "date": "2026-12-21T17:00:24+00:00",
      "author": "",
      "id": "b35e225476",
+     "titleKo": "2026년 레이싱 불스의 역대 최고의 F1 시즌을 뒷받침하는 핵심 요소",
+     "descKo": "Racing Bulls는 Red Bull 'B 팀'이 컨스트럭터 챔피언십에서 5위로 최고 성적을 기록하면서 2026 Formula 1 시즌의 가장 큰 놀라움이었습니다. 그만큼…",
      "lead": [
       "Racing Bulls was arguably the biggest surprise of the 2026 Formula 1 season as the Red Bull ‘B team’ recorded its best finish with fifth in the constructors’ championship.",
       "The Faenza outfit often occupied the gap between the midfield and the big four, as drivers Liam Lawson and Arvid Lindblad earned 24 out of a possible 48 Q3 appearances between them (excluding sprints) across the 23-round campaign to help Racing Bulls score 116 points.",
@@ -1837,9 +1861,7 @@
       "Racing Bulls는 Red Bull 'B 팀'이 컨스트럭터 챔피언십에서 5위로 최고 성적을 기록하면서 2026 Formula 1 시즌의 가장 큰 놀라움이었습니다.",
       "드라이버 Liam Lawson과 Arvid Lindblad가 23라운드 캠페인에서 3분기에 48번의 출전(스프린트 제외) 중 24번을 획득하여 Racing Bulls가 116점을 획득하는 데 도움을 주었기 때문에 Faenza 복장은 종종 미드필더와 빅 4 사이의 격차를 차지했습니다.",
       "이것의 핵심은 두 가지 이유에서 효율적인 업그레이드였습니다. a, 2026년의 개발 경쟁은 새로운 규정 세트이기 때문에 그 어느 때보다 중요했고, b, Racing Bulls는 VCARB 03을 \"아주 늦게\" 개발하기 시작했습니다."
-     ],
-     "titleKo": "2026년 레이싱 불스의 역대 최고의 F1 시즌을 뒷받침하는 핵심 요소",
-     "descKo": "Racing Bulls는 Red Bull 'B 팀'이 컨스트럭터 챔피언십에서 5위로 최고 성적을 기록하면서 2026 Formula 1 시즌의 가장 큰 놀라움이었습니다. 그만큼…"
+     ]
     },
     {
      "title": "Ferrari \"squandered an opportunity to have more success\" in 2026, says former F1 driver",
@@ -1849,6 +1871,8 @@
      "date": "2026-12-21T17:00:02+00:00",
      "author": "",
      "id": "8580546894",
+     "titleKo": "페라리는 2026년에 \"더 많은 성공을 거둘 기회를 낭비했다\"고 전직 F1 드라이버가 말했다.",
+     "descKo": "스카이 스포츠 전문가이자 전 포뮬러 1 드라이버인 카룬 찬독(Karun Chandok)에 따르면 페라리는 팀이 2위를 차지했음에도 불구하고 2026년 성공을 위해 도전할 또 다른 기회를 낭비했습니다.",
      "lead": [
       "Ferrari wasted another opportunity to challenge for success in 2026, according to Sky Sports pundit and former Formula 1 driver Karun Chandhok , despite the team finishing second in the constructors’ championship.",
       "The Maranello outfit finished the season 191 points behind Mercedes . While it secured second in the championship, the performance of Ferrari faded in the closing rounds. The Scuderia scored 41 points across the final four races, compared with 119 for McLaren , 106 for Mercedes and 103 for Red Bull.",
@@ -1858,9 +1882,7 @@
       "스카이 스포츠 전문가이자 전 포뮬러 1 드라이버인 카룬 찬독(Karun Chandhok)에 따르면 페라리는 팀이 컨스트럭터 챔피언십에서 2위를 차지했음에도 불구하고 2026년 성공을 위해 도전할 또 다른 기회를 낭비했습니다.",
       "Maranello 의상은 Mercedes에 뒤진 191점으로 시즌을 마쳤습니다. 챔피언십 2위를 차지한 페라리의 성적은 마지막 라운드에서 시들해졌다. 스쿠데리아는 마지막 4개 레이스에서 41점을 획득했으며, 이는 맥라렌이 119점, 메르세데스가 106점, 레드불이 103점을 얻은 것과 비교됩니다.",
       "Fred Vasseur가 팀장직을 사임하기 전에 녹화된 The F1 Show의 올해 에피소드에 대한 Sky Sports 리뷰에서 Chandhok은 팀의 강력한 출발이 아무 소용이 없었다고 말했습니다."
-     ],
-     "titleKo": "페라리는 2026년에 \"더 많은 성공을 거둘 기회를 낭비했다\"고 전직 F1 드라이버가 말했다.",
-     "descKo": "스카이 스포츠 전문가이자 전 포뮬러 1 드라이버인 카룬 찬독(Karun Chandok)에 따르면 페라리는 팀이 2위를 차지했음에도 불구하고 2026년 성공을 위해 도전할 또 다른 기회를 낭비했습니다."
+     ]
     },
     {
      "title": "How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar",
@@ -1870,6 +1892,8 @@
      "date": "2026-12-21T14:00:02+00:00",
      "author": "",
      "id": "a344bb3596",
+     "titleKo": "Jenson Button이 Brawn GP의 상징적인 색상을 F1에서 전기 하이퍼카로 구현한 방법",
+     "descKo": "Formula 1 역사상 Brawn GP의 흰색, 형광 노란색, 검은색 색상만큼 즉각적인 신화를 전달하는 페인트 구성은 거의 없습니다. 로스 브라운(Ross Brawn)의 유명한 £1 경영에서 탄생…",
      "lead": [
       "Few paint schemes in Formula 1 history carry more instant mythology than the bare white, fluorescent yellow, and black of Brawn GP.",
       "Born from Ross Brawn’s famous £1 management buyout of Honda’s withdrawn team ahead of 2009, the sponsor-sparse BGP 001 carried Jenson Button to six wins in the opening seven races and both world championships in its lone season. Years later, Button has kept those colours alive across nearly every corner of his post-F1 career - starting with one courteous phone call.",
@@ -1879,9 +1903,7 @@
       "Formula 1 역사상 Brawn GP의 흰색, 형광 노란색, 검은색 색상만큼 즉각적인 신화를 전달하는 페인트 구성은 거의 없습니다.",
       "2009년 이전에 Ross Brawn이 Honda의 철수한 팀을 1파운드에 인수하여 탄생한 BGP 001은 Jenson Button을 첫 7개 레이스에서 6승을 거두었고 두 시즌 모두 세계 챔피언십에서 우승했습니다. 몇 년 후, Button은 한 번의 정중한 전화 통화를 시작으로 F1 이후 경력의 거의 모든 부분에서 이러한 색상을 생생하게 유지했습니다.",
       "The Smoking Tire Podcast에서 진행자 Matt Farah 및 Zack Klapman과 인터뷰하면서 Button은 자신의 맞춤 제작한 Lotus Evija가 가수가 재해석한 Porsche 911의 Cassis Red가 아닌 챔피언십 색상을 입게 된 과정을 설명했습니다."
-     ],
-     "titleKo": "Jenson Button이 Brawn GP의 상징적인 색상을 F1에서 전기 하이퍼카로 구현한 방법",
-     "descKo": "Formula 1 역사상 Brawn GP의 흰색, 형광 노란색, 검은색 색상만큼 즉각적인 신화를 전달하는 페인트 구성은 거의 없습니다. 로스 브라운(Ross Brawn)의 유명한 £1 경영에서 탄생…"
+     ]
     },
     {
      "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
@@ -1891,6 +1913,8 @@
      "date": "2026-12-21T13:33:23+00:00",
      "author": "",
      "id": "e01bcec931",
+     "titleKo": "Andy Cowell은 전 Honda 엔지니어가 합류하면서 공식적으로 Aston Martin을 떠납니다.",
+     "descKo": "Aston Martin은 동력 장치 통합을 강화하기 위해 전 Honda Formula 1 엔지니어 David George를 영입했으며 전 팀장인 Andy Cowell은 회사를 떠났습니다.",
      "lead": [
       "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief Cowell performed a number of roles since joining Aston Martin, 2024, first joining as group CEO. Following a restructuring at the start of 2025, Cowell took over Mike Krack's team boss duties only to be pushed out of the role when…",
       "Cowell subsequently became chief strategy officer, managing the partnership between Aston Martin, Honda and fuel supplier Aramco. But he is now leaving the team altogether, being replaced by George.",
@@ -1900,9 +1924,7 @@
       "Aston Martin은 동력 장치 통합을 강화하기 위해 전 Honda Formula 1 엔지니어 David George를 영입했으며 전 팀장인 Andy Cowell은 Silverstone 팀을 떠났습니다. 전 메르세데스 HPP 수석 코웰은 2024년 애스턴 마틴에 합류해 그룹 CEO로 처음 합류한 이후 다양한 역할을 수행했다. 2025년 초 구조 조정 이후 Cowell은 Mike Krack의 팀 보스 직무를 인수했지만 다음과 같은 이유로 그 역할에서 밀려났습니다.",
       "Cowell은 이후 최고 전략 책임자가 되어 Aston Martin, Honda 및 연료 공급업체 Aramco 간의 파트너십을 관리했습니다. 그러나 그는 이제 팀을 완전히 떠나 조지(George)로 교체되었습니다.",
       "George는 동력 장치 통합 및 성능을 위한 기술 이사로 합류했으며, 미국 태생의 엔지니어는 Aston과 Honda 간의 공식적인 연결 역할을 하며 최고 기술 책임자인 Enrico Cardile에게 보고합니다."
-     ],
-     "titleKo": "Andy Cowell은 전 Honda 엔지니어가 합류하면서 공식적으로 Aston Martin을 떠납니다.",
-     "descKo": "Aston Martin은 동력 장치 통합을 강화하기 위해 전 Honda Formula 1 엔지니어 David George를 영입했으며 전 팀장인 Andy Cowell은 회사를 떠났습니다."
+     ]
     },
     {
      "title": "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season",
@@ -1912,6 +1934,8 @@
      "date": "2026-12-21T12:28:08+00:00",
      "author": "",
      "id": "8960758b3c",
+     "titleKo": "David Croft는 Lando Norris가 F1 타이틀 우승 시즌보다 2026년에 더 나은 운전을 했다고 주장합니다.",
+     "descKo": "Sky Sports Formula 1 수석 해설자 David Croft는 McLaren의 Lando Norris가 2025년 타이틀 우승 캠페인 동안보다 2026년에 더 나은 주행을 했다고 주장했습니다. Norris…",
      "lead": [
       "Sky Sports Formula 1 lead commentator David Croft has argued that McLaren's Lando Norris drove better in 2026 than he did during his title-winning campaign in 2025.",
       "Norris finished fourth in the championship on 284 points in 2026, winning three races in Hungary, the Netherlands and Brazil, as McLaren struggled to match its form of the previous two seasons.",
@@ -1921,9 +1945,7 @@
       "Sky Sports Formula 1 수석 해설자 David Croft는 McLaren의 Lando Norris가 2025년 타이틀 우승 캠페인 동안보다 2026년에 더 나은 주행을 했다고 주장했습니다.",
       "Norris는 2026년 284점으로 챔피언십에서 4위를 차지했으며, McLaren이 이전 두 시즌의 모습을 맞추기 위해 고군분투하는 동안 헝가리, 네덜란드, 브라질에서 세 번의 레이스에서 우승했습니다.",
       "시즌 피날레가 시작되기 전 노리스는 로이터 통신과의 인터뷰에서 2026년은 비록 맥라렌이 원하는 위치에 차가 없었음에도 불구하고 개인적으로는 \"아마도 F1에서 최고의 해였을 것\"이라고 말했습니다."
-     ],
-     "titleKo": "David Croft는 Lando Norris가 F1 타이틀 우승 시즌보다 2026년에 더 나은 운전을 했다고 주장합니다.",
-     "descKo": "Sky Sports Formula 1 수석 해설자 David Croft는 McLaren의 Lando Norris가 2025년 타이틀 우승 캠페인 동안보다 2026년에 더 나은 주행을 했다고 주장했습니다. Norris…"
+     ]
     },
     {
      "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
@@ -1933,6 +1955,8 @@
      "date": "2026-12-21T09:24:52+00:00",
      "author": "",
      "id": "cda7f2bbc9",
+     "titleKo": "Red Bull은 2026년 F1 턴어라운드의 핵심 요소를 선택합니다.",
+     "descKo": "개막전에서 Formula 1 미드필더를 간신히 꺾고 세계 컨스트럭터 챔피언십에서 McLaren을 3위로 꺾은 Red Bull의 변신은 여러 가지로 나누어졌습니다.",
      "lead": [
       "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache.",
       "The Milton Keynes-based team entered the new era of regulations knowing it would be on the backfoot having developed deep into 2025 to support Max Verstappen ’s world title battle against McLaren duo Lando Norris and Oscar Piastri , when he ultimately came up short.",
@@ -1942,9 +1966,7 @@
       "Red Bull이 개막전에서 Formula 1 미드필더를 간신히 꺾고 세계 컨스트럭터 챔피언십에서 McLaren을 3위로 꺾은 데에는 여러 가지 요인이 작용했다고 Pierre Wache는 설명합니다.",
       "밀턴 케인즈에 기반을 둔 팀은 McLaren 듀오 Lando Norris 및 Oscar Piastri를 상대로 Max Verstappen의 월드 타이틀 전투를 지원하기 위해 2025년까지 발전하여 뒷걸음질칠 것이라는 것을 알고 새로운 규제 시대에 들어섰습니다. 그러나 그는 결국 부족했습니다.",
       "2026년 개발에 완전히 집중할 수 없었던 Red Bull은 최적화된 섀시(12kg 초과 중량으로 추정)와 Red Bull Powertrains를 갖춘 새로운 엔진 프로그램 없이 한 해를 시작했습니다."
-     ],
-     "titleKo": "Red Bull은 2026년 F1 턴어라운드의 핵심 요소를 선택합니다.",
-     "descKo": "개막전에서 Formula 1 미드필더를 간신히 꺾고 세계 컨스트럭터 챔피언십에서 McLaren을 3위로 꺾은 Red Bull의 변신은 여러 가지로 나누어졌습니다."
+     ]
     },
     {
      "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
@@ -1966,27 +1988,6 @@
       "해밀턴과 르클레르는 팀 동료로서 두 번째 시즌을 맞이하며 훨씬 더 대등한 경쟁을 펼쳤습니다. 7회 챔피언은 6월 바르셀로나에서 우승했으며, 르클레르는 한 달 후 영국 그랑프리에서 우승을 차지했습니다. 마라넬로 듀오는 21점 차로 시즌을 5위와 6위로 마감했습니다.",
       "페라리에서 미하엘 슈마허와 함께 4시즌을 보낸 어바인은 F1.com과의 인터뷰에서 두 사람의 친밀감이 바로 이번 결정을 매우 어렵게 만드는 이유라고 밝혔습니다."
      ]
-    },
-    {
-     "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
-     "desc": "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans. Reflecting on a decade together during their farewell episode of Red Bull Racing’s…",
-     "link": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883589-b707-2.jpg",
-     "date": "2026-12-20T16:00:04+00:00",
-     "author": "",
-     "id": "dc10196473",
-     "titleKo": "지안피에로 람비아제, 2023년 시즌의 압도적인 성과 속에서 간과된 막스 페르스타펜의 통계 지적",
-     "descKo": "포뮬러원(F1) 역사상 가장 일방적인 시즌이 진행되는 와중에도, 대부분의 팬들은 여전히 한 가지 놀라운 통계에 주목하지 못하고 있습니다. 레드불 레이싱의 작별 에피소드에서 함께한 10년을 되돌아보며...",
-     "lead": [
-      "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans.",
-      "Reflecting on a decade together during their farewell episode of Red Bull Racing ’s Talking Bull podcast , outgoing race engineer Gianpiero Lambiase pointed out how close Max Verstappen came to rewriting the record books even further in 2023.",
-      "\"What people perhaps don't quite realise is that had we won Singapore that year - or had Max won Singapore that year - he would have won 20 races consecutively, which you just can't comprehend really,\" Lambiase said."
-     ],
-     "leadKo": [
-      "포뮬러원(F1)에서 가장 치우친 시즌이 진행되는 와중에도, 대부분의 팬들은 여전히 한 가지 놀라운 통계 수치를 놓치고 있습니다.",
-      "레드불 레이싱의 톡킹 불(Talking Bull) 팟캐스트의 작별 에피소드에서 10년간의 동행을 되돌아보며, 떠나는 레이스 엔지니어 지안피에로 람비아세는 2023년에 막스 페르스타펜이 기록을 더욱 새롭게 경신할 뻔했던 순간을 언급했습니다.",
-      "람비아세는 \"사람들이 아마도 잘 깨닫지 못하는 것은 우리가 그해 싱가포르에서 우승했더라면 - 또는 맥스가 그해 싱가포르에서 우승했더라면 - 그는 20경기 연속 우승을 차지했을 것이라는 점입니다. 이는 정말로 이해할 수 없는 일입니다.\"라고 말했다."
-     ]
     }
    ]
   },
@@ -2002,6 +2003,8 @@
      "date": "2026-12-21T15:23:19+00:00",
      "author": "Samarth Kanal",
      "id": "feab82bc57",
+     "titleKo": "F1, 2026년 최종 관객 수치 발표 - 당신이 알아야 할 사항",
+     "descKo": "F1의 시즌 종료 보고서에 따르면 팬들은 2025년보다 2026년 시즌을 더 즐기는 것으로 나타났으며 \"모든 레이스\"가 매진되었으며 레이스에 대한 전체 기록적인 출석률이 기록되었습니다.",
      "lead": [
       "Formula 1’s end-of-season report claimed fans appeared to enjoy the 2026 season more than 2025, “every race” sold out and there was an overall record attendance for races.",
       "The report states that 7.2 million fans attended F1 races in 2026, a new record.",
@@ -2011,9 +2014,7 @@
       "Formula 1의 시즌 종료 보고서에 따르면 팬들은 2025년보다 2026년 시즌을 더 즐기는 것으로 나타났으며, \"모든 레이스\"가 매진되었으며, 레이스에 대한 전체 기록적인 출석률이 기록되었습니다.",
       "보고서에 따르면 2026년 F1 경주에는 720만 명의 팬이 참석해 새로운 기록을 세웠습니다.",
       "F1의 참석자 수는 전년 대비 6% 증가한 것으로 나타났습니다. 영국 그랑프리가 564,000명의 팬으로 가장 많은 GP를 관람했으며, 호주가 484,000명, 오스틴에서 열린 미국 그랑프리가 467,000명으로 그 뒤를 이었습니다."
-     ],
-     "titleKo": "F1, 2026년 최종 관객 수치 발표 - 당신이 알아야 할 사항",
-     "descKo": "F1의 시즌 종료 보고서에 따르면 팬들은 2025년보다 2026년 시즌을 더 즐기는 것으로 나타났으며 \"모든 레이스\"가 매진되었으며 레이스에 대한 전체 기록적인 출석률이 기록되었습니다."
+     ]
     },
     {
      "title": "Another Aston Martin F1 reshuffle as ex-CEO Cowell leaves",
@@ -2023,6 +2024,8 @@
      "date": "2026-12-21T13:26:04+00:00",
      "author": "Josh Suttill",
      "id": "c8fed1a6c4",
+     "titleKo": "Cowell 전 CEO가 떠나면서 또 다른 Aston Martin F1 개편",
+     "descKo": "Aston Martin의 F1 개편의 추가 단계는 최고 전략 책임자(CSO)인 Andy Cowell이 떠나면서 발표되었습니다.",
      "lead": [
       "A further step in Aston Martin’s Formula 1 reshuffle has been announced with chief strategy officer Andy Cowell departing and a newly appointed technical director of power unit integration and performance joining in his place.",
       "Cowell will leave the team just over a year after he was replaced as CEO and team principal, with the second of those roles taken up by Adrian Newey .",
@@ -2032,9 +2035,7 @@
       "Aston Martin의 Formula 1 개편의 추가 단계는 최고 전략 책임자인 Andy Cowell이 떠나고 새로 임명된 동력 장치 통합 및 성능 기술 이사가 그 자리에 합류하는 것으로 발표되었습니다.",
       "Cowell은 CEO 겸 팀장으로 교체된 지 1년여 만에 팀을 떠날 예정이며, 두 번째 역할은 Adrian Newey가 맡게 됩니다.",
       "Newey는 2027년 1월부터 Aston Martin에 합류하게 될 Jonathan Wheatley에게 임시 팀 보스 책임을 넘겨줄 것입니다."
-     ],
-     "titleKo": "Cowell 전 CEO가 떠나면서 또 다른 Aston Martin F1 개편",
-     "descKo": "Aston Martin의 F1 개편의 추가 단계는 최고 전략 책임자(CSO)인 Andy Cowell이 떠나면서 발표되었습니다."
+     ]
     },
     {
      "title": "Our verdict on the biggest surprise of F1 2026",
@@ -2044,6 +2045,8 @@
      "date": "2026-12-21T09:28:20+00:00",
      "author": "The Race Team",
      "id": "64141b4a52",
+     "titleKo": "F1 2026의 가장 큰 놀라움에 대한 우리의 평결",
+     "descKo": "F1 2026은 놀라움으로 가득 차 있었습니다. 가장 큰 문제에 대한 우리 팀의 견해는 다음과 같습니다.",
      "lead": [
       "Formula 1's new era in 2026 started with plenty of surprises, from power unit pecking order shocks to a sudden mid-season split.",
       "Here's our team's view on the biggest surprise of F1 2026. They've stuck to overarching themes, with the best and worst moments still to come later this Christmas period!",
@@ -2053,9 +2056,7 @@
       "2026년 Formula 1의 새로운 시대는 파워 유닛 쪼개기 순서 충격부터 갑작스러운 시즌 중반 분할까지 수많은 놀라움으로 시작되었습니다.",
       "F1 2026의 가장 큰 놀라움에 대한 우리 팀의 견해는 다음과 같습니다. 그들은 이번 크리스마스 기간 후반에 최고의 순간과 최악의 순간이 여전히 올 것이라는 점에서 중요한 주제를 고수했습니다!",
       "프로젝트에 대한 낮은 기대치와 우리가 좋은 일이라고 받아들인 점을 고려할 때 Red Bull Powertrains가 그토록 많은 것을 제공한 것은 매우 예상치 못한 일이었습니다."
-     ],
-     "titleKo": "F1 2026의 가장 큰 놀라움에 대한 우리의 평결",
-     "descKo": "F1 2026은 놀라움으로 가득 차 있었습니다. 가장 큰 문제에 대한 우리 팀의 견해는 다음과 같습니다."
+     ]
     },
     {
      "title": "Why Colton Herta failed to crack F1",
