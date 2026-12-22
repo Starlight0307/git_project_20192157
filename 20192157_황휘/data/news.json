@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-22T01:28:49+00:00",
+ "updated": "2026-12-22T08:58:14+00:00",
  "failed": [
-  "report",
-  "column"
+  "report"
  ],
  "tabs": {
   "report": {
@@ -1808,6 +1807,8 @@
      "date": "2026-12-21T19:00:04+00:00",
      "author": "",
      "id": "037d256c78",
+     "titleKo": "버니 콜린스, \"맥라렌은 모든 불만을 엔진 탓으로 돌릴 수 없다\"고 말해",
+     "descKo": "애스턴 마틴의 전 전략가이자 스카이 스포츠 포뮬러원(F1) 분석가인 버니 콜린스가 맥라렌이 2026년 시즌의 어려움을 메르세데스 엔진 탓으로만 돌릴 수 없다고 주장했습니다.",
      "lead": [
       "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone.",
       "The Woking outfit finished the 2026 season fourth in the standings after securing consecutive titles in 2024 and 2025.",
@@ -1817,9 +1818,7 @@
       "애스턴 마틴의 전 전략가이자 스카이 스포츠 포뮬러원(Sky Sports Formula 1)의 분석가인 버니 콜린스(Bernie Collins)는 맥라렌이 2026년 시즌의 어려움을 메르세데스 엔진만 탓할 수 없다고 주장했습니다.",
       "워킹 소속팀은 2024년과 2025년에 연속으로 우승을 차지한 후 2026년 시즌을 4위로 마감했습니다.",
       "콜린스는 The F1 Show의 연말 결산 에서 맥라렌이 챔피언팀인 메르세데스와 동일한 파워 유닛을 사용했음에도 불구하고 올해 초 선두 팀들 중 가장 실망스러운 성적을 거뒀다고 말했습니다."
-     ],
-     "titleKo": "버니 콜린스, \"맥라렌은 모든 불만을 엔진 탓으로 돌릴 수 없다\"고 말해",
-     "descKo": "애스턴 마틴의 전 전략가이자 스카이 스포츠 포뮬러원(F1) 분석가인 버니 콜린스가 맥라렌이 2026년 시즌의 어려움을 메르세데스 엔진 탓으로만 돌릴 수 없다고 주장했습니다."
+     ]
     },
     {
      "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
@@ -1996,6 +1995,27 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
+     "title": "Gary Anderson's team-by-team F1 2026 review",
+     "desc": "Gary Anderson runs the numbers to see whether F1 teams' end results matched their pure performance potential - and gives his verdict on what he's seen in 2026",
+     "link": "https://www.the-race.com/formula-1/gary-andersons-team-by-team-f1-2026-review/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1455791_HiRes.jpg",
+     "date": "2026-12-22T08:24:00+00:00",
+     "author": "Gary Anderson",
+     "id": "9e7374beba",
+     "lead": [
+      "The 2026 Formula 1 season was one of surprises, confusion, team-mate battles and, some of the time, entertainment. There's a lot to unravel when it comes to understanding what we really saw across the year.",
+      "The new-for-2026 hybrid power unit started the season with a whimper. The teams had previously used the MGU-H to spin up the turbo to get boost pressure from a standing start. With that gone, getting off the start line or away from a pitstop was a bit like an old granny going for her weekly shopping.",
+      "On top of that, the harvesting wasn't anywhere near sufficient for the advertised 50/50 split between internal combustion and electrical power. Initially, that led to some interesting overtakes - or should we call them fly-bys? One driver had no battery power left, and another did, only for the roles to be reversed later in the lap, if not more or less immediately."
+     ],
+     "leadKo": [
+      "2026년 포뮬러 1 시즌은 놀라움, 혼란, 팀 동료 전투, 때로는 오락으로 가득했습니다. 우리가 한 해 동안 실제로 본 것을 이해하려면 풀어야 할 것이 많습니다.",
+      "2026년형 신형 하이브리드 동력 장치는 훌쩍훌쩍 시즌을 시작했습니다. 팀은 이전에 MGU-H를 사용하여 터보를 회전시켜 정지 출발에서 부스트 압력을 얻었습니다. 그런 것들이 사라지고 출발선에서 벗어나거나 피트스톱에서 멀어지는 것은 마치 매주 쇼핑을 하러 가는 늙은 할머니와 조금 비슷했습니다.",
+      "게다가, 수확량은 광고된 내연기관과 전력의 50/50 분할에 충분하지 않았습니다. 처음에는 이로 인해 몇 가지 흥미로운 추월이 발생했습니다. 아니면 이를 플라이바이라고 불러야 할까요? 한 운전자는 배터리 전원이 남아 있지 않았고 다른 운전자는 즉시는 아니더라도 나중에 랩에서 역할이 바뀌기 위해서만 남았습니다."
+     ],
+     "titleKo": "게리 앤더슨의 팀별 F1 2026 리뷰",
+     "descKo": "Gary Anderson은 F1 팀의 최종 결과가 순수한 성능 잠재력과 일치하는지 확인하기 위해 숫자를 실행하고 2026년에 그가 본 것에 대한 평결을 제공합니다."
+    },
+    {
      "title": "F1 releases final 2026 audience figures - What you need to know",
      "desc": "F1’s end-of-season report claimed fans appeared to enjoy the 2026 season more than 2025, “every race” sold out and there was an overall record attendance for races",
      "link": "https://www.the-race.com/business/f1-releases-final-2026-audience-figures-what-you-need-to-know/",
@@ -2161,27 +2181,6 @@
       "아우디는 올 시즌 메르세데스와 레드불이 논란의 여지가 있는 2027년형 포뮬러 1 엔진에 대한 기술 트릭을 활용할 계획이다.",
       "2026년 캠페인 시작을 앞두고 메르세데스와 레드불은 F1의 압축비 규칙을 교묘하게 우회하는 방법을 찾았다는 라이벌들의 불만 속에 주목을 받았습니다.",
       "라이벌들은 두 제조업체 모두 주변 온도에서 측정했을 때 전원 장치가 캡을 준수하도록 보장하지만 더 높은 작동 온도에서는 더 많은 성능을 위해 이를 증가시키는 재료를 사용하여 새로운 16:1 제한(이전 규칙 세트의 18:1에서 감소)을 피하고 있다고 믿었습니다."
-     ]
-    },
-    {
-     "title": "Renault seeks to buy back then sell Otro Capital’s Alpine F1 stake",
-     "desc": "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team",
-     "link": "https://www.the-race.com/business/renault-seeks-to-buy-back-then-sell-otro-capitals-alpine-f1-stake/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460979_HiRes.jpg",
-     "date": "2026-12-17T14:07:30+00:00",
-     "author": "The Race Team",
-     "id": "5d397286eb",
-     "titleKo": "르노, 오트로 캐피탈의 알파인 F1 지분 매입 후 매각 추진",
-     "descKo": "르노는 알파인 포뮬러 1 팀의 Otro Capital 지분을 매입 및 매각하려고 합니다.",
-     "lead": [
-      "Renault is seeking to buy back and sell on Otro Capital’s stake in the Alpine Formula 1 team.",
-      "Otro Capital is a private equity firm that purchased 24% of the Alpine F1 team for €200m in 2023, a purchase that was backed by athletes including golfer Rory McIlroy, boxer Anthony Joshua, and NFL player Travis Kelce.",
-      "Renault CEO Francois Provost told The Race’s Jon Noble in July 2026: “The partnership with Otro was not successful .”"
-     ],
-     "leadKo": [
-      "르노는 알파인 포뮬러 1 팀의 Otro Capital 지분을 매입 및 매각하려고 합니다.",
-      "Otro Capital은 2023년에 Alpine F1 팀의 24%를 2억 유로에 구매한 사모펀드 회사입니다. 이 구매는 골퍼 Rory McIlroy, 복서 Anthony Joshua, NFL 선수 Travis Kelce를 포함한 운동선수들의 지원을 받았습니다.",
-      "르노 CEO 프랑수아 프로보스트(Francois Provost)는 2026년 7월 The Race의 Jon Noble에게 \"Otro와의 파트너십은 성공하지 못했습니다.\"라고 말했습니다."
      ]
     }
    ]
