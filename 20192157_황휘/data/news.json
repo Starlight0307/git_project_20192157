@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-22T16:51:01+00:00",
+ "updated": "2026-12-22T22:00:48+00:00",
  "failed": [
-  "report"
+  "report",
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1800,6 +1801,69 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
+     "desc": "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent. Former Haas boss…",
+     "link": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/24v34nd6/s6/christian-horner-team-principa-a10883821-b704-2.jpg",
+     "date": "2026-12-22T20:00:05+00:00",
+     "author": "",
+     "id": "782de77cfa",
+     "lead": [
+      "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent. Former Haas boss Guenther Steiner, however, doubts Ferrari’s top brass actually wants him.",
+      "Speaking on The Red Flags Podcast after co-host Brian Muller floated Horner’s name, Steiner zeroed in on control. \"With Christian, it's very similar to me,\" Steiner said. \"Christian wants to do it his way, and rightly so. Obviously, he wants to be back in Formula 1. That's pretty clear. But he wants it a little bit on his terms. And how Ferrari is at the moment, you don't get it at your terms.",
+      "\"If he goes there, I don't think he would be happy there,\" Steiner added. \"And Ferrari knows what Christian wants, and maybe they don't want him because of that.\""
+     ],
+     "leadKo": [
+      "프레드 바쇠르가 12월 14일 페라리 팀 대표직에서 사임한 직후, 크리스티안 호너는 마라넬로의 최고 자유계약 선수로 팬 투표에서 1위를 차지했습니다. 그러나 하스의 전 사장인 귄터 슈타이너는 페라리의 수뇌부가 실제로 그를 원하는지 의문을 제기합니다.",
+      "공동 진행자인 브라이언 뮐러가 호너의 이름을 언급한 후, 슈타이너는 'The Red Flags Podcast'에서 발언하며 통제에 초점을 맞췄습니다. 슈타이너는 \"크리스티안은 나와 매우 비슷합니다\"라고 말했다. \"크리스티안은 자기 방식대로 하고 싶어 하고, 그럴 만도 합니다. 분명히 그는 포뮬러원에 복귀하고 싶어 합니다. 그건 상당히 명백합니다. 하지만 그는 어느 정도 자신의 방식대로 하기를 원합니다. 그리고 현재 페라리의 상황을 보면, 호너의 조건대로 일이 진행되지는 않을 것입니다.",
+      "슈타이너는 \"그가 페라리로 간다면 그곳에서 행복하지 않을 것 같다\"라고 덧붙였습니다. \"그리고 페라리는 크리스티안이 원하는 것이 무엇인지 알고 있으며, 아마도 그 때문에 그를 원하지 않을 것입니다.\""
+     ],
+     "titleKo": "귄터 슈타이너, 크리스티안 호너와 페라리가 충돌할 수 있다고 경고",
+     "descKo": "프레드 바죄르가 12월 14일 페라리 팀 대표직에서 사임한 직후, 크리스티안 호너가 마라넬로의 자유계약 선수로 팬 투표에서 1위를 차지했습니다. 전 하스 팀 대표…"
+    },
+    {
+     "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
+     "desc": "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre. Yet during their farewell episode of Red Bull Racing’s Talking Bull…",
+     "link": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883599-b707-2.jpg",
+     "date": "2026-12-22T19:00:04+00:00",
+     "author": "",
+     "id": "de072ef5c0",
+     "lead": [
+      "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre.",
+      "Yet during their farewell episode of Red Bull Racing ’s Talking Bull podcast , Verstappen revealed one Imola session where the loudest message from his longtime race engineer was dead silence.",
+      "Seconds after Lambiase explained that their blunt, unfiltered shorthand worked because \"once his visor's down and once the headset's on and we're in the zone\" they tuned out the global broadcast, Verstappen jumped in with a memory from Italy."
+     ],
+     "leadKo": [
+      "10년이 넘는 기간 동안, 막스 페르스타펜과 지안피에로 람비아세는 포뮬러원 팀 라디오를 생방송 극장으로 만들었습니다.",
+      "그러나 레드불 레이싱의 톡킹 불(Talking Bull) 팟캐스트의 작별 에피소드에서 페르스타펜은 오랜 기간 함께한 레이스 엔지니어가 침묵으로 가장 큰 메시지를 전한 이몰라 세션에 대해 밝혔습니다.",
+      "람비아제가 \"한 번 헬멧 바이저를 내리고 헤드셋을 착용하면, 우리는 집중 모드에 들어가게 된다\"며 그들의 솔직하고 필터링되지 않은 간결한 대화가 효과가 있는 이유를 설명한 지 몇 초 후, 페르스타펜은 이탈리아에서 있었던 일을 떠올리며 말을 이었습니다."
+     ],
+     "titleKo": "막스 페르스타펜, 지안피에로 람비아제가 이몰라 피트월에서 떠났던 날을 회상하다",
+     "descKo": "10년이 넘는 기간 동안 막스 페르스타펜과 지안피에로 람비아제는 포뮬러원 팀 라디오를 라이브 공연으로 탈바꿈시켰습니다. 하지만 레드불 레이싱의 '토킹 불' 작별 에피소드에서..."
+    },
+    {
+     "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
+     "desc": "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve. When every aspect…",
+     "link": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg",
+     "date": "2026-12-22T17:37:37+00:00",
+     "author": "",
+     "id": "b7bfd08dd1",
+     "lead": [
+      "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve. When every aspect of F1's newest team was compromised in one way or another just to make it onto the grid to begin with, it was more a case of finding which improvements to prioritise of others, and which low-hanging fruit would yield the biggest rewards.",
+      "Cadillac's first in-house chassis, built to more aggressive timelines, should already give the team a much better platform to build upon in 2027, and the team has also recruited aggressively by attracting former Red Bull designer Craig Skinner as well as aero experts Eric Blandin and Tim Lean, among others. Meanwhile, what Budkowski could personally start addressing was drilling down into the various operational issues and inefficiencies.…",
+      "What Budkowski found was a structural disconnect between the team's trackside operation and its factories, which prompted organisational changes as well as a number of key hires."
+     ],
+     "leadKo": [
+      "마르친 부드코프스키가 여름 휴식기 동안 캐딜락의 새로운 실버스톤 본사 문을 열고 들어섰을 때, 개선할 점을 찾는 것이 문제가 아니었습니다. F1의 최신 팀의 모든 측면이 그저 그리드에 오르기 위해 어떤 식으로든 타협해야 했던 상황에서, 어떤 개선 사항을 다른 것보다 우선시해야 하는지, 그리고 어떤 쉬운 과제가 가장 큰 성과를 가져올지를 찾는 것이 더 중요한 문제였습니다.",
+      "더 공격적인 일정에 맞춰 제작된 캐딜락의 첫 번째 자체 제작 섀시는 이미 2027년에 팀이 기반으로 삼을 수 있는 훨씬 더 나은 플랫폼을 제공할 것으로 예상되며, 팀은 또한 전 레드불 디자이너인 크레이그 스키너(Craig Skinner)와 에어로 전문가인 에릭 블랜딘(Eric Blandin) 및 팀 린(Tim Lean) 등을 영입하며 공격적인 인재 영입을 펼치고 있습니다. 한편, 부드코프스키가 개인적으로 해결하기 시작할 수 있었던 것은 다양한 운영 문제와 비효율성을 심층적으로 파악하는 것이었습니다.…",
+      "부드코프스키가 발견한 것은 팀의 트랙 사이드 운영과 공장 간의 구조적 단절이었으며, 이는 조직 개편과 여러 핵심 인력 채용으로 이어졌습니다."
+     ],
+     "titleKo": "마르친 부드코프스키가 캐딜락에서 해결하고자 하는 구조적 단절",
+     "descKo": "마르친 부드코프스키가 여름 휴식기 동안 캐딜락의 새로운 실버스톤 본사 문을 열고 들어섰을 때, 개선할 점을 찾는 것이 아니었습니다. 모든 측면이..."
+    },
+    {
      "title": "Alpine sets date to reveal new 2027 Gucci livery",
      "desc": "Alpine has set a date of 17 February for its 2027 Formula 1 'season launch', and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor. The…",
      "link": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1807,6 +1871,8 @@
      "date": "2026-12-22T15:11:45+00:00",
      "author": "",
      "id": "fa51a3b9fe",
+     "titleKo": "알파인, 새로운 2027 구찌 리버리 공개 날짜 설정",
+     "descKo": "알파인은 2027년 포뮬러 1 '시즌 론칭' 날짜를 2월 17일로 정했고, 패션 브랜드 구찌를 타이틀 스폰서로 확보한 새로운 상징을 공개할 예정이다. 그만큼…",
      "lead": [
       "Alpine has set a date of 17 February for its 2027 Formula 1 'season launch', and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor.",
       "The team is expected to depart from its usual blue hue as it takes on the Gucci branding, with a gold, green, and red concoction anticipated for the A527 chassis. Fittingly, the new scheme will be unveiled in Milan, a day before the F1 Live season launch at the city's Unipol Dome.",
@@ -1816,9 +1882,7 @@
       "알파인은 2027년 포뮬러 1 '시즌 론칭' 날짜를 2월 17일로 정했고, 패션 브랜드 구찌를 타이틀 스폰서로 확보한 새로운 상징을 공개할 예정이다.",
       "팀은 A527 섀시에 금색, 녹색, 빨간색 조합이 예상되는 Gucci 브랜딩을 도입하면서 일반적인 파란색 색조에서 벗어날 것으로 예상됩니다. 적절하게도 새로운 계획은 F1 라이브 시즌이 시작되기 하루 전 밀라노의 Unipol Dome에서 공개될 예정입니다.",
       "이전 타이틀 스폰서인 BWT가 종료됨에 따라 이 팀은 2027 시즌의 구찌 레이싱 알파인 포뮬러 원 팀으로 공식 등록되었습니다. BWT는 2022년 알파인에 합류하여 Aston Martin을 떠난 후 브랜드의 트레이드마크인 핑크 색상을 상징색에 적용했습니다."
-     ],
-     "titleKo": "알파인, 새로운 2027 구찌 리버리 공개 날짜 설정",
-     "descKo": "알파인은 2027년 포뮬러 1 '시즌 론칭' 날짜를 2월 17일로 정했고, 패션 브랜드 구찌를 타이틀 스폰서로 확보한 새로운 상징을 공개할 예정이다. 그만큼…"
+     ]
     },
     {
      "title": "Why Christian Horner should be Ferrari's first choice to replace Frederic Vasseur",
@@ -1828,6 +1892,8 @@
      "date": "2026-12-22T11:41:12+00:00",
      "author": "",
      "id": "4aecebc55f",
+     "titleKo": "Frederic Vasseur를 대체하기 위해 Christian Horner가 페라리의 첫 번째 선택이어야 하는 이유",
+     "descKo": "Frederic Vasseur의 뒤를 이을 후보자 중에서 현재 Aprilia의 MotoGP 프로젝트를 담당하고 있는 Massimo Rivola가 선두 주자로 남아 있습니다. 페라리 GT 수장 안토넬로 콜레타…",
      "lead": [
       "Among the candidates to succeed Frederic Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT and Hypercar programmes, has also been mentioned, although he is believed to have turned down the opportunity, as he has reportedly done in the past. Andrea Stella, meanwhile, appears to be out of reach given his long-term contract with McLaren.",
       "What is particularly intriguing, however, is the silence surrounding Christian Horner, whose name emerged last September before disappearing from the radar. According to a report that surfaced in recent days, the Briton has already met with Ferrari's senior management. There has been no official confirmation, however, nor has any information emerged to indicate whether it was merely an exploratory meeting or whether the two sides have already…",
@@ -1837,9 +1903,7 @@
       "Frederic Vasseur의 뒤를 이을 후보자 중에서 현재 Aprilia의 MotoGP 프로젝트를 담당하고 있는 Massimo Rivola가 선두 주자로 남아 있습니다. 페라리의 GT 및 하이퍼카 프로그램 책임자인 안토넬로 콜레타(Antonello Coletta)도 언급되었지만, 그는 과거에 그랬던 것처럼 기회를 거절한 것으로 여겨집니다. 한편, 안드레아 스텔라(Andrea Stella)는 맥라렌과의 장기 계약으로 인해 손이 닿지 않는 것으로 보입니다.",
       "그러나 특히 흥미로운 것은 지난해 9월 이름이 등장했다가 레이더에서 사라진 크리스티안 호너를 둘러싼 침묵이다. 최근 표면화된 보고서에 따르면 영국인은 이미 페라리의 고위 경영진을 만났습니다. 하지만 공식적으로 확인된 바는 없으며, 단순한 탐색적 회담인지, 이미 양측이 합의한 것인지를 알 수 있는 정보도 나오지 않은 상태다.",
       "이러한 상황에서 종종 그렇듯이, 소문이 없다고 해서 반드시 더 이상 옵션을 추구하지 않는다는 의미는 아닙니다. 실제로는 정반대입니다. 협상이 진행되든 아니든, 페라리가 순전히 직업적 자격을 기준으로 후보자 순위를 매긴다면 호너 외에는 상위권에 있는 사람을 상상하기 어려울 것입니다."
-     ],
-     "titleKo": "Frederic Vasseur를 대체하기 위해 Christian Horner가 페라리의 첫 번째 선택이어야 하는 이유",
-     "descKo": "Frederic Vasseur의 뒤를 이을 후보자 중에서 현재 Aprilia의 MotoGP 프로젝트를 담당하고 있는 Massimo Rivola가 선두 주자로 남아 있습니다. 페라리 GT 수장 안토넬로 콜레타…"
+     ]
     },
     {
      "title": "Why Miami was the first sign Piastri needed driving style change",
@@ -1849,6 +1913,8 @@
      "date": "2026-12-22T09:25:32+00:00",
      "author": "",
      "id": "268a3d72ed",
+     "titleKo": "마이애미가 Piastri에게 운전 스타일 변화가 필요한 첫 번째 신호였던 이유",
+     "descKo": "1년 전 세계 챔피언십을 위해 싸우던 오스카 피아스트리(Oscar Piatri)는 2026년에 호주인이 McLaren MCL40과 ...",
      "lead": [
       "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the way it needed to be driven on the limit. In fact, before that problem even really presented itself Piastri had already been on the back foot by missing the first two grand prix starts. Piastri crashed out on the lap to the grid in Melbourne after suffering an…",
       "Following a one-month hiatus because of the war in the Middle-East, the FIA rolled out a suite of software and deployment tweaks from the fourth round in Miami. At a circuit that wasn't as energy starved, Piastri's problems first started to surface. Masked by taking another podium, albeit a massive 24 seconds behind second-placed team-mate Norris, Piastri said the Florida weekend started exposing his driving style mismatch more.",
@@ -1858,9 +1924,7 @@
       "1년 전 세계 챔피언십을 위해 싸우다가 오스카 피아스트리는 2026년에 호주인이 McLaren MCL40과 한계에 도달하는 방식에 대처하기 어렵다는 것을 알게 되면서 처음으로 실질적인 좌절을 겪었습니다. 사실, 그 문제가 실제로 나타나기 전에 Piastri는 이미 처음 두 번의 그랑프리 출발을 놓치면서 뒷걸음질치고 있었습니다. Piastri는 부상을 입은 후 멜버른의 그리드에 무릎을 꿇고 추락했습니다.",
       "중동 전쟁으로 인해 한 달 간의 공백이 있은 후 FIA는 마이애미에서 열린 4차 라운드에서 소프트웨어 제품군과 배포 조정 사항을 출시했습니다. 에너지가 부족하지 않은 서킷에서 Piastri의 문제가 처음으로 표면화되기 시작했습니다. 2위의 팀 동료인 Norris보다 24초나 뒤처졌지만 또 다른 시상대에 올라 가려 마스크를 쓴 Piastri는 플로리다 주말에 자신의 운전 스타일 불일치가 더 많이 드러나기 시작했다고 말했습니다.",
       "사진 제공: James Sutton / Formula 1 / Formula Motorsport Ltd via Getty Images"
-     ],
-     "titleKo": "마이애미가 Piastri에게 운전 스타일 변화가 필요한 첫 번째 신호였던 이유",
-     "descKo": "1년 전 세계 챔피언십을 위해 싸우던 오스카 피아스트리(Oscar Piatri)는 2026년에 호주인이 McLaren MCL40과 ..."
+     ]
     },
     {
      "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
@@ -1923,69 +1987,6 @@
       "Racing Bulls는 Red Bull 'B 팀'이 컨스트럭터 챔피언십에서 5위로 최고 성적을 기록하면서 2026 Formula 1 시즌의 가장 큰 놀라움이었습니다.",
       "드라이버 Liam Lawson과 Arvid Lindblad가 23라운드 캠페인에서 3분기에 48번의 출전(스프린트 제외) 중 24번을 획득하여 Racing Bulls가 116점을 획득하는 데 도움을 주었기 때문에 Faenza 복장은 종종 미드필더와 빅 4 사이의 격차를 차지했습니다.",
       "이것의 핵심은 두 가지 이유에서 효율적인 업그레이드였습니다. a, 2026년의 개발 경쟁은 새로운 규정 세트이기 때문에 그 어느 때보다 중요했고, b, Racing Bulls는 VCARB 03을 \"아주 늦게\" 개발하기 시작했습니다."
-     ]
-    },
-    {
-     "title": "Ferrari \"squandered an opportunity to have more success\" in 2026, says former F1 driver",
-     "desc": "Ferrari wasted another opportunity to challenge for success in 2026, according to Sky Sports pundit and former Formula 1 driver Karun Chandhok, despite the team finishing second…",
-     "link": "https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6DGgjMGY/s6/lewis-hamilton-ferrari-a10884270-b704-2.jpg",
-     "date": "2026-12-21T17:00:02+00:00",
-     "author": "",
-     "id": "8580546894",
-     "titleKo": "페라리는 2026년에 \"더 많은 성공을 거둘 기회를 낭비했다\"고 전직 F1 드라이버가 말했다.",
-     "descKo": "스카이 스포츠 전문가이자 전 포뮬러 1 드라이버인 카룬 찬독(Karun Chandok)에 따르면 페라리는 팀이 2위를 차지했음에도 불구하고 2026년 성공을 위해 도전할 또 다른 기회를 낭비했습니다.",
-     "lead": [
-      "Ferrari wasted another opportunity to challenge for success in 2026, according to Sky Sports pundit and former Formula 1 driver Karun Chandhok , despite the team finishing second in the constructors’ championship.",
-      "The Maranello outfit finished the season 191 points behind Mercedes . While it secured second in the championship, the performance of Ferrari faded in the closing rounds. The Scuderia scored 41 points across the final four races, compared with 119 for McLaren , 106 for Mercedes and 103 for Red Bull.",
-      "During the Sky Sports review of the year episode of The F1 Show , recorded before Fred Vasseur resigned as team principal, Chandhok said the team’s strong start had come to nothing."
-     ],
-     "leadKo": [
-      "스카이 스포츠 전문가이자 전 포뮬러 1 드라이버인 카룬 찬독(Karun Chandhok)에 따르면 페라리는 팀이 컨스트럭터 챔피언십에서 2위를 차지했음에도 불구하고 2026년 성공을 위해 도전할 또 다른 기회를 낭비했습니다.",
-      "Maranello 의상은 Mercedes에 뒤진 191점으로 시즌을 마쳤습니다. 챔피언십 2위를 차지한 페라리의 성적은 마지막 라운드에서 시들해졌다. 스쿠데리아는 마지막 4개 레이스에서 41점을 획득했으며, 이는 맥라렌이 119점, 메르세데스가 106점, 레드불이 103점을 얻은 것과 비교됩니다.",
-      "Fred Vasseur가 팀장직을 사임하기 전에 녹화된 The F1 Show의 올해 에피소드에 대한 Sky Sports 리뷰에서 Chandhok은 팀의 강력한 출발이 아무 소용이 없었다고 말했습니다."
-     ]
-    },
-    {
-     "title": "How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar",
-     "desc": "Few paint schemes in Formula 1 history carry more instant mythology than the bare white, fluorescent yellow, and black of Brawn GP. Born from Ross Brawn’s famous £1 management…",
-     "link": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/24QeLwNY/s6/jenson-button-brawn-gp-ross-br-a10883853-b708-2.jpg",
-     "date": "2026-12-21T14:00:02+00:00",
-     "author": "",
-     "id": "a344bb3596",
-     "titleKo": "Jenson Button이 Brawn GP의 상징적인 색상을 F1에서 전기 하이퍼카로 구현한 방법",
-     "descKo": "Formula 1 역사상 Brawn GP의 흰색, 형광 노란색, 검은색 색상만큼 즉각적인 신화를 전달하는 페인트 구성은 거의 없습니다. 로스 브라운(Ross Brawn)의 유명한 £1 경영에서 탄생…",
-     "lead": [
-      "Few paint schemes in Formula 1 history carry more instant mythology than the bare white, fluorescent yellow, and black of Brawn GP.",
-      "Born from Ross Brawn’s famous £1 management buyout of Honda’s withdrawn team ahead of 2009, the sponsor-sparse BGP 001 carried Jenson Button to six wins in the opening seven races and both world championships in its lone season. Years later, Button has kept those colours alive across nearly every corner of his post-F1 career - starting with one courteous phone call.",
-      "Speaking to hosts Matt Farah and Zack Klapman on The Smoking Tire Podcast , Button explained how his custom Lotus Evija ended up wearing his championship colours rather than the Cassis Red of his Singer-reimagined Porsche 911."
-     ],
-     "leadKo": [
-      "Formula 1 역사상 Brawn GP의 흰색, 형광 노란색, 검은색 색상만큼 즉각적인 신화를 전달하는 페인트 구성은 거의 없습니다.",
-      "2009년 이전에 Ross Brawn이 Honda의 철수한 팀을 1파운드에 인수하여 탄생한 BGP 001은 Jenson Button을 첫 7개 레이스에서 6승을 거두었고 두 시즌 모두 세계 챔피언십에서 우승했습니다. 몇 년 후, Button은 한 번의 정중한 전화 통화를 시작으로 F1 이후 경력의 거의 모든 부분에서 이러한 색상을 생생하게 유지했습니다.",
-      "The Smoking Tire Podcast에서 진행자 Matt Farah 및 Zack Klapman과 인터뷰하면서 Button은 자신의 맞춤 제작한 Lotus Evija가 가수가 재해석한 Porsche 911의 Cassis Red가 아닌 챔피언십 색상을 입게 된 과정을 설명했습니다."
-     ]
-    },
-    {
-     "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
-     "desc": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the…",
-     "link": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
-     "date": "2026-12-21T13:33:23+00:00",
-     "author": "",
-     "id": "e01bcec931",
-     "titleKo": "Andy Cowell은 전 Honda 엔지니어가 합류하면서 공식적으로 Aston Martin을 떠납니다.",
-     "descKo": "Aston Martin은 동력 장치 통합을 강화하기 위해 전 Honda Formula 1 엔지니어 David George를 영입했으며 전 팀장인 Andy Cowell은 회사를 떠났습니다.",
-     "lead": [
-      "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief Cowell performed a number of roles since joining Aston Martin, 2024, first joining as group CEO. Following a restructuring at the start of 2025, Cowell took over Mike Krack's team boss duties only to be pushed out of the role when…",
-      "Cowell subsequently became chief strategy officer, managing the partnership between Aston Martin, Honda and fuel supplier Aramco. But he is now leaving the team altogether, being replaced by George.",
-      "George joins as technical director for power unit integration and performance, with the US-born engineer acting as the formal link between Aston and Honda, reporting to chief technical officer Enrico Cardile."
-     ],
-     "leadKo": [
-      "Aston Martin은 동력 장치 통합을 강화하기 위해 전 Honda Formula 1 엔지니어 David George를 영입했으며 전 팀장인 Andy Cowell은 Silverstone 팀을 떠났습니다. 전 메르세데스 HPP 수석 코웰은 2024년 애스턴 마틴에 합류해 그룹 CEO로 처음 합류한 이후 다양한 역할을 수행했다. 2025년 초 구조 조정 이후 Cowell은 Mike Krack의 팀 보스 직무를 인수했지만 다음과 같은 이유로 그 역할에서 밀려났습니다.",
-      "Cowell은 이후 최고 전략 책임자가 되어 Aston Martin, Honda 및 연료 공급업체 Aramco 간의 파트너십을 관리했습니다. 그러나 그는 이제 팀을 완전히 떠나 조지(George)로 교체되었습니다.",
-      "George는 동력 장치 통합 및 성능을 위한 기술 이사로 합류했으며, 미국 태생의 엔지니어는 Aston과 Honda 간의 공식적인 연결 역할을 하며 최고 기술 책임자인 Enrico Cardile에게 보고합니다."
      ]
     }
    ]
@@ -2385,6 +2386,18 @@
    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg",
    "items": [
     {
+     "title": "The distances covered by F1 teams in 2026! 🏁💨",
+     "desc": "Who drove the furthest over the course of the 2026 Formula 1 season?",
+     "link": "https://www.youtube.com/watch?v=nxRhU9Nw-Zc",
+     "image": "https://i.ytimg.com/vi/nxRhU9Nw-Zc/hqdefault.jpg",
+     "date": "2026-12-22T19:00:38+00:00",
+     "author": "FORMULA 1",
+     "videoId": "nxRhU9Nw-Zc",
+     "id": "71fc56f0c9",
+     "titleKo": "2026년 F1 팀이 주행할 거리! 🏁💨",
+     "descKo": ""
+    },
+    {
      "title": "Every Opening Lap Of The 2026 F1 Season!",
      "desc": "Reacting to the lights and racing to Turn 1. Dive into the action of every race start from the 2026 season.",
      "link": "https://www.youtube.com/watch?v=ibQvoJZsPYo",
@@ -2478,18 +2491,6 @@
      "videoId": "js5JJsDLb-U",
      "id": "581c73f62f",
      "titleKo": "F1 애니메이션 2026 - 파트 2 🍿",
-     "descKo": ""
-    },
-    {
-     "title": "The Best Moves Of The 2026 F3 Season!",
-     "desc": "From sensational sends to spectacular scraps, watch the most memorable overtakes as the FIA Formula 3 Championship went racing in 2026!",
-     "link": "https://www.youtube.com/watch?v=eFeqpSTpNCA",
-     "image": "https://i.ytimg.com/vi/eFeqpSTpNCA/hqdefault.jpg",
-     "date": "2026-12-19T13:00:34+00:00",
-     "author": "FORMULA 1",
-     "videoId": "eFeqpSTpNCA",
-     "id": "c8df3a148c",
-     "titleKo": "2026 F3 시즌 최고의 무브!",
      "descKo": ""
     }
    ]
