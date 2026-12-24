@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-23T23:00:24+00:00",
+ "updated": "2026-12-24T03:19:10+00:00",
  "failed": [
-  "report"
+  "report",
+  "video"
  ],
  "tabs": {
   "report": {
@@ -1800,6 +1801,27 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
+     "desc": "Two-time Formula 1 champion Fernando Alonso could not resist a dig at Lando Norris’s lost world title in F1’s annual drivers’ Secret Santa. The video, filmed during the Abu Dhabi…",
+     "link": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2y7QgaK6/s6/lando-norris-mclaren-a10884690-b708-2.jpg",
+     "date": "2026-12-23T23:53:00+00:00",
+     "author": "",
+     "id": "f428ad9dda",
+     "lead": [
+      "Two-time Formula 1 champion Fernando Alonso could not resist a dig at Lando Norris ’s lost world title in F1’s annual drivers’ Secret Santa .",
+      "The video, filmed during the Abu Dhabi season finale weekend, featured the drivers swapping gifts and trying to guess who had bought them.",
+      "Norris was handed a padel racket and immediately spotted the joke. Norris won the 2025 title and raced with No. 1 this year, but will return to No. 4 after Kimi Antonelli succeeded him as champion."
+     ],
+     "leadKo": [
+      "포뮬러원(F1) 2회 챔피언 페르난도 알론소가 F1의 연례 드라이버 '시크릿 산타' 행사에서 랜도 노리스의 월드 챔피언십 타이틀 상실을 비꼬는 것을 참지 못했습니다.",
+      "아부다비 시즌 피날레 주말에 촬영된 이 영상에서는 드라이버들이 선물을 교환하고 누가 선물을 샀는지 추측하는 모습이 담겨 있습니다.",
+      "노리스는 파델 라켓을 건네받자마자 농담임을 알아챘습니다. 노리스는 2025년 챔피언 타이틀을 획득하고 올해 1번 차량으로 레이스를 펼쳤지만, 키미 안토넬리가 그의 뒤를 이어 챔피언이 되면서 4번 차량으로 돌아갈 예정입니다."
+     ],
+     "titleKo": "페르난도 알론소, F1 시크릿 산타에서 1번을 놓친 랜도 노리스를 놀림",
+     "descKo": "포뮬러원 2회 챔피언 페르난도 알론소가 F1 연례 드라이버 시크릿 산타 행사에서 랜도 노리스의 월드 챔피언 타이틀 상실을 비꼬는 것을 참지 못했습니다. 아부다비에서 촬영된 이 영상은…"
+    },
+    {
      "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
      "desc": "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like. In a video posted by McLaren,…",
      "link": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1807,6 +1829,8 @@
      "date": "2026-12-23T21:00:02+00:00",
      "author": "",
      "id": "eabebfb86c",
+     "titleKo": "Lando Norris는 Oscar Piastri의 해산물 크리스마스 식사에 충격을 받았습니다.",
+     "descKo": "2025년 포뮬러 1 챔피언 랜도 노리스(Lando Norris)는 맥라렌 팀 동료인 오스카 피아스트리(Oscar Piastri)가 호주 크리스마스 점심이 어떤 모습인지 공개한 후 깜짝 놀랐습니다. McLaren이 게시한 영상에서...",
      "lead": [
       "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like.",
       "In a video posted by McLaren , the pair were asked to build their perfect Christmas dinner plates, using cut-out pictures of food.",
@@ -1816,9 +1840,7 @@
       "2025년 포뮬러 1 챔피언 랜도 노리스(Lando Norris)는 맥라렌 팀 동료인 오스카 피아스트리(Oscar Piastri)가 호주 크리스마스 점심이 어떤 모습인지 공개한 후 깜짝 놀랐습니다.",
       "McLaren이 게시한 비디오에서 두 사람은 잘라낸 음식 사진을 사용하여 완벽한 크리스마스 디너 접시를 만들도록 요청 받았습니다.",
       "노리스는 먼저 속을 비우고 으깬 감자 위에 감자, 담요에 싸인 돼지, 브로콜리, 당근을 곁들였습니다."
-     ],
-     "titleKo": "Lando Norris는 Oscar Piastri의 해산물 크리스마스 식사에 충격을 받았습니다.",
-     "descKo": "2025년 포뮬러 1 챔피언 랜도 노리스(Lando Norris)는 맥라렌 팀 동료인 오스카 피아스트리(Oscar Piastri)가 호주 크리스마스 점심이 어떤 모습인지 공개한 후 깜짝 놀랐습니다. McLaren이 게시한 영상에서..."
+     ]
     },
     {
      "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
@@ -1828,6 +1850,8 @@
      "date": "2026-12-23T20:00:03+00:00",
      "author": "",
      "id": "3214319d30",
+     "titleKo": "Eddie Irvine은 Michael Schumacher가 1996년 Ferrari의 \"쇼커 자동차\"에 어떻게 저항했는지 밝혔습니다.",
+     "descKo": "전 포뮬러 1 드라이버인 에디 어바인(Eddie Irvine)은 페라리의 1996년형 자동차를 자신의 F1 커리어 바 1 중 최악의 자동차로 꼽았으며, 그의 전 팀 동료인 미하엘 슈마허(Michael Schumacher)의 승리 능력에 대해 말했습니다.",
      "lead": [
       "Former Formula 1 driver Eddie Irvine has named Ferrari ’s 1996 car as the worst machine of his F1 career bar one, and says his former team-mate Michael Schumacher ’s ability to win in it showed just how far ahead of his rivals he was.",
       "Irvine and Schumacher both joined Ferrari for that season. Schumacher arrived from Benetton as a two-time world champion, while Irvine came from Jordan after Ferrari bought out his contract. Their car was the F310, the first Ferrari powered by a V10 engine.",
@@ -1837,9 +1861,7 @@
       "전 포뮬러 1 드라이버인 에디 어바인(Eddie Irvine)은 페라리의 1996년형 자동차를 자신의 F1 커리어 바 1 중 최악의 자동차로 꼽았으며, 그의 전 팀 동료인 미하엘 슈마허(Michael Schumacher)의 승리 능력은 그가 라이벌보다 얼마나 앞서 있는지를 보여줬다고 말했습니다.",
       "Irvine과 Schumacher는 둘 다 그 시즌에 Ferrari에 합류했습니다. Schumacher는 두 번의 세계 챔피언으로 Benetton에서 왔으며 Irvine은 Ferrari가 계약을 매수한 후 Jordan에서 왔습니다. 그들의 차는 V10 엔진으로 구동되는 최초의 페라리인 F310이었습니다.",
       "F1.com과의 인터뷰에서 4차례 그랑프리 우승을 차지한 이 회사는 단점을 숨기지 않았습니다."
-     ],
-     "titleKo": "Eddie Irvine은 Michael Schumacher가 1996년 Ferrari의 \"쇼커 자동차\"에 어떻게 저항했는지 밝혔습니다.",
-     "descKo": "전 포뮬러 1 드라이버인 에디 어바인(Eddie Irvine)은 페라리의 1996년형 자동차를 자신의 F1 커리어 바 1 중 최악의 자동차로 꼽았으며, 그의 전 팀 동료인 미하엘 슈마허(Michael Schumacher)의 승리 능력에 대해 말했습니다."
+     ]
     },
     {
      "title": "Arvid Lindblad and family volunteer at London homelessness charity",
@@ -1849,6 +1871,8 @@
      "date": "2026-12-23T19:00:04+00:00",
      "author": "",
      "id": "0dbf1565e2",
+     "titleKo": "Arvid Lindblad와 런던 노숙자 자선단체의 가족 자원봉사자",
+     "descKo": "Racing Bulls Formula 1의 신인 Arvid Lindblad는 지난 주 방목장을 자선 주방으로 바꿔 어머니와 함께 런던 노숙자 자선 단체인 The Passage를 도왔습니다.",
      "lead": [
       "Racing Bulls Formula 1 rookie Arvid Lindblad swapped the paddock for a charity kitchen last week, helping out at London homelessness charity The Passage with his mother and brother.",
       "The visit was revealed on Monday in a joint Instagram post by the charity and the 19-year-old.",
@@ -1858,9 +1882,7 @@
       "Racing Bulls Formula 1의 신인 Arvid Lindblad는 지난 주 방목장을 자선 주방으로 바꿔 어머니, 형제와 함께 런던 노숙자 자선 단체인 The Passage를 도왔습니다.",
       "이 방문은 월요일 자선 단체와 19세 소년의 공동 인스타그램 게시물을 통해 공개되었습니다.",
       "자선단체는 “우리 주방에서 소매를 걷어붙이고 시간을 내어 우리 작업에 대해 알아준 아르비드 린드블라드(Arvid Lindblad)와 그의 어머니, 형제에게 큰 감사를 전한다”고 적었다. \"이맘때, 따뜻한 식사와 따뜻한 환영은 노숙 생활을 겪고 있는 사람들에게 큰 의미가 될 수 있습니다. 이는 존엄성, 유대감, 재충전의 순간을 제공합니다.\""
-     ],
-     "titleKo": "Arvid Lindblad와 런던 노숙자 자선단체의 가족 자원봉사자",
-     "descKo": "Racing Bulls Formula 1의 신인 Arvid Lindblad는 지난 주 방목장을 자선 주방으로 바꿔 어머니와 함께 런던 노숙자 자선 단체인 The Passage를 도왔습니다."
+     ]
     },
     {
      "title": "F1 power units 2027: All engine suppliers and contract durations",
@@ -1965,27 +1987,6 @@
       "Jody Scheckter는 선로 위협에 대해 인내심이 전혀 없습니다.",
       "Road To Success 팟캐스트에서 1979년 Formula 1 세계 챔피언은 Max Verstappen을 상대로 폴드를 거부한 George Russell과 Lewis Hamilton에게 박수를 보냈습니다. Red Bull 스타는 \"모든 사람을 밀어붙이고\" \"모든 사람을 차단합니다. 마치 Formula 3에서처럼 말이죠.\"",
       "Scheckter의 발언은 Verstappen과 Russell 사이의 또 다른 논쟁의 장 이후에 나왔습니다."
-     ]
-    },
-    {
-     "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
-     "desc": "\"I would say it's pretty clear. Look where Mercedes is and where Ferrari is.\" Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton’s…",
-     "link": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884286-b704-2.jpg",
-     "date": "2026-12-23T12:00:02+00:00",
-     "author": "",
-     "id": "d3c88fbaf0",
-     "titleKo": "루이스 해밀턴이 페라리에 합류한 것은 \"실수\"였다고 Guenther Steiner는 말했습니다.",
-     "descKo": "\"아주 분명하다고 말하고 싶습니다. 메르세데스가 어디에 있는지, 페라리가 어디에 있는지 보세요.\" Guenther Steiner는 The Red Flags Podcast에서 Lewis Hamilton의 브랜드를 브랜드화하는 데 5초도 채 걸리지 않았습니다.",
-     "lead": [
-      "\"I would say it's pretty clear. Look where Mercedes is and where Ferrari is.\" Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton ’s switch to Maranello a mistake - even after the seven-time champion turned the tables on Charles Leclerc in 2026.",
-      "Steiner’s scoreboard argument is hard to dodge. Two years after Hamilton left Brackley, Mercedes ran away with the 2026 constructors’ championship on 736 points - 191 points clear of second-place Ferrari (545).",
-      "Worse for Hamilton’s chase of a record eighth crown, his teenage replacement Kimi Antonelli clinched the drivers’ title with 442 points, while George Russell finished third (294). \"If you analyse it like this, it was a mistake for him,\" Steiner added, before smiling: \"But then we wouldn't have Kimi Antonelli. Think about that one.\""
-     ],
-     "leadKo": [
-      "\"아주 분명하다고 말하고 싶습니다. 메르세데스가 어디에 있는지, 페라리가 어디에 있는지 보세요.\" Guenther Steiner는 The Red Flags Podcast에서 Lewis Hamilton이 Maranello로 전환한 것을 실수로 낙인찍는 데 5초도 채 걸리지 않았습니다. 이는 2026년에 7회 챔피언이 Charles Leclerc를 상대로 역전된 이후에도 마찬가지였습니다.",
-      "Steiner의 점수판 주장은 피하기 어렵습니다. 해밀턴이 브래클리를 떠난 지 2년 후, 메르세데스는 736점으로 2026 컨스트럭터 챔피언십에서 2위 페라리(545점)를 191점 차로 따돌렸습니다.",
-      "해밀턴이 기록적인 8위 왕관을 노리는 상황에서 더 나쁜 것은 그의 10대 교체 선수인 키미 안토넬리(Kimi Antonelli)가 442점으로 드라이버 타이틀을 차지했고, 조지 러셀(George Russell)은 3위(294점)를 차지했습니다. \"이렇게 분석한다면 그 사람에게는 실수였습니다.\"라고 Steiner는 덧붙이며 미소를 지었습니다. \"하지만 그렇다면 키미 안토넬리는 없을 것입니다. 저 사람을 생각해 보세요.\""
      ]
     }
    ]
