@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-25T19:52:51+00:00",
+ "updated": "2026-12-26T05:57:56+00:00",
  "failed": [
-  "report"
+  "report",
+  "video"
  ],
  "tabs": {
   "report": {
@@ -1807,6 +1808,8 @@
      "date": "2026-12-25T16:00:03+00:00",
      "author": "",
      "id": "a63d7533cd",
+     "titleKo": "마틴 브런들: 루이스 해밀턴은 페라리에서 “팀 루이스의 1인 쇼”였습니다.",
+     "descKo": "전 F1 드라이버이자 스카이 스포츠 전문가인 마틴 브런들(Martin Brundle)은 페라리에서 루이스 해밀턴의 문제는 그가 자신의 팀 없이 도착했다는 점이라고 믿습니다. 영국인은 비교했다…",
      "lead": [
       "Former Formula 1 driver and Sky Sports pundit Martin Brundle believes Lewis Hamilton ’s problem at Ferrari is that he arrived without a team of his own.",
       "The Briton compared Hamilton's position at the Maranello outfit to the group Michael Schumacher built around him.",
@@ -1816,9 +1819,7 @@
       "전 F1 드라이버이자 스카이 스포츠 전문가인 마틴 브런들(Martin Brundle)은 페라리에서 루이스 해밀턴의 문제는 그가 자신의 팀 없이 도착했다는 점이라고 믿습니다.",
       "영국인은 마라넬로 복장에서 해밀턴의 위치를 ​​Michael Schumacher가 그를 중심으로 구성한 그룹과 비교했습니다.",
       "Virgin Radio의 Chris Evans Breakfast Show에서 Fred Vasseur가 팀장직을 사임하기 전에 게시된 인터뷰에서 Brundle은 41세의 이 선수가 얼마나 오랫동안 경주를 계속할 수 있는지 질문을 받았습니다."
-     ],
-     "titleKo": "마틴 브런들: 루이스 해밀턴은 페라리에서 “팀 루이스의 1인 쇼”였습니다.",
-     "descKo": "전 F1 드라이버이자 스카이 스포츠 전문가인 마틴 브런들(Martin Brundle)은 페라리에서 루이스 해밀턴의 문제는 그가 자신의 팀 없이 도착했다는 점이라고 믿습니다. 영국인은 비교했다…"
+     ]
     },
     {
      "title": "Oscar Piastri: First time in my career I had to adapt so much",
@@ -1828,6 +1829,8 @@
      "date": "2026-12-25T15:30:05+00:00",
      "author": "",
      "id": "0944757611",
+     "titleKo": "오스카 피아스트리: 내 경력 중 처음으로 너무 많은 적응을 해야 했어요",
+     "descKo": "Oscar Piastri는 2026년 포뮬러 1 자동차에 운전 스타일에 대한 \"근본적인 점검\"이 필요했으며, 자신의 인생에서 새 자동차에 적응하기 위해 그렇게 많이 노력할 필요가 없었다고 생각합니다.",
      "lead": [
       "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was reflected in Piastri's trio of podium finishes, two third places in Las Vegas and Qatar preceded a second in Abu Dhabi - a race which could have resulted in victory, had the cards fallen for the Australian. In the final two weekends,…",
       "When assessing Piastri's strengths from 2025, it's evident that he thrives more when he can fully commit to the throttle in medium-high speed areas. F1's reversion to flat floors after the four-year ground-effect spell between 2022-25 has put Piastri towards needing to rethink his inputs. He stated that, when the power unit was more dominant in 2026, he and McLaren were good at getting the processes right - but the Miami changes put more focus…",
@@ -1837,9 +1840,7 @@
       "Oscar Piastri는 2026년 포뮬러 1 자동차에 운전 스타일에 대한 \"근본적인 점검\"이 필요했으며 그의 레이싱 경력 중 새 자동차에 적응하기 위해 노력한 적이 없었다고 말했습니다. 2026년의 강력한 마무리는 Piatri의 세 번의 포디엄 피니시에 반영되었으며, 라스베거스와 카타르의 3위와 2위는 아부다비에서 2위를 차지했습니다. 호주인이 승리할 수도 있었던 경주였습니다. 마지막 두 주말 동안…",
       "2025년부터 피아스트리의 강점을 평가할 때, 그가 중속 영역에서 스로틀에 완전히 전념할 수 있을 때 그가 더 성장한다는 것이 분명합니다. 2022년부터 25년까지 4년간의 지면 효과 기간 이후 F1이 평평한 바닥으로 복귀함에 따라 Piastri는 자신의 의견을 다시 생각해 볼 필요가 생겼습니다. 그는 2026년에 동력 장치가 더 지배적이었을 때 자신과 McLaren이 프로세스를 올바르게 수행하는 데 능숙했지만 마이애미 변화로 인해 더 많은 초점이 맞춰졌다고 말했습니다.",
       "Motorsport.com에서 무엇을 보고 싶나요?"
-     ],
-     "titleKo": "오스카 피아스트리: 내 경력 중 처음으로 너무 많은 적응을 해야 했어요",
-     "descKo": "Oscar Piastri는 2026년 포뮬러 1 자동차에 운전 스타일에 대한 \"근본적인 점검\"이 필요했으며, 자신의 인생에서 새 자동차에 적응하기 위해 그렇게 많이 노력할 필요가 없었다고 생각합니다."
+     ]
     },
     {
      "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
@@ -1849,6 +1850,8 @@
      "date": "2026-12-25T14:00:04+00:00",
      "author": "",
      "id": "b938d3c2bb",
+     "titleKo": "F1 2026 요약: Aston Martin의 악몽 같은 Honda 파트너십 시작",
+     "descKo": "Adrian Newey가 2026년 Formula 1 개막전에서 Aston Martin이 힘든 한 해를 보내고 있음을 인정하기 위해 언론에 직면했을 때 그것이 결국 고통스러울 것이라고 생각한 사람은 아마도 거의 없었을 것입니다. 새로운…",
      "lead": [
       "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up.",
       "A new Honda partnership and a fresh set of chassis and engine regulations were marked as the opportunity for Aston Martin to strike, a plan years in the making and one that convinced Newey to leave Red Bull to head up the operation.",
@@ -1858,9 +1861,7 @@
       "Adrian Newey가 2026년 Formula 1 개막전에서 Aston Martin이 힘든 한 해를 보내고 있음을 인정하기 위해 언론에 직면했을 때 그것이 결국 고통스러울 것이라고 생각한 사람은 아마도 거의 없었을 것입니다.",
       "새로운 Honda 파트너십과 새로운 섀시 및 엔진 규정은 Aston Martin이 공격할 수 있는 기회로 표시되었으며, 이 계획은 몇 년 동안 진행되었으며 Newey가 Red Bull을 떠나 운영을 이끌도록 설득했습니다.",
       "그러나 자동차가 테스트를 위해 트랙에 닿기도 몇 달 전에 Aston Martin의 경영진은 문제가 발생했음을 알았습니다."
-     ],
-     "titleKo": "F1 2026 요약: Aston Martin의 악몽 같은 Honda 파트너십 시작",
-     "descKo": "Adrian Newey가 2026년 Formula 1 개막전에서 Aston Martin이 힘든 한 해를 보내고 있음을 인정하기 위해 언론에 직면했을 때 그것이 결국 고통스러울 것이라고 생각한 사람은 아마도 거의 없었을 것입니다. 새로운…"
+     ]
     },
     {
      "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
