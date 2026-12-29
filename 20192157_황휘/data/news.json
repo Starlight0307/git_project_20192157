@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-29T02:26:53+00:00",
+ "updated": "2026-12-29T11:05:10+00:00",
  "failed": [
-  "report"
+  "report",
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1800,6 +1801,27 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
+     "desc": "\"It's 'ni'. That means no, it means yes, means in the middle.\" Flavio Briatore perhaps summed up Alpine's season the best when speaking at the Las Vegas Grand Prix weekend. The…",
+     "link": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg",
+     "date": "2026-12-29T09:04:15+00:00",
+     "author": "",
+     "id": "cb9abe34f2",
+     "lead": [
+      "\"It's 'ni'. That means no, it means yes, means in the middle.\"",
+      "Flavio Briatore perhaps summed up Alpine's season the best when speaking at the Las Vegas Grand Prix weekend.",
+      "The Enstone-based French outfit finished sixth in 2026, 27 points behind fifth-placed Racing Bulls in a year that saw controversy dent Alpine's hopes for a top-five finish, though the points Pierre Gasly lost in the drawn-out aftermath of the contentious Monaco Grand Prix ultimately wouldn't have changed the final outlook."
+     ],
+     "leadKo": [
+      "\"It's 'ni'. That means no, it means yes, means in the middle.\"",
+      "Flavio Briatore perhaps summed up Alpine's season the best when speaking at the Las Vegas Grand Prix weekend.",
+      "The Enstone-based French outfit finished sixth in 2026, 27 points behind fifth-placed Racing Bulls in a year that saw controversy dent Alpine's hopes for a top-five finish, though the points Pierre Gasly lost in the drawn-out aftermath of the contentious Monaco Grand Prix ultimately wouldn't have changed the final outlook."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
      "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
      "desc": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies…",
      "link": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1807,6 +1829,8 @@
      "date": "2026-12-28T20:25:41+00:00",
      "author": "",
      "id": "00dfeac9f1",
+     "titleKo": "레드불, 막스 페르스타펜과 로랑 메키스에 이어 F1 핵심 인물 2명을 더 영입",
+     "descKo": "레드불은 2026년에 안정성을 최우선으로 삼았습니다. 막스 페르스타펜은 잔드보르트에서 열리는 마지막 홈 레이스를 앞두고 2030년 말까지 계약을 연장한다고 발표했으며, 로랑 메키스는…",
      "lead": [
       "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031.",
       "Following the conclusion of the 2026 Formula 1 season, Red Bull has announced contract extensions for two more of its key figures: technical director Pierre Wache and Ben Hodgkinson, who heads up Red Bull Ford Powertrains.",
@@ -1816,9 +1840,7 @@
       "레드불은 2026년에 안정성을 최우선으로 삼았습니다. 막스 페르스타펜은 잔드보르트에서 열린 마지막 홈 레이스를 앞두고 2030년 말까지 계약을 연장한다고 발표했으며, 로랑 메키스는 두 달 후 뒤를 이었습니다. 10월에 새로운 계약을 체결한 팀 대표는 2031년 말까지 레드불과 계약을 맺고 있습니다.",
       "2026년 포뮬러원 시즌이 종료된 후, 레드불은 핵심 인물 2명, 즉 피에르 와슈 기술 책임자와 레드불 포드 파워트레인을 이끄는 벤 호지킨슨의 계약 연장을 발표했습니다.",
       "공식적으로 계약 기간이 발표되지는 않았지만, Motorsport.com은 이 계약이 적어도 새로운 10년이 시작될 때까지는 두 드라이버의 서비스를 보장할 것으로 파악하고 있습니다. 즉, 두 드라이버의 새 계약은 메키스와 페르스타펜의 계약과 비슷한 기간인 셈입니다."
-     ],
-     "titleKo": "레드불, 막스 페르스타펜과 로랑 메키스에 이어 F1 핵심 인물 2명을 더 영입",
-     "descKo": "레드불은 2026년에 안정성을 최우선으로 삼았습니다. 막스 페르스타펜은 잔드보르트에서 열리는 마지막 홈 레이스를 앞두고 2030년 말까지 계약을 연장한다고 발표했으며, 로랑 메키스는…"
+     ]
     },
     {
      "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
@@ -1926,27 +1948,6 @@
      ]
     },
     {
-     "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
-     "desc": "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red - has left…",
-     "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6lmAx440/s6/andrea-kimi-antonelli-mercedes-a10885246-b704-2.jpg",
-     "date": "2026-12-28T15:00:03+00:00",
-     "author": "",
-     "id": "100e97f3ba",
-     "titleKo": "전 페라리 아카데미 책임자가 마라넬로가 키미 안토넬리를 \"놓쳤다\"는 소문을 해명했습니다.",
-     "descKo": "1953년 알베르토 아스카리(Alberto Ascari) 이후 이탈리아 최초의 포뮬러원 드라이버 챔피언십을 차지한 볼로냐 출신의 키미 안토넬리(Kimi Antonelli)가 페라리의 빨간색 대신 메르세데스의 은색을 입고 경주하는 모습을 지켜보는 것은...",
-     "lead": [
-      "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red - has left plenty of fans asking how Maranello let a generational local talent slip through its fingers.",
-      "On the Il Fienile podcast , former Ferrari Driver Academy director Massimo Rivola tackled that narrative head-on.",
-      "Asked by host Luca Zaia whether Ferrari’s junior programme simply failed to recognise Antonelli - or lacked the structure to develop him - Rivola, who ran the academy from 2016 to 2018 before becoming Aprilia Racing’s MotoGP CEO, pointed straight at the calendar."
-     ],
-     "leadKo": [
-      "1953년 알베르토 아스카리(Alberto Ascari) 이후 이탈리아 최초의 포뮬러원 드라이버 챔피언십을 차지한 볼로냐 출신의 키미 안토넬리(Kimi Antonelli)가 페라리의 빨간색 대신 메르세데스의 은색을 입고 있는 모습을 보면서 많은 팬들이 마라넬로가 어떻게 세대를 아우르는 현지 유망주를 놓쳤는지 의문을 제기했습니다.",
-      "일 피에닐레 팟캐스트 에서 페라리 드라이버 아카데미의 전 디렉터인 마시모 리볼라는 이 주장에 정면으로 맞섰습니다.",
-      "페라리의 주니어 프로그램이 안토넬리를 단순히 알아보지 못했는지, 아니면 그를 육성할 체계가 부족했는지에 대한 진행자 루카 자이아의 질문에, 2016년부터 2018년까지 아카데미를 운영하다가 아프릴리아 레이싱의 MotoGP CEO가 된 리볼라는 바로 일정표를 가리켰습니다."
-     ]
-    },
-    {
      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
      "desc": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard…",
      "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1968,24 +1969,24 @@
      ]
     },
     {
-     "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following",
-     "desc": "A year after the Formula 1 CEO asked for patience, Stefano Domenicali has put a date on the follow-up to the F1 movie. The Italian has confirmed that a sequel to the Hollywood hit…",
-     "link": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6l9roDK0/s6/silvia-colombo-and-stefano-dom-a10885291-b708-2.jpg",
-     "date": "2026-12-28T14:05:02+00:00",
+     "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
+     "desc": "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red - has left…",
+     "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6lmAx440/s6/andrea-kimi-antonelli-mercedes-a10885246-b704-2.jpg",
+     "date": "2026-12-28T15:00:03+00:00",
      "author": "",
-     "id": "771d1cf0d3",
-     "titleKo": "스테파노 도메니칼리, F1 영화 속편 제작 이미 진행 중이며 다양한 프로젝트도 이어질 것이라고 밝혀",
-     "descKo": "포뮬러원(F1) CEO가 인내심을 부탁한 지 1년 만에 스테파노 도메니칼리가 F1 영화 속편의 개봉일을 확정했습니다. 이탈리아인은 할리우드 흥행작의 속편이 제작될 것이라고 확인했습니다...",
+     "id": "100e97f3ba",
+     "titleKo": "전 페라리 아카데미 책임자가 마라넬로가 키미 안토넬리를 \"놓쳤다\"는 소문을 해명했습니다.",
+     "descKo": "1953년 알베르토 아스카리(Alberto Ascari) 이후 이탈리아 최초의 포뮬러원 드라이버 챔피언십을 차지한 볼로냐 출신의 키미 안토넬리(Kimi Antonelli)가 페라리의 빨간색 대신 메르세데스의 은색을 입고 경주하는 모습을 지켜보는 것은...",
      "lead": [
-      "A year after the Formula 1 CEO asked for patience, Stefano Domenicali has put a date on the follow-up to the F1 movie.",
-      "The Italian has confirmed that a sequel to the Hollywood hit starring Brad Pitt and Damson Idris is currently being put together. Talking to Myrta Merlino on Myrta Confidential , he said the following on the project, translated from Italian.",
-      "“It’s a film that was a huge success last year and that allowed us to enter a new dimension,” Domenicali said."
+      "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red - has left plenty of fans asking how Maranello let a generational local talent slip through its fingers.",
+      "On the Il Fienile podcast , former Ferrari Driver Academy director Massimo Rivola tackled that narrative head-on.",
+      "Asked by host Luca Zaia whether Ferrari’s junior programme simply failed to recognise Antonelli - or lacked the structure to develop him - Rivola, who ran the academy from 2016 to 2018 before becoming Aprilia Racing’s MotoGP CEO, pointed straight at the calendar."
      ],
      "leadKo": [
-      "F1 CEO가 인내심을 부탁한 지 1년 후, 스테파노 도메니칼리(Stefano Domenicali)는 F1 영화의 후속작에 대한 날짜를 정했습니다.",
-      "이탈리아 감독은 현재 브래드 피트와 댐슨 이드리스가 주연을 맡은 할리우드 흥행작의 속편이 제작되고 있다고 확인했습니다. 그는 'Myrta Confidential'에서 미르타 메를리노(Myrta Merlino)와 대화를 나누며 이 프로젝트에 대해 다음과 같이 말했습니다(이탈리아어에서 번역).",
-      "도메니칼리 CEO는 \"이 영화는 지난해 큰 성공을 거두었으며, 이를 통해 우리는 새로운 차원으로 진입할 수 있었다\"라고 말했습니다."
+      "1953년 알베르토 아스카리(Alberto Ascari) 이후 이탈리아 최초의 포뮬러원 드라이버 챔피언십을 차지한 볼로냐 출신의 키미 안토넬리(Kimi Antonelli)가 페라리의 빨간색 대신 메르세데스의 은색을 입고 있는 모습을 보면서 많은 팬들이 마라넬로가 어떻게 세대를 아우르는 현지 유망주를 놓쳤는지 의문을 제기했습니다.",
+      "일 피에닐레 팟캐스트 에서 페라리 드라이버 아카데미의 전 디렉터인 마시모 리볼라는 이 주장에 정면으로 맞섰습니다.",
+      "페라리의 주니어 프로그램이 안토넬리를 단순히 알아보지 못했는지, 아니면 그를 육성할 체계가 부족했는지에 대한 진행자 루카 자이아의 질문에, 2016년부터 2018년까지 아카데미를 운영하다가 아프릴리아 레이싱의 MotoGP CEO가 된 리볼라는 바로 일정표를 가리켰습니다."
      ]
     }
    ]
@@ -1994,6 +1995,27 @@
    "source": "The Race",
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
+    {
+     "title": "Our verdict on the worst moment of F1 2026",
+     "desc": "What's the worst moment of F1 2026? We asked our team, here's what they said",
+     "link": "https://www.the-race.com/formula-1/our-verdict-on-the-worst-moment-of-f1-2026/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1399513_HiRes.jpg",
+     "date": "2026-12-29T10:19:07+00:00",
+     "author": "The Race Team",
+     "id": "b25e7ffa03",
+     "lead": [
+      "After they shared their best moment of F1 2026 , we asked our team for their worst moment of the year.",
+      "Pre-season testing, Bahrain, and watching the onboard of Lando Norris setting the fastest lap of the first day of the first official test of 2026.",
+      "I was horrified when I saw that car go through the high-speed turns and heard the engine powering down while he was on full throttle..."
+     ],
+     "leadKo": [
+      "After they shared their best moment of F1 2026 , we asked our team for their worst moment of the year.",
+      "Pre-season testing, Bahrain, and watching the onboard of Lando Norris setting the fastest lap of the first day of the first official test of 2026.",
+      "I was horrified when I saw that car go through the high-speed turns and heard the engine powering down while he was on full throttle..."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
     {
      "title": "Bidding wars and mid-season exits: The true cost of an F2 seat",
      "desc": "As Lando Norris's team prepares to join F2, driver selection is among its most pressing priorities. But how does a team pick a driver - and what are the costs?",
@@ -2160,27 +2182,6 @@
       "오스카 피아스트리는 2026년에 '발각'되지 않았습니다. 네, 그는 포뮬러원 데뷔 첫 3년 동안 세워진 기준에 한참 미치지 못했지만, 규정이 바뀌고 드라이빙 기술 측면에서 목표가 변경될 때 어려움을 겪는 유일한 드라이버는 아닙니다. 그렇다면 중요한 것은 어떻게 대응하느냐입니다.",
       "25세의 선수가 시즌이 끝날 때까지 적응 과정을 마쳤다고 주장하는 것은 과장하는 것입니다. 그러나 그가 내년 초에 자신의 최고의 기량을 되찾을 수 있기를 현실적으로 기대할 수 있을 만큼 효과적인 진전을 이뤘다는 것은 분명했습니다. 즉, 마지막 3번의 레이스에서 유망한 페이스를 보여준 후 한 단계 더 나아간다는 전제 하에 말입니다.",
       "피아스트리는 자신의 커리어 전반에 걸쳐 유용했던 드라이빙 스타일이 2026년에 갑자기 통하지 않게 되었다고 자주 이야기했습니다. 저는 시즌 후반에 그와 만나 그가 어떻게 문제를 파악하고, 이를 해결하기 위한 계획을 세우고, 운전대 뒤에서의 접근 방식을 바꿨는지 알아보았습니다."
-     ]
-    },
-    {
-     "title": "Gary Anderson's team-by-team F1 2026 review",
-     "desc": "Gary Anderson runs the numbers to see whether F1 teams' end results matched their pure performance potential - and gives his verdict on what he's seen in 2026",
-     "link": "https://www.the-race.com/formula-1/gary-andersons-team-by-team-f1-2026-review/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1455791_HiRes.jpg",
-     "date": "2026-12-22T08:24:00+00:00",
-     "author": "Gary Anderson",
-     "id": "9e7374beba",
-     "titleKo": "게리 앤더슨의 팀별 F1 2026 리뷰",
-     "descKo": "Gary Anderson은 F1 팀의 최종 결과가 순수한 성능 잠재력과 일치하는지 확인하기 위해 숫자를 실행하고 2026년에 그가 본 것에 대한 평결을 제공합니다.",
-     "lead": [
-      "The 2026 Formula 1 season was one of surprises, confusion, team-mate battles and, some of the time, entertainment. There's a lot to unravel when it comes to understanding what we really saw across the year.",
-      "The new-for-2026 hybrid power unit started the season with a whimper. The teams had previously used the MGU-H to spin up the turbo to get boost pressure from a standing start. With that gone, getting off the start line or away from a pitstop was a bit like an old granny going for her weekly shopping.",
-      "On top of that, the harvesting wasn't anywhere near sufficient for the advertised 50/50 split between internal combustion and electrical power. Initially, that led to some interesting overtakes - or should we call them fly-bys? One driver had no battery power left, and another did, only for the roles to be reversed later in the lap, if not more or less immediately."
-     ],
-     "leadKo": [
-      "2026년 포뮬러 1 시즌은 놀라움, 혼란, 팀 동료 전투, 때로는 오락으로 가득했습니다. 우리가 한 해 동안 실제로 본 것을 이해하려면 풀어야 할 것이 많습니다.",
-      "2026년형 신형 하이브리드 동력 장치는 훌쩍훌쩍 시즌을 시작했습니다. 팀은 이전에 MGU-H를 사용하여 터보를 회전시켜 정지 출발에서 부스트 압력을 얻었습니다. 그런 것들이 사라지고 출발선에서 벗어나거나 피트스톱에서 멀어지는 것은 마치 매주 쇼핑을 하러 가는 늙은 할머니와 조금 비슷했습니다.",
-      "게다가, 수확량은 광고된 내연기관과 전력의 50/50 분할에 충분하지 않았습니다. 처음에는 이로 인해 몇 가지 흥미로운 추월이 발생했습니다. 아니면 이를 플라이바이라고 불러야 할까요? 한 운전자는 배터리 전원이 남아 있지 않았고 다른 운전자는 즉시는 아니더라도 나중에 랩에서 역할이 바뀌기 위해서만 남았습니다."
      ]
     }
    ]
