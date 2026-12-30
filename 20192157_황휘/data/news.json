@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T07:57:01+00:00",
+ "updated": "2026-12-30T16:11:26+00:00",
  "failed": [
   "report",
-  "video"
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1801,6 +1801,132 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
+     "desc": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark. In…",
+     "link": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0qgKRzEY/s6/max-verstappen-red-bull-racing-a10885565-b707-2.jpg",
+     "date": "2026-12-30T14:00:02+00:00",
+     "author": "",
+     "id": "8c4cf52510",
+     "lead": [
+      "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark.",
+      "In Formula 1’s annual anonymous team bosses’ poll , Verstappen claimed first place for a sixth consecutive season - unbroken since 2021. Nine of the grid’s 11 teams submitted ballots, scored on the standard 25-to-1 grand prix points scale.",
+      "Verstappen earned the nod off a blistering late run - five wins and 10 podiums across the final 11 rounds - leaving Antonelli second despite the 20-year-old Italian’s 10-win, 442-point title breakthrough."
+     ],
+     "leadKo": [
+      "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark.",
+      "In Formula 1’s annual anonymous team bosses’ poll , Verstappen claimed first place for a sixth consecutive season - unbroken since 2021. Nine of the grid’s 11 teams submitted ballots, scored on the standard 25-to-1 grand prix points scale.",
+      "Verstappen earned the nod off a blistering late run - five wins and 10 podiums across the final 11 rounds - leaving Antonelli second despite the 20-year-old Italian’s 10-win, 442-point title breakthrough."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
+     "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
+     "desc": "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly applies to Franco…",
+     "link": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0Lde97P0/s6/franco-colapinto-alpine.jpg",
+     "date": "2026-12-30T13:00:03+00:00",
+     "author": "",
+     "id": "690509f108",
+     "lead": [
+      "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly applies to Franco Colapinto . The Argentine ultimately finished 12th in the championship and scored points on nine occasions, but those bare statistics certainly do not tell the whole story.",
+      "The 2026 season has been one of ups and downs for the 23-year-old Argentine. During an earlier interview – on a yacht in Monaco – Colapinto acknowledged that the opening weeks had been particularly difficult in terms of energy management, but he made significant strides from the Miami Grand Prix onwards, with five points finishes in the following seven race weekends.",
+      "The crash with team-mate Pierre Gasly in Baku followed, before another highlight towards the end of the season with sixth place in Las Vegas. A season of extremes, then, which Colapinto sums up during an exclusive end-of-year interview with Motorsport.com as, above all, a year in which he learned a lot."
+     ],
+     "leadKo": [
+      "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly applies to Franco Colapinto . The Argentine ultimately finished 12th in the championship and scored points on nine occasions, but those bare statistics certainly do not tell the whole story.",
+      "The 2026 season has been one of ups and downs for the 23-year-old Argentine. During an earlier interview – on a yacht in Monaco – Colapinto acknowledged that the opening weeks had been particularly difficult in terms of energy management, but he made significant strides from the Miami Grand Prix onwards, with five points finishes in the following seven race weekends.",
+      "The crash with team-mate Pierre Gasly in Baku followed, before another highlight towards the end of the season with sixth place in Las Vegas. A season of extremes, then, which Colapinto sums up during an exclusive end-of-year interview with Motorsport.com as, above all, a year in which he learned a lot."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
+     "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
+     "desc": "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team. The gift was…",
+     "link": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6x7L438Y/s6/lewis-hamilton-ferrari-a10885591-b708-2.jpg",
+     "date": "2026-12-30T12:24:08+00:00",
+     "author": "",
+     "id": "b9469ef047",
+     "lead": [
+      "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team.",
+      "The gift was confirmed on 27 December when Ferrari F1 team employee Mauro Apicella posted an unboxing video on Instagram with the caption “Thank you @lewishamilton”.",
+      "The video shows a card printed with the words “Happy Holidays from Lewis”, followed by a tin of tea, Fortnum’s shortbread rounds, cocoa-dusted truffles and a jar of strawberry preserve."
+     ],
+     "leadKo": [
+      "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team.",
+      "The gift was confirmed on 27 December when Ferrari F1 team employee Mauro Apicella posted an unboxing video on Instagram with the caption “Thank you @lewishamilton”.",
+      "The video shows a card printed with the words “Happy Holidays from Lewis”, followed by a tin of tea, Fortnum’s shortbread rounds, cocoa-dusted truffles and a jar of strawberry preserve."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
+     "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
+     "desc": "Seven-time Formula 1 champion Michael Schumacher’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million. The 1994 car, which is in…",
+     "link": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YXyKrp76/s6/cc892a21eb67d1f184b1ba0fcfb5d7-a10885574-b708-2.jpg",
+     "date": "2026-12-30T11:47:50+00:00",
+     "author": "",
+     "id": "d67ae4045b",
+     "lead": [
+      "Seven-time Formula 1 champion Michael Schumacher ’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million.",
+      "The 1994 car, which is in Giallo Bugatti yellow with a dark blue interior, will be offered by RM Sotheby’s at its Paris sale on 3 February, held at the Louvre Palace. It has covered just 6,047km (3,758 miles) from new, and has recently been shown at the 2025 Monaco Grand Prix and at Bugatti’s festival in Molsheim earlier this year.",
+      "Schumacher ordered the hypercar in 1994, the year he won his first F1 world title with Benetton, and collected it in person from Bugatti’s factory at Campogalliano in Italy on 28 April that year."
+     ],
+     "leadKo": [
+      "Seven-time Formula 1 champion Michael Schumacher ’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million.",
+      "The 1994 car, which is in Giallo Bugatti yellow with a dark blue interior, will be offered by RM Sotheby’s at its Paris sale on 3 February, held at the Louvre Palace. It has covered just 6,047km (3,758 miles) from new, and has recently been shown at the 2025 Monaco Grand Prix and at Bugatti’s festival in Molsheim earlier this year.",
+      "Schumacher ordered the hypercar in 1994, the year he won his first F1 world title with Benetton, and collected it in person from Bugatti’s factory at Campogalliano in Italy on 28 April that year."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
+     "title": "Charles Leclerc spotted in what could be latest luxury car in his collection",
+     "desc": "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father. Photos posted on…",
+     "link": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0Zq8Wp86/s6/charles-leclerc-ferrari-a10885568-b708-2.jpg",
+     "date": "2026-12-30T11:18:08+00:00",
+     "author": "",
+     "id": "be60a7382b",
+     "lead": [
+      "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father.",
+      "Photos posted on Instagram show the Monegasque with a silver Range Rover, which the account says is a new car for Leclerc and his wife Alexandra.",
+      "“Charles and Alexandra spotted this morning with Bianca in their new car! The trio drew attention this morning while out for a quick spin in their new car,” the account wrote on Instagram ."
+     ],
+     "leadKo": [
+      "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father.",
+      "Photos posted on Instagram show the Monegasque with a silver Range Rover, which the account says is a new car for Leclerc and his wife Alexandra.",
+      "“Charles and Alexandra spotted this morning with Bianca in their new car! The trio drew attention this morning while out for a quick spin in their new car,” the account wrote on Instagram ."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
+     "title": "Red Bull explains what was behind Max Verstappen's mysterious issue in 2026",
+     "desc": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke…",
+     "link": "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2y7Qzyg6/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-30T09:09:04+00:00",
+     "author": "",
+     "id": "fdaf520ce6",
+     "lead": [
+      "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example.",
+      "The Dutchman explained that the performance of his RB22 would sometimes deteriorate over the course of a session or race, particularly at the rear of the car. He could not say much more about it at the time, although it proved to be a persistent issue.",
+      "The problem was mentioned less frequently towards the end of the year, but when Motorsport.com asked Pierre Wache during an exclusive end-of-season interview whether that meant the issue had been resolved, the technical director replied: \"No, it's not gone. It's not gone, he's just not complaining about it.\""
+     ],
+     "leadKo": [
+      "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example.",
+      "The Dutchman explained that the performance of his RB22 would sometimes deteriorate over the course of a session or race, particularly at the rear of the car. He could not say much more about it at the time, although it proved to be a persistent issue.",
+      "The problem was mentioned less frequently towards the end of the year, but when Motorsport.com asked Pierre Wache during an exclusive end-of-season interview whether that meant the issue had been resolved, the technical director replied: \"No, it's not gone. It's not gone, he's just not complaining about it.\""
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
      "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
      "desc": "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid…",
      "link": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1862,132 +1988,6 @@
       "Pierre Gasly는 스트립의 야간 경주를 투르 드 프랑스 무대로 묘사했으며, 그랑프리는 352번의 추월이라는 역대 기록을 세웠습니다. 슬립스트림과 추월 모드의 조합은 특히 강력한 것으로 입증되어 운전자가 여러 위치를 잃고 사실상 펠로톤이 된 상태로 다시 떨어지게 되었습니다.",
       "그러나 한 운전자는 추월 모드 없이 여러 바퀴를 주행했고 Verstappen은 Motorsport.com과의 독점 인터뷰에서 다음과 같은 농담을 했습니다."
      ]
-    },
-    {
-     "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
-     "desc": "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him unpopular again.…",
-     "link": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6VRqpe76/s6/mohammed-bin-sulayem-president-a10885454-b708-2.jpg",
-     "date": "2026-12-29T14:11:46+00:00",
-     "author": "",
-     "id": "bd2b3156a3",
-     "titleKo": "FIA 회장 Ben Sulayem은 급여를 제한하기 위해 F1 드라이버 급여 수당을 요구합니다.",
-     "descKo": "FIA 회장 모하메드 벤 술라엠(Mohammed Ben Sulayem)은 포뮬러 1이 드라이버 급여에 상한선을 두는 것을 고려해야 한다고 제안했으며, 그 아이디어가 그를 다시 인기 없게 만들 것이라고 농담했습니다.…",
-     "lead": [
-      "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him unpopular again.",
-      "Speaking at the World Sports Summit in Dubai on Monday, Ben Sulayem pointed to the huge sums earned by F1’s highest-paid drivers, as reported by Motorsport.com’s Brazilian edition .",
-      "“Some drivers, without naming names, we are talking about more than $110million,” the FIA president said. “So let’s not set a cap. Let’s call it an allowance, so they don’t get upset. I’m sure I’ll soon be hated again.”"
-     ],
-     "leadKo": [
-      "FIA 회장 모하메드 벤 술라엠(Mohammed Ben Sulayem)은 포뮬러 1이 드라이버 급여에 상한선을 두는 것을 고려해야 한다고 제안했으며, 그 아이디어가 그를 다시 인기 없게 만들 것이라고 농담했습니다.",
-      "월요일 두바이에서 열린 세계 스포츠 서밋에서 Ben Sulayem은 Motorsport.com의 브라질 판에서 보도한 바와 같이 F1에서 가장 높은 연봉을 받는 드라이버들이 벌어들인 막대한 액수를 지적했습니다.",
-      "FIA 회장은 “이름을 밝히지 않은 일부 드라이버의 금액은 1억 1천만 달러가 넘습니다.”라고 말했습니다. \"그럼 상한선을 정하지 말자. 용돈이라고 해서 그 사람들이 속상해하지 않게 하자. 머지않아 또 미움을 받을 게 뻔하다.\""
-     ]
-    },
-    {
-     "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
-     "desc": "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque. The photos,…",
-     "link": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg",
-     "date": "2026-12-29T13:35:03+00:00",
-     "author": "",
-     "id": "0ade65d475",
-     "titleKo": "루이스 해밀턴이 페라리 아말피를 타고 뉴욕에서 커피를 마시다",
-     "descKo": "루이스 해밀턴(Lewis Hamilton)은 페라리 차고를 뉴욕 거리로 교체하고 페라리 아말피(Ferrari Amalfi)와 함께 주연을 맡은 이탈리아 브랜드가 공개한 새로운 이미지 세트를 공개했습니다. 사진은,…",
-     "lead": [
-      "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque.",
-      "The photos, taken by Ferrari USA and shared by Hypebeast in a collaboration post with Hamilton and Ferrari, show the Scuderia driver outside the company’s recently opened Ferrari Style flagship in SoHo.",
-      "Hamilton, coffee cup in hand, wears a long cream trench coat, wide-leg trousers and dark sunglasses, with a dark green Amalfi parked on the cobbled street beside him."
-     ],
-     "leadKo": [
-      "루이스 해밀턴(Lewis Hamilton)은 페라리 차고를 뉴욕 거리로 교체하고 페라리 아말피(Ferrari Amalfi)와 함께 주연을 맡은 이탈리아 브랜드가 공개한 새로운 이미지 세트를 공개했습니다.",
-      "Ferrari USA가 촬영하고 Hypebeast가 해밀턴 및 페라리와의 콜라보레이션 게시물에서 공유한 사진은 회사가 최근 소호에 오픈한 페라리 스타일 플래그십 밖에 있는 스쿠데리아 드라이버를 보여줍니다.",
-      "손에 커피잔을 들고 있는 해밀턴은 크림색의 긴 트렌치 코트와 와이드 팬츠, 짙은 선글라스를 착용하고 있으며, 그의 옆 자갈길에는 짙은 녹색의 아말피가 주차되어 있습니다."
-     ]
-    },
-    {
-     "title": "Sepang denies talks over hosting F1’s 2027 season opener",
-     "desc": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain. Reports from a…",
-     "link": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0qgKpWBY/s6/lewis-hamilton-ferrari-a10885434-b708-2.jpg",
-     "date": "2026-12-29T12:39:40+00:00",
-     "author": "",
-     "id": "5e5ece3f68",
-     "titleKo": "세팡, F1의 2027년 시즌 개막전 개최 논의 거부",
-     "descKo": "세팡 인터내셔널 서킷(Sepang International Circuit)은 2027년 포뮬러 1 시즌의 개막전을 주최하거나 바레인으로부터 프리시즌 테스트를 인수하기 위한 협상이 진행 중이라는 사실을 부인했습니다. 보고서는…",
-     "lead": [
-      "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain.",
-      "Reports from a number of European recently had suggested that Liberty Media had asked Sepang’s organisers to remain ready to host a race due to questions over whether Bahrain will be able to stage its race weekend at the start of the year.",
-      "But in a statement issued on Tuesday, the circuit confirmed there were no plans in place for such a thing."
-     ],
-     "leadKo": [
-      "세팡 인터내셔널 서킷(Sepang International Circuit)은 2027년 포뮬러 1 시즌의 개막전을 주최하거나 바레인으로부터 프리시즌 테스트를 인수하기 위한 협상이 진행 중이라는 사실을 부인했습니다.",
-      "최근 여러 유럽인의 보도에 따르면 Liberty Media는 바레인이 연초에 경주 주말을 개최할 수 있을지에 대한 질문으로 인해 Sepang의 주최측에 경주 개최 준비를 유지하도록 요청했다고 합니다.",
-      "그러나 화요일에 발표된 성명에서 회로는 그러한 일에 대한 계획이 없음을 확인했습니다."
-     ]
-    },
-    {
-     "title": "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”",
-     "desc": "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship. After finishing as runner-up in GP2 in…",
-     "link": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6D1wQR90/s6/1-rebellion-racing-rebellion-r-a10885425-b708-2.jpg",
-     "date": "2026-12-29T12:08:31+00:00",
-     "author": "",
-     "id": "d3e867735c",
-     "titleKo": "Brawn의 타이틀 우승 F1 자리를 놓친 Bruno Senna: “도박을 해야 합니다”",
-     "descKo": "전 포뮬러 1 드라이버 브루노 세나는 2009년 월드 챔피언십 우승팀에 합류하게 된 과정을 회상했습니다. GP2 준우승 후…",
-     "lead": [
-      "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship.",
-      "After finishing as runner-up in GP2 in 2008, the Brazilian tested for Honda at Barcelona at the end of that year, and was in the running for a race seat alongside Jenson Button for 2009.",
-      "Speaking to Jodie Kidd on her Kidd in a Sweet Shop YouTube channel, Senna said getting the test had been a struggle in itself, as he was not managed by an established F1 figure."
-     ],
-     "leadKo": [
-      "전 포뮬러 1 드라이버 브루노 세나는 2009년 월드 챔피언십 우승팀에 합류하게 된 과정을 회상했습니다.",
-      "2008년 GP2에서 준우승을 차지한 브라질 선수는 그해 말 바르셀로나에서 Honda 테스트를 거쳤고 2009년에는 Jenson Button과 함께 레이스 시트를 놓고 경쟁했습니다.",
-      "Senna는 자신의 Kidd in a Sweet Shop YouTube 채널에서 Jodie Kidd와 대화하면서 자신이 확립된 F1 인물의 관리를 받지 않았기 때문에 테스트를 받는 것 자체가 힘든 일이었다고 말했습니다."
-     ]
-    },
-    {
-     "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
-     "desc": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live. Williams…",
-     "link": "https://www.motorsport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885390/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
-     "date": "2026-12-29T11:54:39+00:00",
-     "author": "",
-     "id": "02a1341a1e",
-     "titleKo": "윌리엄스의 50번째 축하 행사가 자부심과 죄책감의 이상한 혼합이 될 이유",
-     "descKo": "2027년 시즌은 F1의 가장 오래된 팀 중 하나가 탄생한 지 50주년이 되는 해입니다. 윌리엄스는 2월 8일에 50세가 되는데, 이 순간은 런던에서 W50 Live라는 팬 이벤트로 기념될 예정입니다. 윌리엄스…",
-     "lead": [
-      "The 2027 season marks the 50th anniversary of one of F1's oldest teams.",
-      "Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live.",
-      "Williams is celebrating its half-century milestone with mixed emotions. The team Sir Frank Williams and Patrick Head built from humble beginnings became one of the most successful outfits in F1. Williams collected nine constructors' titles, seven drivers' championships and 114 race wins so far."
-     ],
-     "leadKo": [
-      "2027년 시즌은 F1의 가장 오래된 팀 중 하나가 탄생한 지 50주년이 되는 해입니다.",
-      "윌리엄스는 2월 8일에 50세가 되는데, 이 순간은 런던에서 W50 Live라는 팬 이벤트로 기념될 예정입니다.",
-      "윌리엄스는 반세기의 이정표를 복잡한 감정으로 축하하고 있습니다. 프랭크 윌리엄스 경(Sir Frank Williams)과 패트릭 헤드(Patrick Head)가 소박하게 시작하여 만든 팀은 F1에서 가장 성공적인 팀 중 하나가 되었습니다. Williams는 지금까지 9개의 컨스트럭터 타이틀, 7개의 드라이버 챔피언십, 114개의 레이스 우승을 획득했습니다."
-     ]
-    },
-    {
-     "title": "Zak Brown puts McLaren Speedtail production prototype up for sale",
-     "desc": "McLaren Racing CEO Zak Brown is selling his McLaren Speedtail, which he turned heads in when he pulled up to the Silverstone paddock for the 2025 British Grand Prix weekend. The…",
-     "link": "https://www.motorsport.com/f1/news/zak-brown-puts-mclaren-speedtail-production-prototype-up-for-sale/10885415/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6l9rEnN0/s6/zak-brown-mclaren-a10885415-b708-2.jpg",
-     "date": "2026-12-29T11:50:05+00:00",
-     "author": "",
-     "id": "3880ad17d8",
-     "titleKo": "Zak Brown, McLaren Speedtail 생산 프로토타입 판매",
-     "descKo": "McLaren Racing CEO Zak Brown이 2025 영국 그랑프리 주말을 위해 Silverstone 목장에 차를 세웠을 때 그의 McLaren Speedtail을 판매합니다. 그만큼…",
-     "lead": [
-      "McLaren Racing CEO Zak Brown is selling his McLaren Speedtail, which he turned heads in when he pulled up to the Silverstone paddock for the 2025 British Grand Prix weekend.",
-      "The car is chassis 990009, better known as Production Prototype 1, or PP1. It has been listed by Tom Hartley Jnr , which says it is selling the car directly on Brown’s behalf. No price is given, with the 2019 car listed as price on application.",
-      "“Production Prototype 1 [PP1] is a particularly significant example of the McLaren Speedtail, having played an important role in the development of the fastest road car McLaren has ever produced. Further enhancing its provenance, it has had just one private owner, Zak Brown, CEO of McLaren Racing, from whom we are delighted to be offering the car directly,” the listing states."
-     ],
-     "leadKo": [
-      "McLaren Racing CEO Zak Brown이 2025 영국 그랑프리 주말을 위해 Silverstone 목장에 차를 세웠을 때 그의 McLaren Speedtail을 판매합니다.",
-      "자동차는 섀시 990009이며 생산 프로토타입 1 또는 PP1로 더 잘 알려져 있습니다. Tom Hartley Jnr이 이 차량을 등록했는데, 그는 Brown을 대신하여 직접 자동차를 판매하고 있다고 말합니다. 가격은 제공되지 않으며 2019년 차량이 신청 시 가격으로 기재되어 있습니다.",
-      "\"생산 프로토타입 1(PP1)은 McLaren Speedtail의 특히 중요한 예로서 McLaren이 지금까지 생산한 가장 빠른 도로용 자동차의 개발에 중요한 역할을 했습니다. 그 출처를 더욱 강화하면서 개인 소유주인 McLaren Racing의 CEO인 Zak Brown이 있었으며 그로부터 직접 자동차를 제공하게 된 것을 기쁘게 생각합니다.\"라고 목록에 명시되어 있습니다."
-     ]
     }
    ]
   },
@@ -1995,6 +1995,27 @@
    "source": "The Race",
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
+    {
+     "title": "F1 driver salary 'allowance'? Ben Sulayem's next targets",
+     "desc": "FIA president addresses costs in F1, a 12th team and a reduced calendar",
+     "link": "https://www.the-race.com/formula-1/f1-driver-salary-allowance-ben-sulayems-next-targets/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1447916_HiRes.jpg",
+     "date": "2026-12-30T09:02:53+00:00",
+     "author": "Scott Mitchell-Malm",
+     "id": "721bb313ce",
+     "lead": [
+      "FIA president Mohammed Ben Sulayem has outlined the next changes he wants to make to Formula 1.",
+      "The president of the governing body made comments regarding the cost of F1, the chances of a 12th team joining the grid, and the 24-race F1 calendar, at the World Sports Summit in Dubai.",
+      "Ben Sulayem said that after F1, its teams, and the FIA have agreed a move to V8 engines for 2030, cutting costs is the next priority."
+     ],
+     "leadKo": [
+      "FIA president Mohammed Ben Sulayem has outlined the next changes he wants to make to Formula 1.",
+      "The president of the governing body made comments regarding the cost of F1, the chances of a 12th team joining the grid, and the 24-race F1 calendar, at the World Sports Summit in Dubai.",
+      "Ben Sulayem said that after F1, its teams, and the FIA have agreed a move to V8 engines for 2030, cutting costs is the next priority."
+     ],
+     "titleKo": "",
+     "descKo": ""
+    },
     {
      "title": "Fans finally repaid from $3million pool over F1's 2023 Las Vegas practice debacle",
      "desc": "2023 ticket holders get payout from $3m pool after loose manhole cover caused FP1 to be cancelled and led fans to miss FP2",
@@ -2161,27 +2182,6 @@
       "Racing Bulls는 2026년 역사상 가장 성공적인 Formula 1 시즌을 즐겼으며 컨스트럭터 챔피언십에서 5위를 차지했습니다. 그리고 팀장인 Alan Permane은 역사적으로 미흡했던 팀이 잠재력을 발휘할 수 있도록 하는 데 핵심적인 역할을 했습니다.",
       "Red Bull의 두 번째 팀은 현재 이름을 사용하든 Toro Rosso 또는 AlphaTauri라는 이전 이름을 사용하든 관계없이 달성해야 할 결과를 얻지 못한 경우가 너무 많습니다. 확실히 미드필더 팀이기 때문에 챔피언십에서 우승해야 한다는 말은 아니지만 챔피언십 위치가 자동차 속도에 맞지 않는 경우가 너무 많았습니다.",
       "각 팀의 주말 중 가장 빠른 단일 랩을 전체 최고 속도의 백분율로 취한 다음 시즌 전체의 평균을 구하는 슈퍼타임 지표에서는 Racing Bulls가 2026년에 5번째로 빠른 자동차로 선정되었습니다. 그 결과는 이번 시즌과 일치했을 뿐만 아니라, 가느다란 평균 속도 차이가 시사하는 것보다 6위인 Alpine에 비해 더 큰 차이를 보였습니다."
-     ]
-    },
-    {
-     "title": "Every GP2/F2 champion ranked from worst to best",
-     "desc": "F2 has its latest champion in Alex Dunne but where does he rank among the 22 in GP2/F2's 22-year history?",
-     "link": "https://www.the-race.com/formula-1/every-gp2-f2-champion-ranked/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460336_HiRes.jpg",
-     "date": "2026-12-24T10:17:00+00:00",
-     "author": "The Race Team",
-     "id": "94a854b39e",
-     "titleKo": "모든 GP2/F2 챔피언은 최악에서 최고까지 순위가 매겨졌습니다.",
-     "descKo": "F2의 최신 챔피언은 Alex Dunne입니다. 하지만 그는 GP2/F2의 22년 역사에서 22위 안에 들까요?",
-     "lead": [
-      "Five years ago, we debuted a feature ranking every champion of F1’s main feeder series, F2/GP2, to coincide with the title success of Alpine junior Oscar Piastri.",
-      "Now another Alpine junior, Alex Dunne, has won the F2 crown, we've once again revisited and updated our ranking of every F2/GP2 champion since the championship began in 2005, based on their title-winning season, their prior experience and the competition they faced. While it might be discussed, what they did after winning the title isn't factored in.",
-      "Davide Valsecchi isn’t the only driver on this list who became a beloved commentator and pundit not long after their GP2 title, nor the only one whose international motorsport career seemed to fizzle out very shortly after the title-winning season."
-     ],
-     "leadKo": [
-      "5년 전, 우리는 알파인 주니어 Oscar Piastri의 타이틀 성공에 맞춰 F1 메인 피더 시리즈인 F2/GP2의 모든 챔피언 순위를 매기는 특집을 선보였습니다.",
-      "이제 또 다른 알파인 주니어인 Alex Dunne이 F2 왕관을 획득했습니다. 우리는 2005년 챔피언십이 시작된 이후 모든 F2/GP2 챔피언의 타이틀 우승 시즌, 이전 경험 및 직면한 경쟁을 기반으로 다시 한 번 모든 F2/GP2 챔피언의 순위를 재검토하고 업데이트했습니다. 논의될 수도 있지만, 타이틀을 획득한 후 그들이 한 일은 고려되지 않습니다.",
-      "다비데 발세키(Davide Valsecchi)는 GP2 타이틀을 획득한 지 얼마 되지 않아 사랑받는 해설가이자 전문가가 된 유일한 드라이버가 아니며, 타이틀 획득 시즌 직후에 국제 모터스포츠 경력이 흐지부지되는 것처럼 보였던 유일한 드라이버도 아닙니다."
      ]
     }
    ]
@@ -2386,6 +2386,30 @@
    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg",
    "items": [
     {
+     "title": "ALL Race Highlights From The 2026 F2 Season!",
+     "desc": "Relive the key moments from all 29 races of the tenth season of Formula 2!",
+     "link": "https://www.youtube.com/watch?v=GezVhhDOAfI",
+     "image": "https://i.ytimg.com/vi/GezVhhDOAfI/hqdefault.jpg",
+     "date": "2026-12-30T15:00:07+00:00",
+     "author": "FORMULA 1",
+     "videoId": "GezVhhDOAfI",
+     "id": "98dcc1f0fb",
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
+     "title": "A Random Day In ____ 👀",
+     "desc": "A lot has happened in 2026, that's for sure!",
+     "link": "https://www.youtube.com/watch?v=44PPjdg0SZo",
+     "image": "https://i.ytimg.com/vi/44PPjdg0SZo/hqdefault.jpg",
+     "date": "2026-12-30T14:00:23+00:00",
+     "author": "FORMULA 1",
+     "videoId": "44PPjdg0SZo",
+     "id": "6706743857",
+     "titleKo": "",
+     "descKo": ""
+    },
+    {
      "title": "Explained: Manufacturing | F1 Car vs Road Car | Aramco",
      "desc": "In the latest episode of Aramco’s F1 Car vs Road Car, Sam Collins takes a closer look at manufacturing processes.",
      "link": "https://www.youtube.com/watch?v=pzDQfewsGlo",
@@ -2467,30 +2491,6 @@
      "videoId": "xC3LhWtsA8Q",
      "id": "91a4edbecc",
      "titleKo": "새로운 Albono 밈 콘텐츠 알림! 🚨 🎁",
-     "descKo": ""
-    },
-    {
-     "title": "Fernando's Gift For Lando Was So Smart! 🧠",
-     "desc": "A driver number conundrum formed part of Fernando Alonso's Secret Santa gift for Lando Norris this year!",
-     "link": "https://www.youtube.com/watch?v=5BFsELzxxQc",
-     "image": "https://i.ytimg.com/vi/5BFsELzxxQc/hqdefault.jpg",
-     "date": "2026-12-23T15:15:07+00:00",
-     "author": "FORMULA 1",
-     "videoId": "5BFsELzxxQc",
-     "id": "8ef19e3c34",
-     "titleKo": "란도를 위한 페르난도의 선물은 정말 똑똑했어요! 🧠",
-     "descKo": ""
-    },
-    {
-     "title": "The F1 Grid Does Secret Santa 2026!",
-     "desc": "The annual tradition returns with some hilarious festive gifting throughout the grid.",
-     "link": "https://www.youtube.com/watch?v=VauCbJ1lKJA",
-     "image": "https://i.ytimg.com/vi/VauCbJ1lKJA/hqdefault.jpg",
-     "date": "2026-12-23T15:00:25+00:00",
-     "author": "FORMULA 1",
-     "videoId": "VauCbJ1lKJA",
-     "id": "4aadce7d81",
-     "titleKo": "F1 Grid가 Secret Santa 2026을 선보입니다!",
      "descKo": ""
     }
    ]
