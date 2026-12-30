@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-30T00:42:19+00:00",
+ "updated": "2026-12-30T07:57:01+00:00",
  "failed": [
-  "report"
+  "report",
+  "video"
  ],
  "tabs": {
   "report": {
@@ -1807,6 +1808,8 @@
      "date": "2026-12-29T23:18:22+00:00",
      "author": "",
      "id": "c60d30c5a4",
+     "titleKo": "포뮬러 1의 드라이버들이 겨울 폐쇄 기간 동안 크리스마스를 보낸 방법",
+     "descKo": "바레인 프리시즌 테스트를 앞두고 1월 2일 작업이 재개되기 전 FIA의 의무적인 12월 24일부터 1월 1일까지 겨울 폐쇄 조치에 따라 Formula 1의 공장이 폐쇄되면서 그리드는…",
      "lead": [
       "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season testing, the grid made the most of its quietest week of the year.",
       "Here is how F1’s stars spent Christmas 2026.",
@@ -1816,9 +1819,7 @@
       "FIA의 의무적인 12월 24일부터 1월 1일까지의 겨울 폐쇄 조치에 따라 Formula 1의 공장이 폐쇄되면서 바레인 프리시즌 테스트를 앞두고 작업이 재개되는 1월 2일에 그리드는 일년 중 가장 조용한 한 주를 최대한 활용했습니다.",
       "F1 스타들이 2026년 크리스마스를 보낸 방법은 다음과 같습니다.",
       "키미 안토넬리(메르세데스): 12월 21일 로마에서 교황 레오 14세와 로마에서 이탈리아 총리 조르지아 멜로니를 만나 폭풍처럼 몰아치는 12월을 보낸 후, 20세의 F1 챔피언은 아버지 마르코와 여동생 매기와 함께 집에서 \"모두 즐거운 크리스마스 보내세요. 사랑하는 사람들과 함께 멋진 하루 보내세요\"라는 글을 올리며 메르세데스에게 이상적인 휴가는 파스타와 잠뿐이라고 말했습니다."
-     ],
-     "titleKo": "포뮬러 1의 드라이버들이 겨울 폐쇄 기간 동안 크리스마스를 보낸 방법",
-     "descKo": "바레인 프리시즌 테스트를 앞두고 1월 2일 작업이 재개되기 전 FIA의 의무적인 12월 24일부터 1월 1일까지 겨울 폐쇄 조치에 따라 Formula 1의 공장이 폐쇄되면서 그리드는…"
+     ]
     },
     {
      "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
