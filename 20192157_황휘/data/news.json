@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-30T22:09:21+00:00",
+ "updated": "2026-12-31T02:45:50+00:00",
  "failed": [
-  "report"
+  "report",
+  "column"
  ],
  "tabs": {
   "report": {
@@ -1807,6 +1808,8 @@
      "date": "2026-12-30T20:00:04+00:00",
      "author": "",
      "id": "f6d3169af5",
+     "titleKo": "Eddie Irvine: Ferrari의 Lewis Hamilton-Charles Leclerc 행은 '방에서 똑바로 진행했어야 했습니다.'",
+     "descKo": "전 포뮬러 1 드라이버인 Eddie Irvine은 페라리가 올해 Charles Leclerc와 Lewis Hamilton 사이의 긴장감을 너무 공개적으로 드러냈다고 믿습니다. 페라리 동료들…",
      "lead": [
       "Former Formula 1 driver Eddie Irvine believes Ferrari allowed the tension between Charles Leclerc and Lewis Hamilton to play out far too publicly this year.",
       "The Ferrari team-mates had several on-track flashpoints during 2026, the most damaging of them in Mexico City, where Hamilton, starting from pole, felt their first-lap clash had cost the Maranello outfit victory and said the team needed “serious talks“.",
@@ -1816,9 +1819,7 @@
       "전 포뮬러 1 드라이버인 Eddie Irvine은 페라리가 올해 Charles Leclerc와 Lewis Hamilton 사이의 긴장감을 너무 공개적으로 드러냈다고 믿습니다.",
       "페라리 팀 동료들은 2026년 트랙에서 몇 차례 인화점을 겪었는데, 그 중 멕시코 시티에서 가장 큰 피해를 입었습니다. 해밀턴은 폴에서 출발하여 첫 번째 랩 충돌로 인해 마라넬로 복장의 승리가 손실되었다고 느꼈고 팀이 \"진지한 대화\"가 필요하다고 말했습니다.",
       "Irvine은 1993년 중반부터 2007년 말까지 팀을 이끌었던 Todt의 지휘 하에 Ferrari에서 4시즌을 보냈습니다. 그는 F1.com에 프랑스인이 문제를 공개적으로보다는 팀 내부에서 처리하도록 했다고 말했습니다."
-     ],
-     "titleKo": "Eddie Irvine: Ferrari의 Lewis Hamilton-Charles Leclerc 행은 '방에서 똑바로 진행했어야 했습니다.'",
-     "descKo": "전 포뮬러 1 드라이버인 Eddie Irvine은 페라리가 올해 Charles Leclerc와 Lewis Hamilton 사이의 긴장감을 너무 공개적으로 드러냈다고 믿습니다. 페라리 동료들…"
+     ]
     },
     {
      "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
@@ -1828,6 +1829,8 @@
      "date": "2026-12-30T18:00:02+00:00",
      "author": "",
      "id": "d3cf36822f",
+     "titleKo": "조카 Bruno Senna가 설명하는 Ayrton Senna의 모나코 예선 랩 \"흐름\"",
+     "descKo": "전 Formula 1 드라이버 Bruno Senna는 세 번의 챔피언이자 F1의 전설인 그의 삼촌인 Ayrton Senna가 최고의 선수 중 하나를 생산할 수 있었던 정신 상태에 대해 공개했습니다.",
      "lead": [
       "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the greatest qualifying laps in the history of the series.",
       "At Monaco in 1988, Ayrton put his McLaren on pole by almost a second and a half from team-mate Alain Prost, and later described the lap as an almost out-of-body experience.",
@@ -1837,9 +1840,7 @@
       "전 Formula 1 드라이버 Bruno Senna는 3회 챔피언이자 F1의 전설인 그의 삼촌인 Ayrton Senna가 시리즈 역사상 가장 훌륭한 예선 랩 중 하나를 기록할 수 있었던 정신 상태에 대해 밝혔습니다.",
       "1988년 모나코에서 Ayrton은 그의 McLaren을 팀 동료인 Alain Prost보다 거의 1.5초 반 차이로 몰아붙였고 나중에 그 랩을 거의 유체이탈 경험에 가깝다고 설명했습니다.",
       "Bruno는 McLaren Senna를 타고 Monte Carlo 거리를 운전하면서 그녀의 Kidd in a Sweet Shop YouTube 채널에서 Jodie Kidd와 대화하면서 Ayrton이 그에게 유명한 예선 랩을 설명했다고 말했습니다."
-     ],
-     "titleKo": "조카 Bruno Senna가 설명하는 Ayrton Senna의 모나코 예선 랩 \"흐름\"",
-     "descKo": "전 Formula 1 드라이버 Bruno Senna는 세 번의 챔피언이자 F1의 전설인 그의 삼촌인 Ayrton Senna가 최고의 선수 중 하나를 생산할 수 있었던 정신 상태에 대해 공개했습니다."
+     ]
     },
     {
      "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
@@ -1849,6 +1850,8 @@
      "date": "2026-12-30T17:00:05+00:00",
      "author": "",
      "id": "0e3e41558f",
+     "titleKo": "F1 2026 요약: Racing Bulls가 역대 최고의 시즌 이후 미드필더 선두를 달리고 있습니다.",
+     "descKo": "Racing Bulls는 존재 기간 동안 4번의 6위를 차지한 후 한 단계 더 나아가 처음으로 Formula 1의 미드필더를 이끌었습니다. 영국-이탈리아 팀은 그렇지 않을 수도 있습니다…",
      "lead": [
       "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time.",
       "The Anglo-Italian team may not have scaled the dizzy heights of Isack Hadjar 's shock 2025 podium in Zandvoort, as the team's highlights were Monaco, where Liam Lawson and Arvid Lindblad benefitted from penalties for rivals to take fifth and sixth, and Silverstone where the pair scored sixth and seventh. But what it did have in 2026 was a remarkable consistency. After initially chasing down Alpine , there were only a few weekends since Barcelona…",
@@ -1858,9 +1861,7 @@
       "Racing Bulls는 존재 기간 동안 4번의 6위를 차지한 후 한 단계 더 나아가 처음으로 Formula 1의 미드필더를 이끌었습니다.",
       "영국-이탈리아 팀은 Zandvoort에서 열린 Isack Hadjar의 쇼크 2025 연단의 아찔한 높이를 오르지 못했을 수도 있습니다. 팀의 하이라이트는 Liam Lawson과 Arvid Lindblad가 페널티킥으로 혜택을 받아 라이벌이 5위와 6위를 차지하고 Silverstone이 6위와 7위를 차지했기 때문입니다. 그러나 2026년에 보여준 것은 놀라운 일관성이었습니다. 처음에 알파인을 추격한 후, 바르셀로나 이후 주말이 몇 번 남지 않았습니다…",
       "Racing Bull의 2026년 통계가 전체 이야기를 말해줍니다. 팀은 23개 그랑프리 중 19개에서 점수를 얻었으며 드라이버는 합쳐서 26개를 톱 10에 진입했습니다. Lindblad는 인상적인 처녀 캠페인에서 3분기에 16번 도달했는데, 이는 2007년 루이스 해밀턴의 신인 기록인 17번에 단 한 번 모자랐습니다. Lawson은 팀에서 3분기에 14번 도달했습니다. Red Bull의 모 팀에서 Hadjar를 대신하여 3번의 주말을 보냈고 Yuki Tsunoda가 자신의…"
-     ],
-     "titleKo": "F1 2026 요약: Racing Bulls가 역대 최고의 시즌 이후 미드필더 선두를 달리고 있습니다.",
-     "descKo": "Racing Bulls는 존재 기간 동안 4번의 6위를 차지한 후 한 단계 더 나아가 처음으로 Formula 1의 미드필더를 이끌었습니다. 영국-이탈리아 팀은 그렇지 않을 수도 있습니다…"
+     ]
     },
     {
      "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
@@ -1870,6 +1871,8 @@
      "date": "2026-12-30T14:00:02+00:00",
      "author": "",
      "id": "8c4cf52510",
+     "titleKo": "Max Verstappen이 챔피언 Kimi Antonelli를 누르고 F1 팀 보스의 2026 투표에서 승리했습니다.",
+     "descKo": "Max Verstappen은 2026년 다섯 번째 Formula 1 타이틀을 놓쳤고, 새로운 챔피언인 Kimi Antonelli에 101점 뒤처졌습니다. 그럼에도 불구하고 피트월은 여전히 ​​그를 벤치마크로 여긴다. 안에…",
      "lead": [
       "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark.",
       "In Formula 1’s annual anonymous team bosses’ poll , Verstappen claimed first place for a sixth consecutive season - unbroken since 2021. Nine of the grid’s 11 teams submitted ballots, scored on the standard 25-to-1 grand prix points scale.",
@@ -1879,9 +1882,7 @@
       "Max Verstappen은 2026년 다섯 번째 Formula 1 타이틀을 놓쳤고, 새로운 챔피언인 Kimi Antonelli에 101점 뒤처졌습니다. 그럼에도 불구하고 피트월은 여전히 ​​그를 벤치마크로 여긴다.",
       "Formula 1의 연례 익명 팀 보스 여론 조사에서 Verstappen은 2021년 이후 연속으로 6시즌 연속 1위를 차지했습니다. 그리드의 11개 팀 중 9개 팀이 표준 25 대 1 그랑프리 포인트 척도로 득점한 투표 용지를 제출했습니다.",
       "Verstappen은 마지막 11 라운드에서 5번의 승리와 10번의 시상대를 달성하는 맹렬한 후반 경기에서 고개를 끄덕였습니다. Antonelli는 20세의 이탈리아 선수가 10승, 442점 타이틀 돌파에도 불구하고 2위를 차지했습니다."
-     ],
-     "titleKo": "Max Verstappen이 챔피언 Kimi Antonelli를 누르고 F1 팀 보스의 2026 투표에서 승리했습니다.",
-     "descKo": "Max Verstappen은 2026년 다섯 번째 Formula 1 타이틀을 놓쳤고, 새로운 챔피언인 Kimi Antonelli에 101점 뒤처졌습니다. 그럼에도 불구하고 피트월은 여전히 ​​그를 벤치마크로 여긴다. 안에…"
+     ]
     },
     {
      "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
@@ -1891,6 +1892,8 @@
      "date": "2026-12-30T13:00:03+00:00",
      "author": "",
      "id": "690509f108",
+     "titleKo": "\"우리는 바닥에 있었지만 다시 일어섰다\" – 바쿠 충돌과 F1 2026에 대한 프랑코 콜라핀토",
+     "descKo": "2026년 포뮬러 1 시즌은 특히 새로운 규정을 둘러싼 모든 논쟁으로 인해 많은 사람들에게 롤러코스터를 타는 것이었지만 이는 확실히 프랑코에게도 적용됩니다…",
      "lead": [
       "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly applies to Franco Colapinto . The Argentine ultimately finished 12th in the championship and scored points on nine occasions, but those bare statistics certainly do not tell the whole story.",
       "The 2026 season has been one of ups and downs for the 23-year-old Argentine. During an earlier interview – on a yacht in Monaco – Colapinto acknowledged that the opening weeks had been particularly difficult in terms of energy management, but he made significant strides from the Miami Grand Prix onwards, with five points finishes in the following seven race weekends.",
@@ -1900,9 +1903,7 @@
       "2026년 포뮬러 1 시즌은 특히 새로운 규정을 둘러싼 모든 논쟁으로 인해 많은 사람들에게 롤러코스터를 타는 것과 같았지만 이는 확실히 프랑코 콜라핀토에게도 적용됩니다. 아르헨티나인은 최종적으로 챔피언십에서 12위를 기록했고 9차례에 걸쳐 득점을 기록했지만, 이러한 단순한 통계만으로 전체 이야기를 말해 주는 것은 아닙니다.",
       "2026년 시즌은 23세의 아르헨티나인에게 우여곡절의 시즌 중 하나였습니다. 이전 인터뷰에서 – 모나코의 요트에서 – Colapinto는 개막 주가 에너지 관리 측면에서 특히 어려웠음을 인정했지만 마이애미 그랑프리 이후로 상당한 진전을 이루었고 다음 7번의 ​​레이스 주말 동안 5점을 획득했습니다.",
       "바쿠에서 팀 동료인 피에르 가슬리와의 충돌이 이어졌고, 라스베거스에서 6위로 시즌이 끝날 무렵 또 다른 하이라이트가 있었습니다. Colapinto는 Motorsport.com과의 연말 독점 인터뷰에서 극한의 시즌을 무엇보다도 그가 많은 것을 배운 한 해로 요약했습니다."
-     ],
-     "titleKo": "\"우리는 바닥에 있었지만 다시 일어섰다\" – 바쿠 충돌과 F1 2026에 대한 프랑코 콜라핀토",
-     "descKo": "2026년 포뮬러 1 시즌은 특히 새로운 규정을 둘러싼 모든 논쟁으로 인해 많은 사람들에게 롤러코스터를 타는 것이었지만 이는 확실히 프랑코에게도 적용됩니다…"
+     ]
     },
     {
      "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
@@ -1912,6 +1913,8 @@
      "date": "2026-12-30T12:24:08+00:00",
      "author": "",
      "id": "b9469ef047",
+     "titleKo": "루이스 해밀턴이 페라리 F1 스탭들에게 보낸 2026년 크리스마스 선물 공개",
+     "descKo": "팀의 많은 변화에 이어 두 번째 크리스마스를 맞아 루이스 해밀턴의 카드가 담긴 포트넘 앤 메이슨 상자가 페라리 직원에게 전달되었습니다. 선물은…",
      "lead": [
       "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team.",
       "The gift was confirmed on 27 December when Ferrari F1 team employee Mauro Apicella posted an unboxing video on Instagram with the caption “Thank you @lewishamilton”.",
@@ -1921,9 +1924,7 @@
       "팀의 많은 변화에 이어 두 번째 크리스마스를 맞아 루이스 해밀턴의 카드가 담긴 포트넘 앤 메이슨 상자가 페라리 직원에게 전달되었습니다.",
       "선물은 12월 27일 Ferrari F1 팀 직원인 Mauro Apicella가 인스타그램에 \"Thank you @lewishamilton\"이라는 캡션과 함께 언박싱 영상을 게시하면서 확정되었습니다.",
       "영상에는 \"루이스의 행복한 휴일\"이라는 문구가 인쇄된 카드와 차 한 통, 포트넘 쇼트브레드 라운드, 코코아 가루를 뿌린 송로버섯, 딸기 보존병이 나오는 모습이 담겨 있습니다."
-     ],
-     "titleKo": "루이스 해밀턴이 페라리 F1 스탭들에게 보낸 2026년 크리스마스 선물 공개",
-     "descKo": "팀의 많은 변화에 이어 두 번째 크리스마스를 맞아 루이스 해밀턴의 카드가 담긴 포트넘 앤 메이슨 상자가 페라리 직원에게 전달되었습니다. 선물은…"
+     ]
     },
     {
      "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
@@ -1933,6 +1934,8 @@
      "date": "2026-12-30T11:47:50+00:00",
      "author": "",
      "id": "d67ae4045b",
+     "titleKo": "Michael Schumacher의 Bugatti EB110 Super Sport가 7자리 견적으로 경매에 나옵니다.",
+     "descKo": "7회 포뮬러 1 챔피언인 Michael Schumacher의 Bugatti EB110 Super Sport는 파리에서 출시될 예정이며 가격은 700만~800만 유로로 추정됩니다. 1994년형 차량입니다...",
      "lead": [
       "Seven-time Formula 1 champion Michael Schumacher ’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million.",
       "The 1994 car, which is in Giallo Bugatti yellow with a dark blue interior, will be offered by RM Sotheby’s at its Paris sale on 3 February, held at the Louvre Palace. It has covered just 6,047km (3,758 miles) from new, and has recently been shown at the 2025 Monaco Grand Prix and at Bugatti’s festival in Molsheim earlier this year.",
@@ -1942,9 +1945,7 @@
       "7회 포뮬러 1 챔피언인 미하엘 슈마허(Michael Schumacher)의 부가티 EB110 슈퍼 스포츠(Bugatti EB110 Super Sport)는 파리에서 700만~800만 유로의 가격으로 판매될 예정입니다.",
       "진한 파란색 인테리어와 Giallo Bugatti 노란색 색상의 1994년 자동차는 2월 3일 루브르 궁전에서 열리는 파리 세일에서 RM Sotheby's에 의해 제공될 예정입니다. 신차 주행 거리가 6,047km(3,758마일)에 불과하며 최근 2025 모나코 그랑프리와 올해 초 몰샤임에서 열린 부가티 페스티벌에서 선보였습니다.",
       "슈마허는 베네통과 함께 첫 F1 월드 타이틀을 획득한 1994년에 하이퍼카를 주문했고, 그해 4월 28일 이탈리아 캄포갈리아노에 있는 부가티 공장에서 직접 수집했습니다."
-     ],
-     "titleKo": "Michael Schumacher의 Bugatti EB110 Super Sport가 7자리 견적으로 경매에 나옵니다.",
-     "descKo": "7회 포뮬러 1 챔피언인 Michael Schumacher의 Bugatti EB110 Super Sport는 파리에서 출시될 예정이며 가격은 700만~800만 유로로 추정됩니다. 1994년형 차량입니다..."
+     ]
     },
     {
      "title": "Charles Leclerc spotted in what could be latest luxury car in his collection",
@@ -1954,6 +1955,8 @@
      "date": "2026-12-30T11:18:08+00:00",
      "author": "",
      "id": "be60a7382b",
+     "titleKo": "Charles Leclerc가 자신의 컬렉션에서 최신 럭셔리 자동차를 발견했습니다.",
+     "descKo": "페라리 포뮬러 1(Ferrari Formula 1) 드라이버 찰스 르클레르(Charles Leclerc)는 아버지가 된 지 두 달도 채 안 되어 페라리(Ferraris)로 더 잘 알려진 차고에 가족용 SUV를 추가한 것으로 보입니다. 에 게시된 사진…",
      "lead": [
       "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father.",
       "Photos posted on Instagram show the Monegasque with a silver Range Rover, which the account says is a new car for Leclerc and his wife Alexandra.",
@@ -1963,9 +1966,7 @@
       "페라리 포뮬러 1(Ferrari Formula 1) 드라이버 찰스 르클레르(Charles Leclerc)는 아버지가 된 지 두 달도 채 안 되어 페라리(Ferraris)로 더 잘 알려진 차고에 가족용 SUV를 추가한 것으로 보입니다.",
       "인스타그램에 게시된 사진은 은색 Range Rover를 장착한 Monegasque를 보여줍니다. 계정에 따르면 Leclerc와 그의 아내 Alexandra의 새 차라고 합니다.",
       "\"찰스와 알렉산드라는 오늘 아침 비앙카와 함께 새 차를 타고 있는 것을 발견했습니다! 세 사람은 오늘 아침 새 차를 타고 빠르게 회전하는 동안 주목을 받았습니다.\"라고 계정은 인스타그램에 썼습니다."
-     ],
-     "titleKo": "Charles Leclerc가 자신의 컬렉션에서 최신 럭셔리 자동차를 발견했습니다.",
-     "descKo": "페라리 포뮬러 1(Ferrari Formula 1) 드라이버 찰스 르클레르(Charles Leclerc)는 아버지가 된 지 두 달도 채 안 되어 페라리(Ferraris)로 더 잘 알려진 차고에 가족용 SUV를 추가한 것으로 보입니다. 에 게시된 사진…"
+     ]
     },
     {
      "title": "Red Bull explains what was behind Max Verstappen's mysterious issue in 2026",
@@ -1975,6 +1976,8 @@
      "date": "2026-12-30T09:09:04+00:00",
      "author": "",
      "id": "fdaf520ce6",
+     "titleKo": "Red Bull은 2026년 Max Verstappen의 신비한 문제 뒤에 무엇이 있었는지 설명합니다.",
+     "descKo": "많이 논의된 Formula 1 규정과 관련된 어려움 외에도 2026년 Red Bull에서는 자동차 성능 저하라는 주제가 반복적으로 등장했습니다. Max Verstappen은 다음과 같이 말했습니다.",
      "lead": [
       "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example.",
       "The Dutchman explained that the performance of his RB22 would sometimes deteriorate over the course of a session or race, particularly at the rear of the car. He could not say much more about it at the time, although it proved to be a persistent issue.",
@@ -1984,9 +1987,7 @@
       "많이 논의된 Formula 1 규정과 관련된 어려움 외에도 2026년 Red Bull에서는 자동차 성능 저하라는 주제가 반복적으로 등장했습니다. 예를 들어 Max Verstappen은 Monza에서 예선을 통과한 후 이에 대해 공개적으로 말했습니다.",
       "더치맨은 자신의 RB22의 성능이 세션이나 경주 중에 특히 차량 뒤쪽에서 저하되는 경우가 있다고 설명했습니다. 그는 그 당시에 그것에 대해 더 이상 말할 수 없었지만 그것이 지속적인 문제임이 입증되었습니다.",
       "이 문제는 연말로 갈수록 자주 언급되지 않았지만, Motorsport.com이 시즌 종료 독점 인터뷰에서 Pierre Wache에게 이것이 문제가 해결되었음을 의미하는지 물었을 때 기술 이사는 \"아니요, 사라진 것이 아닙니다. 사라진 것이 아닙니다. 그는 단지 그것에 대해 불평하지 않는 것뿐입니다.\"라고 대답했습니다."
-     ],
-     "titleKo": "Red Bull은 2026년 Max Verstappen의 신비한 문제 뒤에 무엇이 있었는지 설명합니다.",
-     "descKo": "많이 논의된 Formula 1 규정과 관련된 어려움 외에도 2026년 Red Bull에서는 자동차 성능 저하라는 주제가 반복적으로 등장했습니다. Max Verstappen은 다음과 같이 말했습니다."
+     ]
     }
    ]
   },
@@ -2002,6 +2003,8 @@
      "date": "2026-12-30T09:02:53+00:00",
      "author": "Scott Mitchell-Malm",
      "id": "721bb313ce",
+     "titleKo": "F1 드라이버 연봉 '수당'? Ben Sulayem의 다음 목표",
+     "descKo": "FIA 회장은 F1, 12번째 팀의 비용 및 축소된 일정에 대해 설명합니다.",
      "lead": [
       "FIA president Mohammed Ben Sulayem has outlined the next changes he wants to make to Formula 1.",
       "The president of the governing body made comments regarding the cost of F1, the chances of a 12th team joining the grid, and the 24-race F1 calendar, at the World Sports Summit in Dubai.",
@@ -2011,9 +2014,7 @@
       "FIA 회장 모하메드 벤 술라엠(Mohammed Ben Sulayem)은 Formula 1에 적용하고 싶은 다음 변경 사항을 설명했습니다.",
       "운영 기관의 회장은 두바이에서 열린 세계 스포츠 서밋에서 F1 비용, 12번째 팀이 그리드에 합류할 가능성, 24개 경주의 F1 일정에 대해 언급했습니다.",
       "Ben Sulayem은 F1과 팀, FIA가 2030년에 V8 엔진으로 전환하기로 합의한 이후 비용 절감이 다음 우선순위라고 말했습니다."
-     ],
-     "titleKo": "F1 드라이버 연봉 '수당'? Ben Sulayem의 다음 목표",
-     "descKo": "FIA 회장은 F1, 12번째 팀의 비용 및 축소된 일정에 대해 설명합니다."
+     ]
     },
     {
      "title": "Fans finally repaid from $3million pool over F1's 2023 Las Vegas practice debacle",
