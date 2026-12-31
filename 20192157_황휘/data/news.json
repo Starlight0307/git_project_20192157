@@ -1,9 +1,6 @@
 {
- "updated": "2026-12-31T02:45:50+00:00",
- "failed": [
-  "report",
-  "column"
- ],
+ "updated": "2026-12-31T11:03:32+00:00",
+ "failed": [],
  "tabs": {
   "report": {
    "source": "Wikipedia",
@@ -15,85 +12,89 @@
      "wikiTitle": "2026 Abu Dhabi Grand Prix",
      "title": "2026 Abu Dhabi Grand Prix",
      "titleKo": "2026 아부다비 그랑프리",
-     "desc": "The 2026 Abu Dhabi Grand Prix (officially known as the Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026) is a Formula One motor race scheduled to be held on 6 December 2026 at…",
-     "descKo": "2026 아부다비 그랑프리(공식 명칭: Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026)는 2026년 12월 6일 아랍에미리트 아부다비의 야스 마리나 서킷에서 개최될 예정인 포뮬러 1 자동차 경주입니다. 2026년 포뮬러 원 월드 챔피언십의 23번째이자 마지막 라운드입니다.…",
+     "desc": "The 2026 Abu Dhabi Grand Prix (officially known as the Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026) was a Formula One motor race held on 6 December 2026 at the Yas Marina…",
+     "descKo": "2026년 아부다비 그랑프리(공식 명칭: Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026)는 2026년 12월 6일 아랍에미리트 아부다비의 야스 마리나 서킷에서 열린 포뮬러 원 자동차 경주였습니다. 2026년 포뮬러 원 월드 챔피언십의 23번째이자 마지막 라운드였습니다.",
      "link": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/1280px-Yas_Marina_Circuit.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Yas_Marina_Circuit.png",
-     "date": "2026-12-05T19:12:16Z",
+     "date": "2026-12-20T12:58:41Z",
      "raceDate": "2026-12-06",
      "author": "위키백과 편집자들",
-     "revid": 1389794226,
+     "revid": 1392519690,
      "license": "CC BY-SA 4.0",
      "body": [
       {
        "h": "",
        "level": 1,
        "p": [
-        "The 2026 Abu Dhabi Grand Prix (officially known as the Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026) is a Formula One motor race scheduled to be held on 6 December 2026 at the Yas Marina Circuit in Abu Dhabi, United Arab Emirates. It is the twenty-third and final round of the 2026 Formula One World Championship. Isack Hadjar (Red Bull) took his first Formula One career pole position."
+        "The 2026 Abu Dhabi Grand Prix (officially known as the Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026) was a Formula One motor race held on 6 December 2026 at the Yas Marina Circuit in Abu Dhabi, United Arab Emirates. It was the twenty-third and final round of the 2026 Formula One World Championship.",
+        "Isack Hadjar (Red Bull) secured his maiden Formula One pole position. World champion Kimi Antonelli (Mercedes) joined him on the front row, while teammate George Russell and championship runner-up Verstappen lined up on the second row. Verstappen won ahead of Oscar Piastri (McLaren) and Antonelli, having overtaken Piastri on the penultimate lap. The victory was his fifth of the season and a record sixth at the Abu Dhabi Grand Prix."
        ],
        "hKo": "",
        "pKo": [
-        "2026 아부다비 그랑프리(공식 명칭: Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026)는 2026년 12월 6일 아랍에미리트 아부다비의 야스 마리나 서킷에서 개최될 예정인 포뮬러 1 자동차 경주입니다. 2026년 포뮬러 원 월드 챔피언십의 23번째이자 마지막 라운드입니다. Isack Hadjar(Red Bull)가 처음으로 Formula One 커리어 폴 포지션을 차지했습니다."
+        "2026년 아부다비 그랑프리(공식 명칭: Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026)는 2026년 12월 6일 아랍에미리트 아부다비의 야스 마리나 서킷에서 열린 포뮬러 원 자동차 경주였습니다. 2026년 포뮬러 원 월드 챔피언십의 23번째이자 마지막 라운드였습니다.",
+        "Isack Hadjar(Red Bull)가 첫 Formula One 폴 포지션을 확보했습니다. 세계 챔피언 키미 안토넬리(메르세데스)가 앞줄에 합류했고, 팀 동료인 조지 러셀과 챔피언십 준우승자인 베르스타펜이 두 번째 줄에 줄을 섰습니다. Verstappen은 Oscar Piastri(McLaren)와 Antonelli를 제치고 마지막 두 번째 랩에서 Piastri를 제치고 승리했습니다. 이번 우승은 그의 시즌 5번째 우승이자 아부다비 그랑프리 역대 6번째 우승이다."
        ]
       },
       {
        "h": "Background",
        "level": 2,
        "p": [
-        "The event will be held at the Yas Marina Circuit in Abu Dhabi for the 18th time in the circuit's history, across the weekend of 4–6 December. The Grand Prix will be the twenty-third and final race of the 2026 Formula One World Championship, and the 18th running of the Abu Dhabi Grand Prix."
+        "The event was held at the Yas Marina Circuit in Abu Dhabi for the 18th time in the circuit's history, across the weekend of 4–6 December. The Grand Prix was the twenty-third and final race of the 2026 Formula One World Championship, and the 18th running of the Abu Dhabi Grand Prix."
        ],
        "hKo": "배경",
        "pKo": [
-        "이 이벤트는 12월 4~6일 주말에 아부다비의 야스 마리나 서킷에서 서킷 역사상 18번째로 개최됩니다. 그랑프리는 2026년 포뮬러 원 월드 챔피언십의 23번째이자 마지막 레이스이며, 아부다비 그랑프리의 18번째 대회입니다."
+        "이 행사는 12월 4~6일 주말 동안 아부다비의 야스 마리나 서킷(Yas Marina Circuit)에서 서킷 역사상 18번째로 열렸습니다. 그랑프리는 2026년 포뮬러 원 월드 챔피언십의 23번째이자 마지막 경주이자, 아부다비 그랑프리의 18번째 경주였습니다."
        ]
       },
       {
        "h": "Shelved contingency plans",
        "level": 3,
        "p": [
-        "The 2026 Iran war broke out in late-February 2026 following United States and Israeli airstrikes on Iran. In retaliation, Iran launched counterattacks targeting several American military bases across the Middle East, including those in Bahrain, Saudi Arabia, Qatar and the United Arab Emirates, all of which host Formula One Grands Prix. Shortly after the outbreak of the war, Formula One postponed the Bahrain and Saudi Arabian Grands Prix, though would manage to work out a deal with the organisers of the Sepang International Circuit in Malaysia to bring the race there on a new date of 4 October. The Saudi Arabian Grand Prix, however, remained cancelled. However, conflicts would continue throughout the year, placing doubt on the viability of the Qatar and Abu Dhabi Grands Prix.",
-        "By June, Formula One developed contingency plans in case the Qatar and Abu Dhabi Grands Prix, scheduled as the two final races of the season, could not take place. One of the suggested venues was the return of the Portuguese Grand Prix at Algarve International Circuit – last hosted in 2021 – ahead of its formal return to Formula One in 2027. In addition to Portimão, Imola – which last hosted the Emilia Romagna Grand Prix in 2025 – appeared as a contender to host the final race of the 2026 season. Domenicali stated that the deadline for the Qatar and Abu Dhabi contingency plan was mid-September.  However, by mid-September, decisions had not been made, and contingency plans were still being drafted after the first deadline had passed, despite Domenicali's statements that decisions would be taken by then. Monetary concerns were also raised; should the organisers cancel the race, they would have to pay FOM a hefty \"sanctioning fee\" unless the event was cancelled by FOM themselves.",
-        "By late-September, FOM gave the Imola organisers the greenlight to prepare the circuit for a potential season finale at Imola that follows the Las Vegas Grand Prix should Qatar and Abu Dhabi not go through; FOM paying the track directly ensured that Imola would not be at risk of having to pay the sanctioning fee. Several Formula One team personnel stated mid-October as a new deadline for the contingency plan. This was moved to 10 November; on that date, FOM announced that the Qatar and Abu Dhabi Grands Prix would go ahead as scheduled. However, FOM would prioritise safety should conflicts escalate."
+        "The Grand Prix had been under threat as an indirect result of the 2026 Iran war.",
+        "The 2026 Iran war broke out in late February 2026 following United States and Israeli airstrikes on Iran. In retaliation, Iran launched counterattacks targeting several American military bases across the Middle East, including those in countries hosting Formula One Grand Prix: Bahrain, Saudi Arabia, Qatar and the United Arab Emirates. Shortly after the outbreak of the war, Formula One postponed the Bahrain and Saudi Arabian Grands Prix (scheduled in April) - the Bahrain Grand Prix would later be reinstated in October at the Sepang International Circuit, in Malaysia. The military conflict continued throughout the year, placing doubt on the viability of the Qatar and Abu Dhabi Grands Prix.",
+        "By June, Formula One developed contingency plans in case the Qatar and Abu Dhabi Grands Prix could not take place. Two suggested venues were the return of the Portuguese Grand Prix at the Algarve International Circuit – last hosted in 2021 – ahead of its formal return to Formula One in 2027 and Imola – which last hosted the Emilia Romagna Grand Prix in 2025. Stefano Domenicali stated that the deadline for the Qatar and Abu Dhabi contingency plan was mid-September. However, by mid-September, decisions had not been made, and contingency plans were still being drafted. Monetary concerns were also raised: should the organisers cancel the races, they would have to pay Formula One Management (FOM) a hefty \"sanctioning fee\" unless the event was cancelled by FOM themselves.",
+        "By late September, the FOM gave the Imola organisers the green light to prepare the circuit for a potential season finale at Imola following Las Vegas Grand Prix; FOM paying the track directly ensured that Imola would not be at risk of having to pay the sanctioning fee. Several Formula One team personnel stated mid-October as a new deadline for the contingency plan. This was moved to 10 November; on that date, FOM announced that the Qatar and Abu Dhabi Grands Prix would go ahead as scheduled. The FOM said it would prioritise safety if the conflict escalated."
        ],
        "hKo": "비상 계획 보류",
        "pKo": [
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
+        "그랑프리는 2026년 이란 전쟁의 간접적인 결과로 위협을 받아왔다.",
+        "2026년 이란 전쟁은 미국과 이스라엘의 이란 공습 이후 2026년 2월 말에 발발했다. 이에 대한 보복으로 이란은 F1 그랑프리 개최국인 바레인, 사우디아라비아, 카타르, 아랍에미리트 등 중동 전역의 여러 미군 기지를 겨냥해 반격을 시작했다. 전쟁 발발 직후 Formula One은 바레인과 사우디아라비아 그랑프리(4월 예정)를 연기했습니다. 바레인 그랑프리는 이후 10월 말레이시아 세팡 인터내셔널 서킷에서 다시 개최될 예정이었습니다. 군사적 충돌은 일년 내내 계속되어 카타르와 아부다비 그랑프리의 생존 가능성에 의문을 제기했습니다.",
+        "6월까지 Formula One은 카타르와 아부다비 그랑프리가 열리지 않을 경우를 대비한 비상 계획을 개발했습니다. 제안된 장소 두 곳은 2027년 포뮬러 원으로의 공식 복귀에 앞서 2021년 마지막으로 개최된 알가르베 국제 서킷에서 포르투갈 그랑프리를 재개하는 것과 2025년에 에밀리아 로마냐 그랑프리를 마지막으로 개최한 이몰라였습니다. 스테파노 도메니칼리는 카타르와 아부다비 비상 계획의 마감일이 9월 중순이라고 밝혔습니다. 그러나 9월 중순까지 결정이 내려지지 않았고 여전히 비상 계획 초안이 작성 중이었습니다. 금전적인 우려도 제기되었습니다. 주최측이 경주를 취소하면 FOM이 직접 이벤트를 취소하지 않는 한 FOM(Formula One Management)에 막대한 \"제재 수수료\"를 지불해야 합니다.",
+        "9월 말까지 FOM은 Imola 주최측에게 Las Vegas Grand Prix 이후 Imola에서 잠재적인 시즌 피날레를 위한 서킷을 준비하도록 승인했습니다. FOM이 트랙 비용을 직접 지불함으로써 Imola가 승인 수수료를 지불해야 할 위험이 없도록 보장했습니다. 몇몇 Formula One 팀 직원은 10월 중순을 비상 계획의 새로운 마감일로 언급했습니다. 이는 11월 10일로 옮겨졌습니다. 그날 FOM은 카타르와 아부다비 그랑프리가 예정대로 진행될 것이라고 발표했습니다. FOM은 분쟁이 확대될 경우 안전을 최우선으로 삼겠다고 밝혔습니다."
        ]
       },
       {
        "h": "Championship standings before the race",
        "level": 3,
        "p": [
-        "Going into the weekend, Kimi Antonelli, who clinched the title at the Mexico City Grand Prix, leads the Drivers' Championship with 427 points, 111 points ahead of Max Verstappen in second and 145 ahead of teammate George Russell in third. Mercedes, who won the Constructors' Championship at the São Paulo Grand Prix, are ahead of Ferrari, who are second with 531 points. Red Bull and McLaren are third and fourth, both on 456 points. Red Bull are third on countback, as they have won more races than McLaren."
+        "Going into the weekend, Kimi Antonelli, who had clinched the title at the Mexico City Grand Prix, led the Drivers' Championship with 427 points, 111 points ahead of Max Verstappen in second and 145 ahead of teammate George Russell in third. Mercedes, who had won the Constructors' Championship at the São Paulo Grand Prix, were ahead of Ferrari, who were second with 531 points. Red Bull and McLaren were third and fourth, respectively, both on 456 points. Red Bull were ahead on countback, having won more races than McLaren."
        ],
        "hKo": "경기 전 챔피언십 순위",
        "pKo": [
-        "주말에 멕시코 시티 그랑프리에서 우승을 차지한 키미 안토넬리(Kimi Antonelli)는 427점으로 드라이버 챔피언십 선두를 달리고 있습니다. 이는 2위인 Max Verstappen보다 111점 앞서고, 3위인 팀 동료인 George Russell보다 145점 앞서 있습니다. 상파울루 그랑프리 컨스트럭터 챔피언십에서 우승한 메르세데스는 531점으로 2위인 페라리를 앞서고 있습니다. Red Bull과 McLaren은 모두 456점으로 3위와 4위를 차지하고 있습니다. Red Bull은 McLaren보다 더 많은 우승을 차지하여 카운트백에서 3위를 차지했습니다."
+        "주말에 들어서면서 멕시코시티 그랑프리에서 우승을 차지한 키미 안토넬리(Kimi Antonelli)는 427점으로 드라이버 챔피언십을 이끌었습니다. 2위는 맥스 베르스타펜(Max Verstappen)보다 111점, 3위는 팀 동료인 조지 러셀(George Russell)보다 145점 앞섰습니다. 상파울루 그랑프리 컨스트럭터 챔피언십에서 우승한 메르세데스는 531점으로 2위를 차지한 페라리를 앞섰습니다. Red Bull과 McLaren은 각각 456점으로 3위와 4위를 차지했습니다. Red Bull은 McLaren보다 더 많은 레이스에서 승리하며 카운트백에서 앞서 있었습니다."
        ]
       },
       {
        "h": "Entrants",
        "level": 3,
        "p": [
-        "The drivers and teams are the same as published in the season entry list with the exception of Rafael Câmara, who replaced Esteban Ocon at Haas. Ocon was removed from the team following a disagreement at the Mexico City Grand Prix.",
+        "The drivers and teams were the same as published in the season entry list with the exception of Rafael Câmara, who replaced Esteban Ocon at Haas. Ocon had left the team following a disagreement at the Mexico City Grand Prix.",
         "During the first practice session, three teams fielded alternate drivers who had not raced in more than two Grands Prix, as required by the Formula One regulations:",
         "Frederik Vesti for Mercedes in place of George Russell.",
         "Ayumu Iwasa for Red Bull in place of Isack Hadjar.",
         "Jak Crawford for Aston Martin in place of Fernando Alonso.",
-        "Aston Martin's reserve driver Stoffel Vandoorne drove in the same session in place of Lance Stroll to allow him to recover from the back injury in the preceding Qatar Grand Prix."
+        "Aston Martin's reserve driver Stoffel Vandoorne drove in the same session in place of Lance Stroll who was recovering from a back injury sustained during the preceding Qatar Grand Prix."
        ],
        "hKo": "출전 명단",
        "pKo": [
-        "드라이버와 팀은 Haas에서 Esteban Ocon을 교체한 Rafael Câmara를 제외하고 시즌 참가 목록에 게시된 것과 동일합니다. 오콘은 멕시코 시티 그랑프리에서 의견 불일치로 인해 팀에서 제외되었습니다.",
+        "드라이버와 팀은 Haas에서 Esteban Ocon을 교체한 Rafael Câmara를 제외하고 시즌 참가 목록에 게시된 것과 동일했습니다. 오콘은 멕시코 시티 그랑프리에서 의견 차이로 인해 팀을 떠났습니다.",
         "첫 번째 연습 세션 동안 세 팀은 Formula One 규정에 따라 두 번 이상 그랑프리에 참가하지 않은 대체 드라이버를 배치했습니다.",
         "조지 러셀 대신 메르세데스의 프레데릭 베스티.",
         "Isack Hadjar 대신 레드불의 이와사 아유무(Ayumu Iwasa)가 등장했습니다.",
         "Fernando Alonso 대신 Aston Martin의 Jak Crawford가 등장합니다.",
-        "Aston Martin의 예비 드라이버 Stoffel Vandoorne은 이전 카타르 그랑프리에서 허리 부상에서 회복할 수 있도록 Lance Stroll 대신 동일한 세션에 운전했습니다."
+        "Aston Martin의 예비 드라이버 Stoffel Vandoorne은 이전 카타르 그랑프리에서 입은 허리 부상에서 회복 중인 Lance Stroll을 대신하여 같은 세션에 운전했습니다."
        ]
       },
       {
@@ -122,22 +123,86 @@
        "h": "Qualifying",
        "level": 2,
        "p": [
-        "Qualifying was held on 5 December 2026, at 18:00 local time (UTC+4), and determined the starting grid order for the race."
+        "Qualifying was held on 5 December 2026, at 18:00 local time (UTC+4), and determined the starting order for the race."
        ],
        "hKo": "예선",
        "pKo": [
-        "예선은 2026년 12월 5일 현지 시간(UTC+4) 18:00에 진행되었으며, 레이스의 스타팅 그리드 순서가 결정되었습니다."
+        "예선은 2026년 12월 5일 현지 시간(UTC+4) 18:00에 진행되었으며, 레이스의 출발 순서가 결정되었습니다."
+       ]
+      },
+      {
+       "h": "Qualifying report",
+       "level": 3,
+       "p": [
+        "In the first segment (Q1), Isack Hadjar (Red Bull) set the fastest time of 1:24.544 on soft tyres, finishing 0.091 seconds ahead of teammate Max Verstappen. George Russell (Mercedes) improved to third, while teammate Kimi Antonelli finished seventh after a faster lap was deleted for exceeding track limits. Lando Norris (McLaren), who had topped the second and third practice sessions, ended Q1 ninth. A late improvement by Pierre Gasly (Alpine) moved him out of the elimination zone. Alexander Albon (Williams) was eliminated in 17th, missing teammate Carlos Sainz Jr.'s time by 0.051 seconds. Rafael Câmara (Haas) qualified 18th after struggling with track limits on his final attempt. Fernando Alonso and Lance Stroll (Aston Martin) followed in 19th and 20th, ahead of the Cadillac drivers Valtteri Bottas and Sergio Pérez.",
+        "The second segment (Q2) was interrupted by a red flag when Gabriel Bortoleto (Audi) stopped on track with a mechanical problem, having reported a hydraulic leak over the radio. After the session resumed with approximately nine minutes remaining, Oscar Piastri (McLaren) initially led Russell and Norris. The Red Bull drivers, who had begun on used soft tyres, switched to fresh sets for their final attempts. Hadjar recorded a 1:24.110 to lead Verstappen and Piastri, while Norris completed his second run on used tyres. Gasly missed Q3 (the final segment) by 0.116 seconds and qualified 11th, followed by Nico Hülkenberg (Audi), Franco Colapinto (Alpine), Oliver Bearman (Haas) and Sainz. Bortoleto was classified 16th without setting a Q2 time. Both Racing Bulls drivers, Arvid Lindblad and Liam Lawson, progressed to Q3.",
+        "Hadjar's opening Q3 attempt, a 1:23.956, put him ahead of Russell, Piastri and Verstappen. Verstappen had been fastest through the middle sector but lost more than three tenths in the final sector and reported a lack of grip. Hadjar's second attempt was slower and was subsequently deleted for exceeding track limits at turn 1. Antonelli challenged on his final run, trailing Hadjar's benchmark by only 0.006 seconds after the first two sectors, but lost time in the final sector and finished second, 0.117 seconds behind. Russell qualified third, 0.004 seconds ahead of Verstappen. Piastri took fifth, followed by Lewis Hamilton (Ferrari), Norris, Charles Leclerc (Ferrari), Lindblad and Lawson. Hadjar's pole was his first in Formula One, and he became the only Red Bull driver other than Verstappen to take pole since Pérez at the 2023 Miami Grand Prix.",
+        "Following qualifying, Haas received a €5,000 fine for releasing Bearman into Verstappen's path in the pit lane during Q2."
+       ],
+       "hKo": "예선 리포트",
+       "pKo": [
+        "첫 번째 구간(Q1)에서는 Isack Hadjar(Red Bull)가 소프트 타이어에서 1분 24초 544의 가장 빠른 기록을 세우며 팀 동료인 Max Verstappen보다 0.091초 앞섰습니다. George Russell(Mercedes)은 3위로 향상되었고, 팀 동료인 Kimi Antonelli는 트랙 제한을 초과하여 더 빠른 랩이 삭제된 후 7위를 차지했습니다. 두 번째와 세 번째 연습 세션에서 1위를 차지한 랜도 노리스(맥라렌)가 1분기를 9위로 마감했다. Pierre Gasly(Alpine)의 늦은 개선으로 그는 제거 구역 밖으로 이동했습니다. 알렉산더 앨본(윌리엄스)은 동료 카를로스 사인츠 주니어의 기록을 0.051초 차로 놓치며 17위로 탈락했다. Rafael Câmara(Haas)는 마지막 시도에서 트랙 제한 문제로 어려움을 겪은 후 18위를 차지했습니다. 페르난도 알론소(Fernando Alonso)와 랜스 스트롤(애스턴 마틴)이 19위와 20위로 캐딜락 드라이버 발테리 보타스(Valtteri Bottas)와 세르지오 페레스(Sergio Pérez)를 앞지르며 뒤를 이었다.",
+        "두 번째 구간(Q2)은 Gabriel Bortoleto(Audi)가 무선을 통해 유압 누출을 보고하고 기계적 문제로 선로에 멈췄을 때 레드 플래그로 인해 중단되었습니다. 약 9분을 남기고 세션이 재개된 후, 처음에는 오스카 피아스트리(맥라렌)가 러셀과 노리스를 이끌었습니다. 중고 소프트 타이어로 시작한 Red Bull 드라이버들은 마지막 시도를 위해 새로운 세트로 교체했습니다. Hadjar는 Verstappen과 Piastri를 이끌기 위해 1:24.110을 기록했고 Norris는 중고 타이어로 두 번째 경기를 완료했습니다. Gasly는 Q3(마지막 부분)을 0.116초 차이로 놓쳐 11위에 올랐고, Nico Hülkenberg(Audi), Franco Colapinto(Alpine), Oliver Bearman(Haas), Sainz가 그 뒤를 이었습니다. Bortoleto는 2분기 시간을 설정하지 않은 채 16위로 분류되었습니다. Racing Bulls 드라이버인 Arvid Lindblad와 Liam Lawson은 모두 Q3에 진출했습니다.",
+        "Hadjar의 첫 번째 Q3 시도인 1:23.956은 그를 Russell, Piatri 및 Verstappen보다 앞서게 했습니다. Verstappen은 중간 부문에서 가장 빨랐지만 최종 부문에서는 3/10 이상을 잃었고 접지력이 부족하다고 보고했습니다. Hadjar의 두 번째 시도는 더 느렸으며 이후 1턴에서 트랙 제한을 초과하여 삭제되었습니다. Antonelli는 마지막 실행에 도전하여 처음 두 섹터 이후 Hadjar의 벤치마크를 단 0.006초만 뒤졌으나 마지막 섹터에서 시간을 잃고 0.117초 뒤쳐 2위를 차지했습니다. Russell은 Verstappen보다 0.004초 앞서 3위를 차지했습니다. 피아스트리가 5위를 차지했고 루이스 해밀턴(페라리), 노리스, 찰스 르클레르(페라리), 린드블라드, 로슨이 뒤를 이었다. Hadjar의 폴은 Formula One에서 그의 첫 번째였으며, 그는 Verstappen을 제외하고 2023 Miami Grand Prix에서 Pérez 이후 폴을 차지한 유일한 Red Bull 드라이버가 되었습니다.",
+        "자격을 얻은 후 Haas는 2분기 동안 Bearman을 피트 레인에서 Verstappen의 경로로 풀어준 것에 대해 €5,000의 벌금을 받았습니다."
        ]
       },
       {
        "h": "Race",
        "level": 2,
        "p": [
-        "The race will be held on 6 December 2026, at 17:00 local time (UTC+4), and is scheduled for 58 laps."
+        "The race was held on 6 December 2026, at 17:00 local time (UTC+4), and was run for 58 laps."
        ],
        "hKo": "결승",
        "pKo": [
-        "레이스는 2026년 12월 6일 현지 시간(UTC+4) 오후 5시에 개최되며, 58바퀴를 주행할 예정입니다."
+        "경주는 2026년 12월 6일 17:00 현지 시간(UTC+4)에 열렸으며 58랩 동안 진행되었습니다."
+       ]
+      },
+      {
+       "h": "Race report",
+       "level": 3,
+       "p": [
+        "The leading drivers started on the soft-compound tyres. Kimi Antonelli (Mercedes) passed polesitter Isack Hadjar (Red Bull) into turn 1, while Hadjar's teammate Max Verstappen overtook George Russell (Mercedes) to move into third. Hadjar challenged Antonelli at turns 6 and 9, but subsequently lost second place to Verstappen at turn 12. Behind them, Oscar Piastri (McLaren) regained fifth from Lewis Hamilton (Ferrari) after the pair exchanged positions. A collision between Pierre Gasly (Alpine) and Arvid Lindblad (Racing Bulls) at turn 7 brought out the virtual safety car on the opening lap. Lindblad retired, while Gasly continued and received a five-second time penalty, which he served at his first stop. By lap 10, Antonelli led Verstappen by approximately two seconds, with Hadjar under pressure from Russell and Piastri.",
+        "Verstappen stopped at the end of lap 14 to exchange his soft tyres for mediums. Antonelli and Hadjar followed one lap later, but Mercedes delayed releasing Antonelli while Hadjar passed his pit box, allowing Verstappen to move ahead of Antonelli. Piastri and teammate Lando Norris remained on their original soft tyres and eventually occupied the first two positions as their rivals stopped. Valtteri Bottas (Cadillac) retired with a suspected hydraulic problem. Verstappen struggled during his medium-tyre stint and reported heavy steering and movement in the steering column. Antonelli closed the gap and passed him around the outside of turn 9 on lap 29, moving into third behind the McLarens.",
+        "Norris stopped at the end of lap 31 after a lock-up at the turn 6–7 chicane flat-spotted his right-front tyre. Antonelli made his second stop on the same lap, returning to the soft tyres. Piastri continued until the end of lap 34 before switching to mediums, with Norris undercutting him. Both McLarens were attempting to finish with one stop, while Mercedes and Red Bull adopted two-stop strategies. Verstappen also made his second stop at the end of lap 34, fitting a new set of soft tyres. Gabriel Bortoleto (Audi) stopped with a hydraulic failure on lap 37, triggering a second virtual safety car period. Charles Leclerc (Ferrari) used the virtual safety car intervention to make his second stop and move ahead of Hamilton.",
+        "Verstappen passed Russell at turn 12 on lap 41 to take fourth, then caught Antonelli. The pair exchanged positions on lap 49 before Verstappen completed a pass at turn 12 to secure third. Norris's pace deteriorated as his medium tyres wore, and McLaren instructed him to let the faster Piastri through on lap 52. Verstappen overtook Norris at turn 9 on the following lap, with Antonelli subsequently also moving ahead of Norris for third. Verstappen closed on Piastri, briefly losing ground after outbraking himself at turn 12 with three laps remaining. He recovered and passed Piastri on the inside of turn 9 on the penultimate lap.",
+        "Norris and Russell fought over fourth in the final two laps. Norris left the track at the turn 6–7 chicane while defending on lap 57 and rejoined ahead. Russell passed him on the final lap, and Norris retook the position before the finish. Verstappen won by 1.7 seconds, with Piastri holding off Antonelli for second. Norris and Russell crossed the line fourth and fifth, followed by Hamilton, Leclerc and Hadjar. The Ferrari drivers had exchanged positions in the closing stages, with Hamilton  remaining ahead. Gasly finished ninth. Liam Lawson (Racing Bulls) crossed the line tenth but received a five-second penalty for exceeding track limits, dropping him to 13th and promoting Oliver Bearman (Haas) into the final points-paying position."
+       ],
+       "hKo": "결승 리포트",
+       "pKo": [
+        "선두 드라이버들은 소프트 타이어로 시작했습니다. Kimi Antonelli(Mercedes)는 폴시터 Isack Hadjar(Red Bull)를 제치고 1위로 진입했고, Hadjar의 팀 동료인 Max Verstappen은 George Russell(Mercedes)을 제치고 3위에 올랐습니다. Hadjar는 6턴과 9턴에서 Antonelli에게 도전했지만 이후 12턴에서 Verstappen에게 2위를 잃었습니다. 그 뒤를 이어 Oscar Piatri(McLaren)는 두 사람이 포지션을 바꾼 후 Lewis Hamilton(Ferrari)으로부터 5위를 되찾았습니다. 7번 코너에서 Pierre Gasly(Alpine)와 Arvid Lindblad(Racing Bulls) 사이의 충돌로 오프닝 랩에서 버추얼 세이프티카이 나왔습니다. Lindblad는 은퇴했고 Gasly는 계속해서 5초의 페널티를 받았고 첫 번째 정류장에서 복무했습니다. 랩 10까지 Antonelli는 Verstappen을 약 2초 앞섰고 Hadjar는 Russell과 Piatri의 압력을 받았습니다.",
+        "Verstappen은 랩 14가 끝날 때 소프트 타이어를 미디엄 타이어로 교체하기 위해 멈췄습니다. Antonelli와 Hadjar는 한 바퀴 뒤를 따랐지만 Mercedes는 Hadjar가 피트 박스를 통과하는 동안 Antonelli 출시를 지연하여 Verstappen이 Antonelli보다 앞서 나갈 수 있도록 했습니다. Piatri와 팀 동료인 Lando Norris는 원래의 소프트 타이어를 사용했으며 라이벌이 멈추자 결국 처음 두 위치를 차지했습니다. Valtteri Bottas(Cadillac)는 유압 문제가 의심되어 은퇴했습니다. Verstappen은 중형 타이어를 사용하는 동안 어려움을 겪었고 스티어링 칼럼에서 무거운 스티어링과 움직임을 보고했습니다. Antonelli는 간격을 좁히고 랩 29에서 9번 턴 바깥쪽으로 그를 통과시켜 McLarens에 이어 3위로 이동했습니다.",
+        "Norris는 6-7번째 턴의 치케인에서 잠김으로 인해 오른쪽 앞 타이어가 납작해진 후 랩 31이 끝날 때 멈췄습니다. Antonelli는 같은 랩에서 두 번째로 정차하여 소프트 타이어로 돌아왔습니다. Piatri는 랩 34가 끝날 때까지 계속해서 미디엄으로 전환했고 Norris는 그를 언더컷했습니다. 두 McLarens 모두 원스톱으로 마무리를 시도한 반면 Mercedes와 Red Bull은 투스톱 전략을 채택했습니다. Verstappen은 또한 랩 34가 끝날 때 두 번째 정차하여 새로운 소프트 타이어 세트를 장착했습니다. Gabriel Bortoleto(Audi)는 랩 37에서 유압 고장으로 정지하여 두 번째 버추얼 세이프티카 기간이 시작되었습니다. Charles Leclerc (Ferrari)는 버추얼 세이프티카 개입을 사용하여 두 번째 정거장을 만들고 해밀턴보다 앞서 나갔습니다.",
+        "Verstappen은 랩 41의 12번째 턴에서 Russell을 제치고 4위를 차지한 다음 Antonelli를 잡았습니다. Verstappen이 12번째 턴에서 패스를 완료하여 3위를 확보하기 전에 쌍은 랩 49에서 위치를 교환했습니다. Norris의 속도는 중간 타이어가 마모됨에 따라 악화되었고 McLaren은 그에게 랩 52에서 더 빠른 Piastri를 통과하도록 지시했습니다. Verstappen은 다음 랩의 9번째 턴에서 Norris를 추월했고 Antonelli는 이후 Norris보다 3위를 차지했습니다. Verstappen은 Piastri에서 문을 닫았고, 3랩이 남은 상태에서 12번째 턴에서 급제동을 한 후 잠시 땅을 잃었습니다. 그는 두 번째 랩의 9번째 턴 안쪽에서 회복하여 Piatri를 통과했습니다.",
+        "Norris와 Russell은 마지막 두 랩에서 4위를 놓고 싸웠습니다. Norris는 랩 57에서 수비하는 동안 6-7번 턴 치케인에서 트랙을 떠나 다시 합류했습니다. Russell은 마지막 랩에서 그를 추월했고 Norris는 마무리 전에 다시 자리를 잡았습니다. Verstappen은 1.7초 차이로 승리했고 Piastri는 Antonelli를 2위로 제압했습니다. Norris와 Russell은 4위와 5위를 넘었고, Hamilton, Leclerc, Hadjar가 그 뒤를 이었습니다. 페라리 드라이버들은 마지막 단계에서 위치를 바꾸었고 해밀턴이 앞서게 되었습니다. Gasly는 9위를 차지했습니다. Liam Lawson(Racing Bulls)은 10번째 라인을 넘었지만 트랙 제한을 초과하여 5초의 페널티를 받았고, 그를 13위로 떨어뜨리고 Oliver Bearman(Haas)을 최종 포인트 지불 위치로 승격시켰습니다."
+       ]
+      },
+      {
+       "h": "Post-race",
+       "level": 3,
+       "p": [
+        "Verstappen's fifth victory of the season was also his record sixth win at the Abu Dhabi Grand Prix. It was his final race with Gianpiero Lambiase as his race engineer, a partnership that had begun when Verstappen joined Red Bull in 2016. Lambiase is scheduled to join McLaren in July 2027 after a period of garden leave. Piastri suggested that stopping one lap earlier might have improved his chances of winning. McLaren team principal Andrea Stella defended the timing of the stop, explaining that McLaren had sought to make the medium tyres last until the finish; Norris's difficulties had demonstrated the risk of switching too early.",
+        "The stewards imposed a five-second time penalty on Norris for leaving the track and gaining a lasting advantage during his battle with Russell. Although they accepted that Norris had left the track to avoid a collision, they judged Russell's overtaking move to have been legitimate and concluded that Norris should have conceded the position. Norris had allowed his advantage to drop from 1.1 seconds to 0.3 seconds after rejoining, but had not relinquished the position. The stewards treated his attempt to return the time advantage as mitigation when determining the penalty. The penalty demoted Norris to fifth and promoted Russell to fourth. The loss of two points also moved McLaren behind Red Bull in the Constructors' Championship, with Red Bull taking third by one point. Russell finished the season third in the Drivers' Championship, while Bearman's point and Audi's failure to score ensured Haas finished seventh in the constructors' standings.",
+        "Stella disputed the penalty and initially said McLaren would consider requesting a right of review. McLaren also lodged a notice of intention to appeal, which it withdrew on 7 December. On 8 December, McLaren confirmed that it had lodged a petition for a right of review under Article 14 of the FIA International Sporting Code, seeking to overturn Norris's penalty. The stewards rejected the petition on 12 December. McLaren had submitted 360-degree onboard footage from Norris's car, which the stewards accepted as new and relevant. However, they found that it had been available to the team at the time of the original decision and was not significant, as it added no material perspective to the camera footage and telemetry already considered. The petition therefore failed to meet the admissibility requirements, and the penalty was not reconsidered."
+       ],
+       "hKo": "결승 후",
+       "pKo": [
+        "Verstappen의 시즌 5번째 승리는 Abu Dhabi Grand Prix에서의 기록적인 6번째 승리이기도 합니다. 이는 2016년 Verstappen이 Red Bull에 합류하면서 시작된 파트너십인 Gianpiero Lambiase와의 레이스 엔지니어와의 마지막 레이스였습니다. Lambiase는 일정 기간의 휴가를 거쳐 2027년 7월 McLaren에 합류할 예정입니다. Piastri는 한 바퀴 더 일찍 멈추면 승리할 확률이 높아질 수도 있다고 제안했습니다. McLaren 팀장인 Andrea Stella는 McLaren이 결승점까지 중간 타이어를 지속시키려고 노력했다고 설명하면서 정지 시점을 옹호했습니다. Norris의 어려움은 너무 일찍 전환할 위험이 있음을 보여주었습니다.",
+        "청지기들은 노리스가 트랙을 떠나 러셀과의 전투에서 지속적인 이점을 얻은 것에 대해 5초의 시간 페널티를 부과했습니다. 그들은 Norris가 충돌을 피하기 위해 선로를 떠났다는 점을 인정했지만 Russell의 추월 움직임이 합법적이라고 판단하고 Norris가 그 위치를 양보해야 한다고 결론지었습니다. 노리스는 재가입 후 자신의 이점이 1.1초에서 0.3초로 떨어지는 것을 허용했지만 그 자리를 포기하지 않았습니다. 청지기들은 페널티를 결정할 때 시간 이점을 되돌리려는 그의 시도를 완화로 간주했습니다. 페널티킥으로 인해 Norris는 5위로 강등되었고 Russell은 4위로 승격되었습니다. 2점의 패배로 인해 McLaren은 컨스트럭터 챔피언십(Constructors' Championship)에서 Red Bull에 뒤처지게 되었고 Red Bull은 1점 차로 3위를 차지했습니다. Russell은 드라이버 챔피언십에서 시즌 3위를 차지했으며 Bearman의 점수와 Audi의 득점 실패로 인해 Haas는 컨스트럭터 순위에서 7위를 차지했습니다.",
+        "Stella는 벌금에 대해 이의를 제기했으며 처음에는 McLaren이 검토 권리 요청을 고려할 것이라고 말했습니다. McLaren은 또한 항소 의사 통지서를 제출했으나 12월 7일 철회했습니다. 12월 8일, McLaren은 Norris의 처벌을 뒤집기 위해 FIA 국제 스포츠 규정 14조에 따라 검토 권리에 대한 청원서를 제출했음을 확인했습니다. 청지기들은 12월 12일에 청원을 거부했습니다. McLaren은 Norris의 차에서 찍은 360도 온보드 영상을 제출했고, 관리인은 이를 새롭고 관련성이 있는 것으로 받아들였습니다. 그러나 그들은 원래 결정 당시 팀이 사용할 수 있었으며 이미 고려한 카메라 영상 및 원격 측정에 중요한 관점을 추가하지 않았기 때문에 중요하지 않다는 것을 발견했습니다. 따라서 해당 청원은 승인 요건을 충족하지 못했으며 처벌은 재심사되지 않았습니다."
+       ]
+      },
+      {
+       "h": "Championship standings after the race",
+       "level": 2,
+       "p": [
+        "Note: Only the top five positions are included for both sets of standings.",
+        "Competitors marked in bold with an * are the 2026 World Champions."
+       ],
+       "hKo": "경기 후 챔피언십 순위",
+       "pKo": [
+        "참고: 두 세트의 순위에는 상위 5개 순위만 포함됩니다.",
+        "*로 굵은 글씨로 표시된 경쟁자는 2026년 세계 챔피언입니다."
        ]
       }
      ]
@@ -153,10 +218,10 @@
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lusail_International_Circuit_2023.svg/1280px-Lusail_International_Circuit_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Lusail_International_Circuit_2023.svg",
-     "date": "2026-12-05T06:51:22Z",
+     "date": "2026-12-20T12:30:06Z",
      "raceDate": "2026-11-29",
      "author": "위키백과 편집자들",
-     "revid": 1389717532,
+     "revid": 1392517606,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -164,14 +229,14 @@
        "level": 1,
        "p": [
         "The 2026 Qatar Grand Prix (officially known as the Formula 1 Qatar Airways Qatar Grand Prix 2026) was a Formula One motor race held on 29 November 2026 at the Lusail International Circuit in Lusail, Qatar. It was the twenty-second and penultimate round of the 2026 Formula One World Championship.",
-        "Kimi Antonelli (Mercedes) took his tenth Grand Prix victory of the season, finishing 31.476 seconds ahead of teammate George Russell, with Oscar Piastri (McLaren) completing the podium. Russell started from pole position and led the early stages, but sustained floor damage after running over debris on lap two. A prolonged second pit stop, during which Mercedes attempted to remove debris lodged beneath his car, allowed Antonelli to take the lead. The result was Mercedes' fourth one-two finish of the season.",
-        "Max Verstappen (Red Bull) secured second place in the Drivers' Championship by finishing fourth. Ferrari also secured second place in the Constructors' Championship, with Lewis Hamilton and Charles Leclerc finishing sixth and seventh respectively."
+        "Kimi Antonelli (Mercedes) took the victory, finishing over 30 seconds ahead of teammate George Russell, with Oscar Piastri (McLaren) completing the podium. Russell started from pole position and led the early stages, but sustained floor damage after running over debris on lap two. A prolonged second pit stop, during which Mercedes attempted to remove debris lodged beneath his car, allowed Antonelli to take the lead.",
+        "The result was Antonelli's tenth win and Mercedes' fourth one-two finish of the season. Max Verstappen (Red Bull) secured second place in the Drivers' Championship by finishing fourth and Ferrari secured second place in the Constructors' Championship, with Lewis Hamilton and Charles Leclerc finishing sixth and seventh respectively."
        ],
        "hKo": "",
        "pKo": [
         "2026년 카타르 그랑프리(공식 명칭: Formula 1 Qatar Airways Qatar Grand Prix 2026)는 2026년 11월 29일 카타르 루사일의 루사일 인터내셔널 서킷에서 열린 포뮬러 1 자동차 경주였습니다. 그것은 2026 포뮬러 원 월드 챔피언십의 22번째이자 두 번째 라운드였습니다.",
-        "키미 안토넬리(메르세데스)가 팀 동료인 조지 러셀보다 31초476초 앞서며 시즌 10번째 그랑프리 우승을 차지했고, 오스카 피아스트리(맥라렌)가 시상대를 완료했습니다. Russell은 폴 포지션에서 출발하여 초기 단계를 주도했지만 랩 2에서 잔해물 위로 달려가 바닥 손상을 입었습니다. Mercedes가 자신의 차 아래에 박힌 잔해물을 제거하려고 시도하는 동안 두 번째 피트 스탑이 길어지면서 Antonelli가 선두를 차지할 수 있었습니다. 결과는 메르세데스의 시즌 네 번째 원투 피니시였습니다.",
-        "Max Verstappen(Red Bull)은 드라이버 챔피언십에서 4위를 차지하며 2위를 차지했습니다. Ferrari는 또한 컨스트럭터 챔피언십에서도 2위를 차지했으며, 루이스 해밀턴(Lewis Hamilton)과 찰스 르클레르(Charles Leclerc)가 각각 6위와 7위를 차지했습니다."
+        "키미 안토넬리(메르세데스)가 팀 동료 조지 러셀보다 30초 이상 앞선 채 승리를 거두었고, 오스카 피아스트리(맥라렌)가 시상대를 완료했습니다. Russell은 폴 포지션에서 출발하여 초기 단계를 이끌었지만 랩 2에서 잔해물 위로 달려가 바닥 손상을 입었습니다. Mercedes가 차 아래에 박힌 잔해물을 제거하려고 시도하는 동안 두 번째 피트 스탑이 길어지면서 Antonelli가 선두를 차지할 수 있었습니다.",
+        "결과는 안토넬리의 10번째 승리이자 메르세데스의 시즌 4번째 원투피니시였습니다. Max Verstappen(Red Bull)은 드라이버 챔피언십에서 4위를 차지하며 2위를 차지했고, Ferrari는 컨스트럭터 챔피언십에서 2위를 차지했으며, 루이스 해밀턴(Lewis Hamilton)과 찰스 르클레르(Charles Leclerc)가 각각 6위와 7위를 차지했습니다."
        ]
       },
       {
@@ -189,15 +254,17 @@
        "h": "Shelved contingency plans",
        "level": 3,
        "p": [
-        "The 2026 Iran war broke out in late February 2026 following United States and Israeli airstrikes on Iran. In retaliation, Iran launched counterattacks targeting several American military bases across the Middle East, including those in Bahrain, Saudi Arabia, Qatar and the United Arab Emirates, all of which host Formula One Grands Prix. Shortly after the outbreak of the war, Formula One postponed the Bahrain and Saudi Arabian Grands Prix, though would manage to work out a deal with the organisers of the Bahrain Grand Prix and with Malaysian parties to move the race to Sepang International Circuit in Malaysia on a new date of 4 October. The Saudi Arabian Grand Prix, however, remained cancelled. The military conflict continued throughout the year, placing doubt on the viability of the Qatar and Abu Dhabi Grands Prix.",
-        "By June, Formula One developed contingency plans in case the Qatar and Abu Dhabi Grands Prix could not take place. One of the suggested venues was the return of the Portuguese Grand Prix at Algarve International Circuit – last hosted in 2021 – ahead of its formal return to Formula One in 2027. In addition to Portimão, Imola – which last hosted the Emilia Romagna Grand Prix in 2025 – appeared as a contender to host the final race of the 2026 season. Stefano Domenicali stated that the deadline for the Qatar and Abu Dhabi contingency plan was mid-September. However, by mid-September, decisions had not been made, and contingency plans were still being drafted. Monetary concerns were also raised: should the organisers cancel the races, they would have to pay FOM a hefty \"sanctioning fee\" unless the event was cancelled by FOM themselves.",
-        "By late September, FOM gave the Imola organisers the green light to prepare the circuit for a potential season finale at Imola following Las Vegas Grand Prix; FOM paying the track directly ensured that Imola would not be at risk of having to pay the sanctioning fee. Several Formula One team personnel stated mid-October as a new deadline for the contingency plan. This was moved to 10 November; on that date, FOM announced that the Qatar and Abu Dhabi Grands Prix would go ahead as scheduled. However, FOM would prioritise safety if the conflict escalates."
+        "The Grand Prix had been under threat as an indirect result of the 2026 Iran war.",
+        "The 2026 Iran war broke out in late February 2026 following United States and Israeli airstrikes on Iran. In retaliation, Iran launched counterattacks targeting several American military bases across the Middle East, including those in countries hosting Formula One Grand Prix: Bahrain, Saudi Arabia, Qatar and the United Arab Emirates. Shortly after the outbreak of the war, Formula One postponed the Bahrain and Saudi Arabian Grands Prix (scheduled in April) - the Bahrain Grand Prix would later be reinstated in October at the Sepang International Circuit, in Malaysia. The military conflict continued throughout the year, placing doubt on the viability of the Qatar and Abu Dhabi Grands Prix.",
+        "By June, Formula One developed contingency plans in case the Qatar and Abu Dhabi Grands Prix could not take place. Two suggested venues were the return of the Portuguese Grand Prix at the Algarve International Circuit – last hosted in 2021 – ahead of its formal return to Formula One in 2027 and Imola – which last hosted the Emilia Romagna Grand Prix in 2025. Stefano Domenicali stated that the deadline for the Qatar and Abu Dhabi contingency plan was mid-September. However, by mid-September, decisions had not been made, and contingency plans were still being drafted. Monetary concerns were also raised: should the organisers cancel the races, they would have to pay Formula One Management (FOM) a hefty \"sanctioning fee\" unless the event was cancelled by FOM themselves.",
+        "By late September, the FOM gave the Imola organisers the green light to prepare the circuit for a potential season finale at Imola following Las Vegas Grand Prix; FOM paying the track directly ensured that Imola would not be at risk of having to pay the sanctioning fee. Several Formula One team personnel stated mid-October as a new deadline for the contingency plan. This was moved to 10 November; on that date, FOM announced that the Qatar and Abu Dhabi Grands Prix would go ahead as scheduled. The FOM said it would prioritise safety if the conflict escalated."
        ],
        "hKo": "비상 계획 보류",
        "pKo": [
-        "2026년 이란 전쟁은 미국과 이스라엘의 이란 공습 이후 2026년 2월 말에 발발했다. 보복으로 이란은 포뮬러 원 그랑프리가 개최되는 바레인, 사우디아라비아, 카타르, 아랍에미리트 등 중동 전역의 여러 미군 기지를 대상으로 반격을 시작했습니다. 전쟁 발발 직후 Formula One은 바레인과 사우디아라비아 그랑프리를 연기했지만, 바레인 그랑프리 주최자 및 말레이시아 정당과 10월 4일 새로운 날짜에 경주를 말레이시아의 세팡 인터내셔널 서킷으로 옮기는 계약을 성사시켰습니다. 그러나 사우디아라비아 그랑프리는 여전히 취소됐다. 군사적 충돌은 일년 내내 계속되어 카타르와 아부다비 그랑프리의 생존 가능성에 의문을 제기했습니다.",
-        "6월까지 Formula One은 카타르와 아부다비 그랑프리가 열리지 않을 경우를 대비한 비상 계획을 개발했습니다. 제안된 장소 중 하나는 2021년에 마지막으로 개최된 포르투갈 그랑프리가 2027년 Formula One으로 공식 복귀하기 전에 알가르베 국제 서킷에서 다시 개최되는 것이었습니다. 포르티망 외에도 2025년에 에밀리아 로마냐 그랑프리를 마지막으로 개최한 이몰라(Imola)가 2026 시즌의 마지막 경주를 개최할 경쟁자로 등장했습니다. Stefano Domenicali는 카타르와 아부다비 비상 계획의 마감일이 9월 중순이라고 밝혔습니다. 그러나 9월 중순까지 결정이 내려지지 않았고 여전히 비상 계획 초안이 작성 중이었습니다. 금전적인 우려도 제기되었습니다. 주최측이 경주를 취소할 경우 FOM이 직접 행사를 취소하지 않는 한 FOM에 막대한 \"제재 수수료\"를 지불해야 한다는 것입니다.",
-        "9월 말까지 FOM은 Imola 주최측에 Las Vegas Grand Prix 이후 Imola에서 잠재적인 시즌 피날레를 위한 서킷을 준비하도록 승인했습니다. FOM이 트랙 비용을 직접 지불함으로써 Imola가 승인 수수료를 지불해야 할 위험이 없도록 보장했습니다. 몇몇 Formula One 팀 직원은 10월 중순을 비상 계획의 새로운 마감일로 언급했습니다. 이는 11월 10일로 옮겨졌습니다. 그날 FOM은 카타르와 아부다비 그랑프리가 예정대로 진행될 것이라고 발표했습니다. 그러나 FOM은 분쟁이 확대될 경우 안전을 최우선으로 생각합니다."
+        "그랑프리는 2026년 이란 전쟁의 간접적인 결과로 위협을 받아왔다.",
+        "2026년 이란 전쟁은 미국과 이스라엘의 이란 공습 이후 2026년 2월 말에 발발했다. 이에 대한 보복으로 이란은 F1 그랑프리 개최국인 바레인, 사우디아라비아, 카타르, 아랍에미리트 등 중동 전역의 여러 미군 기지를 겨냥해 반격을 시작했다. 전쟁 발발 직후 Formula One은 바레인과 사우디아라비아 그랑프리(4월 예정)를 연기했습니다. 바레인 그랑프리는 이후 10월 말레이시아 세팡 인터내셔널 서킷에서 다시 개최될 예정이었습니다. 군사적 충돌은 일년 내내 계속되어 카타르와 아부다비 그랑프리의 생존 가능성에 의문을 제기했습니다.",
+        "6월까지 Formula One은 카타르와 아부다비 그랑프리가 열리지 않을 경우를 대비한 비상 계획을 개발했습니다. 제안된 장소 두 곳은 2027년 포뮬러 원으로의 공식 복귀에 앞서 2021년 마지막으로 개최된 알가르베 국제 서킷에서 포르투갈 그랑프리를 재개하는 것과 2025년에 에밀리아 로마냐 그랑프리를 마지막으로 개최한 이몰라였습니다. 스테파노 도메니칼리는 카타르와 아부다비 비상 계획의 마감일이 9월 중순이라고 밝혔습니다. 그러나 9월 중순까지 결정이 내려지지 않았고 여전히 비상 계획 초안이 작성 중이었습니다. 금전적인 우려도 제기되었습니다. 주최측이 경주를 취소하면 FOM이 직접 이벤트를 취소하지 않는 한 FOM(Formula One Management)에 막대한 \"제재 수수료\"를 지불해야 합니다.",
+        "9월 말까지 FOM은 Imola 주최측에게 Las Vegas Grand Prix 이후 Imola에서 잠재적인 시즌 피날레를 위한 서킷을 준비하도록 승인했습니다. FOM이 트랙 비용을 직접 지불함으로써 Imola가 승인 수수료를 지불해야 할 위험이 없도록 보장했습니다. 몇몇 Formula One 팀 직원은 10월 중순을 비상 계획의 새로운 마감일로 언급했습니다. 이는 11월 10일로 옮겨졌습니다. 그날 FOM은 카타르와 아부다비 그랑프리가 예정대로 진행될 것이라고 발표했습니다. FOM은 분쟁이 확대될 경우 안전을 최우선으로 삼겠다고 밝혔습니다."
        ]
       },
       {
@@ -215,29 +282,29 @@
        "h": "Entrants",
        "level": 3,
        "p": [
-        "The drivers and teams are the same as published in the season entry list with the exception of Rafael Câmara, who replaced Esteban Ocon at Haas. Ocon was removed from the team following a disagreement at the Mexico City Grand Prix. During the first practice session Fernando Alonso (Aston Martin) was replaced by Jak Crawford, a driver who had not raced in more than two Grands Prix, as required by the Formula One regulations."
+        "The drivers and teams are the same as published in the season entry list with the exception of Rafael Câmara, who replaced Esteban Ocon at Haas. Ocon left the team following a disagreement at the Mexico City Grand Prix. During the first practice session Fernando Alonso (Aston Martin) was replaced by Jak Crawford, a driver who had not raced in more than two Grands Prix, as required by the Formula One regulations."
        ],
        "hKo": "출전 명단",
        "pKo": [
-        "드라이버와 팀은 시즌 참가자 명단에 게시된 것과 동일하지만, 하스의 에스테반 오콘을 대신한 라파엘 카마라를 제외합니다. 오콩은 멕시코시티 그랑프리에서 불화가 발생한 후 팀에서 제외되었습니다. 첫 번째 연습 세션에서 페르난도 알론소(애스턴 마틴)는 포뮬러 원 규정에 따라 두 번 이상의 그랑프리에 출전하지 않은 드라이버인 제이크 크로포드로 교체되었습니다."
+        "드라이버와 팀은 Haas에서 Esteban Ocon을 교체한 Rafael Câmara를 제외하고 시즌 참가 목록에 게시된 것과 동일합니다. 오콘은 멕시코시티 그랑프리에서 의견 불일치로 팀을 떠났다. 첫 번째 연습 세션에서 Fernando Alonso(Aston Martin)는 Formula One 규정에 따라 두 번 이상 그랑프리에 출전하지 않은 드라이버 Jak Crawford로 교체되었습니다."
        ]
       },
       {
        "h": "Tyre choices and limits",
        "level": 3,
        "p": [
-        "Tyre supplier Pirelli selected the C1, C2, and C3 tyre compounds (the three hardest in their range) designated hard, medium, and soft, respectively, for teams to use at the event. Similar to the 2025 race, a limit of 27 laps over the course of the race weekend for each set of tyres was introduced. As the Grand Prix would be run for 57 laps, each driver would be required to change tyres at least twice."
+        "Tyre supplier Pirelli selected the C1, C2, and C3 tyre compounds (the three hardest in their range) designated hard, medium, and soft, respectively, for teams to use at the event. Similar to the 2025 race, a limit of 27 laps over the course of the race weekend for each set of tyres was introduced. As the Grand Prix would be run for 57 laps, each driver would be required to change tyres at least twice. Following Friday's practice sessions, there were calls to reduce the limit, but no change was made."
        ],
        "hKo": "타이어 선택 및 제한 사항",
        "pKo": [
-        "타이어 공급업체 Pirelli는 팀이 이벤트에서 사용할 수 있도록 각각 하드, 미디엄, 소프트로 지정된 C1, C2 및 C3 타이어 컴파운드(해당 제품군에서 가장 단단한 세 가지)를 선택했습니다. 2025년 경주와 유사하게, 각 타이어 세트에 대해 경주 주말 동안 27바퀴 제한이 도입되었습니다. 그랑프리는 57바퀴를 돌기 때문에 드라이버 1인당 최소 2번은 타이어를 교체해야 한다."
+        "타이어 공급업체 Pirelli는 팀이 이벤트에서 사용할 수 있도록 각각 하드, 미디엄, 소프트로 지정된 C1, C2 및 C3 타이어 컴파운드(해당 제품군에서 가장 단단한 세 가지)를 선택했습니다. 2025년 경주와 유사하게, 각 타이어 세트에 대해 경주 주말 동안 27바퀴 제한이 도입되었습니다. 그랑프리는 57바퀴를 돌기 때문에 드라이버 1인당 최소 2번은 타이어를 교체해야 한다. 금요일 연습 세션 이후 한도를 줄여 달라는 요청이 있었지만 아무런 변화가 없었습니다."
        ]
       },
       {
        "h": "Penalties",
        "level": 3,
        "p": [
-        "Sergio Pérez (Cadillac) carries a five-place grid penalty for causing a collision at the preceding Las Vegas Grand Prix."
+        "Sergio Pérez (Cadillac) carried a five-place grid penalty for causing a collision at the preceding Las Vegas Grand Prix."
        ],
        "hKo": "페널티",
        "pKo": [
@@ -248,11 +315,11 @@
        "h": "Practice",
        "level": 2,
        "p": [
-        "Three free practice sessions were held for the event. The first free practice session was held on 27 November 2026, at 16:30 local time (UTC+3), and was topped by Kimi Antonelli (Mercedes) ahead of his teammate George Russell and Isack Hadjar (Red Bull). The second free practice session was held on the same day, at 20:00 local time, and was topped by Antonelli ahead of Russell and Lando Norris (McLaren). The session was extended by 13 minutes as it was red-flagged twice; the first for gravel on track and the second as Pierre Gasly (Alpine) spun off and went wide at turn 9, getting stuck in the gravel. The third practice session was held on 28 November 2026, at 17:30 local time, and was topped by Antonelli ahead of Russell and Max Verstappen (Red Bull)."
+        "Three free practice sessions were held for the event. The first free practice session was held on 27 November 2026, at 16:30 local time (UTC+3), and was topped by Kimi Antonelli (Mercedes) ahead of his teammate George Russell and Isack Hadjar (Red Bull). The second free practice session was held on the same day, at 20:00 local time, and was topped by Antonelli ahead of Russell and Lando Norris (McLaren). The session was extended by 13 minutes as it was red-flagged twice; the first for gravel on track and the second after Pierre Gasly (Alpine) spun off and went wide at turn 9, getting stuck in the gravel. The third practice session was held on 28 November 2026, at 17:30 local time, and was topped by Antonelli ahead of Russell and Max Verstappen (Red Bull)."
        ],
        "hKo": "연습 주행",
        "pKo": [
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
+        "행사를 위해 세 번의 무료 연습 세션이 열렸습니다. 첫 번째 무료 연습 세션은 2026년 11월 27일 현지 시간(UTC+3) 16시 30분에 열렸으며, 팀 동료인 George Russell과 Isack Hadjar(Red Bull)에 앞서 Kimi Antonelli(Mercedes)가 1위를 차지했습니다. 같은 날 현지시간 20시 20분에 열린 2차 자유연습 세션에서는 안토넬리가 러셀과 란도 노리스(맥라렌)를 제치고 1위를 차지했다. 두 차례 레드 플래그가 표시되면서 세션이 13분 연장되었습니다. 첫 번째는 트랙의 자갈을 위한 것이고 두 번째는 Pierre Gasly(Alpine)가 회전하여 9번 턴에서 폭을 넓혀 자갈에 갇힌 후입니다. 세 번째 연습 세션은 2026년 11월 28일 현지 시간 17시 30분에 열렸으며, 러셀과 맥스 베르스타펜(레드불)을 앞지르며 안토넬리가 1위를 차지했습니다."
        ]
       },
       {
@@ -271,27 +338,23 @@
        "level": 3,
        "p": [
         "In the first segment of qualifying (Q1), the drivers used soft tyres, with Ferrari among the teams to leave the pits early while Mercedes and McLaren initially remained in their garages. George Russell subsequently set the fastest time of 1:22.557, ahead of teammate Kimi Antonelli and the Red Bull pair of Max Verstappen and Isack Hadjar. Mercedes and Red Bull each advanced with only one timed lap per driver. Other front-running drivers completed further laps on used tyres to preserve fresh sets, while Rafael Câmara (Haas) required a second set of softs to progress. Carlos Sainz Jr. missed the Q2 cut-off by 0.096 seconds and was eliminated in 17th, followed by Williams teammate Alexander Albon in 18th. The Aston Martin drivers Fernando Alonso and Lance Stroll qualified 19th and 20th, ahead of Valtteri Bottas and Sergio Pérez for Cadillac. Franco Colapinto (Alpine) secured the final place in Q2.",
-        "Russell again led the second segment (Q2), recording 1:22.079. Hadjar split the Mercedes drivers with a time of 1:22.344, leaving Antonelli third and Verstappen fourth. Of the leading six drivers, Antonelli alone returned to the track for another attempt in the closing minutes. Oliver Bearman (Haas) improved but missed out on Q3 by 0.240 seconds, qualifying 11th behind Liam Lawson (Racing Bulls). Pierre Gasly (Alpine) was eliminated in 12th, followed by Gabriel Bortoleto (Audi), Colapinto, Câmara and Nico Hülkenberg (Audi). Câmara was investigated for impeding Bortoleto through the final corner while returning to the pits.",
-        "In the final segment (Q3), Russell's first attempt of 1:21.695 put him 0.175 seconds ahead of Antonelli. Lando Norris and Oscar Piastri moved McLaren ahead of Red Bull into third and fourth, with Hadjar again faster than Verstappen. Mercedes sent Antonelli out at the front of the queue for the final runs, ahead of Russell. Russell set the fastest opening sector but did not improve his overall time. Antonelli improved to 1:21.823, reducing his deficit to 0.128 seconds, but Russell's earlier lap remained unbeaten. Having topped all three segments, Russell secured his sixth pole position of the season and his first since the Azerbaijan Grand Prix.",
-        "Norris qualified third, 0.480 seconds behind Russell, with Piastri fourth. Hadjar took fifth, beating Verstappen by 0.041 seconds. Charles Leclerc (Ferrari) was seventh, 1.260 seconds off pole, while Arvid Lindblad (Racing Bulls) separated the Ferraris in eighth, ahead of Lewis Hamilton and Lawson.",
-        "After qualifying, Antonelli questioned why Mercedes had sent him out first when he had requested to run behind the rest of the field. Team principal Toto Wolff explained that the team had prioritised allowing enough time to complete the out-lap and begin the timed lap before the session ended. Antonelli also reported difficulty in the middle sector, particularly brake locking at turn 6 and balancing corner entry against exit at turn 10. He lost 0.154 seconds to Russell in that sector during Q3, exceeding his overall deficit. Ferrari team principal Frédéric Vasseur described the session as the team's worst qualifying performance of the season in terms of pace, attributing its difficulties principally to bringing the tyres into their operating window.",
-        "Câmara subsequently received a three-place grid penalty for impeding Bortoleto in Q2, dropping him from 15th to 18th and promoting Hülkenberg, Sainz and Albon by one position each. Pérez carried a five-place grid penalty for causing a collision with Câmara at the preceding Las Vegas Grand Prix, but remained 22nd and last on the grid."
+        "Russell again led the second segment (Q2), recording 1:22.079. Hadjar split the Mercedes drivers with a time of 1:22.344, leaving Antonelli third and Verstappen fourth. Of the leading six drivers, Antonelli alone returned to the track for another lap in the closing minutes. Oliver Bearman (Haas) improved but missed out on Q3 by 0.24 seconds, qualifying 11th behind Liam Lawson (Racing Bulls). Pierre Gasly (Alpine) was eliminated in 12th, followed by Gabriel Bortoleto (Audi), Colapinto, Câmara and Nico Hülkenberg (Audi). Câmara was investigated for impeding Bortoleto through the final corner while returning to the pits.",
+        "In the final segment (Q3), Russell's first attempt of 1:21.695 put him 0.175 seconds ahead of Antonelli. Lando Norris and Oscar Piastri moved McLaren ahead of Red Bull into third and fourth, with Hadjar again faster than Verstappen. Mercedes sent Antonelli out at the front of the queue for the final runs, ahead of Russell. Russell set the fastest opening sector but did not improve his overall time. Antonelli improved to 1:21.823, reducing his deficit to 0.128 seconds, but Russell's earlier lap remained unbeaten. Having topped all three segments, Russell secured his sixth pole position of the season and his first since the Azerbaijan Grand Prix. Norris qualified third, 0.48 seconds behind Russell, with Piastri fourth. Hadjar took fifth, beating Verstappen by 0.041 seconds. Charles Leclerc (Ferrari) was seventh, 1.26 seconds off pole, while Arvid Lindblad (Racing Bulls) separated the Ferraris in eighth, ahead of Lewis Hamilton and Lawson.",
+        "After qualifying, Antonelli questioned why Mercedes had sent him out first when he had requested to run behind the rest of the field. Team principal Toto Wolff explained that the team had prioritised allowing enough time to complete the out-lap and begin the timed lap before the session ended. Antonelli also reported difficulty in the middle sector, particularly brake locking at turn 6 and balancing corner entry against exit at turn 10. He lost 0.154 seconds to Russell in that sector during Q3, exceeding his overall deficit. Ferrari team principal Frédéric Vasseur described the session as the team's worst qualifying performance of the season in terms of pace, attributing its difficulties principally to bringing the tyres into their operating window. Câmara subsequently received a three-place grid penalty for impeding Bortoleto in Q2, dropping him from 15th to 18th and promoting Hülkenberg, Sainz and Albon by one position each. Pérez carried a five-place grid penalty for causing a collision with Câmara at the preceding Las Vegas Grand Prix, but remained 22nd and last on the grid."
        ],
        "hKo": "예선 리포트",
        "pKo": [
         "예선의 첫 번째 부분(Q1)에서 드라이버는 소프트 타이어를 사용했으며, 팀 중 Ferrari는 일찍 피트를 떠나고 Mercedes와 McLaren은 처음에는 차고에 남아 있었습니다. 이후 George Russell은 팀 동료인 Kimi Antonelli와 Red Bull 쌍인 Max Verstappen과 Isack Hadjar를 앞지르는 1분 22.557초의 가장 빠른 기록을 세웠습니다. Mercedes와 Red Bull은 각각 드라이버당 단 한 번의 랩으로 전진했습니다. 다른 선두 드라이버들은 새 세트를 보존하기 위해 중고 타이어로 추가 랩을 완료한 반면, Rafael Câmara(Haas)는 진행을 위해 두 번째 소프트 세트가 필요했습니다. Carlos Sainz Jr.는 2분기 컷오프를 0.096초 차로 놓치며 17위로 탈락했고, Williams 팀 동료인 Alexander Albon이 18위로 뒤를 이었습니다. Aston Martin 드라이버인 Fernando Alonso와 Lance Stroll은 Cadillac의 Valtteri Bottas와 Sergio Pérez보다 앞서 19위와 20위를 차지했습니다. Franco Colapinto(Alpine)가 2분기에 최종 순위를 차지했습니다.",
-        "Russell은 1분 22초 079를 기록하며 다시 두 번째 부문(2분기)을 이끌었습니다. Hadjar는 1분 22.344초의 시간으로 Mercedes 드라이버를 분할하여 Antonelli가 3위, Verstappen이 4위를 차지했습니다. 선두 6명의 드라이버 중 Antonelli만이 마지막 순간에 또 다른 시도를 위해 트랙으로 돌아왔습니다. Oliver Bearman(Haas)은 향상되었으나 3분기에 0.240초 차이로 탈락하여 Liam Lawson(Racing Bulls)에 이어 11위를 기록했습니다. Pierre Gasly(Alpine)는 12위로 탈락했고, Gabriel Bortoleto(Audi), Colapinto, Câmara, Nico Hülkenberg(Audi)가 그 뒤를 이었습니다. Câmara는 구덩이로 돌아가는 동안 마지막 코너에서 Bortoleto를 방해한 것으로 조사되었습니다.",
-        "마지막 구간(Q3)에서 러셀은 첫 시도인 1분21초695를 기록해 안토넬리보다 0.175초 앞서게 됐다. Lando Norris와 Oscar Piastri는 McLaren을 Red Bull보다 앞서 3위와 4위로 끌어 올렸고 Hadjar는 다시 Verstappen보다 빠릅니다. Mercedes는 마지막 경기를 위해 Russell보다 앞서 Antonelli를 최전선으로 보냈습니다. Russell은 가장 빠른 오프닝 부문을 설정했지만 전체 시간은 향상되지 않았습니다. Antonelli는 1분 21초 823으로 향상되어 적자를 0.128초로 줄였지만 Russell의 초기 랩은 무패를 유지했습니다. 세 부문 모두 1위를 차지한 Russell은 시즌 6번째 폴 포지션이자 아제르바이잔 그랑프리 이후 첫 번째 폴 포지션을 확보했습니다.",
-        "Norris는 Russell보다 0.480초 뒤진 3위, Piastri는 4위를 차지했습니다. Hadjar는 Verstappen을 0.041초 차로 제치고 5위를 차지했습니다. Charles Leclerc(Ferrari)는 폴에서 1.260초 차이로 7위에 올랐고, Arvid Lindblad(Racing Bulls)는 Lewis Hamilton과 Lawson에 앞서 8위로 Ferraris를 분리했습니다.",
-        "예선을 마친 후 Antonelli는 Mercedes가 나머지 필드 뒤에서 뛰도록 요청했을 때 왜 그를 먼저 보냈는지 의문을 제기했습니다. 팀장인 Toto Wolff는 팀이 세션이 끝나기 전에 아웃 랩을 완료하고 시간 제한 랩을 시작할 수 있는 충분한 시간을 허용하는 것을 우선시했다고 설명했습니다. Antonelli는 또한 중간 구역의 어려움, 특히 6번 턴의 브레이크 잠금과 10번 출구의 코너 진입 균형을 보고했습니다. 그는 3분기 동안 해당 구역에서 Russell에게 0.154초를 잃어 전체 적자를 초과했습니다. Ferrari 팀장 Frédéric Vasseur는 이 세션을 속도 측면에서 팀의 이번 시즌 최악의 예선 성적이라고 설명했으며, 주로 타이어를 작동 창에 가져오는 데 어려움을 겪었다고 설명했습니다.",
-        "Câmara는 2분기에 Bortoleto를 방해하여 그를 15위에서 18위로 떨어뜨리고 Hülkenberg, Sainz 및 Albon을 각각 한 단계씩 승격시켜 3단계 그리드 페널티를 받았습니다. Pérez는 이전 Las Vegas Grand Prix에서 Câmara와 충돌을 일으킨 것에 대해 5단계 그리드 페널티를 받았지만 그리드에서 22위이자 마지막으로 유지되었습니다."
+        "Russell은 1분 22초 079를 기록하며 다시 두 번째 부문(2분기)을 이끌었습니다. Hadjar는 1분 22.344초의 시간으로 Mercedes 드라이버를 분할하여 Antonelli가 3위, Verstappen이 4위를 차지했습니다. 상위 6명의 드라이버 중 Antonelli만이 종료 시간에 또 다른 랩을 위해 트랙으로 돌아왔습니다. Oliver Bearman(Haas)은 향상되었으나 3분기에 0.24초 차이로 탈락하여 Liam Lawson(Racing Bulls)에 이어 11위를 기록했습니다. Pierre Gasly(Alpine)는 12위로 탈락했고, Gabriel Bortoleto(Audi), Colapinto, Câmara, Nico Hülkenberg(Audi)가 그 뒤를 이었습니다. Câmara는 구덩이로 돌아가는 동안 마지막 코너에서 Bortoleto를 방해한 것으로 조사되었습니다.",
+        "마지막 구간(Q3)에서 러셀은 첫 시도인 1분21초695를 기록해 안토넬리보다 0.175초 앞서게 됐다. Lando Norris와 Oscar Piastri는 McLaren을 Red Bull보다 앞서 3위와 4위로 끌어 올렸고 Hadjar는 다시 Verstappen보다 빠릅니다. Mercedes는 마지막 경기를 위해 Russell보다 앞서 Antonelli를 최전선으로 보냈습니다. Russell은 가장 빠른 오프닝 부문을 설정했지만 전체 시간은 향상되지 않았습니다. Antonelli는 1분 21초 823으로 향상되어 적자를 0.128초로 줄였지만 Russell의 초기 랩은 무패를 유지했습니다. 세 부문 모두 1위를 차지한 Russell은 시즌 6번째 폴 포지션이자 아제르바이잔 그랑프리 이후 첫 번째 폴 포지션을 확보했습니다. Norris는 Russell보다 0.48초 뒤진 3위, Piastri는 4위를 차지했습니다. Hadjar는 Verstappen을 0.041초 차로 제치고 5위를 차지했습니다. Charles Leclerc(Ferrari)는 폴에서 1.26초 차이로 7위에 올랐고, Arvid Lindblad(Racing Bulls)는 Lewis Hamilton과 Lawson을 앞지르며 8위에 올랐습니다.",
+        "예선을 마친 후 Antonelli는 Mercedes가 나머지 필드 뒤에서 달리도록 요청했을 때 왜 그를 먼저 보냈는지 의문을 제기했습니다. 팀장인 Toto Wolff는 팀이 세션이 끝나기 전에 아웃 랩을 완료하고 시간 제한 랩을 시작할 수 있는 충분한 시간을 허용하는 것을 우선시했다고 설명했습니다. Antonelli는 또한 중간 구역의 어려움, 특히 6번 턴의 브레이크 잠금과 10번 출구의 코너 진입 균형을 보고했습니다. 그는 3분기 동안 해당 구역에서 Russell에게 0.154초를 잃어 전체 적자를 초과했습니다. Ferrari 팀장 Frédéric Vasseur는 이 세션을 속도 측면에서 팀의 이번 시즌 최악의 예선 성적이라고 설명했으며, 주로 타이어를 작동 창에 가져오는 데 어려움을 겪었다고 설명했습니다. Câmara는 2분기에 Bortoleto를 방해하여 그를 15위에서 18위로 떨어뜨리고 Hülkenberg, Sainz 및 Albon을 각각 한 단계씩 승격시켜 3단계 그리드 페널티를 받았습니다. Pérez는 이전 Las Vegas Grand Prix에서 Câmara와 충돌을 일으킨 것에 대해 5단계 그리드 페널티를 받았지만 그리드에서 22위이자 마지막으로 유지되었습니다."
        ]
       },
       {
        "h": "Race",
        "level": 2,
        "p": [
-        "The race was held on 29 November 2026, at 19:00 local time (UTC+3), and was ran for 57 laps."
+        "The race was held on 29 November 2026, at 19:00 local time (UTC+3), and was run for 57 laps."
        ],
        "hKo": "결승",
        "pKo": [
@@ -299,59 +362,31 @@
        ]
       },
       {
-       "h": "Opening laps",
-       "level": 4,
+       "h": "Race report",
+       "level": 3,
        "p": [
-        "George Russell (Mercedes) retained the lead from pole position, followed by teammate Kimi Antonelli. Oscar Piastri (McLaren) moved into third, while teammate Lando Norris lost three places to Piastri and the Red Bull drivers Isack Hadjar and Max Verstappen due to a clutch issue. Lewis Hamilton passed Ferrari teammate Charles Leclerc. Further back, Arvid Lindblad went off while racing Racing Bulls teammate Liam Lawson, crossing the gravel and striking a trackside marker before rejoining at the rear of the field.",
-        "Antonelli challenged Russell on lap four, with Russell defending through the opening corners before Mercedes team principal Toto Wolff instructed both drivers to stop fighting. The pair subsequently extended their advantage over Piastri. Hadjar, whose front wing was damaged, allowed Verstappen through and then lost fifth place to Norris on lap 11."
+        "George Russell (Mercedes) retained the lead from pole position, followed by teammate Kimi Antonelli. Oscar Piastri (McLaren) moved into third, while teammate Lando Norris lost places to Piastri and Red Bull drivers Isack Hadjar and Max Verstappen following a clutch issue. Lewis Hamilton passed Ferrari teammate Charles Leclerc. Arvid Lindblad went off while racing Racing Bulls teammate Liam Lawson, crossing the gravel and striking a trackside marker before rejoining at the rear of the field. Antonelli challenged Russell on lap four, with Russell defending through the opening corners before Mercedes team principal Toto Wolff instructed both drivers to stop fighting for the position. The pair subsequently extended their advantage over Piastri. Hadjar, whose front wing was damaged, allowed Verstappen through and then lost fifth place to Norris on lap 11.",
+        "A virtual safety car (VSC) was deployed to allow debris from Lindblad's excursion to be cleared. Russell, Antonelli, Piastri, Verstappen, Norris and Hadjar stopped for hard tyres. Mercedes serviced its cars consecutively, forcing Antonelli to wait behind Russell; he rejoined ahead of Piastri but lost time to his teammate and encountered traffic. Hadjar's stop also included a front-wing replacement. Neither Ferrari stopped during the virtual safety car period. Leclerc passed Hamilton when racing resumed, with Hamilton's internal car computer not informing him that the VSC was ending, and the pair briefly occupied the first two positions. Russell passed Hamilton on lap 13 and Leclerc on lap 14 to regain the lead. Leclerc stopped at the end of lap 15, but a problem during a wheel change delayed him. Hamilton stopped one lap later and emerged ahead of his teammate, while Antonelli returned to second as the cars ahead completed their stops.",
+        "Russell's advantage over Antonelli had reached approximately nine seconds, but his car was carrying floor damage and trapped debris from an impact on lap two. Antonelli reduced the gap to five seconds by lap 24 and was within a second by lap 30. Mercedes informed Antonelli that Russell would require additional time at his next stop while the mechanics attempted to remove the debris. Russell made his second stop at the end of lap 34. The attempt to clear the debris extended his stationary time to around ten seconds, but it could not be fully removed. Antonelli stopped on the following lap and emerged approximately eight seconds ahead of Russell. Norris briefly led before making his second stop at the end of lap 38 and rejoining in fifth. Both McLaren drivers used medium tyres for their final stints, having retained only one set of hard tyres each for the race. Norris subsequently closed on Verstappen, who was on hard tyres, but could not take fourth place.",
+        "Antonelli extended his lead and set the fastest lap, a 1:25.407, on lap 37. Leclerc closed on Hamilton in the final laps, but Ferrari instructed its drivers to maintain their positions. Antonelli finished over 30 seconds ahead of Russell, with Piastri completing the podium a further 1.5 seconds behind. Verstappen and Norris finished fourth and fifth, followed by Hamilton, Leclerc, Hadjar, Lawson and Gabriel Bortoleto (Audi). Lindblad and the Aston Martin drivers Lance Stroll and Fernando Alonso retired. The result secured Verstappen second place in the Drivers' Championship and Ferrari second in the Constructors' Championship, with one round remaining."
        ],
-       "hKo": "오프닝 랩",
+       "hKo": "결승 리포트",
        "pKo": [
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "Antonelli는 랩 4에서 Russell에게 도전했고, Mercedes 팀장 Toto Wolff가 두 드라이버에게 싸움을 중단하라고 지시하기 전에 Russell이 오프닝 코너를 방어했습니다. 이후 두 사람은 Piatri에 비해 우위를 확장했습니다. 앞날개가 손상된 Hadjar는 Verstappen을 통과시켰고 랩 11에서 Norris에게 5위를 잃었습니다."
-       ]
-      },
-      {
-       "h": "First pit stops",
-       "level": 4,
-       "p": [
-        "A virtual safety car was deployed on lap 11 to allow debris from Lindblad's excursion to be cleared. Russell, Antonelli, Piastri, Verstappen, Norris and Hadjar stopped for hard tyres. Mercedes serviced its cars consecutively, forcing Antonelli to wait behind Russell; he rejoined ahead of Piastri but lost time to his teammate and encountered traffic. Pirelli had imposed a maximum of 27 laps on each tyre set because of the loads and wear at the circuit, requiring at least two stops over the 57-lap race. Hadjar's stop also included a front-wing replacement.",
-        "Neither Ferrari stopped during the virtual safety car period. Leclerc passed Hamilton when racing resumed, as Hamilton struggled with information displayed on his steering wheel, and the pair briefly occupied the first two positions. Russell passed Hamilton on lap 13 and Leclerc on lap 14 to regain the lead. Leclerc stopped at the end of lap 15, but a problem during a wheel change delayed him. Hamilton stopped one lap later and emerged ahead of his teammate, while Antonelli returned to second as the cars ahead completed their stops."
-       ],
-       "hKo": "첫 번째 피트 스톱",
-       "pKo": [
-        "Lindblad가 여행 중 잔해를 치울 수 있도록 랩 11에 버추얼 세이프티카이 배치되었습니다. Russell, Antonelli, Piastri, Verstappen, Norris 및 Hadjar는 단단한 타이어를 찾기 위해 멈췄습니다. Mercedes는 차량을 연속적으로 정비하여 Antonelli가 Russell 뒤에서 기다리도록 강요했습니다. 그는 Piastri보다 먼저 다시 합류했지만 팀 동료에게 시간을 허비하고 교통 체증을 겪었습니다. Pirelli는 서킷의 하중과 마모로 인해 각 타이어 세트에 최대 27랩을 부과했으며, 57랩 경주 동안 최소 2번의 정지가 필요했습니다. Hadjar의 정지에는 프론트 윙 교체도 포함되었습니다.",
-        "페라리도 가상 안전차 기간 동안 멈추지 않았다. Leclerc는 경주가 재개되었을 때 해밀턴을 추월했습니다. 해밀턴은 스티어링 휠에 표시되는 정보로 어려움을 겪었고 두 사람은 잠시 처음 두 위치를 차지했습니다. Russell은 랩 13에서 Hamilton을, 랩 14에서 Leclerc를 통과하여 선두를 되찾았습니다. Leclerc는 랩 15가 끝날 때 멈췄지만 휠 교체 중 문제로 인해 지연되었습니다. 해밀턴은 한 바퀴 뒤 멈춰서 팀 동료보다 앞서 나갔고, 안토넬리는 앞선 차량들이 정지를 마치자 2위로 돌아왔습니다."
-       ]
-      },
-      {
-       "h": "Lead change and closing laps",
-       "level": 4,
-       "p": [
-        "Russell's advantage over Antonelli had reached approximately nine seconds, but his car was carrying floor damage and trapped debris from an impact on lap two. Antonelli reduced the gap to five seconds by lap 24 and was within a second by lap 30. Mercedes informed Antonelli that Russell would require additional time at his next stop while the mechanics attempted to remove the obstruction.",
-        "Russell made his second stop at the end of lap 34. The attempt to clear the debris extended his stationary time to around ten seconds, but the obstruction could not be fully removed. Antonelli stopped on the following lap and emerged approximately eight seconds ahead of Russell. Norris briefly led before making his second stop at the end of lap 38 and returning in fifth. Both McLaren drivers used medium tyres for their final stints, having retained only one set of hard tyres each for the race. Norris subsequently closed on Verstappen, who was on hard tyres, but could not take fourth place.",
-        "Antonelli extended his lead and set the fastest lap, a 1:25.407, on lap 37. Leclerc closed on Hamilton in the final laps, but Ferrari instructed its drivers to maintain their positions.",
-        "Antonelli finished 31.476 seconds ahead of Russell, with Piastri completing the podium a further 1.541 seconds behind. Verstappen and Norris finished fourth and fifth, followed by Hamilton, Leclerc, Hadjar, Lawson and Gabriel Bortoleto (Audi). Lindblad and the Aston Martin drivers Lance Stroll and Fernando Alonso retired. The result secured Verstappen second place in the Drivers' Championship and Ferrari second in the Constructors' Championship, with one round remaining."
-       ],
-       "hKo": "리드 변경 및 랩 종료",
-       "pKo": [
-        "Antonelli에 대한 Russell의 이점은 약 9초에 달했지만 그의 차는 바닥 손상을 입었고 랩 2의 충격으로 인해 잔해가 갇혔습니다. Antonelli는 랩 24에서 간격을 5초로 줄였고 랩 30에서는 1초 이내였습니다. Mercedes는 정비사가 장애물을 제거하려고 시도하는 동안 Russell이 다음 정차에서 추가 시간이 필요할 것이라고 Antonelli에게 알렸습니다.",
-        "Russell은 랩 34가 끝날 때 두 번째 정지를 했습니다. 잔해를 치우려는 시도로 인해 정지 시간이 약 10초로 늘어났지만 장애물을 완전히 제거할 수 없었습니다. Antonelli는 다음 랩에서 멈춰 Russell보다 약 8초 앞서 등장했습니다. Norris는 랩 38이 끝날 때 두 번째 정지를 하고 5번째로 돌아오기 전에 잠시 선두를 달리고 있었습니다. 두 McLaren 드라이버 모두 마지막 경기를 위해 중형 타이어를 사용했으며, 경주를 위해 각각 한 세트의 하드 타이어만 보유했습니다. Norris는 이후 하드 타이어를 착용했지만 4위를 차지하지 못한 Verstappen을 상대로 마감했습니다.",
-        "Antonelli는 리드를 연장하고 랩 37에서 가장 빠른 랩인 1:25.407을 설정했습니다. Leclerc는 마지막 랩에서 Hamilton을 상대로 마감했지만 Ferrari는 드라이버에게 위치를 유지하라고 지시했습니다.",
-        "Antonelli는 Russell보다 31.476초 앞서 경기를 마쳤고 Piatri는 1.541초 더 뒤처져 포디움을 완료했습니다. Verstappen과 Norris는 4위와 5위를 차지했으며 Hamilton, Leclerc, Hadjar, Lawson 및 Gabriel Bortoleto(Audi)가 그 뒤를 이었습니다. Lindblad와 Aston Martin 드라이버 Lance Stroll과 Fernando Alonso는 은퇴했습니다. 그 결과 Verstappen은 드라이버 챔피언십에서 2위를, Ferrari는 컨스트럭터 챔피언십에서 2위를 차지했으며 남은 라운드는 1라운드였습니다."
+        "조지 러셀(메르세데스)이 폴 포지션 선두를 유지했고, 팀 동료 키미 안토넬리가 그 뒤를 이었다. Oscar Piatri(McLaren)가 3위로 올라섰고, 팀 동료인 Lando Norris는 클러치 문제로 인해 Piatri와 Red Bull 드라이버 Isack Hadjar 및 Max Verstappen에게 자리를 잃었습니다. 루이스 해밀턴은 페라리 팀 동료인 찰스 르클레르(Charles Leclerc)를 제쳤습니다. Arvid Lindblad는 Racing Bulls 팀 동료인 Liam Lawson과 경주하는 동안 출발하여 자갈을 건너 트랙사이드 마커를 치고 필드 뒤쪽에 다시 합류했습니다. Antonelli는 랩 4에서 Russell에게 도전했고, Mercedes 팀장 Toto Wolff가 두 드라이버 모두 위치를 위해 싸우는 것을 중단하라고 지시하기 전에 Russell이 오프닝 코너를 통해 방어했습니다. 이후 두 사람은 Piatri에 비해 우위를 점했습니다. 앞날개가 손상된 Hadjar는 Verstappen을 통과시켰고 랩 11에서 Norris에게 5위를 잃었습니다.",
+        "Lindblad가 여행 중 잔해를 치울 수 있도록 버추얼 세이프티카(VSC)이 배치되었습니다. Russell, Antonelli, Piastri, Verstappen, Norris 및 Hadjar는 단단한 타이어를 찾기 위해 멈췄습니다. Mercedes는 차량을 연속적으로 정비하여 Antonelli가 Russell 뒤에서 기다리도록 강요했습니다. 그는 Piastri보다 먼저 다시 합류했지만 팀 동료에게 시간을 허비하고 교통 체증을 겪었습니다. Hadjar의 정지에는 프론트 윙 교체도 포함되었습니다. 페라리도 가상 안전차 기간 동안 멈추지 않았다. Leclerc는 경주가 재개되었을 때 해밀턴을 통과했으며 해밀턴의 차량 내부 컴퓨터는 VSC가 종료된다는 사실을 그에게 알리지 않았고 두 사람은 잠시 처음 두 위치를 차지했습니다. Russell은 랩 13에서 Hamilton을, 랩 14에서 Leclerc를 통과하여 선두를 되찾았습니다. Leclerc는 랩 15가 끝날 때 멈췄지만 휠 교체 중 문제로 인해 지연되었습니다. 해밀턴은 한 바퀴 뒤 멈춰서 팀 동료보다 앞서 나갔고, 안토넬리는 앞선 차량들이 정지를 마치자 2위로 돌아왔습니다.",
+        "Antonelli에 대한 Russell의 이점은 약 9초에 달했지만 그의 차는 바닥 손상을 입었고 랩 2의 충격으로 인해 잔해가 갇혔습니다. Antonelli는 랩 24에서 간격을 5초로 줄였고 랩 30에서 1초 이내였습니다. Mercedes는 정비사가 잔해물을 제거하려고 시도하는 동안 Russell이 다음 정류장에서 추가 시간이 필요할 것이라고 Antonelli에게 알렸습니다. Russell은 랩 34가 끝날 때 두 번째 정차했습니다. 잔해를 치우려는 시도로 인해 정지 시간이 약 10초로 늘어났지만 완전히 제거할 수는 없었습니다. Antonelli는 다음 랩에서 멈춰 Russell보다 약 8초 앞서 등장했습니다. Norris는 랩 38이 끝날 때 두 번째 정지를 하고 5위에 다시 합류하기 전에 잠시 선두를 달리고 있었습니다. 두 McLaren 드라이버 모두 마지막 경기를 위해 중형 타이어를 사용했으며, 경주를 위해 각각 한 세트의 하드 타이어만 보유했습니다. Norris는 이후 하드 타이어를 착용했지만 4위를 차지하지 못한 Verstappen을 상대로 마감했습니다.",
+        "Antonelli는 리드를 연장하고 랩 37에서 가장 빠른 랩인 1:25.407을 설정했습니다. Leclerc는 마지막 랩에서 Hamilton을 상대로 마감했지만 Ferrari는 드라이버에게 위치를 유지하라고 지시했습니다. Antonelli는 Russell보다 30초 이상 앞서서 경기를 마쳤고 Piatri는 1.5초 더 뒤처져 포디움을 완료했습니다. Verstappen과 Norris는 4위와 5위를 차지했으며 Hamilton, Leclerc, Hadjar, Lawson 및 Gabriel Bortoleto(Audi)가 그 뒤를 이었습니다. Lindblad와 Aston Martin 드라이버 Lance Stroll과 Fernando Alonso는 은퇴했습니다. 그 결과 Verstappen은 드라이버 챔피언십에서 2위를 차지했고 Ferrari는 컨스트럭터 챔피언십에서 2위를 차지했으며 남은 라운드는 1라운드였습니다."
        ]
       },
       {
        "h": "Post-race",
        "level": 4,
        "p": [
-        "Antonelli's victory was his tenth of the season and completed Mercedes' fourth one-two finish of the year. He had offered over the radio to let Russell win in order to support his teammate's championship position, but Mercedes declined because of the gap between them. Antonelli explained afterwards that he had repeated the offer so that he could prepare to exchange positions if instructed. Russell said that he would not have accepted the offer and criticised the amount of debris left on the circuit after the opening lap.",
-        "Mercedes initially believed that polystyrene had become trapped beneath Russell's car. Trackside engineering director Andrew Shovlin later clarified that improved footage showed a front-wing component from another car lodged underneath it. The team had been unable to remove the component during the stop without risking further loss of position."
+        "Antonelli's victory was his tenth of the season and completed Mercedes' fourth one-two finish of the year. He had offered over the radio to let Russell win in order to support his teammate's championship position, but Mercedes declined because of the gap between them. Antonelli explained afterwards that he had repeated the offer so that he could prepare to exchange positions if instructed. Russell said that he would not have accepted the offer and criticised the amount of debris left on the circuit after the opening lap. Mercedes initially believed that polystyrene had become trapped beneath Russell's car. Trackside engineering director Andrew Shovlin later clarified that improved footage showed a front-wing component from another car lodged underneath it. The team had been unable to remove the component during the stop without risking further loss of position."
        ],
        "hKo": "결승 후",
        "pKo": [
-        "Antonelli의 승리는 시즌 10번째 승리였으며 Mercedes의 올해 네 번째 원투 피니시를 완성했습니다. 그는 팀 동료의 챔피언십 위치를 지원하기 위해 Russell이 승리하도록 라디오를 통해 제안했지만 Mercedes는 둘 사이의 격차 때문에 거절했습니다. Antonelli는 지시가 있을 경우 직위 교환을 준비할 수 있도록 제안을 반복했다고 나중에 설명했습니다. Russell은 제안을 받아들이지 않았을 것이며 오프닝 랩 후 서킷에 남아있는 잔해의 양을 비판했습니다.",
-        "메르세데스는 처음에 러셀의 차 아래에 폴리스티렌이 갇혀 있다고 믿었습니다. 트랙사이드 엔지니어링 디렉터인 Andrew Shovlin은 나중에 개선된 영상에서 그 아래에 있는 다른 차량의 프론트 윙 구성 요소를 보여주었다고 밝혔습니다. 팀은 추가 위치 손실 위험 없이 정지 중에 부품을 제거할 수 없었습니다."
+        "Antonelli의 승리는 시즌 10번째 승리였으며 Mercedes의 올해 네 번째 원투 피니시를 완성했습니다. 그는 팀 동료의 챔피언십 위치를 지원하기 위해 Russell이 승리하도록 라디오를 통해 제안했지만 Mercedes는 둘 사이의 격차 때문에 거절했습니다. Antonelli는 지시가 있을 경우 직위 교환을 준비할 수 있도록 제안을 반복했다고 나중에 설명했습니다. Russell은 제안을 받아들이지 않았을 것이며 오프닝 랩 후 서킷에 남아있는 잔해의 양을 비판했습니다. 메르세데스는 처음에 러셀의 차 밑에 폴리스티렌이 갇혀 있다고 믿었습니다. 트랙사이드 엔지니어링 디렉터인 Andrew Shovlin은 나중에 개선된 영상에서 그 아래에 있는 다른 차량의 프론트 윙 구성 요소를 보여주었다고 밝혔습니다. 팀은 추가 위치 손실 위험 없이 정지 중에 부품을 제거할 수 없었습니다."
        ]
       },
       {
@@ -359,12 +394,12 @@
        "level": 2,
        "p": [
         "Note: Only the top five positions are included for both sets of standings.",
-        "Competitors marked in bold are the 2026 World Champions."
+        "Competitors marked in bold and with an * are the 2026 World Champions."
        ],
        "hKo": "경기 후 챔피언십 순위",
        "pKo": [
         "참고: 두 세트의 순위에는 상위 5개 순위만 포함됩니다.",
-        "굵은 글씨로 표시된 경쟁자는 2026년 세계 챔피언입니다."
+        "굵은 글씨와 * 표시가 있는 경쟁자는 2026년 세계 챔피언입니다."
        ]
       }
      ]
@@ -373,17 +408,17 @@
      "id": "afab34b3db",
      "wikiTitle": "2026 Las Vegas Grand Prix",
      "title": "2026 Las Vegas Grand Prix",
-     "titleKo": "",
+     "titleKo": "2026년 라스베이거스 그랑프리",
      "desc": "The 2026 Las Vegas Grand Prix (officially known as the Formula 1 Heineken Las Vegas Grand Prix 2026) was a Formula One motor race that was held on November 21, 2026, at the Las…",
      "descKo": "2026년 라스베이거스 그랑프리(공식 명칭: 2026년 포뮬러원 하이네켄 라스베이거스 그랑프리)는 2026년 11월 21일 네바다주 라스베이거스의 라스베이거스 스트립 서킷에서 열린 포뮬러원 자동차 경주 대회였습니다. 이 경기는 2026년 포뮬러 원 월드 챔피언십의 21번째 라운드였습니다.",
      "link": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix",
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2023_Las_Vegas_street_circuit.svg/1280px-2023_Las_Vegas_street_circuit.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "2023_Las_Vegas_street_circuit.svg",
-     "date": "2026-12-05T01:39:38Z",
+     "date": "2026-12-26T05:54:30Z",
      "raceDate": "2026-11-22",
      "author": "위키백과 편집자들",
-     "revid": 1389677228,
+     "revid": 1393348121,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -391,14 +426,12 @@
        "level": 1,
        "p": [
         "The 2026 Las Vegas Grand Prix (officially known as the Formula 1 Heineken Las Vegas Grand Prix 2026) was a Formula One motor race that was held on November 21, 2026, at the Las Vegas Strip Circuit in Las Vegas, Nevada. It was the twenty-first round of the 2026 Formula One World Championship.",
-        "Kimi Antonelli (Mercedes) set the fastest time in qualifying, but a five-place grid penalty for exceeding his allocation of internal combustion engines promoted Max Verstappen (Red Bull) to pole position. Verstappen won the race ahead of McLaren drivers Lando Norris and Oscar Piastri, after Antonelli and George Russell lost podium positions in the closing laps. Piastri recovered from 17th on the grid to claim his first podium since the Miami Grand Prix.",
-        "A new record for overtakes was set at this Grand Prix, with 352, nearly twice the previous record set by the 2023 Dutch Grand Prix with 186 overtakes in wet conditions, with 35 alone being lead changes."
+        "Kimi Antonelli (Mercedes) set the fastest time in qualifying, but a five-place grid penalty for exceeding his allocation of internal combustion engines promoted Max Verstappen (Red Bull) to pole position. Verstappen won the race ahead of McLaren drivers Lando Norris and Oscar Piastri, after Antonelli and George Russell lost podium positions in the closing laps. Piastri recovered from 17th on the grid to claim his first podium since the Miami Grand Prix. A new record for overtakes was set at this Grand Prix, with 352, nearly twice the previous record set by the 2023 Dutch Grand Prix, with 35 being lead changes."
        ],
        "hKo": "",
        "pKo": [
         "2026년 라스베이거스 그랑프리(공식 명칭: 2026년 포뮬러원 하이네켄 라스베이거스 그랑프리)는 2026년 11월 21일 네바다주 라스베이거스의 라스베이거스 스트립 서킷에서 열린 포뮬러원 자동차 경주 대회였습니다. 이 경기는 2026년 포뮬러 원 월드 챔피언십의 21번째 라운드였습니다.",
-        "키미 안토넬리(Mercedes)가 예선에서 가장 빠른 기록을 세웠지만, 내연기관 할당량을 초과한 데 따른 5그리드 페널티로 인해 막스 페르스타펜(Red Bull)이 폴 포지션을 차지하게 되었습니다. 베르스타펜은 안토넬리와 조지 러셀이 막바지 랩에서 포디움 자리를 놓친 후, 맥라렌 드라이버인 랜도 노리스와 오스카 피아스트리를 제치고 우승을 차지했습니다. 피아스트리는 그리드 17위에서 출발해 마이애미 그랑프리 이후 첫 포디움에 올랐습니다.",
-        "이번 그랑프리에서는 352회의 추월이 이루어져 새로운 추월 기록이 수립되었습니다. 이는 2023년 네덜란드 그랑프리에서 젖은 노면에서 기록한 186회의 추월 기록의 거의 두 배에 달하는 수치이며, 이 중 35회는 선두 교체였습니다."
+        "Kimi Antonelli(메르세데스)는 예선에서 가장 빠른 기록을 세웠지만 내연 기관 할당량을 초과한 데 대한 5위 그리드 페널티로 Max Verstappen(Red Bull)이 폴 포지션으로 승격되었습니다. Verstappen은 Antonelli와 George Russell이 마지막 랩에서 포디움 자리를 잃은 후 McLaren 드라이버 Lando Norris와 Oscar Piatri보다 앞서 경주에서 우승했습니다. Piatri는 그리드 17위에서 회복하여 마이애미 그랑프리 이후 첫 포디엄을 차지했습니다. 추월에 대한 새로운 기록은 352로 이번 그랑프리에서 설정되었습니다. 이는 2023 네덜란드 그랑프리에서 세운 이전 기록의 거의 두 배이며 35는 선두 변경입니다."
        ]
       },
       {
@@ -427,21 +460,21 @@
        "h": "Entrants",
        "level": 3,
        "p": [
-        "The drivers and teams were the same as published in the season entry list with the only exception of Rafael Câmara, who again replaced Esteban Ocon at Haas. Ocon was removed from the team following a disagreement at the Mexico City Grand Prix.",
+        "The drivers and teams were the same as published in the season entry list with the only exception of Rafael Câmara, who replaced Esteban Ocon at Haas. Ocon was removed from the lineup following a disagreement at the Mexico City Grand Prix.",
         "During the first practice session, three teams fielded alternate drivers who had not raced in more than two Grands Prix, as required by the Formula One regulations:",
         "Ryo Hirakawa for Haas in place of Oliver Bearman.",
         "Dino Beganovic for Ferrari in place of Lewis Hamilton.",
         "Jak Crawford for Aston Martin in place of Fernando Alonso.",
-        "As wet conditions limited the running of the first free practice session, Hirakawa, Beganovic, and Crawford did not choose to complete an entire lap."
+        "As wet conditions limited the running of the first free practice session, Hirakawa, Beganovic, and Crawford did not complete an entire lap."
        ],
        "hKo": "출전 명단",
        "pKo": [
-        "드라이버와 팀은 Haas에서 Esteban Ocon을 다시 교체한 Rafael Câmara를 제외하고는 시즌 참가 목록에 게시된 것과 동일했습니다. 오콘은 멕시코 시티 그랑프리에서 의견 불일치로 인해 팀에서 제외되었습니다.",
+        "드라이버와 팀은 Haas에서 Esteban Ocon을 교체한 Rafael Câmara를 제외하고는 시즌 참가 목록에 게시된 것과 동일했습니다. 오콘은 멕시코 시티 그랑프리에서 의견 불일치로 인해 라인업에서 제외되었습니다.",
         "첫 번째 연습 세션 동안 세 팀은 Formula One 규정에 따라 두 번 이상 그랑프리에 참가하지 않은 대체 드라이버를 배치했습니다.",
         "올리버 베어맨 대신 하스의 료 히라카와.",
         "루이스 해밀턴 대신 페라리의 디노 베가노비치.",
         "Fernando Alonso 대신 Aston Martin의 Jak Crawford가 등장합니다.",
-        "습한 조건으로 인해 첫 번째 무료 연습 세션의 진행이 제한되었기 때문에 Hirakawa, Beganovic 및 Crawford는 전체 랩을 완료하기로 선택하지 않았습니다."
+        "습한 조건으로 인해 첫 번째 무료 연습 세션의 실행이 제한되었으므로 Hirakawa, Beganovic 및 Crawford는 전체 랩을 완료하지 못했습니다."
        ]
       },
       {
@@ -459,11 +492,11 @@
        "h": "Practice",
        "level": 2,
        "p": [
-        "Three free practice sessions were held for the event. The first free practice session was held on November 19, 2026, at 16:30 local time (UTC–8). Due to rain, no driver chose to complete an entire lap, the only drivers who even crossed the finish line on track (as opposed to in the pits) – Pierre Gasly & Franco Colapinto (both from Alpine) – did so after the chequered flag was waved, no official times were set, and no official session classification was published. The second free practice session was held on the same day, at 20:00 local time, and was topped by George Russell (Mercedes) ahead of Gasly and Charles Leclerc (Ferrari). The session was red-flagged because of debris on the track. The third practice session was held on November 20, 2026, at 16:30 local time, and was topped by Russell ahead of his teammate Kimi Antonelli and Lando Norris (McLaren)."
+        "Three free practice sessions were held for the event. The first free practice session was held on November 19, 2026, at 16:30 local time (UTC–8). Due to rain, no driver completed an entire lap, the only drivers who crossed the finish line on track (as opposed to in the pits) – the two Alpines of Pierre Gasly & Franco Colapinto – did so after the chequered flag was waved, no official times were set, and no official session classification was published. The second free practice session was held on the same day, at 20:00 local time, and was topped by George Russell (Mercedes) ahead of Gasly and Charles Leclerc (Ferrari). The session was red-flagged because of debris on the track. The third practice session was held on November 20, 2026, at 16:30 local time, and was topped by Russell ahead of his teammate Kimi Antonelli and Lando Norris (McLaren)."
        ],
        "hKo": "연습 주행",
        "pKo": [
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
+        "행사를 위해 세 번의 무료 연습 세션이 열렸습니다. 첫 번째 무료 연습 세션은 2026년 11월 19일 현지 시간(UTC–8) 16:30에 진행되었습니다. 비로 인해 전체 랩을 완료한 드라이버는 없었고 트랙에서(피트가 아닌) 결승선을 통과한 유일한 드라이버인 피에르 가슬리(Pierre Gasly)와 프랑코 콜라핀토(Franco Colapinto)의 두 알파인은 체크 무늬 깃발이 흔들린 후에 그렇게 했으며 공식 시간은 설정되지 않았으며 공식 세션 분류도 게시되지 않았습니다. 같은 날 현지시간 20시 20분에 열린 2차 자유연습 세션에서는 조지 러셀(메르세데스)이 가슬리와 찰스 르클레르(페라리)에 앞서 1위를 차지했다. 트랙의 잔해로 인해 세션이 레드 플래그로 표시되었습니다. 세 번째 연습 세션은 2026년 11월 20일 현지 시간 16시 30분에 진행됐으며, 팀 동료 키미 안토넬리(Kimi Antonelli)와 란도 노리스(맥라렌)를 제치고 러셀이 1위를 차지했다."
        ]
       },
       {
@@ -481,22 +514,16 @@
        "h": "Qualifying report",
        "level": 3,
        "p": [
-        "Qualifying began with a track temperature of 15 °C (59 °F), following a rain-affected Thursday that had left teams with only one dry practice session. In the first segment (Q1), the drivers used soft tyres and completed several preparation laps to build tyre temperature. Gabriel Bortoleto (Audi) was initially delayed in the garage, while Rafael Câmara (Haas) spun at turn 1 after locking his rear brakes, but continued. George Russell (Mercedes) finished fastest ahead of teammate Kimi Antonelli, followed by Charles Leclerc (Ferrari) and Lando Norris (McLaren).",
-        "Oliver Bearman, who already faced a grid penalty, gave Haas teammate Câmara a tow on his final attempt. Câmara was eliminated in 17th, followed by Sergio Pérez (Cadillac), Fernando Alonso and Lance Stroll (Aston Martin), and Valtteri Bottas (Cadillac). Bearman's best lap was outside the 107% limit, leaving him unclassified.",
-        "Liam Lawson (Racing Bulls) and Oscar Piastri (McLaren) initially set the pace in the second segment (Q2), before Russell moved ahead. Lewis Hamilton (Ferrari) struggled for grip and ran off at turn 1; his subsequent improvement briefly placed him eighth before other drivers went faster. Max Verstappen (Red Bull) was at risk of elimination before his final lap put him fastest. He later attributed much of the improvement to a tow, estimating that following another car by four to four-and-a-half seconds had helped him gain seven to eight tenths. He placed ahead of Pierre Gasly (Alpine) and Russell, while Antonelli progressed in tenth.",
-        "Leclerc made a mistake in the middle sector on his final attempt, while Hamilton later reported that debris had damaged his floor early in qualifying, reducing downforce. Neither Ferrari reached Q3, the first time this had happened since the 2024 Canadian Grand Prix. Leclerc and Hamilton finished 11th and 12th, followed by Nico Hülkenberg (Audi), Carlos Sainz Jr. (Williams), Bortoleto and Alexander Albon (Williams).",
-        "Verstappen led after the opening attempts in the final segment (Q3), ahead of Norris, Russell and Red Bull teammate Isack Hadjar. Mercedes sent Russell out ahead of Antonelli for the final runs, despite Russell having requested to follow his teammate. Russell slowed at the start of his second preparation lap to seek a tow from cars leaving the pits, contributing to a group comprising both Mercedes, Alpines and Racing Bulls. Antonelli, at the rear of the group, crossed the line with only seconds remaining. The slipstream on the straights compensated for the disadvantage of following closely through the corners.",
-        "Verstappen did not improve on his second attempt. Antonelli's final lap of 1:33.893 was the fastest of the session, placing him 0.258 seconds ahead of Verstappen. Antonelli later reported difficulty warming his tyres and excessive brake-pedal travel, but said the tow had helped him complete his final lap. Russell improved to third, ahead of Norris, Hadjar, Arvid Lindblad (Racing Bulls), Piastri, Lawson, Gasly and Franco Colapinto (Alpine). Verstappen described qualifying as his strongest session of the weekend, despite continuing to experience handling problems that he said had first appeared at the São Paulo Grand Prix.",
+        "Qualifying began with a track temperature of 15 °C (59 °F), following a rain-affected Thursday that had left teams with only one dry practice session. In the first segment (Q1), the drivers used soft tyres and completed several preparation laps to build tyre temperature. Gabriel Bortoleto (Audi) was initially delayed in the garage, and Rafael Câmara (Haas) spun at turn 1 after locking his rear brakes, but continued. George Russell (Mercedes) finished fastest ahead of teammate Kimi Antonelli, followed by Charles Leclerc (Ferrari) and Lando Norris (McLaren). Oliver Bearman, who already faced a grid penalty, gave Haas teammate Câmara a tow on his final attempt. Câmara was eliminated in 17th, followed by Sergio Pérez (Cadillac), Fernando Alonso and Lance Stroll (Aston Martin), and Valtteri Bottas (Cadillac). Bearman's best lap was outside the 107% limit, leaving him unclassified.",
+        "Liam Lawson (Racing Bulls) and Oscar Piastri (McLaren) initially set the pace in the second segment (Q2), before Russell moved ahead. Lewis Hamilton (Ferrari) struggled for grip and ran off at turn 1; his subsequent improvement briefly placed him eighth before other drivers went faster. Max Verstappen (Red Bull) was at risk of elimination before his final lap put him fastest. He later attributed much of the improvement to a tow, estimating that following another car four to four-and-a-half seconds back had helped him gain seven to eight tenths. He placed ahead of Pierre Gasly (Alpine) and Russell, while Antonelli progressed in tenth. Leclerc made a mistake in the middle sector on his final attempt, while Hamilton later reported that debris had damaged his floor early in qualifying, reducing downforce. Neither Ferrari reached Q3, for the first time since the 2024 Canadian Grand Prix. Leclerc and Hamilton finished 11th and 12th, followed by Nico Hülkenberg (Audi), Carlos Sainz Jr. (Williams), Bortoleto and Alexander Albon (Williams).",
+        "Verstappen led after the opening attempts in the final segment (Q3), ahead of Norris, Russell and Red Bull teammate Isack Hadjar. Mercedes sent Russell out ahead of Antonelli for the final runs, despite Russell having requested to follow his teammate. Russell slowed at the start of his second preparation lap to seek a tow from cars leaving the pits, contributing to a group comprising both Mercedes, Alpines and Racing Bulls. Antonelli, at the rear of the group, crossed the line with only seconds remaining. The slipstream on the straights compensated for the disadvantage of losing time through the corners. Verstappen did not improve on his second attempt. Antonelli's final lap of 1:33.893 was the fastest of the session, placing him 0.258 seconds ahead of Verstappen. Antonelli later reported difficulty warming his tyres and excessive brake-pedal travel, but said the tow had helped him complete his final lap. Russell improved to third, ahead of Norris, Hadjar, Arvid Lindblad (Racing Bulls), Piastri, Lawson, Gasly and Franco Colapinto (Alpine). Verstappen described qualifying as his strongest session of the weekend, despite continuing to experience handling problems that he said had first appeared at the São Paulo Grand Prix.",
         "Antonelli's five-place penalty for exceeding his allocation of power unit components moved him to sixth on the grid, giving Verstappen pole position alongside Russell, with Norris and Hadjar on the second row and Lindblad fifth. Lindblad's fifth place was his highest grid position in Formula One. Piastri's ten-place penalty dropped him from seventh to 17th, promoting Lawson, Gasly, Colapinto and Leclerc to seventh through tenth respectively. Sainz and Stroll also received ten-place penalties, placing them 20th and 21st. Bearman received a 35-place penalty and was placed 22nd after the stewards granted him permission to race despite failing to meet the 107% requirement."
        ],
        "hKo": "예선 리포트",
        "pKo": [
-        "예선은 비의 영향을 받은 목요일에 팀이 단 한 번의 건식 연습 세션만 남긴 후 트랙 온도 15°C(59°F)에서 시작되었습니다. 첫 번째 구간(Q1)에서는 드라이버들이 소프트 타이어를 사용하고 타이어 온도를 높이기 위해 몇 차례의 준비 랩을 완료했습니다. Gabriel Bortoleto(Audi)는 처음에 차고에서 지연되었고 Rafael Câmara(Haas)는 뒷브레이크를 잠근 후 1번 코너에서 회전했지만 계속되었습니다. 조지 러셀(메르세데스)이 팀 동료인 키미 안토넬리(Kimi Antonelli)보다 가장 빠른 속도로 경기를 마쳤고, 찰스 ​​르클레르(페라리), 란도 노리스(맥라렌)가 그 뒤를 이었습니다.",
-        "이미 그리드 페널티를 받은 Oliver Bearman은 Haas 팀 동료인 Câmara에게 그의 마지막 시도를 견인했습니다. Câmara는 17위로 탈락했고, Sergio Pérez(Cadillac), Fernando Alonso와 Lance Stroll(Aston Martin), Valtteri Bottas(Cadillac)가 그 뒤를 이었습니다. Bearman의 최고 랩은 107% 제한을 벗어났기 때문에 분류되지 않았습니다.",
-        "Liam Lawson(Racing Bulls)과 Oscar Piastri(McLaren)는 Russell이 앞서기 전에 처음에 두 번째 세그먼트(Q2)에서 속도를 설정했습니다. 루이스 해밀턴(페라리)은 그립을 잡기 위해 애쓰다가 1번 코너에서 달아났습니다. 그의 후속 개선은 다른 운전자가 더 빨리 달리기 전에 잠시 그를 8위에 올려 놓았습니다. Max Verstappen(Red Bull)은 마지막 랩에서 가장 빠른 기록을 달성하기 전에 탈락 위기에 처했습니다. 그는 나중에 다른 차를 4~4.5초 정도 따라가는 것이 7~8/10을 얻는 데 도움이 되었다고 추정하면서 개선의 상당 부분을 견인 덕분이라고 생각했습니다. 그는 Pierre Gasly(Alpine)와 Russell을 앞서고 Antonelli는 10위를 차지했습니다.",
-        "Leclerc는 마지막 시도에서 중간 부분에서 실수를 저질렀고 Hamilton은 나중에 예선 초반에 잔해로 인해 바닥이 손상되어 다운포스가 감소했다고 보고했습니다. 두 페라리 모두 2024년 캐나다 그랑프리 이후 처음으로 Q3에 도달하지 못했습니다. Leclerc와 Hamilton은 11위와 12위를 차지했으며 Nico Hülkenberg(Audi), Carlos Sainz Jr.(Williams), Bortoleto 및 Alexander Albon(Williams)이 그 뒤를 이었습니다.",
-        "Verstappen은 마지막 세그먼트(Q3)에서 오프닝 시도 이후 Norris, Russell 및 Red Bull 팀 동료 Isack Hadjar를 앞지르며 선두를 차지했습니다. Mercedes는 Russell이 팀 동료를 따라가도록 요청했지만 최종 실행을 위해 Antonelli보다 앞서 Russell을 보냈습니다. Russell은 두 번째 준비 랩이 시작될 때 속도를 늦추어 구덩이를 떠나는 차량을 견인하여 Mercedes, Alpines 및 Racing Bulls로 구성된 그룹에 기여했습니다. 그룹의 뒤쪽에 있던 Antonelli는 단 몇 초만 남은 상태에서 선을 넘었습니다. 직선의 후류는 코너를 바짝 따라가는 단점을 보완했습니다.",
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+        "예선은 비의 영향을 받은 목요일에 팀이 단 한 번의 건식 연습 세션만 남긴 후 트랙 온도 15°C(59°F)에서 시작되었습니다. 첫 번째 구간(Q1)에서는 드라이버들이 소프트 타이어를 사용하고 타이어 온도를 높이기 위해 몇 차례의 준비 랩을 완료했습니다. Gabriel Bortoleto(Audi)는 처음에 차고에서 지연되었고 Rafael Câmara(Haas)는 뒷 브레이크를 잠근 후 1번 코너에서 회전했지만 계속되었습니다. 조지 러셀(메르세데스)이 팀 동료인 키미 안토넬리(Kimi Antonelli)보다 가장 빠른 속도로 경기를 마쳤고, 찰스 ​​르클레르(페라리), 란도 노리스(맥라렌)가 그 뒤를 이었습니다. 이미 그리드 페널티를 받은 Oliver Bearman은 Haas 팀 동료인 Câmara에게 그의 마지막 시도를 견인했습니다. Câmara는 17위로 탈락했고, Sergio Pérez(Cadillac), Fernando Alonso와 Lance Stroll(Aston Martin), Valtteri Bottas(Cadillac)가 그 뒤를 이었습니다. Bearman의 최고 랩 기록은 107% 제한을 벗어났기 때문에 분류되지 않았습니다.",
+        "Liam Lawson(Racing Bulls)과 Oscar Piastri(McLaren)는 Russell이 앞서기 전에 처음에 두 번째 세그먼트(Q2)에서 속도를 설정했습니다. 루이스 해밀턴(페라리)은 그립을 잡기 위해 애쓰다가 1번 코너에서 달아났습니다. 그의 후속 개선은 다른 운전자가 더 빨리 나아지기 전에 잠시 동안 8위를 차지했습니다. Max Verstappen(Red Bull)은 마지막 랩에서 가장 빠른 기록을 달성하기 전에 탈락 위기에 처했습니다. 그는 나중에 개선의 상당 부분을 견인 덕분에 돌렸으며, 4~4.5초 뒤에 다른 차를 따라가는 것이 7~8/10을 얻는 데 도움이 되었다고 추정했습니다. 그는 Pierre Gasly(Alpine)와 Russell을 앞서고 Antonelli는 10위를 차지했습니다. Leclerc는 마지막 시도에서 중간 부분에서 실수를 저질렀고 Hamilton은 나중에 예선 초반에 잔해로 인해 바닥이 손상되어 다운포스가 감소했다고 보고했습니다. 두 페라리 모두 2024년 캐나다 그랑프리 이후 처음으로 Q3에 도달하지 못했습니다. Leclerc와 Hamilton은 11위와 12위를 차지했으며 Nico Hülkenberg(Audi), Carlos Sainz Jr.(Williams), Bortoleto 및 Alexander Albon(Williams)이 그 뒤를 이었습니다.",
+        "Verstappen은 마지막 세그먼트(Q3)에서 오프닝 시도 이후 Norris, Russell 및 Red Bull 팀 동료 Isack Hadjar를 앞지르며 선두를 차지했습니다. Mercedes는 Russell이 팀 동료를 따라가도록 요청했지만 최종 실행을 위해 Antonelli보다 앞서 Russell을 보냈습니다. Russell은 두 번째 준비 랩이 시작될 때 속도를 늦추어 구덩이를 떠나는 차량을 견인하여 Mercedes, Alpines 및 Racing Bulls로 구성된 그룹에 기여했습니다. 그룹의 뒤쪽에 있던 Antonelli는 단 몇 초만 남은 상태에서 선을 넘었습니다. 직선 구간의 후류는 코너를 통과할 때 시간이 허비되는 단점을 보완했습니다. Verstappen은 두 번째 시도에서도 발전하지 못했습니다. Antonelli의 마지막 랩 1분 33.893초는 세션 중 가장 빠른 기록으로 Verstappen보다 0.258초 앞섰습니다. Antonelli는 나중에 타이어를 예열하는 데 어려움이 있었고 브레이크 페달을 과도하게 밟았지만 견인이 마지막 랩을 완료하는 데 도움이 되었다고 말했습니다. Russell은 Norris, Hadjar, Arvid Lindblad(Racing Bulls), Piatri, Lawson, Gasly 및 Franco Colapinto(Alpine)를 제치고 3위로 올라갔습니다. Verstappen은 상파울루 그랑프리에서 처음 등장한 핸들링 문제를 계속 경험했음에도 불구하고 예선을 주말의 가장 강력한 세션이라고 설명했습니다.",
         "Antonelli는 동력 장치 구성 요소 할당을 초과한 데 대해 5위 페널티를 받아 그리드에서 6위로 올라갔고 Verstappen은 Russell과 함께 극 위치를 차지했으며 Norris와 Hadjar는 두 번째 행에, Lindblad는 5위를 차지했습니다. Lindblad의 5위는 Formula One에서 가장 높은 그리드 위치였습니다. Piatri는 10위 페널티로 인해 7위에서 17위로 떨어졌고 Lawson, Gasly, Colapinto 및 Leclerc는 각각 7위에서 10위로 승격되었습니다. Sainz와 Stroll도 10위 벌점을 받아 20위와 21위를 기록했습니다. Bearman은 35위 페널티를 받았고 107% 요구 사항을 충족하지 못했음에도 불구하고 스튜어드가 그에게 경주 허가를 부여한 후 22위에 올랐습니다."
        ]
       },
@@ -512,62 +539,33 @@
        ]
       },
       {
-       "h": "Pre-race",
+       "h": "Pre race and opening laps",
        "level": 4,
        "p": [
-        "The 50-lap race took place in cool conditions. Max Verstappen (Red Bull) started from pole position after Kimi Antonelli (Mercedes), who had set the fastest qualifying time, received a five-place grid penalty for exceeding his allocation of power unit components. Antonelli started sixth, while Oscar Piastri (McLaren) started 17th following a ten-place grid penalty. Before the formation lap, Alexander Albon (Williams) was removed from the grid with overheating brakes and did not start, leaving his 14th-place grid slot vacant. Liam Lawson (Racing Bulls) started from the pit lane after repairs to a fuel leak, leaving another vacant slot in seventh. Most drivers selected soft tyres for the start; Antonelli, Lawson and Oliver Bearman (Haas) chose mediums."
+        "The 50-lap race took place in cool conditions. Max Verstappen (Red Bull) started from pole position after Kimi Antonelli (Mercedes), who had set the fastest qualifying time, received a five-place grid penalty for exceeding his allocation of power unit components. Antonelli started sixth, while Oscar Piastri (McLaren) started 17th following a ten-place grid penalty. Before the formation lap, Alexander Albon (Williams) was removed from the grid with overheating brakes and did not start, leaving his 14th-place grid slot vacant. Liam Lawson (Racing Bulls) started from the pit lane after repairs to a fuel leak, leaving another vacant slot in seventh. Most drivers selected soft tyres for the start; Antonelli, Lawson and Oliver Bearman (Haas) chose mediums.",
+        "Verstappen retained the lead at the start, followed by George Russell (Mercedes) and Lando Norris (McLaren). Isack Hadjar (Red Bull) passed Norris during the opening lap, while Antonelli lost two places to the Alpine drivers and fell to eighth. Russell briefly took the lead on lap two, but Verstappen immediately repassed him. Hadjar subsequently overtook Russell, while Arvid Lindblad (Racing Bulls) passed Norris and Russell to run briefly in third. Hadjar also challenged Verstappen, asking the team to tell Verstappen not to defend against him so that they could avoid losing time. By lap 10, the first ten cars were within four seconds of one another. A pause in the battle among Verstappen, Russell, Hadjar, Pierre Gasly (Alpine) and Antonelli allowed the leading five to pull clear of the following cars around lap 15. Norris dropped as low as 11th. Ferrari teammates Lewis Hamilton and Charles Leclerc also battled each other, while Hamilton received a ten-second time penalty for leaving the track and gaining an advantage against Norris.",
+        "A collision between Sergio Pérez (Cadillac) and Rafael Câmara (Haas) at turn 14 prompted the deployment of the safety car on lap 19. Pérez retired after hitting the barrier, while Câmara continued. Most drivers pitted, with Red Bull servicing both cars in succession and Russell moving ahead of Hadjar. Hamilton stayed out for another lap to avoid delaying Leclerc while serving his penalty, then stopped and rejoined in 14th. During the safety car period Lindblad spun out while attempting to warm his tyres. He was unable to recover. He later attributed the spin to applying the throttle during the tyre-warming procedure. Lawson was allowed to unlap himself before racing resumed on lap 26. Hadjar's front wing failed shortly afterwards, forcing an additional pit stop and removing him from the leading group. Antonelli, who had switched from mediums to softs, continued on the opposite tyre strategy to his principal rivals."
        ],
-       "hKo": "결승 전",
+       "hKo": "레이스 전 및 오프닝 랩",
        "pKo": [
-        "50랩 경주는 시원한 환경에서 진행되었습니다. Max Verstappen(Red Bull)은 가장 빠른 예선 기록을 세운 Kimi Antonelli(Mercedes)가 자신의 파워 유닛 구성 요소 할당량을 초과하여 5단계 그리드 페널티를 받은 후 폴 포지션에서 출발했습니다. 안토넬리는 6위로 출발했고, 오스카 피아스트리(맥라렌)는 10위 그리드 페널티를 받아 17위로 출발했다. 포메이션 랩 전에 Alexander Albon(Williams)은 브레이크 과열로 인해 그리드에서 제외되어 출발하지 않아 14위 그리드 슬롯이 비어 있었습니다. Liam Lawson(Racing Bulls)은 연료 누출을 수리한 후 피트 레인에서 출발하여 7위에 또 다른 빈 자리가 남았습니다. 대부분의 운전자는 처음에는 소프트 타이어를 선택했습니다. Antonelli, Lawson 및 Oliver Bearman(Haas)은 매체를 선택했습니다."
-       ]
-      },
-      {
-       "h": "Opening laps",
-       "level": 4,
-       "p": [
-        "Verstappen retained the lead at the start, followed by George Russell (Mercedes) and Lando Norris (McLaren). Isack Hadjar (Red Bull) passed Norris during the opening lap, while Antonelli lost two places to the Alpine drivers and fell to eighth. Russell briefly took the lead on lap two, but Verstappen immediately repassed him. Hadjar subsequently overtook Russell, while Arvid Lindblad (Racing Bulls) passed Norris and Russell to run briefly in third. Hadjar also challenged Verstappen, asking the team to tell Verstappen not to defend against him so that they could avoid losing time. By lap 10, the first ten cars were within four seconds of one another. A pause in the battle among Verstappen, Russell, Hadjar, Pierre Gasly (Alpine) and Antonelli allowed the leading five to pull clear of the following cars around lap 15. Norris dropped as low as 11th. Ferrari teammates Lewis Hamilton and Charles Leclerc also battled each other, while Hamilton received a ten-second time penalty for leaving the track and gaining an advantage against Norris."
-       ],
-       "hKo": "오프닝 랩",
-       "pKo": [
-        "베르스타펜은 초반 선두를 지켰고 조지 러셀(메르세데스), 란도 노리스(맥라렌)가 뒤를 이었다. Isack Hadjar(Red Bull)는 오프닝 랩에서 Norris를 추월했고 Antonelli는 Alpine 드라이버에게 2계단 패하며 8위로 떨어졌습니다. Russell은 랩 2에서 잠깐 선두를 차지했지만 Verstappen은 즉시 그를 추월했습니다. Hadjar는 이후 Russell을 추월했고 Arvid Lindblad(Racing Bulls)는 Norris와 Russell을 제치고 잠시 3위를 차지했습니다. Hadjar는 또한 Verstappen에게 도전하여 시간 낭비를 피할 수 있도록 Verstappen에게 자신을 방어하지 말라고 말하도록 요청했습니다. 랩 10까지 처음 10대의 자동차는 서로 4초 이내에 있었습니다. Verstappen, Russell, Hadjar, Pierre Gasly(Alpine) 및 Antonelli 간의 전투가 잠시 중단되면서 선두 5명이 랩 15쯤에 뒤따르는 차량을 피할 수 있었습니다. Norris는 11위까지 떨어졌습니다. 페라리 팀 동료인 루이스 해밀턴(Lewis Hamilton)과 찰스 르클레르(Charles Leclerc)도 서로 싸웠고, 해밀턴은 트랙을 벗어나 노리스를 상대로 우위를 점한 것에 대해 10초의 시간 페널티를 받았습니다."
-       ]
-      },
-      {
-       "h": "Safety car and pit stops",
-       "level": 4,
-       "p": [
-        "A collision between Sergio Pérez (Cadillac) and Rafael Câmara (Haas) at turn 14 prompted the deployment of the safety car on lap 19. Pérez retired after hitting the barrier, while Câmara continued. Most drivers pitted, with Red Bull servicing both cars in succession and Russell moving ahead of Hadjar. Hamilton stayed out for another lap to avoid delaying Leclerc while serving his penalty, then stopped and rejoined in 14th. Also during the safety car period Lindblad spun out while attempting to warm his tyres. He was unable to recover. He later attributed the spin to applying the throttle during the tyre-warming procedure. Lawson was allowed to unlap himself before racing resumed.",
-        "Racing resumed on lap 26. Hadjar's front wing failed shortly afterwards, forcing an additional pit stop and removing him from the leading group. Antonelli, who had switched from mediums to softs, continued on the opposite tyre strategy to his principal rivals. Gasly briefly inherited third before Norris overtook him on lap 31. Hamilton returned to the top ten within one lap of the restart."
-       ],
-       "hKo": "세이프티카 및 피트 스톱",
-       "pKo": [
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "경주는 랩 26에서 재개되었습니다. Hadjar의 프론트 윙은 곧 실패하여 추가 피트 스탑을 강요하고 그를 선두 그룹에서 제거했습니다. 미디엄에서 소프트로 전환한 Antonelli는 주요 라이벌과 반대되는 타이어 전략을 계속했습니다. Gasly는 Norris가 랩 31에서 그를 추월하기 전에 잠시 3위를 물려받았습니다. Hamilton은 재시작 후 한 랩 이내에 상위 10위권으로 돌아왔습니다."
-       ]
-      },
-      {
-       "h": "Renewed lead battle and Ferrari collision",
-       "level": 4,
-       "p": [
-        "Norris passed Russell and Verstappen in succession on lap 34 to take the lead, but Verstappen soon repassed him and Russell recovered second. Russell passed Verstappen at turn 1 on lap 37, but Verstappen regained the lead. Antonelli then overtook Russell for second on lap 38. On lap 38, Hamilton and Leclerc collided while contesting sixth place. After Hamilton had unsuccessfully attempted to pass Norris, Leclerc tried to overtake his teammate on the inside of turn 7. The contact spun Hamilton around, and the stewards, investigating the incident, held Leclerc responsible. They judged that he had approached from too far behind to be entitled to space on the inside, awarding him with a ten-second penalty."
-       ],
-       "hKo": "재개된 선두전과 페라리 충돌",
-       "pKo": [
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
+        "50랩 경주는 시원한 환경에서 진행되었습니다. Max Verstappen(Red Bull)은 가장 빠른 예선 기록을 세운 Kimi Antonelli(Mercedes)가 자신의 파워 유닛 구성 요소 할당량을 초과하여 5단계 그리드 페널티를 받은 후 폴 포지션에서 출발했습니다. 안토넬리는 6위로 출발했고, 오스카 피아스트리(맥라렌)는 10위 그리드 페널티를 받아 17위로 출발했다. 포메이션 랩 전에 Alexander Albon(Williams)은 브레이크 과열로 인해 그리드에서 제외되어 출발하지 않아 14위 그리드 슬롯이 비어 있었습니다. Liam Lawson(Racing Bulls)은 연료 누출을 수리한 후 피트 레인에서 출발하여 7위에 또 다른 빈 자리가 남았습니다. 대부분의 운전자는 처음에는 소프트 타이어를 선택했습니다. Antonelli, Lawson 및 Oliver Bearman(Haas)은 매체를 선택했습니다.",
+        "베르스타펜은 초반 선두를 지켰고 조지 러셀(메르세데스), 란도 노리스(맥라렌)가 뒤를 이었다. Isack Hadjar(Red Bull)는 오프닝 랩에서 Norris를 추월했고 Antonelli는 Alpine 드라이버에게 2계단 패하며 8위로 떨어졌습니다. Russell은 랩 2에서 잠깐 선두를 차지했지만 Verstappen은 즉시 그를 추월했습니다. Hadjar는 이후 Russell을 추월했고 Arvid Lindblad(Racing Bulls)는 Norris와 Russell을 제치고 잠시 3위를 차지했습니다. Hadjar는 또한 Verstappen에게 도전하여 시간 낭비를 피할 수 있도록 Verstappen에게 자신을 방어하지 말라고 말하도록 요청했습니다. 랩 10까지 처음 10대의 자동차는 서로 4초 이내에 있었습니다. Verstappen, Russell, Hadjar, Pierre Gasly(Alpine) 및 Antonelli 간의 전투가 잠시 중단되면서 선두 5명이 랩 15쯤에 뒤따르는 차량을 피할 수 있었습니다. Norris는 11위까지 떨어졌습니다. 페라리 팀 동료인 루이스 해밀턴(Lewis Hamilton)과 찰스 르클레르(Charles Leclerc)도 서로 싸웠고, 해밀턴은 트랙을 벗어나 노리스를 상대로 우위를 점한 것에 대해 10초의 시간 페널티를 받았습니다.",
+        "14번 턴에서 Sergio Pérez(Cadillac)와 Rafael Câmara(Haas) 사이의 충돌로 인해 랩 19에 세이프티카이 배치되었습니다. Pérez는 장벽에 부딪힌 후 물러났고 Câmara는 계속했습니다. 대부분의 운전자는 Red Bull이 두 차량을 연속으로 서비스하고 Russell이 Hadjar보다 앞서 나가는 등 피트를 가졌습니다. 해밀턴은 페널티킥을 내는 동안 Leclerc를 지연시키지 않기 위해 한 바퀴 더 머물렀다가 14위에 다시 합류했습니다. 세이프티카 기간 동안 Lindblad는 타이어를 예열하려고 시도하다가 회전을 멈췄습니다. 그는 회복할 수 없었습니다. 그는 나중에 타이어 예열 과정에서 스로틀을 적용한 결과 스핀이 발생했다고 생각했습니다. Lawson은 랩 26에서 경주가 재개되기 전에 몸을 풀 수 있었습니다. Hadjar의 프론트 윙은 곧 실패하여 추가 피트 스탑을 강요하고 그를 선두 그룹에서 제거했습니다. 미디엄에서 소프트로 전환한 Antonelli는 주요 라이벌과 반대되는 타이어 전략을 계속했습니다."
        ]
       },
       {
        "h": "Closing laps",
        "level": 4,
        "p": [
-        "Antonelli briefly took the lead on lap 39 and continued to exchange positions with Verstappen, crossing the line 0.001 seconds ahead on lap 43. Verstappen asked Red Bull about changing his final-lap energy deployment to prevent such an outcome at the finish, but the team advised that no better strategy was available. On lap 48, Russell attempted to pass Antonelli for second at turn 5, but locked up and hit the barrier. He was able to continue, although the incident dropped him to ninth and ended his challenge for victory. Approaching the final lap, Antonelli lifted off the throttle to remain behind Verstappen and retain access to overtake mode. This triggered a problem with his energy deployment. Norris and Piastri passed him into turn 1 on the final lap, and Gasly also moved ahead. Antonelli subsequently repassed Gasly at the chicane to recover fourth.",
-        "Verstappen won by 0.639 seconds over Norris, with Piastri completing the podium ahead of Antonelli. Gasly and teammate Franco Colapinto were classified fifth and sixth, followed by Hamilton, Carlos Sainz Jr. (Williams), Russell and Leclerc. Sainz overtook Russell on the run to the finish line. Leclerc had crossed the line sixth before his penalty was applied. Piastri's recovery from 17th gave him his first podium since the Miami Grand Prix. Hadjar finished 14th on the road but received a post-race ten-second penalty for driving unnecessarily slowly under safety car conditions, dropping him behind Lawson to 15th. Fernando Alonso (Aston Martin) retired with engine issues after completing 49 laps, and he was classified 19th."
+        "Gasly briefly inherited third before Norris overtook him on lap 31. Hamilton returned to the top ten within one lap of the restart. Norris passed Russell and Verstappen in succession on lap 34 to take the lead, but Verstappen soon repassed him and Russell recovered second. Russell passed Verstappen at turn 1 on lap 37, but Verstappen regained the lead. Antonelli then overtook Russell for second on lap 38. On lap 38, Hamilton and Leclerc collided while contesting sixth place. After Hamilton had unsuccessfully attempted to pass Norris, Leclerc tried to overtake his teammate on the inside of turn 7. The contact spun Hamilton around, and the stewards, investigating the incident, held Leclerc responsible. They judged that he had approached from too far behind to be entitled to space on the inside, and awarded him with a ten-second penalty.",
+        "Antonelli briefly took the lead on lap 39 and continued to exchange positions with Verstappen, crossing the line 0.001 seconds ahead on lap 43. Verstappen asked Red Bull about changing his final-lap energy deployment to prevent such an outcome at the finish, but the team advised that no better strategy was available. On lap 48, Russell attempted to pass Antonelli for second at turn 5, but locked up and hit the barrier. He was able to continue, although the incident dropped him to ninth and ended his challenge for victory. Approaching the final lap, Antonelli lifted off the throttle to remain behind Verstappen and retain the additional power for being within one second of the car ahead. This triggered a problem with his energy deployment. Norris and Piastri passed him into turn 1 on the final lap, and Gasly also moved ahead. Antonelli subsequently repassed Gasly at the chicane to recover to fourth.",
+        "Verstappen won by 0.639 seconds over Norris, with Piastri completing the podium ahead of Antonelli. Gasly and teammate Franco Colapinto were classified fifth and sixth, followed by Hamilton, Carlos Sainz Jr. (Williams), Russell and Leclerc. Sainz having overtaken Russell on the run to the finish line. Leclerc had crossed the line sixth before his penalty was applied. Piastri's recovery from 17th gave him his first podium since the Miami Grand Prix. Hadjar finished 14th on the road but received a post-race ten-second penalty for driving unnecessarily slowly under safety car conditions, dropping him to 15th behind Lawson. Fernando Alonso (Aston Martin) retired with engine issues after completing 49 laps, and he was classified 19th."
        ],
        "hKo": "랩 종료",
        "pKo": [
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
+        "Gasly는 Norris가 랩 31에서 그를 추월하기 전에 잠시 3위를 물려받았습니다. Hamilton은 재시작 후 한 랩 이내에 상위 10위권으로 돌아왔습니다. Norris는 랩 34에서 Russell과 Verstappen을 연속으로 통과하여 선두를 차지했지만 Verstappen은 곧 그를 다시 추월했고 Russell은 2위를 회복했습니다. Russell은 랩 37의 턴 1에서 Verstappen을 통과했지만 Verstappen이 선두를 되찾았습니다. Antonelli는 랩 38에서 Russell을 2위로 추월했습니다. 랩 38에서 Hamilton과 Leclerc는 6위 경쟁을 하다가 충돌했습니다. 해밀턴이 Norris를 추월하려는 시도에 실패한 후 Leclerc는 7턴 안쪽에서 그의 팀 동료를 추월하려고 했습니다. 접촉으로 인해 해밀턴이 회전했고 사건을 조사한 청지기들은 Leclerc에게 책임을 물었습니다. 그들은 그가 안쪽 공간을 차지하기에는 너무 뒤에서 접근했다고 판단하고 그에게 10초의 페널티를 주었다.",
+        "Antonelli는 39번 랩에서 잠시 선두를 차지했고 Verstappen과 계속 위치를 교환하며 43번 랩에서 0.001초 앞선 라인을 넘었습니다. Verstappen은 결승선에서 그러한 결과를 방지하기 위해 마지막 랩 에너지 배치를 변경하는 것에 대해 Red Bull에게 요청했지만 팀은 더 나은 전략이 없다고 조언했습니다. 랩 48에서 Russell은 턴 5에서 Antonelli를 2위로 패스하려고 시도했지만 잠겨 장벽에 부딪혔습니다. 그는 이 사건으로 인해 9위로 떨어졌고 승리를 향한 도전은 끝났지만 계속할 수 있었습니다. 마지막 랩에 접근하면서 Antonelli는 스로틀을 해제하여 Verstappen 뒤에 머물면서 앞차로부터 1초 이내에 있는 추가 출력을 유지했습니다. 이로 인해 그의 에너지 배치에 문제가 발생했습니다. Norris와 Piastri는 마지막 랩에서 그를 턴 1로 넘겼고 Gasly도 앞서 나갔습니다. Antonelli는 이후 치 케인에서 Gasly를 다시 통과하여 4 위로 회복했습니다.",
+        "Verstappen은 Norris를 상대로 0.639초 차이로 승리했으며 Piatri는 Antonelli보다 먼저 시상대를 완료했습니다. Gasly와 팀 동료인 Franco Colapinto는 5위와 6위로 분류되었으며, 해밀턴, Carlos Sainz Jr.(Williams), Russell 및 Leclerc가 그 뒤를 이었습니다. Sainz는 결승선을 향해 달리는 동안 Russell을 추월했습니다. 르클레르는 페널티킥이 적용되기 전에 6번째 선을 넘었습니다. 피아스트리는 17위에서 회복해 마이애미 그랑프리 이후 첫 시상대에 올랐습니다. Hadjar는 도로에서 14위를 차지했지만 세이프티카 상태에서 불필요하게 천천히 운전하여 경주 후 10초의 페널티를 받아 Lawson보다 15위로 떨어졌습니다. 페르난도 알론소(애스턴 마틴)는 49랩을 돌고 엔진 문제로 은퇴해 19위로 분류됐다."
        ]
       },
       {
@@ -575,12 +573,12 @@
        "level": 4,
        "p": [
         "Formula One's figures recorded 352 overtakes, including 35 changes of the lead. Drivers differed in their assessments of the racing: Verstappen criticised its reliance on battery deployment, and Pérez described the overtaking as artificial, while Hamilton and Sainz praised the race. Norris welcomed the close competition but argued that the drivers would have enjoyed it more without the need to manage electrical energy so extensively. Pérez received a five-place grid penalty for the following race in Qatar for his collision with Câmara.",
-        "Ferrari team principal Frédéric Vasseur summoned Leclerc for discussions immediately after the race and criticised the collision as unacceptable and unprofessional. He referred to the team's earlier discussions following the drivers' clash at the Mexico City Grand Prix, and said that their conduct had shown a lack of respect for the team. Verstappen also responded to Russell's criticism following their collision in final practice. He criticised Russell's performances during the season and expressed satisfaction at his late-race mistake, but denied that Russell's earlier remarks had provided additional motivation. Red Bull team principal Laurent Mekies said that the rivalry had not distracted either Verstappen or the team from their racing programme."
+        "Ferrari team principal Frédéric Vasseur summoned Leclerc for discussions immediately after the race and criticised the collision as unacceptable and unprofessional. He referred to the team's earlier discussions following the drivers' clash at the Mexico City Grand Prix, and said that their conduct had shown a lack of respect for the team. Verstappen responded to Russell's criticism following their collision in final practice. He criticised Russell's performances during the season and expressed satisfaction at his late-race mistake, but denied that Russell's earlier remarks had provided additional motivation. Red Bull team principal Laurent Mekies said that the rivalry had not distracted either Verstappen or the team from their racing programme."
        ],
        "hKo": "결승 후",
        "pKo": [
         "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "페라리 팀장인 프레데릭 바쇠르(Frédéric Vasseur)는 경주 직후 르클레르(Leclerc)를 불러 토론을 벌였으며 충돌은 용납할 수 없고 비전문적이라고 비판했습니다. 그는 멕시코 시티 그랑프리에서 드라이버 충돌이 발생한 후 팀의 초기 논의를 언급하고 그들의 행동이 팀에 대한 존경심이 부족함을 보여 주었다고 말했습니다. Verstappen은 또한 최종 연습에서 충돌 후 Russell의 비판에 응답했습니다. 그는 시즌 동안 러셀의 활약을 비판하고 레이스 후반의 실수에 대해 만족감을 표했지만 러셀의 이전 발언이 추가적인 동기를 부여했다는 사실을 부인했습니다. Red Bull 팀장 Laurent Mekies는 경쟁이 Verstappen이나 팀의 레이싱 프로그램을 방해하지 않았다고 말했습니다."
+        "페라리 팀장인 프레데릭 바쇠르(Frédéric Vasseur)는 경주 직후 르클레르(Leclerc)를 불러 토론을 벌였고 충돌은 용납할 수 없고 비전문적이라고 비판했습니다. 그는 멕시코 시티 그랑프리에서 드라이버 충돌이 발생한 후 팀의 초기 논의를 언급하고 그들의 행동이 팀에 대한 존경심이 부족함을 보여 주었다고 말했습니다. Verstappen은 최종 연습에서 충돌 후 Russell의 비판에 응답했습니다. 그는 시즌 동안 러셀의 활약을 비판하고 레이스 후반의 실수에 대해 만족감을 표했지만 러셀의 이전 발언이 추가적인 동기를 부여했다는 사실을 부인했습니다. Red Bull 팀장 Laurent Mekies는 경쟁이 Verstappen이나 팀의 레이싱 프로그램을 방해하지 않았다고 말했습니다."
        ]
       },
       {
@@ -588,12 +586,12 @@
        "level": 2,
        "p": [
         "Note: Only the top five positions are included for both sets of standings.",
-        "Competitors marked in bold are the 2026 World Champions."
+        "Competitors marked in bold and an * are the 2026 World Champions."
        ],
        "hKo": "경기 후 챔피언십 순위",
        "pKo": [
         "참고: 두 세트의 순위에는 상위 5개 순위만 포함됩니다.",
-        "굵은 글씨로 표시된 경쟁자는 2026년 세계 챔피언입니다."
+        "굵은 글씨와 *로 표시된 경쟁자는 2026년 세계 챔피언입니다."
        ]
       }
      ]
@@ -609,32 +607,32 @@
      "historyUrl": "https://en.wikipedia.org/wiki/2026_S%C3%A3o_Paulo_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace_%28AKA_Interlagos%29_track_map.svg/1280px-Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace_%28AKA_Interlagos%29_track_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Autódromo_José_Carlos_Pace_(AKA_Interlagos)_track_map.svg",
-     "date": "2026-11-27T12:04:43Z",
+     "date": "2026-12-24T09:34:48Z",
      "raceDate": "2026-11-08",
      "author": "위키백과 편집자들",
-     "revid": 1388284874,
+     "revid": 1393118544,
      "license": "CC BY-SA 4.0",
      "body": [
       {
        "h": "",
        "level": 1,
        "p": [
-        "The 2026 São Paulo Grand Prix (officially known as the Formula 1 MSC Cruises Grande Prêmio de São Paulo 2026) was a Formula One motor race that was held on 8 November 2026 at the Interlagos Circuit in São Paulo, Brazil. It was the twentieth round of the 2026 Formula One World Championship. Lewis Hamilton (Ferrari) started his 400th race, and Mercedes won their first Constructors' Championship since 2021. During a wet qualification session, Lando Norris (McLaren) took pole position. He converted it to a win in a damp Grand Prix, with Max Verstappen (Red Bull), who started 21st, and his teammate Isack Hadjar rounding off the podium."
+        "The 2026 São Paulo Grand Prix (officially known as the Formula 1 MSC Cruises Grande Prêmio de São Paulo 2026) was a Formula One motor race that was held on 8 November 2026 at the Interlagos Circuit in São Paulo, Brazil. It was the twentieth round of the 2026 Formula One World Championship. Lewis Hamilton (Ferrari) started his 400th race, and Mercedes won their first Constructors' Championship since 2021. During a wet qualifying session, Lando Norris (McLaren) took pole position. He converted it to a win in a damp Grand Prix, with Max Verstappen (Red Bull), who started 21st, and teammate Isack Hadjar rounding off the podium."
        ],
        "hKo": "",
        "pKo": [
-        "2026년 상파울루 그랑프리(공식 명칭: Formula 1 MSC Cruises Grande Prêmio de São Paulo 2026)는 2026년 11월 8일 브라질 상파울루의 인터라고스 서킷에서 열린 포뮬러 1 자동차 경주였습니다. 2026년 포뮬러 원 월드 챔피언십의 20번째 라운드였습니다. 루이스 해밀턴(페라리)은 400번째 레이스를 시작했고, 메르세데스는 2021년 이후 첫 컨스트럭터 챔피언십에서 우승했습니다. 예선 세션에서 랜도 노리스(맥라렌)가 폴 포지션을 차지했습니다. 그는 21위로 출발한 Max Verstappen(Red Bull)과 그의 팀 동료 Isack Hadjar가 시상대를 마무리하면서 축축한 그랑프리에서의 승리로 전환했습니다."
+        "2026년 상파울루 그랑프리(공식 명칭: Formula 1 MSC Cruises Grande Prêmio de São Paulo 2026)는 2026년 11월 8일 브라질 상파울루의 인터라고스 서킷에서 열린 포뮬러 1 자동차 경주였습니다. 2026년 포뮬러 원 월드 챔피언십의 20번째 라운드였습니다. 루이스 해밀턴(페라리)이 400번째 레이스를 시작했고, 메르세데스는 2021년 이후 첫 컨스트럭터 챔피언십에서 우승했습니다. 습식 예선 세션에서 랜도 노리스(맥라렌)가 폴 포지션을 차지했습니다. 그는 21위로 출발한 Max Verstappen(Red Bull)과 팀 동료 Isack Hadjar가 시상대를 마무리하면서 축축한 그랑프리에서의 승리로 전환했습니다."
        ]
       },
       {
        "h": "Background",
        "level": 2,
        "p": [
-        "The event was held at the Interlagos Circuit in São Paulo for the 43rd time in the circuit's history, having previously held thirty-seven editions of the Brazilian Grand Prix, across the weekend of 6–8 November. The Grand Prix was the twentieth round of the 2026 Formula One World Championship and the sixth held under the name of the São Paulo Grand Prix, having previously been titled the Brazilian Grand Prix."
+        "The Interlagos Circuit in São Paulo hosted Formula One for the 43rd time in the circuit's history, the sixth under the São Paulo Grand Prix title, with the circuit also having hosted thirty-seven editions of the Brazilian Grand Prix, across the weekend of 6–8 November. The Grand Prix was the twentieth round of the 2026 Formula One World Championship."
        ],
        "hKo": "배경",
        "pKo": [
-        "이 이벤트는 서킷 역사상 43번째로 상파울루의 인터라고스 서킷에서 열렸으며, 이전에는 11월 6~8일 주말 동안 브라질 그랑프리를 37회 개최했습니다. 그랑프리는 2026년 포뮬러 원 월드 챔피언십의 20번째 라운드였으며 이전에는 브라질 그랑프리라는 명칭이 있었지만 상파울루 그랑프리라는 이름으로 개최된 6번째 라운드였습니다."
+        "상파울루의 인터라고스 서킷은 서킷 역사상 43번째로 Formula One을 개최했으며, 상파울루 그랑프리 타이틀로는 6번째였습니다. 이 서킷에서는 11월 6~8일 주말 동안 37회의 브라질 그랑프리도 개최했습니다. 그랑프리는 2026년 포뮬러 원 월드 챔피언십의 20번째 라운드였습니다."
        ]
       },
       {
@@ -663,7 +661,7 @@
        "h": "Entrants",
        "level": 3,
        "p": [
-        "The drivers and teams were the same as published in the season entry list with the exception of Esteban Ocon at Haas, who was removed from the line-up following a disagreement with his team at the preceding Mexico City Grand Prix. Ocon was replaced by Rafael Câmara, who made his Formula One debut.",
+        "The drivers and teams were the same as published in the season entry list with the exception of Esteban Ocon at Haas, who was removed from the line-up at the preceding Mexico City Grand Prix. Ocon was replaced by Rafael Câmara, who made his Formula One debut.",
         "During the first practice session, six teams fielded alternate drivers who had not raced in more than two Grands Prix, as required by the Formula One regulations:",
         "Leonardo Fornaroli for McLaren in place of Oscar Piastri.",
         "Dino Beganovic for Ferrari in place of Charles Leclerc.",
@@ -675,7 +673,7 @@
        ],
        "hKo": "출전 명단",
        "pKo": [
-        "드라이버와 팀은 이전 멕시코 시티 그랑프리에서 팀과의 불일치로 라인업에서 제외된 Haas의 Esteban Ocon을 제외하고 시즌 참가 목록에 게시된 것과 동일했습니다. Ocon은 Formula One 데뷔를 한 Rafael Câmara로 대체되었습니다.",
+        "드라이버와 팀은 이전 멕시코 시티 그랑프리 라인업에서 제외된 Haas의 Esteban Ocon을 제외하고 시즌 참가 목록에 게시된 것과 동일했습니다. Ocon은 Formula One 데뷔를 한 Rafael Câmara로 대체되었습니다.",
         "첫 번째 연습 세션 동안 6개 팀은 Formula One 규정에 따라 두 번 이상 그랑프리에 출전하지 않은 대체 드라이버를 배치했습니다.",
         "Oscar Piatri를 대신하여 McLaren을 위한 Leonardo Fornaroli.",
         "Charles Leclerc를 대신하여 Ferrari의 Dino Beganovic이 탄생했습니다.",
@@ -701,11 +699,11 @@
        "h": "Practice",
        "level": 2,
        "p": [
-        "Three free practice sessions were held for the event. The first free practice session was held on 6 November 2026, at 12:30 local time (UTC–3), and was topped by Lando Norris (McLaren) ahead of Kimi Antonelli (Mercedes) and Max Verstappen (Red Bull). A red flag was observed due to Freddie Slater (Audi) stopping on track. The second free practice session was held on the same day, at 16:00 local time, and was topped by Antonelli ahead of Norris and Verstappen. The third practice session was held on 7 November 2026, at 11:30 local time, and was topped by Verstappen ahead of Antonelli and Norris."
+        "Three free practice sessions were held for the event. The first free practice session was held on 6 November 2026, at 12:30 local time (UTC–3), and was topped by Lando Norris (McLaren) ahead of Kimi Antonelli (Mercedes) and Max Verstappen (Red Bull). A red flag was observed when Freddie Slater (Audi) stopped on track. The second free practice session was held on the same day, at 16:00 local time, and was topped by Antonelli ahead of Norris and Verstappen. The third practice session was held on 7 November 2026, at 11:30 local time, and was topped by Verstappen ahead of Antonelli and Norris."
        ],
        "hKo": "연습 주행",
        "pKo": [
-        "행사를 위해 세 번의 무료 연습 세션이 열렸습니다. 첫 번째 무료 연습 세션은 2026년 11월 6일 현지 시간(UTC–3) 12시 30분에 열렸으며, 키미 안토넬리(메르세데스)와 막스 베르스타펜(레드불)을 앞지르고 란도 노리스(맥라렌)가 1위를 차지했습니다. 프레디 슬레이터(아우디)가 선로에서 정차하는 바람에 적신호가 켜졌다. 두 번째 무료 연습 세션은 같은 날 현지 시간 16시에 열렸으며 Antonelli가 Norris와 Verstappen에 앞서 1위를 차지했습니다. 세 번째 연습 세션은 2026년 11월 7일 현지 시간 11시 30분에 열렸으며 Verstappen이 Antonelli와 Norris를 앞지르며 1위를 차지했습니다."
+        "행사를 위해 세 번의 무료 연습 세션이 열렸습니다. 첫 번째 무료 연습 세션은 2026년 11월 6일 현지 시간(UTC–3) 12시 30분에 열렸으며, 키미 안토넬리(메르세데스)와 막스 베르스타펜(레드불)을 앞지르고 란도 노리스(맥라렌)가 1위를 차지했습니다. Freddie Slater(Audi)가 선로에 정지했을 때 빨간색 깃발이 관찰되었습니다. 두 번째 무료 연습 세션은 같은 날 현지 시간 16시에 열렸으며 Antonelli가 Norris와 Verstappen에 앞서 1위를 차지했습니다. 세 번째 연습 세션은 2026년 11월 7일 현지 시간 11시 30분에 열렸으며 Verstappen이 Antonelli와 Norris를 앞지르며 1위를 차지했습니다."
        ]
       },
       {
@@ -723,24 +721,22 @@
        "h": "Qualifying report",
        "level": 3,
        "p": [
-        "Some drivers did one lap in the heavy rain. Some used the full wets, while some were on the intermediates, where Kimi Antonelli (Mercedes) reported aquaplaning. Due to the conditions, the session was red flagged and the session time stopped until it subsided. Meanwhile, Oliver Bearman (Haas) was given a reprimand for reversing in the pitlane to switch to full wets.",
-        "Over an hour later, the session was restarted, with all drivers on full wets and Rafael Câmara (Haas) spinning out as Fernando Alonso briefly topped the session in his Aston Martin, before Max Verstappen (Red Bull) and Charles Leclerc (Ferrari) displaced him while Gabriel Bortoleto (Audi) damaged his car in a manner that forced his early retirement. Shortly after this occurred, his teammate Nico Hülkenberg ended up briefly topping the session before being displaced, again by Verstappen. As Lance Stroll (Aston Martin) went off-track, Hülkenberg, Bearman, Verstappen, and George Russell (Mercedes) all posted fast times to top the session, before they were all displaced by Lando Norris (McLaren).",
-        "Câmara hit the wall in an otherwise uneventful Q2. This stopped the session, leaving Lewis Hamilton (who was making his 400th start, and was facing a grid drop due to his Ferrari's failure in the third practice session), Oscar Piastri (McLaren), Arvid Lindblad (whose Racing Bulls' engine was damaged), Carlos Sainz Jr. (Williams), and Max Verstappen (who was also facing a grid drop for Red Bull) out of the third session. Russell posted the fastest time for Q2, while Fernando Alonso (Aston Martin) reached Q3 for the first time this season.",
-        "Heavy rain was about to hit the Interlagos Circuit for Q3. Antonelli's race engineer Peter Bonnington advised his driver he may have only one lap before it arrived, and that the rain would be intense. Indeed, all drivers did one hotlap. One particular instance was Russell, who was already being slowed down by Alexander Albon (Williams) and was already poised to take a grid penalty for new engine components. He was mad at his team about being unable to finish the lap, insisting that a complete lap would have netted him provisional pole position, to the point team principal Toto Wolff had to appear on the radio to tell him he was in second place. The heavy rain prevented further runs. Norris' provisional pole position time was enough for him to secure pole position - his third consecutive at Interlagos - behind Antonelli and Russell, so Liam Lawson (Racing Bulls) was promoted to third after penalties were applied."
+        "The session started as scheduled with heavy rain in the build up and at the start of the session. The session was red-flagged three minutes in due to the heavy rain. Over an hour later, the session was restarted, with all drivers on full wets and Rafael Câmara (Haas) spinning out as Fernando Alonso briefly topped the session in his Aston Martin, before Max Verstappen (Red Bull) and Charles Leclerc (Ferrari) displaced him while Gabriel Bortoleto (Audi) damaged his car forcing him to sit out the remainder of qualifying. Shortly after this occurred, his teammate Nico Hülkenberg ended up briefly topping the session before being displaced, again by Verstappen. As Lance Stroll (Aston Martin) went off-track, Hülkenberg, Bearman, Verstappen, and George Russell (Mercedes) all posted fast times to top the session, before they were all displaced by Lando Norris (McLaren).",
+        "Câmara hit the wall in an otherwise uneventful Q2 (the second part of qualifying). This stopped the session, elimintating Lewis Hamilton, Oscar Piastri (McLaren), Arvid Lindblad (whose engine was damaged), Carlos Sainz Jr. (Williams), and Max Verstappen. Russell posted the fastest time for Q2, while Fernando Alonso (Aston Martin) reached Q3 (the third and final part of qualifying) for the first time this season.",
+        "Heavy rain was forecast to hit the Interlagos Circuit for Q3. Antonelli's race engineer Peter Bonnington advised his driver he may have only one lap before it arrived, and that the rain would be intense. All drivers did one hotlap. Russell was told to abanden a second lap but expressed anger at this decision, insisting that a complete lap would have netted him provisional pole position. The heavy rain prevented further runs. Norris' provisional pole position time was enough for him to secure pole position - his third consecutive at Interlagos, with Russell and Antonelli second and third."
        ],
        "hKo": "예선 리포트",
        "pKo": [
-        "일부 기사님은 폭우 속에서 한 바퀴를 돌기도 했습니다. 일부는 전체 습윤을 사용했고, 일부는 중간체에 있었으며, 키미 안토넬리 (메르세데스) 는 아쿠아플랜을 보고했습니다. 상황으로 인해 세션이 빨간색으로 표시되고 세션이 종료될 때까지 세션 시간이 중지되었습니다. 한편, 올리버 베어먼 (하스) 은 피트레인에서 풀 웻으로 전환하기 위해 역전한 것에 대한 질책을 받았다.",
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "Câmara는 별다른 일이 없었던 Q2에서 벽에 부딪혔습니다. 이로 인해 세션이 중단되어 루이스 해밀턴(400번째 출발을 하고 세 번째 연습 세션에서 페라리의 실패로 인해 그리드 드롭에 직면함), 오스카 피아스트리(맥라렌), 아르비드 린드블라드(레이싱 불스의 엔진이 손상됨), 카를로스 사인츠 주니어(윌리엄스), 맥스 베르스타펜(역시 레드불의 그리드 드롭에 직면함)이 세 번째 세션에서 제외되었습니다. Russell은 2분기에 가장 빠른 기록을 세웠고, Fernando Alonso(Aston Martin)는 이번 시즌 처음으로 3분기에 도달했습니다.",
-        "3분기에 인터라고스 서킷에 폭우가 쏟아질 예정이었습니다. Antonelli의 레이스 엔지니어 Peter Bonnington은 운전자에게 랩이 도착하기 전에 단 한 바퀴만 남을 수 있으며 비가 강할 것이라고 조언했습니다. 실제로 모든 운전자가 한 번씩 핫랩을 했습니다. 특별한 사례 중 하나는 이미 Alexander Albon(Williams)에 의해 속도가 느려지고 새로운 엔진 구성 요소에 대해 그리드 페널티를 받을 준비가 되어 있던 Russell이었습니다. 그는 자신의 팀이 랩을 완료할 수 없다는 사실에 화를 냈고, 랩을 완료하면 잠정 폴 포지션을 얻을 수 있다고 주장했으며, 팀장인 토토 울프(Toto Wolff)는 자신이 2위라고 알리기 위해 라디오에 출연해야 했습니다. 폭우로 인해 더 이상의 주행이 불가능해졌습니다. Norris의 임시 폴 포지션 시간은 Antonelli와 Russell에 이어 인터라고스에서 3회 연속 폴 포지션을 확보하기에 충분했기 때문에 Liam Lawson(Racing Bulls)은 페널티가 적용된 후 3위로 승격되었습니다."
+        "세션은 빌드업과 세션 시작 시 폭우로 인해 예정대로 시작되었습니다. 폭우로 인해 세션은 3분 만에 레드 플래그를 받았습니다. 한 시간이 넘은 후, 모든 드라이버가 물에 젖었고 Rafael Câmara(Haas)가 회전하면서 Fernando Alonso가 자신의 Aston Martin을 타고 잠시 세션 1위를 차지하면서 세션이 다시 시작되었습니다. 그 후 Max Verstappen(Red Bull)과 Charles Leclerc(Ferrari)가 그를 쫓아냈고 Gabriel Bortoleto(Audi)는 그의 차를 손상시켜 나머지 예선에 출전하지 못했습니다. 이 일이 발생한 직후, 그의 팀 동료인 Nico Hülkenberg는 잠시 세션 1위를 차지한 뒤 다시 Verstappen에게 교체되었습니다. Lance Stroll(Aston Martin)이 궤도를 벗어났을 때 Hülkenberg, Bearman, Verstappen 및 George Russell(Mercedes)은 모두 Lando Norris(McLaren)에게 자리를 내주기 전에 빠른 시간을 기록하여 세션 1위를 차지했습니다.",
+        "Câmara는 별다른 일이 없었던 Q2(예선의 두 번째 부분)에서 벽에 부딪혔습니다. 이로 인해 세션이 중단되어 Lewis Hamilton, Oscar Piastri(McLaren), Arvid Lindblad(엔진이 손상됨), Carlos Sainz Jr.(Williams) 및 Max Verstappen이 제거되었습니다. 러셀은 2분기에서 가장 빠른 기록을 세웠고, 페르난도 알론소(애스턴 마틴)는 올 시즌 처음으로 3분기(예선 3차이자 마지막 부분)에 도달했다.",
+        "3분기에는 인터라고스 서킷에 폭우가 내릴 것으로 예상되었습니다. Antonelli의 레이스 엔지니어 Peter Bonnington은 운전자에게 랩이 도착하기 전에 단 한 바퀴만 남을 수 있으며 비가 강할 것이라고 조언했습니다. 모든 운전자가 한 번의 핫랩을 수행했습니다. Russell은 두 번째 랩을 포기하라는 지시를 받았지만 이 결정에 분노를 표하며 완전한 랩을 수행하면 임시 폴 포지션을 얻을 수 있었을 것이라고 주장했습니다. 폭우로 인해 더 이상의 주행이 불가능해졌습니다. Norris의 임시 폴 포지션 시간은 그가 폴 포지션을 확보하는 데 충분했습니다. 이는 Interlagos에서 3년 연속으로 Russell과 Antonelli가 2위와 3위를 차지했습니다."
        ]
       },
       {
        "h": "Race",
        "level": 2,
        "p": [
-        "The race was held on 8 November 2026, at 14:00 local time (UTC–3), and was ran for 71 laps."
+        "The race was held on 8 November 2026, at 14:00 local time (UTC–3), and ran for 71 laps."
        ],
        "hKo": "결승",
        "pKo": [
@@ -751,30 +747,28 @@
        "h": "Race report",
        "level": 3,
        "p": [
-        "The race was held in overcast conditions, with rain occurring both at the start and at the end of the race. Rain earlier in the day meant all drivers used the intermediate tyre. During the installation lap, Kimi Antonelli (Mercedes) spun off at turn 12, and safely recovered. A stubborn wheel nut on Valtteri Bottas's car (Cadillac) forced him out of the race.",
-        "Off the line, Antonelli and Liam Lawson (Racing Bulls) both passed polesitter Lando Norris (McLaren). At the same time, Lewis Hamilton (Ferrari) and Max Verstappen (Red Bull) both made up positions from their low position grid starts, though Hamilton was placed under investigation for leaving the track on turn 5 to pass Oliver Bearman (Haas). Hamilton would give back the position to Bearman, so the stewards deemed the turn 5 incident unpunishable.",
-        "Slick tyres would be in order by lap 14, with all drivers switching. During one stop in particular, George Russell (Mercedes) spun in the pit exit. At the same time, Antonelli, who was now being hounded by Norris for the lead, reported problems with his suspension, which would come to light when he spun at turn 1 by lap 20, giving Norris the lead. Antonelli reported that his car was \"pulling to one side under acceleration\", and by lap 24 he went straight at the same corner again to give Verstappen third. Meanwhile, Arvid Lindblad (Racing Bulls) was battling Alexander Albon (Williams) for ninth, the latter having to contend with Fernando Alonso (Aston Martin), who dropped to the midfield after running wide at turn 3 early on, and Pierre Gasly (Alpine), with Charles Leclerc (Ferrari) behind Gasly, after Lindblad pulled away. Albon went wide while defending from Alonso and rejoined unsafely in front of Gasly. The stewards gave Albon a five-second penalty for the incident. A similar incident occurred with Nico Hülkenberg (Audi) and Franco Colapinto (Alpine) later in the race, with Hülkenberg obtaining a ten-second penalty.",
-        "By lap 32, Lance Stroll (Aston Martin) retired his car in the pit lane due to a flat battery. Hamilton, who took another stop by lap 38, was now a lap down; he unlapped himself from Norris by the following lap. By lap 46, light rain was reported, and Antonelli was told that intermediates would have to be used should the heavy rain arrive. All drivers came in for intermediates by lap 61; Norris had been distancing himself from second-placed Verstappen, who had switched positions with Hadjar. At the same time, Hamilton spun near the pit entry, which brought out a brief yellow flag, but escaped without further damage.",
-        "Russell reported a similar issue to Antonelli on lap 65, though he was able to carry on. Leclerc and Lawson were now engaged in a battle, with an incident of Leclerc hitting Lawson's wheels being noted. Norris won the race ahead of Verstappen and Hadjar."
+        "The race was held in overcast conditions, with rain occurring both at the start and at the end of the race. Rain earlier in the day meant all drivers used the intermediate tyre. During the installation lap, Kimi Antonelli (Mercedes) spun off at turn 12, and safely recovered. An issue with a wheel nut on Valtteri Bottas's car (Cadillac) meant he was unable to take the start.",
+        "Off the line, Antonelli and Liam Lawson (Racing Bulls) both passed polesitter Lando Norris (McLaren). Lewis Hamilton (Ferrari) and Max Verstappen (Red Bull) both made up positions, though Hamilton was placed under investigation for leaving the track at turn 5 to pass Oliver Bearman (Haas). Hamilton would give back the position to Bearman, so the stewards did not penalise Hamilton.",
+        "By lap 14, all drivers had switched to dry-compound tyres. George Russell (Mercedes) spun in the pit exit following his pit stop. Antonelli, who was now being hounded by Norris for the lead, reported problems with his suspension, which would come to light when he spun at turn 1 on lap 20, giving Norris the lead. Antonelli reported that his car was \"pulling to one side under acceleration\", and by lap 24 he went straight at the same corner again to give Verstappen third. Arvid Lindblad (Racing Bulls) was battling Alexander Albon (Williams) for ninth, the latter having to contend with Fernando Alonso (Aston Martin), who dropped to the midfield after running wide at turn 3 early on, and Pierre Gasly (Alpine), with Charles Leclerc (Ferrari) behind Gasly, after Lindblad pulled away. Albon went wide while defending from Alonso and rejoined unsafely in front of Gasly. The stewards gave Albon a five-second penalty for the incident. A similar incident occurred with Nico Hülkenberg (Audi) and Franco Colapinto (Alpine) later in the race, with Hülkenberg obtaining a ten-second penalty.",
+        "By lap 32, Lance Stroll (Aston Martin) retired his car in the pit lane due to a flat battery. Hamilton, who took another stop on lap 38, was now a lap down; he unlapped himself from Norris by the following lap. By lap 46, light rain was reported, and Antonelli was told that intermediate-wets would have to be used should the heavy rain arrive. All drivers came in for intermediates by lap 61; Norris had been distancing himself from second-placed Verstappen, who had switched positions with Hadjar. Hamilton spun near the pit entry, which brought out a brief yellow flag, he continued without damage. Russell reported a similar issue to Antonelli on lap 65, though he was able to carry on. Leclerc and Lawson were engaged in a battle, with an incident of Leclerc hitting Lawson's wheels being noted. Norris won the race ahead of Verstappen and Hadjar."
        ],
        "hKo": "결승 리포트",
        "pKo": [
-        "경기는 흐린 날씨에 진행되었으며, 경기 시작과 종료 시 모두 비가 내렸습니다. 그날 일찍 비가 내렸기 때문에 모든 운전자가 중간 타이어를 사용했습니다. 설치 랩 중 키미 안토넬리(메르세데스)가 12번 코너에서 스핀오프해 무사히 회복했다. Valtteri Bottas의 자동차(Cadillac)에 있는 완고한 휠 너트로 인해 그는 경주에서 탈락했습니다.",
-        "라인 밖에서 Antonelli와 Liam Lawson(Racing Bulls)은 모두 폴시터 Lando Norris(McLaren)를 통과했습니다. 동시에 Lewis Hamilton(Ferrari)과 Max Verstappen(Red Bull)은 둘 다 낮은 위치 그리드 스타트에서 위치를 차지했지만 Hamilton은 Oliver Bearman(Haas)을 통과하기 위해 5턴에 트랙을 떠난 혐의로 조사를 받았습니다. 해밀턴은 Bearman에게 자리를 돌려주었기 때문에 관리인은 턴 5 사건을 처벌할 수 없는 것으로 간주했습니다.",
-        "슬릭 타이어는 랩 14까지 순서대로 정렬되며 모든 드라이버가 교체됩니다. 특히 한 정거장 동안 조지 러셀(메르세데스)이 피트 출구에서 회전을 했다. 동시에 현재 Norris가 선두를 차지하기 위해 쫓기고 있는 Antonelli는 자신의 서스펜션에 문제가 있다고 보고했는데, 이는 그가 턴 1에서 랩 20으로 회전하여 Norris가 선두를 차지할 때 드러났습니다. Antonelli는 자신의 차가 \"가속으로 인해 한쪽으로 당겨지고 있다\"고 보고했고, 랩 24에서 그는 다시 같은 코너에서 직진하여 Verstappen에게 3위를 안겨주었습니다. 한편 아르비드 린드블라드(레이싱 불스)는 알렉산더 알본(윌리엄스)과 9위 싸움을 벌이고 있었는데, 알렉산더 알본(윌리엄스)은 초반 3턴에서 측면으로 뛰다가 미드필더로 떨어진 페르난도 알론소(애스턴 마틴)와 린드블라드가 물러난 뒤 가슬리 뒤에 찰스 르클레르(페라리)와 함께 피에르 가슬리(알파인)와 맞붙었다. Albon은 Alonso를 방어하는 동안 폭이 넓어 Gasly 앞에서 안전하지 않게 다시 합류했습니다. 청지기들은 Albon에게 이 사건에 대해 5초의 벌금을 부과했습니다. 레이스 후반에 Nico Hülkenberg(Audi)와 Franco Colapinto(Alpine)에게도 비슷한 사건이 발생하여 Hülkenberg는 10초의 페널티를 받았습니다.",
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "Russell은 랩 65에서 Antonelli에게 비슷한 문제를 보고했지만 계속할 수 있었습니다. Leclerc와 Lawson은 이제 전투에 참여했으며 Leclerc가 Lawson의 바퀴를 치는 사건이 기록되었습니다. Norris는 Verstappen과 Hadjar보다 앞서 경주에서 우승했습니다."
+        "경기는 흐린 날씨에 진행되었으며, 경기 시작과 종료 시 모두 비가 내렸습니다. 그날 일찍 비가 내렸기 때문에 모든 운전자가 중간 타이어를 사용했습니다. 설치 랩 중 키미 안토넬리(메르세데스)가 12번 코너에서 스핀오프해 무사히 회복했다. Valtteri Bottas의 자동차(Cadillac)에 있는 휠 너트 문제로 인해 출발할 수 없게 되었습니다.",
+        "라인 밖에서 Antonelli와 Liam Lawson(Racing Bulls)은 모두 폴시터 Lando Norris(McLaren)를 통과했습니다. Lewis Hamilton(Ferrari)과 Max Verstappen(Red Bull)은 모두 자리를 잡았지만 Hamilton은 Oliver Bearman(Haas)을 통과하기 위해 5번째 턴에서 트랙을 이탈한 혐의로 조사를 받았습니다. 해밀턴은 Bearman에게 자리를 돌려주었으므로 청지기들은 해밀턴에게 불이익을 주지 않았습니다.",
+        "랩 14에서는 모든 드라이버가 건식 타이어로 교체했습니다. George Russell (Mercedes)은 피트 스탑 이후 피트 출구에서 회전했습니다. 현재 Norris가 선두를 차지하기 위해 쫓기고 있는 Antonelli는 자신의 서스펜션에 문제가 있다고 보고했는데, 이는 그가 랩 20의 턴 1에서 회전하여 Norris가 선두를 차지했을 때 밝혀졌습니다. Antonelli는 자신의 차가 \"가속으로 인해 한쪽으로 당겨지고 있다\"고 보고했고, 랩 24에서 그는 다시 같은 코너에서 직진하여 Verstappen에게 3위를 안겨주었습니다. 아르비드 린드블라드(레이싱 불스)는 알렉산더 알본(윌리엄스)과 9위를 두고 맞붙었고, 후자는 3턴 초반 측면으로 뛰다가 미드필더로 떨어진 페르난도 알론소(애스턴 마틴)와 린드블라드가 물러난 뒤 가슬리 뒤에 찰스 르클레르(페라리)와 함께 피에르 가슬리(알파인)와 맞붙어야 했다. Albon은 Alonso를 방어하는 동안 폭이 넓어 Gasly 앞에서 안전하지 않게 다시 합류했습니다. 청지기들은 Albon에게 이 사건에 대해 5초의 벌금을 부과했습니다. 레이스 후반에 Nico Hülkenberg(Audi)와 Franco Colapinto(Alpine)에게도 비슷한 사건이 발생하여 Hülkenberg는 10초의 페널티를 받았습니다.",
+        "랩 32에서 Lance Stroll(Aston Martin)은 배터리 방전으로 인해 피트 레인에서 차를 퇴역시켰습니다. 랩 38에서 또 다른 정지를 한 해밀턴은 이제 랩 다운 상태였습니다. 그는 다음 랩에서 Norris로부터 몸을 풀었습니다. 랩 46에서 가벼운 비가 보고되었고 Antonelli는 폭우가 오면 중간 습식을 사용해야 한다고 들었습니다. 모든 드라이버는 랩 61까지 중급자에게 들어왔습니다. Norris는 Hadjar와 포지션을 바꾼 2위 Verstappen과 거리를 두었습니다. 해밀턴은 피트 입구 근처에서 회전했고 짧은 노란색 깃발이 울렸습니다. 그는 손상 없이 계속했습니다. Russell은 랩 65에서 Antonelli에게 비슷한 문제를 보고했지만 계속할 수 있었습니다. Leclerc와 Lawson은 전투에 참여했으며 Leclerc가 Lawson의 바퀴를 치는 사건이 기록되었습니다. Norris는 Verstappen과 Hadjar보다 앞서 경주에서 우승했습니다."
        ]
       },
       {
        "h": "Post-race",
        "level": 3,
        "p": [
-        "Following the race, Leclerc, Antonelli and Bearman were all penalised: Leclerc for hitting Lawson's wheels, and Antonelli and Bearman both for unsafe pit releases. Leclerc dropped to eighth, giving Lawson seventh."
+        "Following the race, Leclerc, Antonelli and Bearman were all penalised: Leclerc for hitting Lawson's wheels, and Antonelli and Bearman both for unsafe pit releases. Leclerc's penalty was the only one to affect the finishing order, with him dropping from seventh to eighth behind Lawson."
        ],
        "hKo": "결승 후",
        "pKo": [
-        "경주 후 Leclerc, Antonelli 및 Bearman은 모두 처벌을 받았습니다. Leclerc는 Lawson의 바퀴를 쳤고 Antonelli와 Bearman은 모두 안전하지 않은 피트 릴리스로 인해 처벌을 받았습니다. Leclerc는 8위로 떨어졌고 Lawson은 7위를 차지했습니다."
+        "경주 후 Leclerc, Antonelli 및 Bearman은 모두 처벌을 받았습니다. Leclerc는 Lawson의 바퀴를 쳤고 Antonelli와 Bearman은 모두 안전하지 않은 피트 릴리스로 인해 처벌을 받았습니다. Leclerc의 페널티는 마무리 순서에 영향을 미치는 유일한 페널티였으며, 그는 Lawson보다 7위에서 8위로 떨어졌습니다."
        ]
       },
       {
@@ -782,12 +776,12 @@
        "level": 2,
        "p": [
         "Note: Only the top five positions are included for both sets of standings.",
-        "Competitors marked in bold are the 2026 World Champions."
+        "Competitors marked in bold and with an asterisk are the 2026 World Champions."
        ],
        "hKo": "경기 후 챔피언십 순위",
        "pKo": [
         "참고: 두 세트의 순위에는 상위 5개 순위만 포함됩니다.",
-        "굵은 글씨로 표시된 경쟁자는 2026년 세계 챔피언입니다."
+        "굵은 글씨와 별표로 표시된 경쟁자는 2026년 세계 챔피언입니다."
        ]
       }
      ]
@@ -796,17 +790,17 @@
      "id": "77d758cc35",
      "wikiTitle": "2026 Mexico City Grand Prix",
      "title": "2026 Mexico City Grand Prix",
-     "titleKo": "2026년 멕시코시티 그랑프리",
+     "titleKo": "2026 멕시코시티 그랑프리",
      "desc": "The 2026 Mexico City Grand Prix (officially known as the Formula 1 Gran Premio de la Ciudad de México 2026) was a Formula One motor race that was held on 1 November 2026 at the…",
      "descKo": "2026년 멕시코시티 그랑프리(공식 명칭: Formula 1 Gran Premio de la Ciudad de México 2026)는 2026년 11월 1일 멕시코 멕시코시티의 Autódromo Hermanos Rodríguez에서 열린 Formula One 자동차 경주였습니다. 2026년 포뮬러 원 월드 챔피언십의…",
      "link": "https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix",
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_2015.svg/1280px-Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_2015.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Autódromo_Hermanos_Rodríguez_2015.svg",
-     "date": "2026-11-30T13:53:02Z",
+     "date": "2026-12-25T07:49:41Z",
      "raceDate": "2026-11-01",
      "author": "위키백과 편집자들",
-     "revid": 1388853666,
+     "revid": 1393241886,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -958,18 +952,18 @@
        "level": 3,
        "p": [
         "At the race start, Lewis Hamilton was able to retain first, with second-placed George Russell getting overtaken by Charles Leclerc, Max Verstappen and Kimi Antonelli on the run to the first corner. With both Ferrari's leading the pack, Leclerc attempted to overtake Hamilton at turns 1 and 2, with the attempt failing before aiming for a move around the outside of Hamilton, causing him to go wide and cut the corner at turn 4. Hamilton's defence against his teammate then compromised his run out of turn 4, enabling Verstappen to go past Hamilton for second, with Leclerc maintaining his lead after cutting the chicane. Both Hamilton and Verstappen complained about Leclerc's manoeuvre, with Hamilton stating he was pushed off track whilst Verstappen insisted Leclerc should give the position back. Leclerc was handed a five-second time penalty for leaving the track and gaining an advantage. Both Hamilton and Verstappen critisied the penalty as being too soft, with a ten-second penalty being the default for the offense. The race stewards cited mitigating circumstances as both Hamilton and Leclerc left the track.",
-        "Further down the order, Russell drove into Isack Hadjar, causing him to spin, Russell was penalised for the collision. Both Aston Martin drivers, Fernando Alonso and Lance Stroll, stopped their cars due to engine-related issues on lap 6. Stroll's retirement caused a virtual safety car phase. Leclerc initially managed to pull away enough to retain first after the application of his penalty, with Hamilton attacking Verstappen for second.",
-        "With the race nearly hitting half-distance on lap 28, both Leclerc and Verstappen decided to come into the pits for their mandatory pit stops, with Leclerc switching from soft to mediums and Verstappen doing the opposite. With Leclerc's penalty being applied at his pit stop, Verstappen was able to claim the net race lead, the drivers in front of Verstappen (Antonalli, Russell and Norris) all still required to make their mandatory pit stops. On lap 44, another yellow flag after Valtteri Bottas (Cadillac) suffered a suspension failure breaking into turn one, with Bottas crashing into the barrier. The yellow flags were soon upgraded to a full safety car. While the leading duo consisting of Verstappen and Leclerc stayed out, Hamilton instead opted for a second pitstop. A few laps later, the race was red-flagged due to necessary repairs on the barriers, bringing the field back altogether.",
-        "Prior to the restart on lap 47, Verstappen started in front of both Ferrari drivers, and Antonelli. At the restart, Verstappen retained the lead whilst Hamilton immediately overtook Leclerc, with Leclerc suffering a severe flat spot heading into turn 1 after a lock-up. Hamilton launched for an attack at turn 1 against Verstappen, with Verstappen slightly pushing him off the track in order to maintain the lead. Leclerc's lock-up allowed Antonelli to get past a lap later to claim third, whilst Leclerc had to defend himself against Norris and Russell. Racing Bulls driver Liam Lawson, who started the race from pit lane following the exclusion from qualifying the previous day, saw himself being in the top ten after the restart. Audi's Nico Hülkenberg collided with Haas' Oliver Bearman at the entry of turn 4, spinning Bearman around and giving him terminal damage to his diffuser. Consequently, Hülkenberg was given a ten-second time penalty for causing a collision. As Hamilton was trying to maintain the pressure towards Verstappen in the battle for the win, the race saw the third and final yellow flag of the race following a collision between Oscar Piastri and Arvid Lindblad, with the former damaging his car and the latter spinning into the wall resulting in race-ending suspension damage on lap 59, bringing out another safety car.",
-        "An uneventful restart followed, with Verstappen holding his position from Hamilton and Antonelli behind. Norristried to attack Leclerc on several occasions during the final stages of the race to claim fourth, although he was unsuccessful. Verstappen was able to withstand the pressure from Hamilton, as he crossed the line to take his third win of the season and seventh consecutive podium. Hamilton missed out on the victory by nearly eight tenths of a second, with Antonelli finishing the race in third to seal his maiden Drivers' Championship, becoming the youngest ever Formula One World Drivers' Champion aged 20 years and 68 days and Italy's first Champion since two-time world champion Alberto Ascari in 1953. Leclerc held on to fourth ahead of Norris and Russell, with Piastri, Colapinto, Lawson and Gasly completing the top ten at the line."
+        "Further down the order, Russell drove into Isack Hadjar, causing the latter to spin, leading to Russell receiving a penalty for the collision. Both Aston Martin drivers, Fernando Alonso and Lance Stroll, stopped their cars due to engine-related issues on lap 6. Stroll's retirement caused a virtual safety car phase. Leclerc initially managed to pull away enough to retain first after the application of his penalty, with Hamilton attacking Verstappen for second.",
+        "With the race nearly hitting half-distance on lap 28, both Leclerc and Verstappen decided to come into the pits for their mandatory pit stops, with Leclerc switching from soft to mediums and Verstappen doing the opposite. With Leclerc's penalty being applied at his pit stop, Verstappen was able to claim the net race lead, the drivers in front of Verstappen (Antonalli, Russell and Norris) all still required to make their mandatory pit stops. On lap 44, Valtteri Bottas (Cadillac) suffered a suspension failure breaking into turn one, with Bottas crashing into the barrier, prompting a full safety car. While the leading duo consisting of Verstappen and Leclerc stayed out, Hamilton instead opted for a second pitstop. A few laps later, the race was red-flagged due to necessary repairs on the barriers, bringing the field back altogether.",
+        "Prior to the restart on lap 47, Verstappen started in front of both Ferrari drivers, and Antonelli. At the restart, Verstappen retained the lead whilst Hamilton immediately overtook Leclerc, with the latter suffering a severe flat spot heading into turn 1 after a lock-up. Hamilton launched for an attack at turn 1 against Verstappen, with Verstappen slightly pushing him off the track in order to maintain the lead. Leclerc's lock-up allowed Antonelli to get past a lap later to claim third, whilst Leclerc had to defend himself against Norris and Russell. Racing Bulls driver Liam Lawson, who started the race from pit lane following the exclusion from qualifying the previous day, saw himself being in the top ten after the restart. Audi's Nico Hülkenberg collided with Haas' Oliver Bearman at the entry of turn 4, spinning Bearman around and giving him terminal damage to his diffuser. Consequently, Hülkenberg was given a ten-second time penalty for causing a collision. As Hamilton was trying to maintain the pressure towards Verstappen in the battle for the win, the race saw the third and final yellow flag of the race following a collision between Oscar Piastri and Arvid Lindblad, with the former damaging his car and the latter spinning into the wall resulting in race-ending suspension damage on lap 59, bringing out another safety car.",
+        "An uneventful restart followed, with Verstappen holding his position from Hamilton and Antonelli behind. Norris tried to attack Leclerc on several occasions during the final stages of the race to claim fourth, although he was unsuccessful. Verstappen was able to withstand the pressure from Hamilton, as he crossed the line to take his third win of the season and seventh consecutive podium. Hamilton missed out on the victory by nearly eight tenths of a second, with Antonelli finishing the race in third to seal his maiden Drivers' Championship, becoming the youngest ever Formula One World Drivers' Champion aged 20 years and 68 days and Italy's first Champion since two-time world champion Alberto Ascari in 1953. Leclerc held on to fourth ahead of Norris and Russell, with Piastri, Colapinto, Lawson and Gasly completing the top ten at the line."
        ],
        "hKo": "결승 리포트",
        "pKo": [
         "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "순위가 더 낮은 곳에서 러셀이 이작 하자르와 충돌하여 하자르가 스핀하게 되었고, 러셀은 이 충돌로 인해 페널티를 받았습니다. 애스턴 마틴 소속 드라이버인 페르난도 알론소와 랜스 스트롤은 모두 6랩에서 엔진 관련 문제로 인해 차량을 세웠습니다. 스트롤의 리타이어로 인해 가상 세이프티 카(VSC) 단계가 발령되었습니다. 르클레르는 처음에 페널티가 적용된 후에도 1위를 유지할 만큼 충분히 앞서 나갔고, 해밀턴은 2위를 차지하기 위해 페르스타펜을 공격했습니다.",
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-        "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
+        "명령을 더 내리면 Russell은 Isack Hadjar로 운전하여 후자가 회전하게하여 Russell이 충돌에 대한 페널티를 받았습니다. Aston Martin 드라이버인 Fernando Alonso와 Lance Stroll은 랩 6에서 엔진 관련 문제로 인해 차량을 정지했습니다. Stroll의 은퇴로 인해 버추얼 세이프티카 단계가 발생했습니다. Leclerc는 처음에 페널티킥을 적용한 후에도 1위를 유지할 만큼 충분히 물러났고 Hamilton은 Verstappen을 2위로 공격했습니다.",
+        "레이스가 랩 28에서 거의 절반 거리에 도달하면서 Leclerc와 Verstappen은 모두 필수 피트 스탑을 위해 피트에 들어가기로 결정했으며 Leclerc는 소프트에서 미디엄으로 전환하고 Verstappen은 그 반대를 수행했습니다. Leclerc의 페널티가 피트 스탑에 적용됨에 따라 Verstappen은 순 레이스 선두를 차지할 수 있었고 Verstappen 앞의 드라이버(Antonalli, Russell 및 Norris)는 모두 여전히 필수 피트 스탑을 수행해야 했습니다. 랩 44에서 Valtteri Bottas(Cadillac)는 서스펜션 실패로 인해 턴 1에 돌입했고 Bottas는 장벽에 충돌하여 완전한 세이프티카을 촉발했습니다. Verstappen과 Leclerc로 구성된 선두 듀오가 자리를 비운 동안 Hamilton은 대신 두 번째 피트스톱을 선택했습니다. 몇 바퀴 뒤, 장벽 수리가 필요하여 경주에 레드 플래그가 표시되어 필드를 완전히 다시 가져 왔습니다.",
+        "랩 47에서 다시 시작하기 전에 Verstappen은 Ferrari 드라이버와 Antonelli 앞에서 시작했습니다. 다시 시작할 때 Verstappen은 선두를 유지했고 Hamilton은 즉시 Leclerc를 추월했으며 후자는 락업 후 턴 1로 향하는 심각한 플랫 스팟을 겪었습니다. Hamilton은 1턴에 Verstappen을 상대로 공격을 시작했고 Verstappen은 선두를 유지하기 위해 그를 트랙에서 약간 밀어냈습니다. Leclerc의 잠금으로 인해 Antonelli는 나중에 랩을 통과하여 3위를 차지할 수 있었고 Leclerc는 Norris와 Russell을 상대로 자신을 방어해야 했습니다. 전날 예선 탈락 후 피트레인에서 레이스를 시작한 레이싱 불스 드라이버 리암 로슨(Liam Lawson)은 재개 후 자신이 톱 10에 진입하는 모습을 보였다. Audi의 Nico Hülkenberg는 4턴 입구에서 Haas의 Oliver Bearman과 충돌하여 Bearman을 회전시키고 디퓨저에 치명적인 손상을 입혔습니다. 결과적으로 Hülkenberg는 충돌을 일으킨 것에 대해 10초의 벌금을 받았습니다. 해밀턴이 승리를 위한 전투에서 베르스타펜을 향한 압박을 유지하려고 노력하는 동안, 레이스는 오스카 피아스트리(Oscar Piastri)와 아르비드 린드블라드(Arvid Lindblad)의 충돌로 세 번째이자 마지막 노란색 깃발이 나타났습니다. 전자는 자신의 차량을 손상시켰고 후자는 벽에 부딪혀 회전하면서 랩 59에서 레이스가 종료되고 서스펜션 손상이 발생하여 또 다른 세이프티카이 등장했습니다.",
+        "별다른 일 없이 재개가 이어졌고 Verstappen은 Hamilton과 Antonelli의 뒤를 이어 자신의 위치를 ​​​​지켰습니다. Norris는 4위를 차지하기 위해 레이스의 마지막 단계에서 여러 차례 Leclerc를 공격하려고 시도했지만 실패했습니다. Verstappen은 해밀턴의 압박을 이겨내고 시즌 3번째 우승과 7회 연속 시상대에 오르기 위해 선을 넘었습니다. 해밀턴은 승리를 거의 8/10초 차이로 놓쳤고, Antonelli는 자신의 첫 드라이버 챔피언십을 3위로 마쳤고, 20세 68일의 나이로 최연소 포뮬러 1 월드 드라이버 챔피언이 되었으며, 1953년 두 차례 월드 챔피언인 Alberto Ascari 이후 이탈리아 최초의 챔피언이 되었습니다. Leclerc는 Norris와 Russell보다 4위를 유지했으며 Piatri, Colapinto, Lawson 및 Gasly가 상위 10위 안에 들었습니다."
        ]
       },
       {
@@ -1801,6 +1795,48 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+     "desc": "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware. Appointed a Member of the Order of the British Empire (MBE) in…",
+     "link": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/0o5A4E7Y/s6/lando-norris-mclaren-a10885695-b708-3.jpg",
+     "date": "2026-12-31T09:53:53+00:00",
+     "author": "",
+     "id": "76ab2ec9ee",
+     "lead": [
+      "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware. Appointed a Member of the Order of the British Empire (MBE) in King Charles III’s 2027 New Year Honours for services to motorsport and charity, the 27-year-old McLaren driver told BBC Sport that helping people outweighs racing glory.",
+      "In a BBC Sport clip released as the honours list went public, Norris framed the award around human connection rather than results. \"I've been able to connect to a lot of people around the world, and I think that's a very beautiful thing,\" he said, adding, \"In a way, that comes above anything I do in my job.\"",
+      "Norris didn't downplay winning his maiden F1 crown with McLaren on December 7, 2025, in Abu Dhabi, where third place sealed the championship by two points over Max Verstappen . Still, he drew a clear line between track success and lasting personal impact."
+     ],
+     "leadKo": [
+      "Lando Norris는 이미 Formula 1 월드 챔피언십 트로피를 소유하고 있지만 그의 최근 영예는 우승 트로피보다 더 깊은 의미를 담고 있습니다. 모터스포츠와 자선 활동에 대한 공로로 찰스 3세의 2027년 신년 명예훈장에서 대영제국훈장(MBE) 회원으로 임명된 27세의 맥라렌 드라이버는 BBC 스포츠에 사람들을 돕는 것이 경주의 영광보다 더 중요하다고 말했습니다.",
+      "수상 목록이 공개되면서 공개된 BBC 스포츠 영상에서 노리스는 결과보다는 인간 관계를 중심으로 상을 수여했습니다. 그는 \"저는 전 세계의 많은 사람들과 연결될 수 있었고 그것이 매우 아름다운 일이라고 생각합니다. 어떤 면에서는 그것이 제가 직장에서 하는 어떤 일보다 중요합니다\"라고 덧붙였습니다.",
+      "Norris는 2025년 12월 7일 아부다비에서 McLaren과 함께 첫 F1 왕관을 획득한 것을 경시하지 않았습니다. 그곳에서 Max Verstappen보다 2점 차로 우승을 차지하며 3위를 차지했습니다. 그럼에도 불구하고 그는 트랙의 성공과 지속적인 개인적 영향력 사이에 명확한 선을 그었습니다."
+     ],
+     "titleKo": "Lando Norris, 새해 명예 목록에서 F1 타이틀보다 \"더 큰 성과\" 수상",
+     "descKo": "Lando Norris는 이미 Formula 1 월드 챔피언십 트로피를 소유하고 있지만 그의 최근 영예는 우승 트로피보다 더 깊은 의미를 담고 있습니다. 대영제국 훈장(MBE) 회원으로 임명되었습니다."
+    },
+    {
+     "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+     "desc": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine further…",
+     "link": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg",
+     "date": "2026-12-31T09:13:06+00:00",
+     "author": "",
+     "id": "dc017c3b66",
+     "lead": [
+      "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine further podiums was a turnaround to be proud of. Yet, in Abu Dhabi when it missed out on third to Red Bull in the FIA stewards' room, it felt flat.",
+      "A season-long slog against Max Verstappen and Red Bull in 2025 put McLaren on the backfoot going into 2026 but even so, seeing Oscar Piastri crash on the way to the grid in Australia due to an unexpected power spike from his engine, followed by two separate mechanical issues moments before the Chinese GP meant the defending champions had to play catch-up for the entire year.",
+      "The first part of challenge was to bridge the ‘knowledge gap’ to Mercedes with its all-new power unit and how to optimise what ended up being the best engine package on the grid. While McLaren has been keen to not trigger a war of words with its power unit supplier, it did point out a lag in understanding relative to the works team which both parties needed to resolve."
+     ],
+     "leadKo": [
+      "개막 2라운드 동안 두 대의 자동차에 걸쳐 효과적으로 한 번의 레이스 출발을 한 팀에게 McLaren은 3번의 그랑프리 우승, 1번의 스프린트 우승, 9번의 추가 포디움으로 올해를 마감한 것은 자랑스러워할 만한 전환이었습니다. 그러나 아부다비에서는 FIA 관리실에서 Red Bull에게 3위를 차지하지 못했을 때 기분이 별로 좋지 않았습니다.",
+      "2025년 Max Verstappen과 Red Bull을 상대로 한 시즌 동안의 부진으로 인해 McLaren은 2026년으로의 출발이 뒷걸음질쳤지만 그럼에도 불구하고 Oscar Piastri가 호주에서 예상치 못한 엔진 출력 급증으로 인해 그리드로 가는 도중 충돌하는 것을 목격했으며 중국 GP 직전에 두 가지 별도의 기계적 문제가 발생하여 수비 챔피언은 1년 동안 따라잡아야 했습니다.",
+      "도전의 첫 번째 부분은 완전히 새로운 동력 장치를 사용하여 Mercedes와의 '지식 격차'를 해소하고 그리드에서 최고의 엔진 패키지가 되는 것을 최적화하는 방법이었습니다. McLaren은 동력 장치 공급업체와 말싸움을 일으키지 않으려고 노력했지만, 양 당사자가 해결해야 하는 작업 팀에 비해 이해가 지연된다는 점을 지적했습니다."
+     ],
+     "titleKo": "F1 2026 요약: McLaren의 타이틀 방어는 대조되는 시즌에 무너졌습니다",
+     "descKo": "개막 2라운드 동안 두 대의 자동차에 걸쳐 효과적으로 한 번의 레이스 출발을 한 팀의 경우 McLaren은 3번의 그랑프리 우승, 1번의 스프린트 우승, 9번의 추가 우승으로 올해를 마감했습니다."
+    },
+    {
      "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
      "desc": "Former Formula 1 driver Eddie Irvine believes Ferrari allowed the tension between Charles Leclerc and Lewis Hamilton to play out far too publicly this year. The Ferrari team-mates…",
      "link": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1946,48 +1982,6 @@
       "진한 파란색 인테리어와 Giallo Bugatti 노란색 색상의 1994년 자동차는 2월 3일 루브르 궁전에서 열리는 파리 세일에서 RM Sotheby's에 의해 제공될 예정입니다. 신차 주행 거리가 6,047km(3,758마일)에 불과하며 최근 2025 모나코 그랑프리와 올해 초 몰샤임에서 열린 부가티 페스티벌에서 선보였습니다.",
       "슈마허는 베네통과 함께 첫 F1 월드 타이틀을 획득한 1994년에 하이퍼카를 주문했고, 그해 4월 28일 이탈리아 캄포갈리아노에 있는 부가티 공장에서 직접 수집했습니다."
      ]
-    },
-    {
-     "title": "Charles Leclerc spotted in what could be latest luxury car in his collection",
-     "desc": "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father. Photos posted on…",
-     "link": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0Zq8Wp86/s6/charles-leclerc-ferrari-a10885568-b708-2.jpg",
-     "date": "2026-12-30T11:18:08+00:00",
-     "author": "",
-     "id": "be60a7382b",
-     "titleKo": "Charles Leclerc가 자신의 컬렉션에서 최신 럭셔리 자동차를 발견했습니다.",
-     "descKo": "페라리 포뮬러 1(Ferrari Formula 1) 드라이버 찰스 르클레르(Charles Leclerc)는 아버지가 된 지 두 달도 채 안 되어 페라리(Ferraris)로 더 잘 알려진 차고에 가족용 SUV를 추가한 것으로 보입니다. 에 게시된 사진…",
-     "lead": [
-      "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father.",
-      "Photos posted on Instagram show the Monegasque with a silver Range Rover, which the account says is a new car for Leclerc and his wife Alexandra.",
-      "“Charles and Alexandra spotted this morning with Bianca in their new car! The trio drew attention this morning while out for a quick spin in their new car,” the account wrote on Instagram ."
-     ],
-     "leadKo": [
-      "페라리 포뮬러 1(Ferrari Formula 1) 드라이버 찰스 르클레르(Charles Leclerc)는 아버지가 된 지 두 달도 채 안 되어 페라리(Ferraris)로 더 잘 알려진 차고에 가족용 SUV를 추가한 것으로 보입니다.",
-      "인스타그램에 게시된 사진은 은색 Range Rover를 장착한 Monegasque를 보여줍니다. 계정에 따르면 Leclerc와 그의 아내 Alexandra의 새 차라고 합니다.",
-      "\"찰스와 알렉산드라는 오늘 아침 비앙카와 함께 새 차를 타고 있는 것을 발견했습니다! 세 사람은 오늘 아침 새 차를 타고 빠르게 회전하는 동안 주목을 받았습니다.\"라고 계정은 인스타그램에 썼습니다."
-     ]
-    },
-    {
-     "title": "Red Bull explains what was behind Max Verstappen's mysterious issue in 2026",
-     "desc": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke…",
-     "link": "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2y7Qzyg6/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-30T09:09:04+00:00",
-     "author": "",
-     "id": "fdaf520ce6",
-     "titleKo": "Red Bull은 2026년 Max Verstappen의 신비한 문제 뒤에 무엇이 있었는지 설명합니다.",
-     "descKo": "많이 논의된 Formula 1 규정과 관련된 어려움 외에도 2026년 Red Bull에서는 자동차 성능 저하라는 주제가 반복적으로 등장했습니다. Max Verstappen은 다음과 같이 말했습니다.",
-     "lead": [
-      "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example.",
-      "The Dutchman explained that the performance of his RB22 would sometimes deteriorate over the course of a session or race, particularly at the rear of the car. He could not say much more about it at the time, although it proved to be a persistent issue.",
-      "The problem was mentioned less frequently towards the end of the year, but when Motorsport.com asked Pierre Wache during an exclusive end-of-season interview whether that meant the issue had been resolved, the technical director replied: \"No, it's not gone. It's not gone, he's just not complaining about it.\""
-     ],
-     "leadKo": [
-      "많이 논의된 Formula 1 규정과 관련된 어려움 외에도 2026년 Red Bull에서는 자동차 성능 저하라는 주제가 반복적으로 등장했습니다. 예를 들어 Max Verstappen은 Monza에서 예선을 통과한 후 이에 대해 공개적으로 말했습니다.",
-      "더치맨은 자신의 RB22의 성능이 세션이나 경주 중에 특히 차량 뒤쪽에서 저하되는 경우가 있다고 설명했습니다. 그는 그 당시에 그것에 대해 더 이상 말할 수 없었지만 그것이 지속적인 문제임이 입증되었습니다.",
-      "이 문제는 연말로 갈수록 자주 언급되지 않았지만, Motorsport.com이 시즌 종료 독점 인터뷰에서 Pierre Wache에게 이것이 문제가 해결되었음을 의미하는지 물었을 때 기술 이사는 \"아니요, 사라진 것이 아닙니다. 사라진 것이 아닙니다. 그는 단지 그것에 대해 불평하지 않는 것뿐입니다.\"라고 대답했습니다."
-     ]
     }
    ]
   },
@@ -1995,6 +1989,27 @@
    "source": "The Race",
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
+    {
+     "title": "Eight things that went wrong with F1's 2026 rules",
+     "desc": "Formula 1's current era of technical regulations has had a divisive first season - to put it mildly...",
+     "link": "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1408856_HiRes.jpg",
+     "date": "2026-12-31T07:37:22+00:00",
+     "author": "Scott Mitchell-Malm",
+     "id": "4565d8e4b7",
+     "lead": [
+      "After what might politely be called a divisive first year of Formula 1's brand new car and engine regulations, the doomsday version of this ruleset is about to be left behind.",
+      "But while we are all about to say goodbye to 2026, that doesn't mean everything that has gone wrong with this formula will suddenly disappear. And a lot really has gone wrong.",
+      "While four-time world champion Max Verstappen went on a year-long crusade to brutally and honestly eviscerate the new engines, he wasn't alone in signing off his own season declaring he was very happy he never had to drive his 2026 car again."
+     ],
+     "leadKo": [
+      "포뮬러 1의 새로운 자동차와 엔진 규정에 대한 분열적인 첫해라고 정중하게 부를 수 있는 시기 이후, 이 규칙 세트의 종말 버전은 곧 남겨질 예정입니다.",
+      "그러나 우리 모두가 2026년에 작별 인사를 하려고 한다고 해서 이 공식에서 잘못된 모든 것이 갑자기 사라지는 것은 아닙니다. 그리고 정말 많은 것이 잘못되었습니다.",
+      "4회 세계 챔피언인 Max Verstappen은 잔인하고 정직하게 새 엔진을 제거하기 위해 1년 동안 캠페인을 벌였지만, 다시는 2026년형 자동차를 운전할 필요가 없어 매우 행복하다고 선언하면서 자신의 시즌을 종료한 것은 그뿐만이 아니었습니다."
+     ],
+     "titleKo": "F1의 2026년 규칙에 잘못된 8가지",
+     "descKo": "포뮬러 1의 현재 기술 규정 시대는 첫 번째 시즌에 분열을 가져왔습니다."
+    },
     {
      "title": "F1 driver salary 'allowance'? Ben Sulayem's next targets",
      "desc": "FIA president addresses costs in F1, a 12th team and a reduced calendar",
@@ -2161,27 +2176,6 @@
       "저희 팀은 간단한 질문을 받았습니다. 2026년 포뮬러원 시즌의 최고의 순간은 무엇이었나요?",
       "2026년에는 좋은 레이스가 많았습니다. 일부 사람들에게 혹평을 받았음에도 불구하고 라스베이거스 레이스도 그중 하나로 꼽겠습니다. 하지만 제게 가장 좋았던 순간은 개인적인 순간이었습니다. 바로 벤치에서 F1 테스트를 취재했던 때입니다.",
       "바르셀로나에서 1월에 공식적으로 진행되는 셰이크다운은 항상 비공개 정책이 적용되었지만, 언덕 위의 벤치에 앉아 쌍안경을 통해 F1의 첫 테스트 순간을 지켜보는 것에는 아름답고 단순한 매력이 있었습니다."
-     ]
-    },
-    {
-     "title": "What finally ended second Red Bull team's historic underachievement",
-     "desc": "No team has finished lower than it should've done than Red Bull's junior squad since it joined F1. One figure was key to preventing that from happening in 2026",
-     "link": "https://www.the-race.com/formula-1/what-finally-ended-second-red-bull-teams-historic-underachievement/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202610310717.jpg",
-     "date": "2026-12-24T11:03:13+00:00",
-     "author": "Edd Straw",
-     "id": "b15017b331",
-     "titleKo": "두 번째 Red Bull 팀의 역사적인 저성과가 마침내 끝났습니다.",
-     "descKo": "F1에 합류한 이후 Red Bull의 주니어 스쿼드보다 성적이 낮은 팀은 없습니다. 2026년에 이런 일이 발생하는 것을 방지하는 데 중요한 한 가지 수치가 있었습니다.",
-     "lead": [
-      "Racing Bulls enjoyed the most successful Formula 1 season in its history in 2026, finishing fifth in the constructors' championship. And team principal Alan Permane played a key role in making what has been historically an underachiever deliver on its potential.",
-      "Too many times, Red Bull's second team, whether under its current name or its previous identities as Toro Rosso or AlphaTauri, has failed to get the results it should have done. That's not to say it should be winning championships, as it is firmly a midfield team, but so often its championship position did not match up to its car pace.",
-      "Our supertimes metric, which takes each team's fastest single lap of a weekend as a percentage of the outright fastest and then averages it out over the season, had Racing Bulls as the fifth-quickest car in 2026. Its results not only matched that this season, but with a bigger margin over sixth-placed Alpine than the slender average pace difference would suggest."
-     ],
-     "leadKo": [
-      "Racing Bulls는 2026년 역사상 가장 성공적인 Formula 1 시즌을 즐겼으며 컨스트럭터 챔피언십에서 5위를 차지했습니다. 그리고 팀장인 Alan Permane은 역사적으로 미흡했던 팀이 잠재력을 발휘할 수 있도록 하는 데 핵심적인 역할을 했습니다.",
-      "Red Bull의 두 번째 팀은 현재 이름을 사용하든 Toro Rosso 또는 AlphaTauri라는 이전 이름을 사용하든 관계없이 달성해야 할 결과를 얻지 못한 경우가 너무 많습니다. 확실히 미드필더 팀이기 때문에 챔피언십에서 우승해야 한다는 말은 아니지만 챔피언십 위치가 자동차 속도에 맞지 않는 경우가 너무 많았습니다.",
-      "각 팀의 주말 중 가장 빠른 단일 랩을 전체 최고 속도의 백분율로 취한 다음 시즌 전체의 평균을 구하는 슈퍼타임 지표에서는 Racing Bulls가 2026년에 5번째로 빠른 자동차로 선정되었습니다. 그 결과는 이번 시즌과 일치했을 뿐만 아니라, 가느다란 평균 속도 차이가 시사하는 것보다 6위인 Alpine에 비해 더 큰 차이를 보였습니다."
      ]
     }
    ]
