@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-31T18:49:23+00:00",
- "failed": [],
+ "updated": "2027-01-01T00:42:13+00:00",
+ "failed": [
+  "column"
+ ],
  "tabs": {
   "report": {
    "source": "Wikipedia",
@@ -1802,6 +1804,8 @@
      "date": "2026-12-31T16:30:04+00:00",
      "author": "",
      "id": "2c1dda9439",
+     "titleKo": "\"우리는 시간에 반대한다\": 캐딜락이 장기적인 생각을 멈춰야 했던 이유",
+     "descKo": "Sergio Perez는 Cadillac이 Formula 1에 대한 장기적인 야망을 희생하면서 즉각적인 발전을 희생할 수 없다고 경고했습니다. 미국 소유 팀, TWG 간의 파트너십…",
      "lead": [
       "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1.",
       "The US-owned team, a partnership between TWG Motorsports and General Motors, is in the process of building a huge new factory in Fishers, a suburb of Indianapolis, as well as ramping up to design and build its own power units in Charlotte, North Carolina. At the moment most of the car design and build facilities are based at Silverstone in the UK, and the powertrain is bought in from Ferrari .",
@@ -1811,9 +1815,7 @@
       "세르지오 페레즈(Sergio Perez)는 캐딜락이 포뮬러 1에 대한 장기적인 야망을 희생하면서 즉각적인 발전을 희생할 수는 없다고 경고했습니다.",
       "TWG 모터스포츠와 제너럴 모터스(GM)가 파트너십을 맺은 미국 소유 팀은 인디애나폴리스 교외 피셔스에 거대한 새 공장을 건설하는 동시에 노스캐롤라이나주 샬럿에 자체 동력 장치를 설계 및 구축하는 작업도 진행 중입니다. 현재 대부분의 자동차 설계 및 제작 시설은 영국 Silverstone에 있으며 파워트레인은 Ferrari에서 구매합니다.",
       "최근 2029년 말까지 캐딜락에 전념하고 이것이 그의 마지막 계약이 될 것이라고 말한 페레즈는 팀이 사고방식과 문화의 변화가 필요하다는 것을 인식했다고 믿습니다. 다양한 그리드에서 인력을 끌어와 새로운 조직을 설립하려면 항상 긴 시간이 필요했습니다."
-     ],
-     "titleKo": "\"우리는 시간에 반대한다\": 캐딜락이 장기적인 생각을 멈춰야 했던 이유",
-     "descKo": "Sergio Perez는 Cadillac이 Formula 1에 대한 장기적인 야망을 희생하면서 즉각적인 발전을 희생할 수 없다고 경고했습니다. 미국 소유 팀, TWG 간의 파트너십…"
+     ]
     },
     {
      "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
@@ -1823,6 +1825,8 @@
      "date": "2026-12-31T16:00:03+00:00",
      "author": "",
      "id": "3cbbf5b4c8",
+     "titleKo": "2027년 출시 루머가 있는 아우디 자동차가 포함된 레고 F1 풍동 세트",
+     "descKo": "LEGO는 점점 성장하고 있는 Formula 1 제품군에 풍동을 추가할 예정입니다. LEGO 뉴스 사이트 Brick Fanatics는 Buggyleaks가 F1 Wind라는 LEGO City 세트의 세부 정보를 공유했다고 보도했습니다.",
      "lead": [
       "LEGO may be about to add a wind tunnel to its growing Formula 1 range.",
       "LEGO news site Brick Fanatics reported that Buggyleaks had shared details of a LEGO City set called F1 Wind Tunnel with Audi F1 Race Car, although this is yet to be confirmed by F1 or LEGO. The set is said to contain 274 pieces and to go on sale in March 2027.",
@@ -1832,9 +1836,7 @@
       "LEGO는 점점 성장하고 있는 Formula 1 제품군에 풍동을 추가할 예정입니다.",
       "LEGO 뉴스 사이트 Brick Fanatics는 Buggyleaks가 F1 Wind Tunnel이라는 LEGO City 세트의 세부 정보를 Audi F1 Race Car와 공유했다고 보도했지만, 이는 아직 F1이나 LEGO에서 확인되지 않았습니다. 이 세트에는 274개의 부품이 포함되어 있으며 2027년 3월에 판매될 예정이라고 합니다.",
       "현재 한 가지 누출에 대한 주장이 제기되고 있지만 LEGO는 내년에 더 많은 F1 제품을 약속했습니다. 지난 11월 라스베이거스 그랑프리에서 새로운 스피드 챔피언 제품군을 공개했을 때 회사는 발표에서 이를 \"2027년에 더 많은 제품이 출시될 예정인 새로운 LEGO F1 포트폴리오의 첫 번째 공개\"라고 설명했습니다."
-     ],
-     "titleKo": "2027년 출시 루머가 있는 아우디 자동차가 포함된 레고 F1 풍동 세트",
-     "descKo": "LEGO는 점점 성장하고 있는 Formula 1 제품군에 풍동을 추가할 예정입니다. LEGO 뉴스 사이트 Brick Fanatics는 Buggyleaks가 F1 Wind라는 LEGO City 세트의 세부 정보를 공유했다고 보도했습니다."
+     ]
     },
     {
      "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
@@ -1844,6 +1846,8 @@
      "date": "2026-12-31T14:00:04+00:00",
      "author": "",
      "id": "359d6f1b05",
+     "titleKo": "Max Verstappen이 2026년에 F1을 떠나는 것을 막았던 이유를 밝힙니다.",
+     "descKo": "4차례 Formula 1 챔피언인 Max Verstappen은 Nordschleife에서의 경주가 2026년 개막 기간 동안 F1을 유지하는 데 도움이 되었다고 밝혔습니다. Verstappen은 2026년에 승인했습니다.",
      "lead": [
       "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026.",
       "Verstappen made the admission in To The Max , an end-of-season interview with Allard Kalff that Viaplay released on 31 December. Speaking in Dutch, Verstappen was asked when he had stopped thinking about the championship, according to excerpts published by Verstappen.com .",
@@ -1853,9 +1857,7 @@
       "4차례 Formula 1 챔피언인 Max Verstappen은 Nordschleife에서의 경주가 2026년 개막 기간 동안 F1을 유지하는 데 도움이 되었다고 밝혔습니다.",
       "Verstappen은 Viaplay가 12월 31일 공개한 Allard Kalff와의 시즌 종료 인터뷰인 To The Max에서 이를 인정했습니다. Verstappen.com에 게시된 발췌문에 따르면 네덜란드어로 말하면서 Verstappen은 언제 챔피언십에 대한 생각을 멈췄는지 질문을 받았습니다.",
       "\"처음 며칠의 테스트 후에 나는 그런 일이 일어나지 않을 것이라는 것을 이미 깨달았습니다. 그리고 처음 6번의 경주를 마친 후에는 더욱 확신이 들었습니다.\""
-     ],
-     "titleKo": "Max Verstappen이 2026년에 F1을 떠나는 것을 막았던 이유를 밝힙니다.",
-     "descKo": "4차례 Formula 1 챔피언인 Max Verstappen은 Nordschleife에서의 경주가 2026년 개막 기간 동안 F1을 유지하는 데 도움이 되었다고 밝혔습니다. Verstappen은 2026년에 승인했습니다."
+     ]
     },
     {
      "title": "F1 power units in 2026: The striking differences between manufacturers",
@@ -1865,6 +1867,8 @@
      "date": "2026-12-31T13:30:05+00:00",
      "author": "",
      "id": "cda28c9325",
+     "titleKo": "2026년 F1 동력 장치: 제조업체 간 눈에 띄는 차이점",
+     "descKo": "다른 모든 드라이버와 마찬가지로, 파워 유닛 구성 요소 할당을 초과하지 않고 Formula 1의 새로운 파워 유닛 규정에 따라 첫 번째 시즌을 통과한 드라이버는 단 세 명뿐이었습니다.",
      "lead": [
       "Only three drivers made it through the first season under Formula 1's new power unit regulations without exceeding their allocation of power unit components, as every other driver required at least one additional component.",
       "A total of 118 additional power unit components were used over the course of the season. However, there were significant differences between the five power unit manufacturers – and, in some cases, even between team-mates.",
@@ -1874,9 +1878,7 @@
       "다른 모든 드라이버에는 최소한 하나의 추가 구성 요소가 필요했기 때문에 단 3명의 드라이버만이 전원 장치 구성 요소 할당을 초과하지 않고 Formula 1의 새로운 전원 장치 규정에 따라 첫 번째 시즌을 통과했습니다.",
       "시즌 동안 총 118개의 추가 동력 장치 구성 요소가 사용되었습니다. 그러나 5개 동력 장치 제조업체 간에는 상당한 차이가 있었고 어떤 경우에는 팀 동료 간에도 차이가 있었습니다.",
       "다른 어떤 동력 장치 제조업체보다 많은 8대의 차량을 공급했음에도 불구하고 Mercedes는 단 19개의 추가 구성 요소만 필요했습니다. 이는 자동차 당 평균 2.38에 해당합니다. Ferrari는 4.00으로 뒤를 이었고, Audi는 5.50으로, Red Bull-Ford는 차량당 7.00개의 추가 부품을 사용했습니다."
-     ],
-     "titleKo": "2026년 F1 동력 장치: 제조업체 간 눈에 띄는 차이점",
-     "descKo": "다른 모든 드라이버와 마찬가지로, 파워 유닛 구성 요소 할당을 초과하지 않고 Formula 1의 새로운 파워 유닛 규정에 따라 첫 번째 시즌을 통과한 드라이버는 단 세 명뿐이었습니다."
+     ]
     },
     {
      "title": "Isack Hadjar reveals the lucky charm that never leaves his pre-race routine",
@@ -1886,6 +1888,8 @@
      "date": "2026-12-31T13:00:03+00:00",
      "author": "",
      "id": "b265cdcbf3",
+     "titleKo": "Isack Hadjar가 레이스 전 루틴을 떠나지 않는 행운의 매력을 드러냈습니다.",
+     "descKo": "Red Bull Formula 1 드라이버 Isack Hadjar는 5살 때부터 갖고 있던 행운의 부적 없이는 결코 경주에 나가지 않으며, 행운의 부적은 항상 같은 자리에 앉아 있어야 합니다. 프랑스-알제리…",
      "lead": [
       "Red Bull Formula 1 driver Isack Hadjar never goes racing without a lucky charm he has owned since he was five, and it always has to sit in the same spot.",
       "The French-Algerian driver ran through the six items he takes to every race weekend in a video the Milton Keynes outfit posted on Instagram on 31 December, made with team partner Gate.",
@@ -1895,9 +1899,7 @@
       "Red Bull Formula 1 드라이버 Isack Hadjar는 5살 때부터 갖고 있던 행운의 부적 없이는 결코 경주에 나가지 않으며, 행운의 부적은 항상 같은 자리에 앉아 있어야 합니다.",
       "프랑스-알제리 드라이버는 팀 파트너인 Gate와 함께 제작한 12월 31일 Instagram에 Milton Keynes 복장이 게시된 비디오에서 매 경주 주말에 가져가는 6가지 항목을 살펴보았습니다.",
       "상자에서 가장 먼저 나온 것은 그의 워밍업을 위한 운동 밴드였고, 그 다음에는 그의 경주가 시작된 고카트의 사진 액자와 그가 F1에서 여전히 가지고 다니는 번호가 함께 들어 있었습니다."
-     ],
-     "titleKo": "Isack Hadjar가 레이스 전 루틴을 떠나지 않는 행운의 매력을 드러냈습니다.",
-     "descKo": "Red Bull Formula 1 드라이버 Isack Hadjar는 5살 때부터 갖고 있던 행운의 부적 없이는 결코 경주에 나가지 않으며, 행운의 부적은 항상 같은 자리에 앉아 있어야 합니다. 프랑스-알제리…"
+     ]
     },
     {
      "title": "LEGO’s new F1 collector’s pack puts the whole 2026 grid in one box",
@@ -1907,6 +1909,8 @@
      "date": "2026-12-31T12:24:35+00:00",
      "author": "",
      "id": "a6fd4c6702",
+     "titleKo": "LEGO의 새로운 F1 수집가용 팩은 2026년 그리드 전체를 하나의 상자에 담습니다.",
+     "descKo": "LEGO는 2026년 Formula 1 그리드의 모든 자동차와 드라이버를 포함하는 새로운 Speed ​​Champions F1 컬렉터 팩을 발표했습니다. LEGO Speed ​​Champions F1 수집가 팩…",
      "lead": [
       "LEGO has announced a new Speed Champions F1 Collector’s Pack, which features every car and every driver from the 2026 Formula 1 grid.",
       "The LEGO Speed Champions F1 Collector’s Pack has appeared on Amazon’s US store , which lists it as an Amazon exclusive with 2,331 pieces, 11 car builds and 22 driver minifigures. It is rated 18+ and comes with an exclusive poster.",
@@ -1916,9 +1920,7 @@
       "LEGO는 2026년 Formula 1 그리드의 모든 자동차와 드라이버를 포함하는 새로운 Speed ​​Champions F1 컬렉터 팩을 발표했습니다.",
       "LEGO Speed ​​Champions F1 컬렉터스 팩이 Amazon의 미국 스토어에 등장했습니다. 여기에는 2,331개의 부품, 11개의 자동차 빌드, 22개의 운전자 미니피겨가 포함된 Amazon 독점 제품이 나와 있습니다. 18세 이상 등급이며 독점 포스터가 함께 제공됩니다.",
       "내부에는 지난 11월 라스베거스 그랑프리에서 공개된 LEGO의 11개 스피드 챔피언 세트가 들어 있습니다. 각 팀은 Ferrari, Red Bull, McLaren, Mercedes, Aston Martin, Williams, Racing Bulls, Alpine, Haas, Audi 및 Cadillac입니다."
-     ],
-     "titleKo": "LEGO의 새로운 F1 수집가용 팩은 2026년 그리드 전체를 하나의 상자에 담습니다.",
-     "descKo": "LEGO는 2026년 Formula 1 그리드의 모든 자동차와 드라이버를 포함하는 새로운 Speed ​​Champions F1 컬렉터 팩을 발표했습니다. LEGO Speed ​​Champions F1 수집가 팩…"
+     ]
     },
     {
      "title": "How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades",
@@ -1928,6 +1930,8 @@
      "date": "2026-12-31T12:00:03+00:00",
      "author": "",
      "id": "19f86eef41",
+     "titleKo": "Red Bull이 ADUO 업그레이드 없이 2026년에 F1 엔진으로 큰 발전을 이룬 방법",
+     "descKo": "첫 번째 ADUO 기간(추가 개발 및 업그레이드 기회)의 결과가 모나코의 Formula 1 패독을 통해 필터링되었을 때 상당한 놀라움이 있었습니다. 그것…",
      "lead": [
       "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the internal combustion engine was assessed rather than the entire power unit.",
       "Toto Wolff subsequently acknowledged that Mercedes still had the best overall power unit, underlining that ADUO needs a rethink. FIA single-seater director Nikolas Tombazis has said that this must be viewed in the context of the upcoming engine freeze, which will come into effect midway through 2028.",
@@ -1937,9 +1941,7 @@
       "첫 번째 ADUO 기간(추가 개발 및 업그레이드 기회)의 결과가 모나코의 Formula 1 패독을 통해 필터링되었을 때 상당한 놀라움이 있었습니다. FIA에서 가장 높은 순위를 받은 것은 Mercedes가 아닌 Red Bull이었습니다. 부분적으로는 전체 동력 장치가 아닌 내연 기관만 평가했기 때문입니다.",
       "이후 Toto Wolff는 Mercedes가 여전히 최고의 전체 동력 장치를 보유하고 있음을 인정하고 ADUO에 대한 재고가 필요함을 강조했습니다. FIA 1인승 이사인 니콜라스 톰바지스(Nikolas Tombazis)는 이것이 2028년 중반에 발효될 다가오는 엔진 동결의 맥락에서 보아야 한다고 말했습니다.",
       "어쨌든 Red Bull Ford Powertrains는 신인으로서 친구와 적 모두를 놀라게 했습니다. 1년 전 울프가 레드불이 자체 엔진으로 에베레스트 산을 오를 수 있다고 말한 것은 당연한 일이었지만 벤 호지킨슨(Ben Hodgkinson)이 주도한 프로젝트는 그렇게 하는 데 눈에 띄게 성공한 것으로 보입니다."
-     ],
-     "titleKo": "Red Bull이 ADUO 업그레이드 없이 2026년에 F1 엔진으로 큰 발전을 이룬 방법",
-     "descKo": "첫 번째 ADUO 기간(추가 개발 및 업그레이드 기회)의 결과가 모나코의 Formula 1 패독을 통해 필터링되었을 때 상당한 놀라움이 있었습니다. 그것…"
+     ]
     },
     {
      "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs",
@@ -1949,6 +1951,8 @@
      "date": "2026-12-31T11:50:40+00:00",
      "author": "",
      "id": "31b4726e6c",
+     "titleKo": "기사작위부터 MBE까지 새해 명예를 받는 모든 F1 드라이버",
+     "descKo": "2025년 포뮬러 1 챔피언 랜도 노리스(Lando Norris)는 \"모터스포츠와 자선 활동에 대한 봉사\"를 인정받아 대영 제국 훈장을 받은 회원으로 새해 명예 목록에 올랐습니다. 그 동안 그는…",
      "lead": [
       "2025 Formula 1 champion Lando Norris has appeared on the New Year Honours list as a Member of the Order of the British Empire “for services to Motorsport and to Charity”.",
       "While he is the only motorsport name on this year's list, we are taking a look at all of the current and former F1 drivers who have been honoured over the years.",
@@ -1958,9 +1962,7 @@
       "2025년 포뮬러 1 챔피언 랜도 노리스(Lando Norris)는 \"모터스포츠와 자선 활동에 대한 봉사\"를 인정받아 대영 제국 훈장을 받은 회원으로 새해 명예 목록에 올랐습니다.",
       "그는 올해 목록에 있는 유일한 모터스포츠 이름이지만, 우리는 수년 동안 영예를 얻은 현재 및 이전 F1 드라이버를 모두 살펴보겠습니다.",
       "McLaren이 발표한 성명에서 Norris는 \"MBE로 임명된 것을 매우 자랑스럽고 영광으로 생각합니다. 이렇게 많은 영감을 주는 사람들과 함께 인정받게 된 것은 매우 특별한 일입니다. 제가 사랑하는 일을 생계로 할 수 있게 된 것은 매우 행운이며, 제 가족과 제 여정에 함께한 모든 분들의 지원이 없었다면 오늘의 제가 있을 수 없었을 것입니다.\"라고 말했습니다."
-     ],
-     "titleKo": "기사작위부터 MBE까지 새해 명예를 받는 모든 F1 드라이버",
-     "descKo": "2025년 포뮬러 1 챔피언 랜도 노리스(Lando Norris)는 \"모터스포츠와 자선 활동에 대한 봉사\"를 인정받아 대영 제국 훈장을 받은 회원으로 새해 명예 목록에 올랐습니다. 그 동안 그는…"
+     ]
     },
     {
      "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
@@ -1997,6 +1999,8 @@
      "date": "2026-12-31T15:14:33+00:00",
      "author": "Fleur Mealing",
      "id": "447896e33d",
+     "titleKo": "Lando Norris, King's New Year Honors에서 MBE 수상",
+     "descKo": "Lando Norris는 King's New Year Honours에서 MBE를 받아 저명한 F1 드라이버 목록에 합류했습니다.",
      "lead": [
       "Lando Norris has been appointed a Member of the Order of the British Empire (MBE) in the King's 2027 New Year Honours list , recognising his services to motorsport and charity.",
       "The honour follows Norris's maiden Formula 1 world championship in 2025, when he became the 11th British driver to win the title, beating Red Bull's Max Verstappen and McLaren team-mate Oscar Piastri in the championship battle.",
@@ -2006,9 +2010,7 @@
       "Lando Norris는 모터스포츠와 자선 활동에 대한 공로를 인정받아 국왕의 2027년 신년 영예 목록에서 대영제국 훈장(MBE) 회원으로 임명되었습니다.",
       "이 영예는 Norris가 2025년 첫 포뮬러 1 월드 챔피언십에서 우승한 데 따른 것입니다. 그는 챔피언십 전투에서 Red Bull의 Max Verstappen과 McLaren 팀 동료인 Oscar Piatri를 꺾고 타이틀을 획득한 11번째 영국 드라이버가 되었습니다.",
       "노리스는 12월 30일에 발표된 올해의 영예로 인정받은 스포츠 선수 중 하나입니다. 그의 임명은 또한 그의 자선 활동과 차세대 레이싱 드라이버 지원을 위한 노력을 포함하여 경마장 밖에서의 공헌을 인정한 것입니다."
-     ],
-     "titleKo": "Lando Norris, King's New Year Honors에서 MBE 수상",
-     "descKo": "Lando Norris는 King's New Year Honours에서 MBE를 받아 저명한 F1 드라이버 목록에 합류했습니다."
+     ]
     },
     {
      "title": "Eight things that went wrong with F1's 2026 rules",
