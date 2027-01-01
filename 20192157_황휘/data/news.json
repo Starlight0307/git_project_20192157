@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:25:37+00:00",
+ "updated": "2027-01-01T17:28:57+00:00",
  "failed": [],
  "tabs": {
   "report": {
@@ -1795,6 +1795,90 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+     "desc": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who expects…",
+     "link": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg",
+     "date": "2027-01-01T16:59:59+00:00",
+     "author": "",
+     "id": "e3e83cc505",
+     "lead": [
+      "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who expects teams to find over 40bhp over the winter with the updated regulations.",
+      "The dominance of battery charge in the early rounds of 2026 prompted the FIA to make a series of tweaks, ultimately in three stages: emergency changes for last year's Miami Grand Prix, which aimed to decrease energy usage and shorten superclipping times, with a second stage for 2027, and a final stage for 2028 before the engine packages are frozen in the middle of that season.",
+      "For next year, the 53-47 energy split between combustion and electrical power will now shift towards a 58-42 split through reducing the electric motor output (down to 300kW from 350kW, although the 350kW mode will still be available for overtake) and increasing the internal combustion engine output through a 5% fuel flow increase."
+     ],
+     "leadKo": [
+      "FIA의 1인승 디렉터인 니콜라스 톰바지스(Nikolas Tombazis)는 2027년 포뮬러 1의 파워트레인 조정이 초기 운전자 피드백을 바탕으로 \"눈에 띄는 차이\"를 가져올 것이라고 말했습니다. 그는 업데이트된 규정을 통해 팀들이 겨울 동안 40마력 이상을 얻을 수 있을 것으로 기대하고 있습니다.",
+      "2026년 초반에 배터리 충전이 지배적이었기 때문에 FIA는 일련의 조정을 궁극적으로 3단계로 진행했습니다. 에너지 사용량을 줄이고 슈퍼클리핑 시간을 단축하는 것을 목표로 한 작년 마이애미 그랑프리의 긴급 변경 사항은 2027년의 두 번째 단계와 시즌 중반에 엔진 패키지가 동결되기 전인 2028년의 마지막 단계입니다.",
+      "내년에는 연소와 전력 사이의 53-47 에너지 분할이 이제 전기 모터 출력을 줄이고(350kW 모드는 여전히 추월 가능하지만 350kW에서 300kW로 감소) 5% 연료 흐름 증가를 통해 내연 기관 출력을 증가시켜 58-42 분할로 전환됩니다."
+     ],
+     "titleKo": "FIA: 2027년 F1 조정으로 \"눈에 띄는 차이\" 만들 것",
+     "descKo": "FIA의 1인승 디렉터인 니콜라스 톰바지스(Nikolas Tombazis)는 2027년 포뮬러 1의 파워트레인 조정이 초기 운전자 피드백을 기반으로 \"눈에 띄는 차이\"를 가져올 것이라고 말했습니다."
+    },
+    {
+     "title": "F1 2027 regulations: The key rule changes explained",
+     "desc": "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas. The sporting and technical…",
+     "link": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKkxOY/s6/george-russell-mercedes.jpg",
+     "date": "2027-01-01T14:52:08+00:00",
+     "author": "",
+     "id": "fcc69245fc",
+     "lead": [
+      "Following the introduction of a new generation of cars for the 2026 season , the FIA has revised the Formula 1 regulations for 2027 in numerous areas.",
+      "The sporting and technical regulations are primarily affected. But there are also some new rules away from the racetrack.",
+      "The F1 regulations are divided into six areas. In this overview, we summarise the most important changes compared with the 2026 season in each case."
+     ],
+     "leadKo": [
+      "2026년 시즌을 위한 차세대 자동차 출시에 이어 FIA는 여러 분야에서 2027년 포뮬러 1 규정을 개정했습니다.",
+      "스포츠 및 기술 규정이 주로 영향을 받습니다. 그러나 경마장 외에도 몇 가지 새로운 규칙이 있습니다.",
+      "F1 규정은 6개 영역으로 나누어져 있습니다. 이 개요에서는 각 경우에 2026 시즌과 비교하여 가장 중요한 변경 사항을 요약합니다."
+     ],
+     "titleKo": "F1 2027 규정: 주요 규칙 변경 사항 설명",
+     "descKo": "2026년 시즌을 위한 차세대 자동차 출시에 이어 FIA는 여러 분야에서 2027년 포뮬러 1 규정을 개정했습니다. 스포츠와 기술…"
+    },
+    {
+     "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
+     "desc": "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing. “To drive, not a lot of…",
+     "link": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/2dEo4aDY/s6/verstappen-at-abu-dhabi-3.jpg",
+     "date": "2027-01-01T11:01:40+00:00",
+     "author": "",
+     "id": "ce09194335",
+     "lead": [
+      "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing . “To drive, not a lot of fun to be honest,” he said in Bahrain. “I would say the right word is management. It’s not very Formula 1-like. It feels a bit more like Formula E on steroids.”",
+      "The four-time world champion put it bluntly and it certainly did not end there, doubling down on his criticism just a week later by stating, “let them be Formula E and we should stay Formula 1”.",
+      "“I’m just sharing my opinion,” he added. “We live in a free world, free speech and yeah, that’s what I felt. Not everyone needs to feel like that, but that’s how I felt.” Come the Melbourne season opener, however, would Verstappen portray a more positive individual in his hunt to reclaim the crown he lost to McLaren ’s Lando Norris in 2025?"
+     ],
+     "leadKo": [
+      "Red Bull은 스타 드라이버인 Max Verstappen이 시즌 전 테스트 중 2026년 Formula 1 규정에 대한 신랄한 리뷰를 전달했을 때 상황이 좋지 않다는 것을 알았습니다. 그는 바레인에서 \"운전하는 것은 솔직히 별로 재미가 없습니다\"라고 말했습니다. \"경영이라는 단어가 딱 맞는 것 같아요. 포뮬러 1과 별로 다르지 않아요. 포뮬러 E에 스테로이드를 바르는 느낌이 좀 더 비슷해요.\"",
+      "4차례 월드 챔피언을 차지한 그는 솔직하게 말했고 확실히 여기서 끝나지 않았습니다. 불과 일주일 후 \"그들은 포뮬러 E로 두고 우리는 포뮬러 1을 유지해야 합니다\"라고 말하면서 그의 비판을 더욱 강화했습니다.",
+      "이어 “나는 단지 내 의견을 공유하고 있을 뿐”이라고 덧붙였다. \"우리는 언론의 자유가 있는 자유로운 세상에 살고 있습니다. 저도 그렇게 느꼈습니다. 모든 사람이 그렇게 느낄 필요는 없지만 저는 그렇게 느꼈습니다.\" 그러나 멜버른 시즌 개막전이 다가오면 Verstappen은 2025년 McLaren의 Lando Norris에게 잃은 왕관을 되찾기 위한 사냥에서 보다 긍정적인 개인을 묘사할 수 있을까요?"
+     ],
+     "titleKo": "F1 2026 요약: Red Bull은 \"힘든\" 시작에서 회복하여 2027년 우승 후보 태그를 획득했습니다.",
+     "descKo": "Red Bull은 스타 드라이버인 Max Verstappen이 프리시즌 테스트 중 2026년 Formula 1 규정에 대해 신랄한 리뷰를 제공했을 때 상황이 좋지 않다는 것을 알았습니다. “운전은 많이 안 해…"
+    },
+    {
+     "title": "The dream Max Verstappen shared with Dietrich Mateschitz and why he may never drive for Ferrari",
+     "desc": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an exclusive…",
+     "link": "https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2027-01-01T09:08:35+00:00",
+     "author": "",
+     "id": "e64bb5f1cc",
+     "lead": [
+      "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an exclusive interview with Motorsport.com – the eventual outcome proved to be considerably more positive, including for F1 as a whole.",
+      "Ahead of his final home race at Zandvoort, Verstappen announced a contract extension with Red Bull. It put an end to all the McLaren rumours, with the Dutchman revealing that he had been closer to retiring than switching to another team, but it also covers the most problematic years.",
+      "After all, Verstappen is a staunch opponent of the current engine formula, but his new contract bridges the gap until V8 engines return to the pinnacle of motorsport in 2030."
+     ],
+     "leadKo": [
+      "Max Verstappen은 2026년 개막 몇 달 동안 여러 차례 Formula 1에서 탈퇴하는 것을 진지하게 고려했지만(Motorsport.com과의 독점 인터뷰에서 공개적으로 언급한 내용), 최종 결과는 F1 전체를 포함하여 훨씬 더 긍정적인 것으로 판명되었습니다.",
+      "Zandvoort에서의 마지막 홈 레이스를 앞두고 Verstappen은 Red Bull과의 계약 연장을 발표했습니다. 이 네덜란드인은 자신이 다른 팀으로 이적하는 것보다 은퇴에 더 가까웠음을 밝히면서 모든 McLaren 소문에 종지부를 찍었지만 가장 문제가 많았던 시기도 다루고 있습니다.",
+      "결국 Verstappen은 현재 엔진 공식에 대한 확고한 반대자이지만 그의 새로운 계약은 V8 엔진이 2030년에 모터스포츠의 정점으로 돌아올 때까지 격차를 해소합니다."
+     ],
+     "titleKo": "Max Verstappen이 Dietrich Mateschitz와 공유한 꿈과 그가 결코 페라리를 위해 운전하지 않을 수 있는 이유",
+     "descKo": "Max Verstappen은 2026년 개막 몇 달 동안 여러 차례 Formula 1에서 탈퇴하는 것을 심각하게 고려했지만, 이는 그가 독점 기사에서 공개적으로 말한 내용입니다."
+    },
+    {
      "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
      "desc": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG…",
      "link": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1898,90 +1982,6 @@
       "프랑스-알제리 드라이버는 팀 파트너인 Gate와 함께 제작한 12월 31일 Instagram에 Milton Keynes 복장이 게시된 비디오에서 매 경주 주말에 가져가는 6가지 항목을 살펴보았습니다.",
       "상자에서 가장 먼저 나온 것은 그의 워밍업을 위한 운동 밴드였고, 그 다음에는 그의 경주가 시작된 고카트의 사진 액자와 그가 F1에서 여전히 가지고 다니는 번호가 함께 들어 있었습니다."
      ]
-    },
-    {
-     "title": "LEGO’s new F1 collector’s pack puts the whole 2026 grid in one box",
-     "desc": "LEGO has announced a new Speed Champions F1 Collector’s Pack, which features every car and every driver from the 2026 Formula 1 grid. The LEGO Speed Champions F1 Collector’s Pack…",
-     "link": "https://www.motorsport.com/f1/news/legos-new-f1-collectors-pack-puts-the-whole-2026-grid-in-one-box/10885734/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2jEAkX90/s6/lego-speed-champions-a10885734-b708-2.jpg",
-     "date": "2026-12-31T12:24:35+00:00",
-     "author": "",
-     "id": "a6fd4c6702",
-     "titleKo": "LEGO의 새로운 F1 수집가용 팩은 2026년 그리드 전체를 하나의 상자에 담습니다.",
-     "descKo": "LEGO는 2026년 Formula 1 그리드의 모든 자동차와 드라이버를 포함하는 새로운 Speed ​​Champions F1 컬렉터 팩을 발표했습니다. LEGO Speed ​​Champions F1 수집가 팩…",
-     "lead": [
-      "LEGO has announced a new Speed Champions F1 Collector’s Pack, which features every car and every driver from the 2026 Formula 1 grid.",
-      "The LEGO Speed Champions F1 Collector’s Pack has appeared on Amazon’s US store , which lists it as an Amazon exclusive with 2,331 pieces, 11 car builds and 22 driver minifigures. It is rated 18+ and comes with an exclusive poster.",
-      "Inside are the 11 Speed Champions sets LEGO unveiled at the Las Vegas Grand Prix in November, one for each team: Ferrari, Red Bull, McLaren, Mercedes, Aston Martin, Williams, Racing Bulls, Alpine, Haas, Audi and Cadillac."
-     ],
-     "leadKo": [
-      "LEGO는 2026년 Formula 1 그리드의 모든 자동차와 드라이버를 포함하는 새로운 Speed ​​Champions F1 컬렉터 팩을 발표했습니다.",
-      "LEGO Speed ​​Champions F1 컬렉터스 팩이 Amazon의 미국 스토어에 등장했습니다. 여기에는 2,331개의 부품, 11개의 자동차 빌드, 22개의 운전자 미니피겨가 포함된 Amazon 독점 제품이 나와 있습니다. 18세 이상 등급이며 독점 포스터가 함께 제공됩니다.",
-      "내부에는 지난 11월 라스베거스 그랑프리에서 공개된 LEGO의 11개 스피드 챔피언 세트가 들어 있습니다. 각 팀은 Ferrari, Red Bull, McLaren, Mercedes, Aston Martin, Williams, Racing Bulls, Alpine, Haas, Audi 및 Cadillac입니다."
-     ]
-    },
-    {
-     "title": "How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades",
-     "desc": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It…",
-     "link": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg",
-     "date": "2026-12-31T12:00:03+00:00",
-     "author": "",
-     "id": "19f86eef41",
-     "titleKo": "Red Bull이 ADUO 업그레이드 없이 2026년에 F1 엔진으로 큰 발전을 이룬 방법",
-     "descKo": "첫 번째 ADUO 기간(추가 개발 및 업그레이드 기회)의 결과가 모나코의 Formula 1 패독을 통해 필터링되었을 때 상당한 놀라움이 있었습니다. 그것…",
-     "lead": [
-      "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the internal combustion engine was assessed rather than the entire power unit.",
-      "Toto Wolff subsequently acknowledged that Mercedes still had the best overall power unit, underlining that ADUO needs a rethink. FIA single-seater director Nikolas Tombazis has said that this must be viewed in the context of the upcoming engine freeze, which will come into effect midway through 2028.",
-      "In any case, Red Bull Ford Powertrains has surprised friend and foe alike as a newcomer. It was not without reason that Wolff had said a year earlier that Red Bull had Mount Everest to climb with its own engine, but the project led by Ben Hodgkinson appears to have succeeded remarkably well in doing so."
-     ],
-     "leadKo": [
-      "첫 번째 ADUO 기간(추가 개발 및 업그레이드 기회)의 결과가 모나코의 Formula 1 패독을 통해 필터링되었을 때 상당한 놀라움이 있었습니다. FIA에서 가장 높은 순위를 받은 것은 Mercedes가 아닌 Red Bull이었습니다. 부분적으로는 전체 동력 장치가 아닌 내연 기관만 평가했기 때문입니다.",
-      "이후 Toto Wolff는 Mercedes가 여전히 최고의 전체 동력 장치를 보유하고 있음을 인정하고 ADUO에 대한 재고가 필요함을 강조했습니다. FIA 1인승 이사인 니콜라스 톰바지스(Nikolas Tombazis)는 이것이 2028년 중반에 발효될 다가오는 엔진 동결의 맥락에서 보아야 한다고 말했습니다.",
-      "어쨌든 Red Bull Ford Powertrains는 신인으로서 친구와 적 모두를 놀라게 했습니다. 1년 전 울프가 레드불이 자체 엔진으로 에베레스트 산을 오를 수 있다고 말한 것은 당연한 일이었지만 벤 호지킨슨(Ben Hodgkinson)이 주도한 프로젝트는 그렇게 하는 데 눈에 띄게 성공한 것으로 보입니다."
-     ]
-    },
-    {
-     "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs",
-     "desc": "2025 Formula 1 champion Lando Norris has appeared on the New Year Honours list as a Member of the Order of the British Empire “for services to Motorsport and to Charity”. While he…",
-     "link": "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0Zq85G46/s6/lewis-hamilton-ferrari-a10885722-b708-2.jpg",
-     "date": "2026-12-31T11:50:40+00:00",
-     "author": "",
-     "id": "31b4726e6c",
-     "titleKo": "기사작위부터 MBE까지 새해 명예를 받는 모든 F1 드라이버",
-     "descKo": "2025년 포뮬러 1 챔피언 랜도 노리스(Lando Norris)는 \"모터스포츠와 자선 활동에 대한 봉사\"를 인정받아 대영 제국 훈장을 받은 회원으로 새해 명예 목록에 올랐습니다. 그 동안 그는…",
-     "lead": [
-      "2025 Formula 1 champion Lando Norris has appeared on the New Year Honours list as a Member of the Order of the British Empire “for services to Motorsport and to Charity”.",
-      "While he is the only motorsport name on this year's list, we are taking a look at all of the current and former F1 drivers who have been honoured over the years.",
-      "In a statement released by McLaren , Norris said: “I’m incredibly proud and honoured to be appointed MBE, and it’s pretty special to be recognised alongside so many inspiring people. I’m very lucky to get to do what I love for a living, and I wouldn’t be where I am today without the support of my family and everyone who’s been part of my journey.”"
-     ],
-     "leadKo": [
-      "2025년 포뮬러 1 챔피언 랜도 노리스(Lando Norris)는 \"모터스포츠와 자선 활동에 대한 봉사\"를 인정받아 대영 제국 훈장을 받은 회원으로 새해 명예 목록에 올랐습니다.",
-      "그는 올해 목록에 있는 유일한 모터스포츠 이름이지만, 우리는 수년 동안 영예를 얻은 현재 및 이전 F1 드라이버를 모두 살펴보겠습니다.",
-      "McLaren이 발표한 성명에서 Norris는 \"MBE로 임명된 것을 매우 자랑스럽고 영광으로 생각합니다. 이렇게 많은 영감을 주는 사람들과 함께 인정받게 된 것은 매우 특별한 일입니다. 제가 사랑하는 일을 생계로 할 수 있게 된 것은 매우 행운이며, 제 가족과 제 여정에 함께한 모든 분들의 지원이 없었다면 오늘의 제가 있을 수 없었을 것입니다.\"라고 말했습니다."
-     ]
-    },
-    {
-     "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
-     "desc": "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware. Appointed a Member of the Order of the British Empire (MBE) in…",
-     "link": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/0o5A4E7Y/s6/lando-norris-mclaren-a10885695-b708-3.jpg",
-     "date": "2026-12-31T09:53:53+00:00",
-     "author": "",
-     "id": "76ab2ec9ee",
-     "titleKo": "Lando Norris, 새해 명예 목록에서 F1 타이틀보다 \"더 큰 성과\" 수상",
-     "descKo": "Lando Norris는 이미 Formula 1 월드 챔피언십 트로피를 소유하고 있지만 그의 최근 영예는 우승 트로피보다 더 깊은 의미를 담고 있습니다. 대영제국 훈장(MBE) 회원으로 임명되었습니다.",
-     "lead": [
-      "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware. Appointed a Member of the Order of the British Empire (MBE) in King Charles III’s 2027 New Year Honours for services to motorsport and charity, the 27-year-old McLaren driver told BBC Sport that helping people outweighs racing glory.",
-      "In a BBC Sport clip released as the honours list went public, Norris framed the award around human connection rather than results. \"I've been able to connect to a lot of people around the world, and I think that's a very beautiful thing,\" he said, adding, \"In a way, that comes above anything I do in my job.\"",
-      "Norris didn't downplay winning his maiden F1 crown with McLaren on December 7, 2025, in Abu Dhabi, where third place sealed the championship by two points over Max Verstappen . Still, he drew a clear line between track success and lasting personal impact."
-     ],
-     "leadKo": [
-      "Lando Norris는 이미 Formula 1 월드 챔피언십 트로피를 소유하고 있지만 그의 최근 영예는 우승 트로피보다 더 깊은 의미를 담고 있습니다. 모터스포츠와 자선 활동에 대한 공로로 찰스 3세의 2027년 신년 명예훈장에서 대영제국훈장(MBE) 회원으로 임명된 27세의 맥라렌 드라이버는 BBC 스포츠에 사람들을 돕는 것이 경주의 영광보다 더 중요하다고 말했습니다.",
-      "수상 목록이 공개되면서 공개된 BBC 스포츠 영상에서 노리스는 결과보다는 인간 관계를 중심으로 상을 수여했습니다. 그는 \"저는 전 세계의 많은 사람들과 연결될 수 있었고 그것이 매우 아름다운 일이라고 생각합니다. 어떤 면에서는 그것이 제가 직장에서 하는 어떤 일보다 중요합니다\"라고 덧붙였습니다.",
-      "Norris는 2025년 12월 7일 아부다비에서 McLaren과 함께 첫 F1 왕관을 획득한 것을 경시하지 않았습니다. 그곳에서 Max Verstappen보다 2점 차로 우승을 차지하며 3위를 차지했습니다. 그럼에도 불구하고 그는 트랙의 성공과 지속적인 개인적 영향력 사이에 명확한 선을 그었습니다."
-     ]
     }
    ]
   },
@@ -1990,34 +1990,15 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
-     "title": "Six key questions ahead of F1 2027",
-     "desc": "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
-     "link": "https://www.the-race.com/formula-1/six-key-questions-ahead-of-f1-2027/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2027/01/XPB_1455472_HiRes.jpg",
-     "date": "2027-01-01T08:17:07+00:00",
-     "author": "Josh Suttill",
-     "id": "03b4822e1c",
-     "lead": [
-      "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months.",
-      "As discussed on the latest episode of The Race F1 Podcast, here are some of the key burning questions as 2027 begins…",
-      "Had the 2026 season started at Barcelona in June, Kimi Antonelli and Max Verstappen would likely have had a monumental title fight."
-     ],
-     "leadKo": [
-      "새로운 Formula 1 시즌에는 앞으로 몇 달에 걸쳐 답변을 받게 될 수많은 주요 질문이 제기됩니다.",
-      "The Race F1 팟캐스트의 최신 에피소드에서 논의된 바와 같이, 2027년이 시작되면서 가장 뜨거운 질문은 다음과 같습니다.",
-      "2026년 시즌이 6월 바르셀로나에서 시작됐다면 키미 안토넬리(Kimi Antonelli)와 막스 베르스타펜(Max Verstappen)은 기념비적인 타이틀전을 벌였을 것입니다."
-     ],
-     "titleKo": "F1 2027을 앞두고 6가지 주요 질문",
-     "descKo": "새로운 Formula 1 시즌에는 앞으로 몇 달에 걸쳐 답변을 받게 될 수많은 주요 질문이 제기됩니다."
-    },
-    {
      "title": "Formula 1 2027 Race Schedule",
      "desc": "",
      "link": "https://www.the-race.com/race-events/event-formula-1/",
      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2022/07/the-race-default-1.jpeg",
-     "date": "2027-01-01T08:00:02+00:00",
+     "date": "2027-01-01T17:00:03+00:00",
      "author": "The Race Team",
      "id": "4a2d884ac4",
+     "titleKo": "포뮬러 1 2027 레이스 일정",
+     "descKo": "",
      "lead": [
       "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
       "Lando Norris receives an MBE in the King's New Year Honours, joining an illustrious list of F1 drivers recognised.",
@@ -2027,9 +2008,28 @@
       "새로운 Formula 1 시즌에는 앞으로 몇 달에 걸쳐 답변을 받게 될 수많은 주요 질문이 제기됩니다.",
       "Lando Norris는 King's New Year Honours에서 MBE를 받아 저명한 F1 드라이버 목록에 합류했습니다.",
       "포뮬러 1의 현재 기술 규정 시대는 첫 번째 시즌에 분열을 가져왔습니다."
+     ]
+    },
+    {
+     "title": "Six key questions ahead of F1 2027",
+     "desc": "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
+     "link": "https://www.the-race.com/formula-1/six-key-questions-ahead-of-f1-2027/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2027/01/XPB_1455472_HiRes.jpg",
+     "date": "2027-01-01T08:17:07+00:00",
+     "author": "Josh Suttill",
+     "id": "03b4822e1c",
+     "titleKo": "F1 2027을 앞두고 6가지 주요 질문",
+     "descKo": "새로운 Formula 1 시즌에는 앞으로 몇 달에 걸쳐 답변을 받게 될 수많은 주요 질문이 제기됩니다.",
+     "lead": [
+      "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months.",
+      "As discussed on the latest episode of The Race F1 Podcast, here are some of the key burning questions as 2027 begins…",
+      "Had the 2026 season started at Barcelona in June, Kimi Antonelli and Max Verstappen would likely have had a monumental title fight."
      ],
-     "titleKo": "포뮬러 1 2027 레이스 일정",
-     "descKo": ""
+     "leadKo": [
+      "새로운 Formula 1 시즌에는 앞으로 몇 달에 걸쳐 답변을 받게 될 수많은 주요 질문이 제기됩니다.",
+      "The Race F1 팟캐스트의 최신 에피소드에서 논의된 바와 같이, 2027년이 시작되면서 가장 뜨거운 질문은 다음과 같습니다.",
+      "2026년 시즌이 6월 바르셀로나에서 시작됐다면 키미 안토넬리(Kimi Antonelli)와 막스 베르스타펜(Max Verstappen)은 기념비적인 타이틀전을 벌였을 것입니다."
+     ]
     },
     {
      "title": "Lando Norris awarded MBE in King's New Year Honours",
@@ -2380,6 +2380,18 @@
    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB_qr75-ydFVKSF9Dmo6izg",
    "items": [
     {
+     "title": "New Year reset 🔄 Hello 2027!",
+     "desc": "New Year, New Season, New Grid - Welcome to F1 2027",
+     "link": "https://www.youtube.com/watch?v=Nh135_DyhmE",
+     "image": "https://i.ytimg.com/vi/Nh135_DyhmE/hqdefault.jpg",
+     "date": "2027-01-01T11:00:37+00:00",
+     "author": "FORMULA 1",
+     "videoId": "Nh135_DyhmE",
+     "id": "101ccca80d",
+     "titleKo": "새해초기화🔄 2027년 안녕하세요!",
+     "descKo": ""
+    },
+    {
      "title": "The Best Battles Of The 2026 Season!",
      "desc": "From the first round to the last, 2026 blessed us with some epic wheel-to-wheel racing and trades of position. We've compiled some of the very best, from the back of the grid…",
      "link": "https://www.youtube.com/watch?v=sZzYLoUtH6g",
@@ -2473,18 +2485,6 @@
      "videoId": "mU-B9I7pnGc",
      "id": "e50b833f77",
      "titleKo": "2026년 최고의 팀 라디오 | 포뮬러 1",
-     "descKo": ""
-    },
-    {
-     "title": "Every 2026 Grill The Grid Episode!",
-     "desc": "Every Grill The Grid episode from the 2026 season all in one go! Enjoy a bumper two hours of laughs from the Formula 1 drivers and they compete to topple double Grill The Grid…",
-     "link": "https://www.youtube.com/watch?v=-alshl-fGt0",
-     "image": "https://i.ytimg.com/vi/-alshl-fGt0/hqdefault.jpg",
-     "date": "2026-12-26T15:00:01+00:00",
-     "author": "FORMULA 1",
-     "videoId": "-alshl-fGt0",
-     "id": "b67137b540",
-     "titleKo": "모든 2026 Grill The Grid 에피소드!",
      "descKo": ""
     }
    ]
