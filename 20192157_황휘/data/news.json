@@ -1,8 +1,6 @@
 {
- "updated": "2027-01-01T00:42:13+00:00",
- "failed": [
-  "column"
- ],
+ "updated": "2027-01-01T08:25:37+00:00",
+ "failed": [],
  "tabs": {
   "report": {
    "source": "Wikipedia",
@@ -1992,6 +1990,48 @@
    "sourceUrl": "https://the-race.com/category/formula-1/feed/",
    "items": [
     {
+     "title": "Six key questions ahead of F1 2027",
+     "desc": "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
+     "link": "https://www.the-race.com/formula-1/six-key-questions-ahead-of-f1-2027/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2027/01/XPB_1455472_HiRes.jpg",
+     "date": "2027-01-01T08:17:07+00:00",
+     "author": "Josh Suttill",
+     "id": "03b4822e1c",
+     "lead": [
+      "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months.",
+      "As discussed on the latest episode of The Race F1 Podcast, here are some of the key burning questions as 2027 begins…",
+      "Had the 2026 season started at Barcelona in June, Kimi Antonelli and Max Verstappen would likely have had a monumental title fight."
+     ],
+     "leadKo": [
+      "새로운 Formula 1 시즌에는 앞으로 몇 달에 걸쳐 답변을 받게 될 수많은 주요 질문이 제기됩니다.",
+      "The Race F1 팟캐스트의 최신 에피소드에서 논의된 바와 같이, 2027년이 시작되면서 가장 뜨거운 질문은 다음과 같습니다.",
+      "2026년 시즌이 6월 바르셀로나에서 시작됐다면 키미 안토넬리(Kimi Antonelli)와 막스 베르스타펜(Max Verstappen)은 기념비적인 타이틀전을 벌였을 것입니다."
+     ],
+     "titleKo": "F1 2027을 앞두고 6가지 주요 질문",
+     "descKo": "새로운 Formula 1 시즌에는 앞으로 몇 달에 걸쳐 답변을 받게 될 수많은 주요 질문이 제기됩니다."
+    },
+    {
+     "title": "Formula 1 2027 Race Schedule",
+     "desc": "",
+     "link": "https://www.the-race.com/race-events/event-formula-1/",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2022/07/the-race-default-1.jpeg",
+     "date": "2027-01-01T08:00:02+00:00",
+     "author": "The Race Team",
+     "id": "4a2d884ac4",
+     "lead": [
+      "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
+      "Lando Norris receives an MBE in the King's New Year Honours, joining an illustrious list of F1 drivers recognised.",
+      "Formula 1's current era of technical regulations has had a divisive first season - to put it mildly..."
+     ],
+     "leadKo": [
+      "새로운 Formula 1 시즌에는 앞으로 몇 달에 걸쳐 답변을 받게 될 수많은 주요 질문이 제기됩니다.",
+      "Lando Norris는 King's New Year Honours에서 MBE를 받아 저명한 F1 드라이버 목록에 합류했습니다.",
+      "포뮬러 1의 현재 기술 규정 시대는 첫 번째 시즌에 분열을 가져왔습니다."
+     ],
+     "titleKo": "포뮬러 1 2027 레이스 일정",
+     "descKo": ""
+    },
+    {
      "title": "Lando Norris awarded MBE in King's New Year Honours",
      "desc": "Lando Norris receives an MBE in the King's New Year Honours, joining an illustrious list of F1 drivers recognised.",
      "link": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/",
@@ -2136,48 +2176,6 @@
       "나비 효과. 더닝-크루거 효과. 만델라 효과. 바더-마인호프 효과.",
       "심리학, 공상 과학 또는 대중 문화에 대한 지식에 따라 이러한 용어가 여러분에게 의미가 있을 수도 있고 없을 수도 있습니다. 하지만 이삭 하자르 효과 에 대해 들어보신 적이 있나요?",
       "하자르는 아부다비에서 레드불 시니어 팀과 함께한 첫 포뮬러원 시즌을 되돌아보며 직접 이 용어를 만들었습니다. 이는 그가 첫 폴 포지션을 차지하기 이틀 전이자 그랑프리에서 1위에서 8위로 추락하기 사흘 전의 일이었습니다."
-     ]
-    },
-    {
-     "title": "What's really behind Haas's multi-million dollar F1 problem",
-     "desc": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
-     "link": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-MXGP-01-11-26-6664.jpg",
-     "date": "2026-12-27T08:58:23+00:00",
-     "author": "Edd Straw",
-     "id": "dbab1d0425",
-     "titleKo": "하스의 수백만 달러 규모 F1 문제의 이면에는 무엇이 있을까요?",
-     "descKo": "하스는 두 대의 F1 머신이 동일하게 작동할 것이라고 믿는 데 큰 문제가 있었습니다. 이는 부품 불일치 문제로 특징지어졌지만, 그 이면에는 훨씬 더 많은 문제가 있었습니다.",
-     "lead": [
-      "Haas's success in 2026 - and for Formula 1's smallest team seventh place in the constructors' championship represents an overachievement - came despite often not being able to trust its two cars to behave in the same way.",
-      "This was usually characterised as a parts inconsistency problem, but there was far more to it than that. Chasing it down required significant work covering manufacturing, quality control and trackside activities.",
-      "Team principal Ayao Komatsu suggested the impact of the problem was equivalent to millions in development spending, and it was a major factor, along with a wrong turn in development that was corrected with an upgrade package introduced at Monza, in a run of eight grands prix without a point from Barcelona in June to the Madring in September that allowed Audi to end up just three points shy of beating it in the championship."
-     ],
-     "leadKo": [
-      "2026년 하스의 성공 - 그리고 포뮬러원(F1)에서 가장 작은 팀인 하스가 컨스트럭터 챔피언십에서 7위를 차지한 것은 기대 이상의 성과입니다 - 은 두 대의 머신이 동일한 방식으로 작동할 것이라고 확신할 수 없는 경우가 많았음에도 불구하고 이뤄낸 성과입니다.",
-      "이 문제는 일반적으로 부품 불일치 문제로 분류되었지만, 그보다 훨씬 더 심각한 문제였습니다. 이를 해결하기 위해서는 제조, 품질 관리 및 트랙 사이드 활동에 걸친 상당한 작업이 필요했습니다.",
-      "아야오 코마츠 팀 대표는 이 문제의 영향이 수백만 달러의 개발 비용에 상응한다고 말했으며, 이는 6월 바르셀로나부터 9월 마드링까지 8번의 그랑프리에서 단 한 포인트도 획득하지 못하는 결과를 초래한 주요 요인이었습니다. 또한, 몬차에서 도입된 업그레이드 패키지로 수정된 개발 방향의 오류와 함께, 아우디가 챔피언십에서 단 3포인트 차이로 하스를 제치지 못하게 만든 요인이기도 했습니다."
-     ]
-    },
-    {
-     "title": "Why Alonso's actually F1 2026's third-best driver",
-     "desc": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
-     "link": "https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/2301984353.jpg",
-     "date": "2026-12-26T10:39:51+00:00",
-     "author": "Mark Hughes",
-     "id": "d6c4ed3aa4",
-     "titleKo": "Alonso가 실제로 F1 2026에서 세 번째로 좋은 드라이버인 이유",
-     "descKo": "The Race의 시즌 종료 F1 드라이버 순위 제출 중에서 한 가지 선택이 눈에 띄었습니다. 우리는 Mark Hughes에게 Fernando Alonso를 3위로 둔 이유를 물었습니다.",
-     "lead": [
-      "You probably read The Race's ranking of the 2026 Formula 1 drivers where Edd Straw got a bunch of us to nominate our own individual orders, which he then amalgamated to give the list you saw.",
-      "So no one person's list was exactly the same as the group list published and the biggest discrepancy between that and my own list regarded Fernando Alonso, eighth in the combined rating, third in my personal judgement.",
-      "I've been asked to explain myself! So here goes."
-     ],
-     "leadKo": [
-      "아마도 Edd Straw가 우리에게 개별 명령을 지명하도록 요청한 2026년 Formula 1 드라이버에 대한 The Race의 순위를 읽었을 것입니다. 그런 다음 그는 이를 합쳐서 여러분이 본 목록을 제공했습니다.",
-      "따라서 어떤 사람의 목록도 게시된 그룹 목록과 정확히 동일하지 않았으며 그 목록과 내 목록 사이의 가장 큰 차이는 종합 평가에서 8위, 내 개인적인 판단에서는 3위인 Fernando Alonso였습니다.",
-      "설명을 해달라고 요청받았어요! 자, 여기 갑니다."
      ]
     }
    ]
