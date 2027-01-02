@@ -1,6 +1,8 @@
 {
- "updated": "2027-01-01T23:43:15+00:00",
- "failed": [],
+ "updated": "2027-01-02T06:27:36+00:00",
+ "failed": [
+  "video"
+ ],
  "tabs": {
   "report": {
    "source": "Wikipedia",
@@ -18,10 +20,10 @@
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/1280px-Yas_Marina_Circuit.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Yas_Marina_Circuit.png",
-     "date": "2026-12-20T12:58:41Z",
+     "date": "2027-01-02T02:29:13Z",
      "raceDate": "2026-12-06",
      "author": "위키백과 편집자들",
-     "revid": 1392519690,
+     "revid": 1394475160,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -1380,10 +1382,10 @@
      "historyUrl": "https://en.wikipedia.org/wiki/2026_Bahrain_Grand_Prix_in_Malaysia?action=history",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sepang.svg/1280px-Sepang.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageFile": "Sepang.svg",
-     "date": "2026-12-05T17:32:27Z",
+     "date": "2027-01-02T02:30:01Z",
      "raceDate": "2026-10-04",
      "author": "위키백과 편집자들",
-     "revid": 1389782557,
+     "revid": 1394475272,
      "license": "CC BY-SA 4.0",
      "body": [
       {
@@ -1795,6 +1797,48 @@
    "sourceUrl": "https://www.motorsport.com/rss/f1/news/",
    "items": [
     {
+     "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+     "desc": "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name. Appearing on the Il Fienile podcast with host Luca Zaia, former Ferrari Driver…",
+     "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/YK15knk0/s6/charles-leclerc-ferrari-a10885230-b704-4.jpg",
+     "date": "2027-01-02T03:00:03+00:00",
+     "author": "",
+     "id": "18e8a5f6ea",
+     "lead": [
+      "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name.",
+      "Appearing on the Il Fienile podcast with host Luca Zaia, former Ferrari Driver Academy director Massimo Rivola - who led the Scuderia’s junior programme from 2016 through 2018 after seven seasons as sporting director - explained how deeply Bianchi’s legacy shaped Ferrari’s modern era.",
+      "\"I have a soft spot for Jules Bianchi, who was the first kid I put under contract back in 2009 - he was the one meant to reach Ferrari sooner or later,\" Rivola said, recalling how Bianchi’s fatal Suzuka crash cut that path short."
+     ],
+     "leadKo": [
+      "샤를 르클레르가 페라리의 레드 유니폼을 입기 전, 쥘 비앙키는 마라넬로가 자신의 이름을 알도록 했습니다.",
+      "페라리 드라이버 아카데미의 전 감독인 마시모 리볼라(Massimo Rivola)는 스포츠 디렉터로 7시즌을 보낸 후 2016년부터 2018년까지 스쿠데리아의 주니어 프로그램을 이끌었습니다. 그는 루카 자이아(Luca Zaia)가 진행하는 팟캐스트 '일 피에닐레(Il Fienile)'에 출연하여 비앙키의 유산이 페라리의 현대 시대를 얼마나 깊이 있게 형성했는지 설명했습니다.",
+      "\"저는 2009년에 처음으로 계약을 맺은 선수인 쥘 비앙키에게 특별한 애정을 갖고 있습니다. 그는 조만간 페라리에 입성할 운명이었죠.\" 리볼라는 비앙키의 치명적인 스즈카 사고로 인해 그 꿈이 좌절된 것을 회상하며 이렇게 말했습니다."
+     ],
+     "titleKo": "페라리 아카데미 전 수장이 쥘 비앙키의 르클레르 추천과 2017년 F2 선발전을 회상하다",
+     "descKo": "샤를 르클레르가 페라리의 레드 유니폼을 입기 전, 쥘 비앙키는 마라넬로가 자신의 이름을 알도록 했습니다. 전 페라리 드라이버인 진행자 루카 자이아(Luca Zaia)와 함께 Il Fienile 팟캐스트에 출연한..."
+    },
+    {
+     "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+     "desc": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership. After a bruising second season alongside Lewis Hamilton, Charles…",
+     "link": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "image": "https://cdn-1.motorsport.com/images/amp/6AlvmAwY/s6/charles-leclerc-ferrari-lewis-a10885865-b704-2.jpg",
+     "date": "2027-01-02T01:00:02+00:00",
+     "author": "",
+     "id": "2ddf5b407d",
+     "lead": [
+      "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership.",
+      "After a bruising second season alongside Lewis Hamilton , Charles Leclerc is drawing a clear line between fierce internal competition and the badge on both cars.",
+      "In a Sky Sport F1 interview, Leclerc reflected on racing beside a driver whose dominance defined his own junior years. \"I didn't watch F1 that much because I was on the kart tracks when the GPs were around,\" Leclerc explained."
+     ],
+     "leadKo": [
+      "7회 월드 챔피언과 페라리 차고를 공유하는 것은 아무리 평온한 파트너십이라도 언제나 시험대에 오를 수밖에 없습니다.",
+      "루이스 해밀턴과 함께한 힘든 두 번째 시즌을 보낸 샤를 르클레르는 치열한 내부 경쟁과 두 대의 머신에 새겨진 엠블럼 사이에 명확한 선을 긋고 있습니다.",
+      "르클레르는 스카이 스포츠 F1과의 인터뷰에서 자신의 주니어 시절을 정의한 지배력을 가진 드라이버와 함께 레이싱을 한 것에 대해 회상했습니다. 르클레르는 \"그랑프리가 열릴 때 카트 트랙에 있었기 때문에 F1을 그렇게 많이 보지 못했다\"라고 설명했습니다."
+     ],
+     "titleKo": "샤를 르클레르, 어린 시절 레이싱 영감을 준 루이스 해밀턴이 페라리에 합류한 것에 대해 솔직한 심경을 밝히다",
+     "descKo": "7회 월드 챔피언과 페라리 차고를 공유하는 것은 아무리 평온한 파트너십이라도 시험대에 오를 수밖에 없는 일입니다. 루이스 해밀턴과 함께한 힘든 두 번째 시즌을 보낸 후, 찰스..."
+    },
+    {
      "title": "How winning the F1 title early affected Kimi Antonelli's focus",
      "desc": "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the campaign.…",
      "link": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -1802,6 +1846,8 @@
      "date": "2027-01-01T20:37:31+00:00",
      "author": "",
      "id": "e13145df6d",
+     "titleKo": "F1 타이틀 획득이 키미 안토넬리(Kimi Antonelli)의 집중력에 어떤 영향을 미쳤는가?",
+     "descKo": "키미 안토넬리(Kimi Antonelli)는 지난 시즌 남은 4개의 레이스로 포뮬러 1 월드 챔피언십을 마무리한 것이 캠페인 마지막 단계에서 그의 집중력에 어떤 영향을 미쳤는지 설명했습니다.…",
      "lead": [
       "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the campaign.",
       "The Mercedes driver won five consecutive races in the opening six rounds of 2026 and it soon became a question of when, rather than if, he would clinch his maiden title.",
@@ -1811,9 +1857,7 @@
       "키미 안토넬리(Kimi Antonelli)는 지난 시즌 남은 4개의 레이스로 포뮬러 1 월드 챔피언십을 마무리한 것이 캠페인 마지막 단계에서 자신의 집중력에 어떤 영향을 미쳤는지 설명했습니다.",
       "메르세데스 드라이버는 2026년 개막 6라운드에서 5번 연속 레이스에서 우승했고 곧 그가 첫 타이틀을 차지할 것인지 여부가 아닌 언제가 문제가 되었는지가 문제가 되었습니다.",
       "이 질문은 멕시코 그랑프리에서 답이 나왔고, 20세의 이 선수는 19라운드에서 9승과 16번의 시상대에 오르며 3위로 우승을 차지했습니다."
-     ],
-     "titleKo": "F1 타이틀 획득이 키미 안토넬리(Kimi Antonelli)의 집중력에 어떤 영향을 미쳤는가?",
-     "descKo": "키미 안토넬리(Kimi Antonelli)는 지난 시즌 남은 4개의 레이스로 포뮬러 1 월드 챔피언십을 마무리한 것이 캠페인 마지막 단계에서 그의 집중력에 어떤 영향을 미쳤는지 설명했습니다.…"
+     ]
     },
     {
      "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
@@ -1823,6 +1867,8 @@
      "date": "2027-01-01T18:37:09+00:00",
      "author": "",
      "id": "d700f8add0",
+     "titleKo": "가브리엘 보르톨레토: 아우디의 데뷔 F1 시즌은 \"모두가 기대했던 것보다 나았다\"",
+     "descKo": "Gabriel Bortoleto는 Audi의 Formula 1 첫 시즌이 \"모두가 기대했던 것보다 나았다\"고 믿으며 팀이 쉽게 어려움을 겪을 수 있었다고 지적했습니다.",
      "lead": [
       "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself struggling at the back of the grid alongside Aston Martin and Cadillac.",
       "The German marque made its F1 debut last year after taking over the Sauber squad and signalled its intent by becoming the first team to run its 2026 car in January ahead of the behind-closed-doors test in Barcelona.",
@@ -1832,9 +1878,7 @@
       "Gabriel Bortoleto는 Audi의 Formula 1 첫 시즌이 \"모두가 기대했던 것보다 나았다\"고 믿으며 팀이 Aston Martin 및 Cadillac과 함께 그리드 뒤에서 어려움을 겪고 있음을 쉽게 알 수 있었다고 지적했습니다.",
       "독일 브랜드는 작년에 Sauber 팀을 인수한 후 F1 데뷔를 했으며 바르셀로나에서 열리는 비공개 테스트를 앞두고 1월에 2026년형 자동차를 운행하는 첫 번째 팀이 됨으로써 그 의도를 알렸습니다.",
       "Bortoleto가 3분기에 도달하고 호주 그랑프리에서 9위로 2득점을 기록하는 등 희망찬 시즌 시작 이후, Audi는 다음 승점 마무리를 위해 캠페인 9라운드까지 기다려야 했습니다. 이는 다시 Silverstone에서 8위를 차지한 브라질 선수 덕분이었습니다."
-     ],
-     "titleKo": "가브리엘 보르톨레토: 아우디의 데뷔 F1 시즌은 \"모두가 기대했던 것보다 나았다\"",
-     "descKo": "Gabriel Bortoleto는 Audi의 Formula 1 첫 시즌이 \"모두가 기대했던 것보다 나았다\"고 믿으며 팀이 쉽게 어려움을 겪을 수 있었다고 지적했습니다."
+     ]
     },
     {
      "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
@@ -1940,48 +1984,6 @@
       "TWG 모터스포츠와 제너럴 모터스(GM)가 파트너십을 맺은 미국 소유 팀은 인디애나폴리스 교외 피셔스에 거대한 새 공장을 건설하는 동시에 노스캐롤라이나주 샬럿에 자체 동력 장치를 설계 및 구축하는 작업도 진행 중입니다. 현재 대부분의 자동차 설계 및 제작 시설은 영국 Silverstone에 있으며 파워트레인은 Ferrari에서 구매합니다.",
       "최근 2029년 말까지 캐딜락에 전념하고 이것이 그의 마지막 계약이 될 것이라고 말한 페레즈는 팀이 사고방식과 문화의 변화가 필요하다는 것을 인식했다고 믿습니다. 다양한 그리드에서 인력을 끌어와 새로운 조직을 설립하려면 항상 긴 시간이 필요했습니다."
      ]
-    },
-    {
-     "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
-     "desc": "LEGO may be about to add a wind tunnel to its growing Formula 1 range. LEGO news site Brick Fanatics reported that Buggyleaks had shared details of a LEGO City set called F1 Wind…",
-     "link": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/6DGqAyOY/s6/nico-hulkenberg-audi-f1-team-a10885752-b708-2.jpg",
-     "date": "2026-12-31T16:00:03+00:00",
-     "author": "",
-     "id": "3cbbf5b4c8",
-     "titleKo": "2027년 출시 루머가 있는 아우디 자동차가 포함된 레고 F1 풍동 세트",
-     "descKo": "LEGO는 점점 성장하고 있는 Formula 1 제품군에 풍동을 추가할 예정입니다. LEGO 뉴스 사이트 Brick Fanatics는 Buggyleaks가 F1 Wind라는 LEGO City 세트의 세부 정보를 공유했다고 보도했습니다.",
-     "lead": [
-      "LEGO may be about to add a wind tunnel to its growing Formula 1 range.",
-      "LEGO news site Brick Fanatics reported that Buggyleaks had shared details of a LEGO City set called F1 Wind Tunnel with Audi F1 Race Car, although this is yet to be confirmed by F1 or LEGO. The set is said to contain 274 pieces and to go on sale in March 2027.",
-      "While the claim currently rests on that one leak, LEGO has promised more F1 products next year. When it revealed its new Speed Champions range at the Las Vegas Grand Prix in November, the company described it as “the first reveal of the new LEGO F1 portfolio, with more products scheduled to release in 2027” in its announcement ."
-     ],
-     "leadKo": [
-      "LEGO는 점점 성장하고 있는 Formula 1 제품군에 풍동을 추가할 예정입니다.",
-      "LEGO 뉴스 사이트 Brick Fanatics는 Buggyleaks가 F1 Wind Tunnel이라는 LEGO City 세트의 세부 정보를 Audi F1 Race Car와 공유했다고 보도했지만, 이는 아직 F1이나 LEGO에서 확인되지 않았습니다. 이 세트에는 274개의 부품이 포함되어 있으며 2027년 3월에 판매될 예정이라고 합니다.",
-      "현재 한 가지 누출에 대한 주장이 제기되고 있지만 LEGO는 내년에 더 많은 F1 제품을 약속했습니다. 지난 11월 라스베이거스 그랑프리에서 새로운 스피드 챔피언 제품군을 공개했을 때 회사는 발표에서 이를 \"2027년에 더 많은 제품이 출시될 예정인 새로운 LEGO F1 포트폴리오의 첫 번째 공개\"라고 설명했습니다."
-     ]
-    },
-    {
-     "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
-     "desc": "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026. Verstappen made the admission in…",
-     "link": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10885739-b707-2.jpg",
-     "date": "2026-12-31T14:00:04+00:00",
-     "author": "",
-     "id": "359d6f1b05",
-     "titleKo": "Max Verstappen이 2026년에 F1을 떠나는 것을 막았던 이유를 밝힙니다.",
-     "descKo": "4차례 Formula 1 챔피언인 Max Verstappen은 Nordschleife에서의 경주가 2026년 개막 기간 동안 F1을 유지하는 데 도움이 되었다고 밝혔습니다. Verstappen은 2026년에 승인했습니다.",
-     "lead": [
-      "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026.",
-      "Verstappen made the admission in To The Max , an end-of-season interview with Allard Kalff that Viaplay released on 31 December. Speaking in Dutch, Verstappen was asked when he had stopped thinking about the championship, according to excerpts published by Verstappen.com .",
-      "“After the first few test days. I already realised then that it was not going to happen. And after the first six races, I was even more certain.”"
-     ],
-     "leadKo": [
-      "4차례 Formula 1 챔피언인 Max Verstappen은 Nordschleife에서의 경주가 2026년 개막 기간 동안 F1을 유지하는 데 도움이 되었다고 밝혔습니다.",
-      "Verstappen은 Viaplay가 12월 31일 공개한 Allard Kalff와의 시즌 종료 인터뷰인 To The Max에서 이를 인정했습니다. Verstappen.com에 게시된 발췌문에 따르면 네덜란드어로 말하면서 Verstappen은 언제 챔피언십에 대한 생각을 멈췄는지 질문을 받았습니다.",
-      "\"처음 며칠의 테스트 후에 나는 그런 일이 일어나지 않을 것이라는 것을 이미 깨달았습니다. 그리고 처음 6번의 경주를 마친 후에는 더욱 확신이 들었습니다.\""
-     ]
     }
    ]
   },
@@ -1994,7 +1996,7 @@
      "desc": "",
      "link": "https://www.the-race.com/race-events/event-formula-1/",
      "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2022/07/the-race-default-1.jpeg",
-     "date": "2027-01-01T23:00:02+00:00",
+     "date": "2027-01-02T06:00:02+00:00",
      "author": "The Race Team",
      "id": "4a2d884ac4",
      "titleKo": "포뮬러 1 2027 레이스 일정",
